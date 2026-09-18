@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "state": "candidate_not_activated",
+  "source_repository": "wangduoyu414-cell/zhishiku1.0",
+  "source_commit": "cbee49bb0d8ae413b693f4f79ba59914e6cdc54d",
+  "source_checkout": "vendor/zhishiku1-source",
+  "whole_library_semantic_acceptance": "NOT_COMPLETE",
+  "runtime": "NOT_RUN",
+  "documents": [
+    {
+      "id": "kb:enterprise-operating-responsibilities",
+      "path": "knowledge/01_企业经营与价值判断/方法/经营架构、价值交换与权责控制.md",
+      "source_path": "business_knowledge/enterprise_ai_work/maintenance/strategy-content/正文/enterprise-operating-responsibilities.md",
+      "git_blob": "806d18bc0dbf64f2afc6c1cca5b7b6fb925d6447",
+      "bytes": 16589,
+      "sha256": "8be2d9c278c18af3ebe349634a49facdfa6da2c52360ac2df81362f8b8b849a7",
+      "disposition": "whole_existing_business_body_preserved"
+    },
+    {
+      "id": "kb:value-realization-and-portfolio",
+      "path": "knowledge/01_企业经营与价值判断/方法/价值验证、确认与项目取舍.md",
+      "source_path": "business_knowledge/enterprise_ai_work/maintenance/strategy-content/正文/value-realization-and-portfolio.md",
+      "git_blob": "874aaf6dadef099f78d78649c3244acddab8ef2e",
+      "bytes": 16203,
+      "sha256": "076b3c40c990098641675c9ac238c9ec6ae7aa62e726ca5f0d480e8a27ed738a",
+      "disposition": "whole_existing_business_body_preserved"
+    },
+    {
+      "id": "kb:production-entry",
+      "path": "knowledge/03_企业AI服务与客户交付/方法/生产建设准入与安全替代路线.md",
+      "source_path": "business_knowledge/enterprise_ai_work/maintenance/cross-domain-pilot/正文/production-entry.md",
+      "git_blob": "54792624495ea0b2dcd61a58595d6d8ad45ecb5d",
+      "bytes": 1338,
+      "sha256": "fe4672cd71e624c730065ce06bab09859920548d5d182f39b358441525d66141",
+      "disposition": "seven_conditions_and_safe_alternatives_preserved_together"
+    }
+  ],
+  "meaning": "Source identity and complete body preservation. Does not certify current customer facts, external claims, authority, dependency completeness, native retrieval, model application or user acceptance."
+}

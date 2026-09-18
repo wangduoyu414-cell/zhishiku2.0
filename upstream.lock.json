@@ -1,0 +1,10 @@
+{
+  "source_repository": "wangduoyu414-cell/zhishiku1.0",
+  "source_commit": "cbee49bb0d8ae413b693f4f79ba59914e6cdc54d",
+  "source_checkout": "vendor/zhishiku1-source",
+  "weknora_repository": "Tencent/WeKnora",
+  "weknora_review_commit": "f2606629b3204b6e7f07f024e1ee247bbf810f80",
+  "weknora_runtime_commit": null,
+  "weknora_runtime_state": "NOT_CONNECTED",
+  "meaning": "Pinned source access and historical API-review baseline. Not a deployment lock or semantic acceptance. Private source submodule requires the user's existing GitHub access."
+}
