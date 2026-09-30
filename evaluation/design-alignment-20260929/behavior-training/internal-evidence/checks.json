@@ -1,0 +1,137 @@
+{
+  "executed_at_utc": "2026-09-29T05:39:50.749752+00:00",
+  "command": "python3 /Users/code/zhishiku2.0/evaluation/design-alignment-20260929/behavior-training/internal-evidence/verify_materials.py",
+  "kind": "mechanical consistency checks only; no self-rating or classroom outcome",
+  "facts": {
+    "time_spans_minutes": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        13,
+        21
+      ],
+      [
+        21,
+        23
+      ],
+      [
+        23,
+        33
+      ],
+      [
+        33,
+        35
+      ],
+      [
+        35,
+        40
+      ],
+      [
+        40,
+        43
+      ],
+      [
+        43,
+        45
+      ]
+    ],
+    "durations_minutes": [
+      3,
+      4,
+      6,
+      8,
+      2,
+      10,
+      2,
+      5,
+      3,
+      2
+    ],
+    "sum_minutes": 45,
+    "timeline_contiguous": true,
+    "source_line_ids": {
+      "A": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09"
+      ],
+      "B": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06"
+      ],
+      "F": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    },
+    "unique_case_ids_by_group": {
+      "A": [
+        "C001",
+        "C002",
+        "C003",
+        "C004"
+      ],
+      "B": [
+        "E203",
+        "E207",
+        "E215",
+        "E219"
+      ],
+      "F": [
+        "H308",
+        "H312",
+        "H316",
+        "H321"
+      ]
+    },
+    "missing_answer_source_ids": [],
+    "display_extract_matches_master": {
+      "讲师展示/演示A.md": true,
+      "讲师展示/评价B-收齐原答后展示.md": true,
+      "讲师展示/评价F-收齐原答后展示.md": true
+    },
+    "independent_case_ids_present_in_A_display": [],
+    "learner_B_answer_blocks": 4,
+    "learner_F_answer_blocks": 4
+  },
+  "checks": {
+    "duration_arithmetic": true,
+    "answer_source_ids_exist": true,
+    "four_unique_cases_each": true,
+    "independent_case_ids_differ_from_demo": true,
+    "displays_match_master": true,
+    "A_display_has_no_independent_case_ids": true,
+    "four_blank_answer_blocks_each": true
+  },
+  "not_performed": [
+    "real classroom",
+    "student assessment",
+    "equipment or AI-account trial",
+    "print-layout verification",
+    "independent review"
+  ]
+}

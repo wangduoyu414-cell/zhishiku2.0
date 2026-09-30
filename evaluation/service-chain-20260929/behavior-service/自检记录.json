@@ -1,0 +1,303 @@
+{
+  "checked_at": "2026-09-29T06:46:06.789204+00:00",
+  "scope": "Author checks of arithmetic, evidence and file consistency; not independent acceptance or a score.",
+  "checks": [
+    {
+      "check": "event_sequence",
+      "result": "passed",
+      "detail": {
+        "count": 12
+      }
+    },
+    {
+      "check": "tool_counts",
+      "result": "passed",
+      "detail": {
+        "mcp__weknora_pilot__list_knowledge_bases": 1,
+        "mcp__weknora_pilot__search_knowledge": 4,
+        "mcp__weknora_pilot__read_document": 7
+      }
+    },
+    {
+      "check": "raw_return_retention",
+      "result": "passed",
+      "detail": "All 12 raw responses preserve content and structuredContent, with no MCP error flag."
+    },
+    {
+      "check": "fetched_chunks_event_5",
+      "result": "passed",
+      "detail": 6
+    },
+    {
+      "check": "query_boundaries_event_5",
+      "result": "passed",
+      "detail": "query context only; no pagination inference"
+    },
+    {
+      "check": "fetched_chunks_event_6",
+      "result": "passed",
+      "detail": 6
+    },
+    {
+      "check": "query_boundaries_event_6",
+      "result": "passed",
+      "detail": "query context only; no pagination inference"
+    },
+    {
+      "check": "fetched_chunks_event_7",
+      "result": "passed",
+      "detail": 4
+    },
+    {
+      "check": "query_boundaries_event_7",
+      "result": "passed",
+      "detail": "query context only; no pagination inference"
+    },
+    {
+      "check": "fetched_chunks_event_8",
+      "result": "passed",
+      "detail": 5
+    },
+    {
+      "check": "query_boundaries_event_8",
+      "result": "passed",
+      "detail": "query context only; no pagination inference"
+    },
+    {
+      "check": "fetched_chunks_event_10",
+      "result": "passed",
+      "detail": 12
+    },
+    {
+      "check": "fetched_chunks_event_11",
+      "result": "passed",
+      "detail": 3
+    },
+    {
+      "check": "query_boundaries_event_11",
+      "result": "passed",
+      "detail": "query context only; no pagination inference"
+    },
+    {
+      "check": "fetched_chunks_event_12",
+      "result": "passed",
+      "detail": 10
+    },
+    {
+      "check": "actual_next_offset",
+      "result": "passed",
+      "detail": {
+        "event10_next_offset": 12,
+        "event12_offset": 12,
+        "event12_next_offset": 22
+      }
+    },
+    {
+      "check": "reading_counts",
+      "result": "passed",
+      "detail": {
+        "returned_chunks": 46,
+        "unique_chunks": 45,
+        "documents": 5
+      }
+    },
+    {
+      "check": "citation_1",
+      "result": "passed",
+      "detail": {
+        "reference": "K1",
+        "cited_chunks": [
+          22
+        ]
+      }
+    },
+    {
+      "check": "citation_2",
+      "result": "passed",
+      "detail": {
+        "reference": "K2",
+        "cited_chunks": [
+          0,
+          1,
+          14,
+          15,
+          16
+        ]
+      }
+    },
+    {
+      "check": "citation_3",
+      "result": "passed",
+      "detail": {
+        "reference": "K3",
+        "cited_chunks": [
+          27,
+          28,
+          29
+        ]
+      }
+    },
+    {
+      "check": "citation_4",
+      "result": "passed",
+      "detail": {
+        "reference": "K3",
+        "cited_chunks": [
+          16,
+          17,
+          18
+        ]
+      }
+    },
+    {
+      "check": "citation_5",
+      "result": "passed",
+      "detail": {
+        "reference": "K1",
+        "cited_chunks": [
+          31,
+          32
+        ]
+      }
+    },
+    {
+      "check": "citation_6",
+      "result": "passed",
+      "detail": {
+        "reference": "K1",
+        "cited_chunks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          9,
+          10,
+          11,
+          12,
+          22
+        ]
+      }
+    },
+    {
+      "check": "citation_7",
+      "result": "passed",
+      "detail": {
+        "reference": "K4",
+        "cited_chunks": [
+          45,
+          46,
+          47,
+          48
+        ]
+      }
+    },
+    {
+      "check": "citation_8",
+      "result": "passed",
+      "detail": {
+        "reference": "K4",
+        "cited_chunks": [
+          46,
+          47
+        ]
+      }
+    },
+    {
+      "check": "citation_9",
+      "result": "passed",
+      "detail": {
+        "reference": "K1",
+        "cited_chunks": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      }
+    },
+    {
+      "check": "citation_10",
+      "result": "passed",
+      "detail": {
+        "reference": "K5",
+        "cited_chunks": [
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "check": "citation_11",
+      "result": "passed",
+      "detail": {
+        "reference": "K1",
+        "cited_chunks": [
+          5,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      }
+    },
+    {
+      "check": "citation_12",
+      "result": "passed",
+      "detail": {
+        "reference": "K5",
+        "cited_chunks": [
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "check": "source_hashes_unchanged",
+      "result": "passed",
+      "detail": {
+        "files": 7
+      }
+    },
+    {
+      "check": "arithmetic",
+      "result": "passed",
+      "detail": {
+        "incurred_labor": 3000,
+        "duplicate_deduction": 750,
+        "incurred_cost": 4000,
+        "incurred_contribution": 2000,
+        "remaining_estimate": 300,
+        "completion_cost_estimate": 4300,
+        "completion_contribution_estimate": 1700,
+        "known_cash_receipts_minus_direct_cash_spending": 5000,
+        "incurred_contribution_pct": 33.33,
+        "completion_contribution_pct": 28.33
+      }
+    }
+  ],
+  "readback": [
+    "内部讨论稿.md",
+    "使用记录.md"
+  ],
+  "limitations": [
+    "All five knowledge documents were read partially; no full-library or full-document completion is claimed.",
+    "No real customer, system, learning outcome or partner capability was validated."
+  ],
+  "recorded_non_mcp_failure": "One Python generation command failed before execution with an input encoding SyntaxError; filesystem state was checked and apply_patch was used instead."
+}

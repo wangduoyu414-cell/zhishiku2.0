@@ -1,0 +1,57 @@
+{
+  "source_path": "knowledge-source/current/场景正文/研究信源、事实核查与证据综合.md",
+  "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/场景正文/研究信源、事实核查与证据综合.md",
+  "sha256": "6f6b98bd67256126a24cb4397b833f31749b46d7c3039242fc86596641ddcdd4",
+  "bytes": 9644,
+  "review_status": "full_text_reviewed_no_change",
+  "use_status": "reviewed_for_current_reference",
+  "existing_discovery_lines": [],
+  "upload_http_status": 200,
+  "upload_response": {
+    "data": {
+      "id": "ffb7c5d2-7741-4e25-a83d-4f08e5f68392",
+      "tenant_id": 1,
+      "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "tags": null,
+      "type": "file",
+      "title": "研究信源、事实核查与证据综合.md",
+      "description": "",
+      "source": "",
+      "channel": "api",
+      "parse_status": "pending",
+      "pending_subtasks_count": 0,
+      "summary_status": "none",
+      "enable_status": "disabled",
+      "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+      "file_name": "研究信源、事实核查与证据综合.md",
+      "folder_path": "",
+      "file_type": "md",
+      "file_size": 9644,
+      "file_hash": "f1b943eff3626e4e245280b0d354a1b9",
+      "file_path": "resource://eoWSNgptF7IId_43op7mfg",
+      "storage_size": 0,
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/研究信源、事实核查与证据综合.md",
+        "source_sha256": "6f6b98bd67256126a24cb4397b833f31749b46d7c3039242fc86596641ddcdd4"
+      },
+      "custom_metadata": {},
+      "last_faq_import_result": null,
+      "created_at": "2026-09-29T01:22:40.884105-04:00",
+      "updated_at": "2026-09-29T01:22:40.884105-04:00",
+      "processed_at": null,
+      "error_message": "",
+      "deleted_at": null,
+      "knowledge_base_name": ""
+    },
+    "success": true
+  }
+}

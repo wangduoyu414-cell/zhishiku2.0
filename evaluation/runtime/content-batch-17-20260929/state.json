@@ -1,0 +1,2708 @@
+{
+  "phase": "complete",
+  "kb_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+  "endpoint_id": "6ae09610-9b9b-49c5-9496-61622c0c55e4",
+  "endpoint_scope": {
+    "id": "6ae09610-9b9b-49c5-9496-61622c0c55e4",
+    "knowledge_base_ids": [
+      "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+    ],
+    "tools": [
+      "list_knowledge_bases",
+      "search_knowledge",
+      "list_documents",
+      "read_document"
+    ],
+    "enabled": true
+  },
+  "before_documents": [
+    {
+      "id": "18b854d7-9a21-4e5b-a2d2-8f3912b2167d",
+      "source_path": "knowledge-source/current/框架正文/服务验证、生产边界与例外.md",
+      "sha256": "ad5539d48e0d627fa0774bc799761762a6acb35d51f88a61c4b39a340905187e",
+      "matches_current_local": true
+    },
+    {
+      "id": "444f8559-2794-4813-8521-e9f967e8cf1a",
+      "source_path": "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "sha256": "6067f0a7f81ca6a10459e4d4c1bd5c2157cff78ee66858a9d4f2ee2a9ecc22ec",
+      "matches_current_local": true
+    },
+    {
+      "id": "22ba6372-ad9c-40b6-ba25-11d082471d95",
+      "source_path": "knowledge-source/current/框架正文/公共活动设计与完整执行工具.md",
+      "sha256": "72e0f118aece59b72afc25593ec7fd953fd48a2691d1d318a929a5da212c2975",
+      "matches_current_local": true
+    },
+    {
+      "id": "a0c8915a-f308-4348-ae01-05b819d747c9",
+      "source_path": "knowledge-source/current/框架正文/合作定位与组织关系经营.md",
+      "sha256": "b8c2424288085c853dcf32e49b128bc7c5a84d59a81483707187289bb0f787b3",
+      "matches_current_local": true
+    },
+    {
+      "id": "d9816f48-2882-420b-bac1-9b97b838755d",
+      "source_path": "knowledge-source/current/场景正文/服务承诺前的能力、投入与排期核对.md",
+      "sha256": "f96cd95034bb42ca149c0da4af189e8ab2706a0ef7d1c13386d9fa7ffa2a72b1",
+      "matches_current_local": true
+    },
+    {
+      "id": "1d3b78eb-48c2-4a4c-9a48-40ba351da59b",
+      "source_path": "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md",
+      "sha256": "e6c82ef70bf4de8cf3db4c9d36f1dacd77f995d68b0a92d1d4dc855dadedec38",
+      "matches_current_local": true
+    },
+    {
+      "id": "c0e7660a-19d8-4f70-871e-ddf075fcb309",
+      "source_path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "sha256": "294f60e74d02a0fefb2fd1c792bde062d2bb15c7684c0f96949f70a9680bae13",
+      "matches_current_local": true
+    },
+    {
+      "id": "9767794c-0078-4eae-93d2-d1fb2cae5bc0",
+      "source_path": "knowledge-source/current/场景正文/伙伴能力核实与联合交付安排.md",
+      "sha256": "95c0ef0676f08db45930ad26441aab667163ac46f7ba0aeeb0047005d7dbd0ca",
+      "matches_current_local": true
+    },
+    {
+      "id": "131014a6-1896-4551-b2e8-18406154946d",
+      "source_path": "knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md",
+      "sha256": "3827a1ce9cea1a9cb793a280720efae9aff764bd29d50a5c1b0c15520aff8ab6",
+      "matches_current_local": true
+    },
+    {
+      "id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+      "source_path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+      "sha256": "89b608080ad57b1e0e6a997fac36cbb792e14d838b8f0ec2aa21ea13e0f3d357",
+      "matches_current_local": true
+    },
+    {
+      "id": "96f90877-4377-4ae7-93e5-ca1fbf6d7bf6",
+      "source_path": "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+      "sha256": "1a14faa7a4816c5a92fe16aa6d1a612b63b2e518111ae6bd1d54c3544a01b179",
+      "matches_current_local": true
+    },
+    {
+      "id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+      "source_path": "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md",
+      "sha256": "694e3fe377686d7628d3a4837e4f25207699066bc3f4cafbb144db129aaa0f10",
+      "matches_current_local": false
+    },
+    {
+      "id": "7530d14f-1cfe-42c7-8c60-4d5782e29184",
+      "source_path": "knowledge-source/current/场景正文/客户初次沟通与改造机会澄清.md",
+      "sha256": "2f87cc2f926a8bcef17fd1fcddc7256b3daf5fbf21c1692d883435a04cf50c18",
+      "matches_current_local": true
+    },
+    {
+      "id": "9f766c68-2f8f-455e-b33a-80a9b3cf3c40",
+      "source_path": "knowledge-source/current/场景正文/文章、口播与专业表达初稿制作.md",
+      "sha256": "907ac7ab06d2243f0a2a59f6bde542f1808ce2ee45031128b9099ff85b2addde",
+      "matches_current_local": true
+    },
+    {
+      "id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+      "source_path": "knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md",
+      "sha256": "fce34809b97e855884ca09441b716e96dc06087ae3b1ae85020214553dfa6ab3",
+      "matches_current_local": true
+    },
+    {
+      "id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+      "source_path": "knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md",
+      "sha256": "14af2e1d41ba83aac7df02aec0ab02f4a12d2a43f5fe50dc299c66e12c08664c",
+      "matches_current_local": true
+    },
+    {
+      "id": "5a81b4f4-2632-4299-bcd4-8e76795d33e2",
+      "source_path": "knowledge-source/current/框架正文/经营记录、业务语义与分域权威.md",
+      "sha256": "d5c7221ab2515d1a22eabd3bdb2538689975ca8f60e45c6222748f3acb185139",
+      "matches_current_local": true
+    },
+    {
+      "id": "15badfc0-008c-44a3-9c42-5d7aacd298d0",
+      "source_path": "knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "sha256": "777e731666ac045b47d5c9374cdd141e53d7092185ba172e1ce25a29394311e9",
+      "matches_current_local": true
+    },
+    {
+      "id": "bb6ad48c-b45f-4bec-8f51-cf2657eafab2",
+      "source_path": "knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "sha256": "325bea6a77235c207a2e6f6f3f8cc1fd26afbd0514f6384f4c177a7cde0ead39",
+      "matches_current_local": true
+    },
+    {
+      "id": "a4b5ba85-d673-4e8c-adc6-030662836ee7",
+      "source_path": "knowledge-source/current/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "sha256": "def4a468f27bce238815f4f4f8bf8543aaaf229910e2dd43f344a499533545f0",
+      "matches_current_local": true
+    },
+    {
+      "id": "7fc14f85-0472-4440-b06b-36c4c9b9df58",
+      "source_path": "knowledge-source/current/场景正文/改进价值、总负担与收益归属核验.md",
+      "sha256": "97db9d1a72caf0278f79d6a3b1ce75fa743768b053cb77934d80addd1922fea9",
+      "matches_current_local": true
+    },
+    {
+      "id": "ffb7c5d2-7741-4e25-a83d-4f08e5f68392",
+      "source_path": "knowledge-source/current/场景正文/研究信源、事实核查与证据综合.md",
+      "sha256": "6f6b98bd67256126a24cb4397b833f31749b46d7c3039242fc86596641ddcdd4",
+      "matches_current_local": true
+    },
+    {
+      "id": "2d1f5a3a-bc10-40b4-85a2-64a0874cadbe",
+      "source_path": "knowledge-source/current/场景正文/独立任务能力评价与复训决定.md",
+      "sha256": "1d01686b5a771348354be5cb1c7b4eae0f8e0cc950f44d553a7fabf5ce38c085",
+      "matches_current_local": true
+    },
+    {
+      "id": "9d51ce17-0f71-4259-a9f4-e1508884cb52",
+      "source_path": "knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md",
+      "sha256": "e65097f4564f82d8eb397b9e98ecd2c43617d762b2c144453efd42bbe3e242e8",
+      "matches_current_local": true
+    },
+    {
+      "id": "1de8894f-e853-43d8-a4f4-68954af2df40",
+      "source_path": "knowledge-source/current/场景正文/内容反馈、实验结果与观点复核.md",
+      "sha256": "218c56a917edbacdae054ff8a1510bfaec1831d0ece6f96a282fa52d229a06fa",
+      "matches_current_local": true
+    },
+    {
+      "id": "1f6b9f0b-0633-47d5-a864-75ea8b1a96c3",
+      "source_path": "knowledge-source/current/场景正文/创意方向、脚本与多模态制作准备.md",
+      "sha256": "3f1c26d95b4a43a4bfa83b1a0424d4441963d51b11c075fef42f8dbfa7896ea1",
+      "matches_current_local": true
+    },
+    {
+      "id": "be1206e5-538a-428c-b60d-bfc030f10af9",
+      "source_path": "knowledge-source/current/场景正文/条件化观点、机制与跨案例判断形成.md",
+      "sha256": "bcef9949ed95fc9563513f03a213b0aa709fd21fd92efee0a16be7bccfe969eb",
+      "matches_current_local": true
+    },
+    {
+      "id": "882b726d-a6ca-41d3-a3f8-59330c75a090",
+      "source_path": "knowledge-source/current/场景正文/选题、受众问题与研究范围确定.md",
+      "sha256": "2e3bab43fffa3d96641a6d9e77fbacd6ff045168d929e58c976192079ff501aa",
+      "matches_current_local": true
+    },
+    {
+      "id": "b0733c0e-2458-496a-a2ee-e4a1bca4d0c1",
+      "source_path": "knowledge-source/current/场景正文/岗位任务陪练、变式训练与反馈.md",
+      "sha256": "cbd7f46cef8136e43fe5ababda89906a7bb34fb69d0e2c09865d07bf1c647423",
+      "matches_current_local": true
+    },
+    {
+      "id": "c53ded64-1a82-4cc4-8b16-f8896850c2ee",
+      "source_path": "knowledge-source/current/场景正文/培训环境准备、现场实施与故障应对.md",
+      "sha256": "563116bb3c37abda6803323a36d3c21349fb09807f1610b42918439de57347ae",
+      "matches_current_local": true
+    },
+    {
+      "id": "0cf30fde-88f7-4bcf-9adc-471ced50f1aa",
+      "source_path": "knowledge-source/current/场景正文/培训需求、受众分层与课程范围设计.md",
+      "sha256": "b939e0e803104e2c1a5ab72b25bc322bc5f7e328273c9e2659081df0e9a22042",
+      "matches_current_local": true
+    },
+    {
+      "id": "c27b765a-d730-41f4-b74e-db993981e5b7",
+      "source_path": "knowledge-source/current/场景正文/AI辅助环节接入原业务与上线交接.md",
+      "sha256": "4ee40ce1f360234cf101b99a2e8a6c3dc924a4240323634f14d52ac3e2f0ee6e",
+      "matches_current_local": true
+    },
+    {
+      "id": "0a5e2a05-0f13-499a-bac0-b3634a8b9fdd",
+      "source_path": "knowledge-source/current/场景正文/客户需求适配与销售方案准备.md",
+      "sha256": "7675a2a844102687be1c12a3dbc44a57d20bcc489bb2f2627848ab9ca656a40e",
+      "matches_current_local": true
+    },
+    {
+      "id": "4676514a-c101-40cc-9cfe-ea31920d7c8f",
+      "source_path": "knowledge-source/current/场景正文/知识过期、冲突与业务影响更新.md",
+      "sha256": "8f42c75f2e10a3ef7a6de636155fb347ae0f8c392df0fd0720040e43e49cb106",
+      "matches_current_local": true
+    },
+    {
+      "id": "d214e8dc-8141-42a7-9808-cd0c4a1c583d",
+      "source_path": "knowledge-source/current/场景正文/知识回答质量定位与有针对性的修复.md",
+      "sha256": "e40c94eabc49e011236627f905b85af50e6ebc64dce6a5c692a69c57471e2318",
+      "matches_current_local": true
+    },
+    {
+      "id": "3aef1524-09e3-4089-bf90-5550997543bb",
+      "source_path": "knowledge-source/current/场景正文/交付验收、跨部门接收与项目收尾.md",
+      "sha256": "80d2c006390353c47230a5fc8289e586f6ab9cd496762e04a30ef65b02bcb73d",
+      "matches_current_local": true
+    },
+    {
+      "id": "fc6c4697-f315-4bd8-8f28-654bdac9d9e2",
+      "source_path": "knowledge-source/current/场景正文/订单变更、取消与履约异常协同.md",
+      "sha256": "f6e8ead89d3282718d5f9a9750995f0e43fbf3b126bc01ded264ab1de16f56ba",
+      "matches_current_local": true
+    },
+    {
+      "id": "369cbf15-280f-4600-acbc-b524864a5cc8",
+      "source_path": "knowledge-source/current/框架正文/内容对话、研究组织与局部改稿.md",
+      "sha256": "c9ae01e95e7fac0b5b617949b30b38b958c42eab0bf4db8f6e5a930af652af96",
+      "matches_current_local": true
+    },
+    {
+      "id": "a9920c90-d524-4596-b5f2-e9e741e6f717",
+      "source_path": "knowledge-source/current/场景正文/内容事实源、商业主张与素材权利校核.md",
+      "sha256": "af8697365e5a18a652589b11ada54ad0e6493412e25ebf882d4312b63afb8dd2",
+      "matches_current_local": true
+    },
+    {
+      "id": "f61d9a06-c496-4b89-9ebf-888b39b941d7",
+      "source_path": "knowledge-source/current/场景正文/成熟内容局部修订与作者表达保护.md",
+      "sha256": "e0874f797b3e2c06bb12281b6e9e6a1f63da9a1c6a6b1e638cfb043e0583c989",
+      "matches_current_local": true
+    },
+    {
+      "id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+      "source_path": "knowledge-source/current/培训与专业详解/教案、示范、练习与现场交付.md",
+      "sha256": "c9ff7bb7b23428ba7204f2f1a0d8fc2edd5c87db556c3bc3d10e2c5b6a89bba9",
+      "matches_current_local": true
+    },
+    {
+      "id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+      "source_path": "knowledge-source/current/框架正文/培训需求适配、教学原型与内容分层.md",
+      "sha256": "dfd1d009b870a20c542b27128e15fb4ceba93a0d0b52ba059b2dc6deb2772c3b",
+      "matches_current_local": true
+    },
+    {
+      "id": "f6eb352a-d929-4362-b20d-e2a7fd796acd",
+      "source_path": "knowledge-source/current/框架正文/最低充分路线与工作包裁剪.md",
+      "sha256": "961cddb8b22ca0daf66f9094cf3ec06508806886c68976d6476e3a9d9ee3b329",
+      "matches_current_local": true
+    },
+    {
+      "id": "dd73d42b-6205-413a-95e7-b25cfb17aa26",
+      "source_path": "knowledge-source/current/场景正文/客户方案、服务范围与报价准备.md",
+      "sha256": "9ff7db374435d5c40fc91b53ac4112e8a269f68e2f1c3fca76c8677e6f8a8702",
+      "matches_current_local": true
+    },
+    {
+      "id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+      "source_path": "knowledge-source/current/框架正文/经营问题辨认、行业差异与跨部门协作.md",
+      "sha256": "3ac98bca1c7554312b2c9ccb093c551d740910bb49f63fce4bacea0ce5139527",
+      "matches_current_local": true
+    },
+    {
+      "id": "fbe577d5-6f62-4be3-b01b-feff2e7c867c",
+      "source_path": "knowledge-source/current/框架正文/客户问题澄清与条件化参考.md",
+      "sha256": "911e37375f059b89f4808729fa73eeedc7c5baedd609031a279c2283412f6282",
+      "matches_current_local": true
+    },
+    {
+      "id": "19d577d0-6843-4771-9157-10a7a93aec3e",
+      "source_path": "knowledge-source/current/场景正文/期间关账协调.md",
+      "sha256": "580785279b3acd2a18ed17f37b1f8b9aef784dafbe3975cc5a95c03a381c164f",
+      "matches_current_local": true
+    },
+    {
+      "id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+      "source_path": "knowledge-source/current/场景正文/记录核对与差异调查.md",
+      "sha256": "75a41909f5d79403c4d139c3244c5fb51e49844c7a67db1c09e12c76e345bdb4",
+      "matches_current_local": true
+    },
+    {
+      "id": "9ef712fd-7278-4801-b42e-df81a2a80c65",
+      "source_path": "knowledge-source/current/场景正文/费用报销、垫款与政策例外预审.md",
+      "sha256": "db12a28e25f6f0ec64d31dda6a1d2c5f89b20d9252f62f752d39dbc76567c9dc",
+      "matches_current_local": true
+    },
+    {
+      "id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+      "source_path": "knowledge-source/current/场景正文/采购收货、发票与付款条件预审.md",
+      "sha256": "d15dc146692416b74625953a0f567a83820e4513f51c7c7f3f52c5d762114b33",
+      "matches_current_local": true
+    },
+    {
+      "id": "e31bc4fe-5f98-43df-b89f-a60b7a69571e",
+      "source_path": "knowledge-source/current/场景正文/采购支出异常与控制线索核查.md",
+      "sha256": "ecae56fc2b245a15e9b78bb05baae81292bdf34bfcab5529433312917d539c95",
+      "matches_current_local": true
+    },
+    {
+      "id": "0862f57f-1127-4106-acc6-93640371acc3",
+      "source_path": "knowledge-source/current/场景正文/应收跟进、争议处理与到账确认.md",
+      "sha256": "ad1041be021a9e9981ed999852da9a9d180176fda1159f8b88f0767762d46579",
+      "matches_current_local": true
+    },
+    {
+      "id": "a97c5ce8-b1ed-4935-bea4-76c0d84f345b",
+      "source_path": "knowledge-source/current/场景正文/门店闭店、现金与未完事项交接.md",
+      "sha256": "b2dd6ec7905f0d55eab9c732a1449776dd09ff7d7956b853a5c17325c4dc747a",
+      "matches_current_local": true
+    },
+    {
+      "id": "df81cda4-18dc-49e4-aee1-ef85f995492a",
+      "source_path": "knowledge-source/current/场景正文/考勤、薪酬与员工权益材料核对.md",
+      "sha256": "f7743dfa0b9fb2d611bb14893805302db4753cf4d841add8001e55352b23b7b0",
+      "matches_current_local": true
+    },
+    {
+      "id": "dea9fe93-599d-4b66-8ad0-c522eaf5d4e7",
+      "source_path": "knowledge-source/current/场景正文/采购需求、规格与预算协同.md",
+      "sha256": "d23f435bfa673a7d1f3f14a1636beeef9cbd5735eeebbe59b24d26474158cc5b",
+      "matches_current_local": true
+    },
+    {
+      "id": "d32934ec-a109-4338-afbc-b0a71fcaef08",
+      "source_path": "knowledge-source/current/场景正文/询价、供应方案与全周期成本比较.md",
+      "sha256": "92ee7d85add4efcef3d02b7fb87ac81b580bb73f06d530c82212115fdecb8cc7",
+      "matches_current_local": true
+    },
+    {
+      "id": "cb5105ab-2e5f-4615-9276-28ed7053bfbd",
+      "source_path": "knowledge-source/current/场景正文/供应商发现、资格核实与试供准备.md",
+      "sha256": "3ac1a41349e8bc1b6995e20f6ac8e28d54e5cecf705df40b9d94471d8f8025e8",
+      "matches_current_local": true
+    },
+    {
+      "id": "0e379b69-bd8d-4155-90b3-5c5149ffa5f5",
+      "source_path": "knowledge-source/current/场景正文/可承诺供给、产能与交期准备.md",
+      "sha256": "0b4c153da9da61d625cf27763029cb198583e5b9ef3adc36332ac905cbc50ce8",
+      "matches_current_local": true
+    },
+    {
+      "id": "d4587a2f-04ef-4b2b-b99c-010d02db42bc",
+      "source_path": "knowledge-source/current/场景正文/订单采集、要素核对与确认准备.md",
+      "sha256": "0bf918e4108da3d0e8a6daf8e887222b7bf0a3484c92b873bf3d10f8ccc46b0c",
+      "matches_current_local": true
+    },
+    {
+      "id": "bf325b90-670e-4937-af41-3512f4b3028d",
+      "source_path": "knowledge-source/current/场景正文/库存账实差异与仓储过程调查.md",
+      "sha256": "2c8cb75471125c1300b1ac79cb434d3647663f45a17c0eb9d42182c41dd607ec",
+      "matches_current_local": true
+    },
+    {
+      "id": "bfd34512-89a4-4a8c-a379-bc891edf71f4",
+      "source_path": "knowledge-source/current/场景正文/库存结构、补货与呆滞处置准备.md",
+      "sha256": "0a576bd771cc00abc00c7e834e1fe1bb3cf259debbe0c6040e4116b207433fe0",
+      "matches_current_local": true
+    },
+    {
+      "id": "102ac91a-b347-4730-90a3-e9c4825cce1a",
+      "source_path": "knowledge-source/current/场景正文/运输、装载、派工与服务路线安排.md",
+      "sha256": "b887b5b4c04190a38d53dd726b0e747ccc88f66be2da9992c9a0c53bae75e067",
+      "matches_current_local": true
+    },
+    {
+      "id": "736bba38-9cdb-4524-9aae-9df4cca7c72b",
+      "source_path": "knowledge-source/current/场景正文/交付证明、货损争议与索赔材料准备.md",
+      "sha256": "a3be2e0f2eedba1f4dddf33f813dc30fac591f47a8aed1f1d16878acf0a3578c",
+      "matches_current_local": true
+    },
+    {
+      "id": "228875ba-58a1-497f-800a-786071c980cc",
+      "source_path": "knowledge-source/current/场景正文/退货、保修、退款与补偿处理准备.md",
+      "sha256": "0f1e117df04ce71b2346121e107700d5984c7ce024c29bfe90f1a9e2be65d56b",
+      "matches_current_local": true
+    },
+    {
+      "id": "2036af5c-6464-4bbc-8d14-deb383e008d5",
+      "source_path": "knowledge-source/current/场景正文/批次追溯、召回范围与执行核验.md",
+      "sha256": "315023847641e495ea506dd652b1aef2681b214453e634510809ed25dcf09fe4",
+      "matches_current_local": true
+    },
+    {
+      "id": "1f5fad90-890d-461e-9263-c8e34955b604",
+      "source_path": "knowledge-source/current/场景正文/质量偏差、根因调查与纠正预防措施.md",
+      "sha256": "505de0b0bc07dbe17a65b3d5a8ae22406a031d42e28dce2b7c6fc22edcc6dbd5",
+      "matches_current_local": true
+    },
+    {
+      "id": "ce308019-9be8-4d2a-9285-577dd0f26d32",
+      "source_path": "knowledge-source/current/场景正文/专家隐性经验采集、工作说明与迁移确认.md",
+      "sha256": "667532ca342441098d7ea48c00de0756da21eb88435b7eeee5fe36647d11cd68",
+      "matches_current_local": true
+    },
+    {
+      "id": "287f232c-7fb3-4ce5-8c26-1ee08b4fdbce",
+      "source_path": "knowledge-source/current/场景正文/业务文档与多受众材料起草.md",
+      "sha256": "634def8954bb7f11c248f595ebdf0b583f5abe5df6924cc7cdb4d27381027482",
+      "matches_current_local": true
+    },
+    {
+      "id": "84a3c6de-f9af-4abb-be87-6b5658dfc334",
+      "source_path": "knowledge-source/current/场景正文/业务连续性、共同依赖与应急接续设计.md",
+      "sha256": "f80c6a49860be11305ff9ca126b188d52943a422dd97275c789f7cdd3a47b4e4",
+      "matches_current_local": true
+    },
+    {
+      "id": "7838a5f6-b1c7-43ab-9092-b4bb881c4938",
+      "source_path": "knowledge-source/current/场景正文/交易分类、凭证与会计处理准备.md",
+      "sha256": "25a69b6ada2235ebc3b89ebeda9b92872149eda12ba8d6de25ddc835bec8dd75",
+      "matches_current_local": true
+    },
+    {
+      "id": "5c677571-d2ab-4a8c-bf2f-acb172a5cdd6",
+      "source_path": "knowledge-source/current/场景正文/会议决定、行动与落实跟进.md",
+      "sha256": "3469fabc9fa47b511f2b16eebabfa102d79d6563acaf03a25a8a261dec4bd58d",
+      "matches_current_local": true
+    },
+    {
+      "id": "677e106c-fff4-4758-a434-64b6300d8453",
+      "source_path": "knowledge-source/current/场景正文/会议必要性、会前材料与候选排期.md",
+      "sha256": "5e8605fc8bc6ab88edaee180548b5523a6085489ba171250bfe6a73598b9f9dd",
+      "matches_current_local": true
+    },
+    {
+      "id": "2a1a1278-70cc-4463-b043-000b1126a9fd",
+      "source_path": "knowledge-source/current/场景正文/公开分享、交流活动与企业后续衔接.md",
+      "sha256": "67265231bd997a431e332e29c795c50f585512442be8f61743e442401b73f591",
+      "matches_current_local": true
+    },
+    {
+      "id": "ce695431-a702-4a65-a08e-6f099abb6853",
+      "source_path": "knowledge-source/current/场景正文/内容资产归档、授权再利用与到期处理.md",
+      "sha256": "0d650ecee3939fb615e8addf98e6cb3bd27e95bfc2616236d492bc8c65efa696",
+      "matches_current_local": true
+    },
+    {
+      "id": "394f92fa-8688-4dae-a889-684113077575",
+      "source_path": "knowledge-source/current/场景正文/内部教练、同伴复用与方法推广.md",
+      "sha256": "057b226e37c36226223e3ffe297cf8c772336587969c7425c458dbadbc8d3cb9",
+      "matches_current_local": true
+    },
+    {
+      "id": "9c804fbd-03a7-45d4-a601-140059410a9b",
+      "source_path": "knowledge-source/current/场景正文/发布准备、分发排期与公开更正.md",
+      "sha256": "e1ecbdd9b62b5f594360a4213d6e018d706fe8317d0e1bce9ede4eb5cc12ab76",
+      "matches_current_local": true
+    },
+    {
+      "id": "31669be5-0526-42bd-8577-858d19e8b94f",
+      "source_path": "knowledge-source/current/场景正文/受托资金资产、用途授权与受益人权益核对.md",
+      "sha256": "86eb3d45d8a0b6d4a4feab6d5284547cc27996a1c3ba9a3ab7e225a1561ae35e",
+      "matches_current_local": true
+    },
+    {
+      "id": "6a05edd8-b071-4572-86f4-b44635ee1f68",
+      "source_path": "knowledge-source/current/场景正文/周期工作报告与经营情况说明.md",
+      "sha256": "c789d2c23811b993450893117fa436bb7f1e659dc1714bb6765c12357849bec2",
+      "matches_current_local": true
+    },
+    {
+      "id": "e14f7b0e-4297-4bf3-8e41-84cc10767124",
+      "source_path": "knowledge-source/current/场景正文/多模态制作、后期与版本协同.md",
+      "sha256": "5142d0891dd8a43752af56a427dad8064288a8ea632fd021b6700ff816311dfe",
+      "matches_current_local": true
+    },
+    {
+      "id": "3d7ece70-8f25-4fb5-9537-cfb4bd17c523",
+      "source_path": "knowledge-source/current/场景正文/多渠道、多语言与无障碍内容适配.md",
+      "sha256": "01ab20cecdc1f57dc068860e727337f2dd8104b1e04538687a84209df6cd8ac4",
+      "matches_current_local": true
+    },
+    {
+      "id": "2f10bf1c-8523-446f-9c17-2fd516a8b897",
+      "source_path": "knowledge-source/current/场景正文/多版本文档比对与改动影响检查.md",
+      "sha256": "f2bf2f147b419dd7ab72e444b2f85d9b2f9707bbb9052dcc85004ea2dd8f3d4d",
+      "matches_current_local": true
+    },
+    {
+      "id": "a755fb61-8d26-44c5-ad35-089cf9af237c",
+      "source_path": "knowledge-source/current/场景正文/客户支付异常、退款拒付与渠道结算核验.md",
+      "sha256": "2d0d55232f22b3464fa754ef44515e54ab43732c648322a7cab89245c5769412",
+      "matches_current_local": true
+    },
+    {
+      "id": "dc9fbff3-2738-4746-8115-c88981d6490c",
+      "source_path": "knowledge-source/current/场景正文/岗位采用障碍与经理支持改进.md",
+      "sha256": "31c569156c3352c34ad1f4c7aae876e4c5d3bb5aa8c5fe0ec2762bc8154008ae",
+      "matches_current_local": true
+    },
+    {
+      "id": "ab5c3021-34cd-4a48-ab5c-c8ea75638c83",
+      "source_path": "knowledge-source/current/场景正文/工作簿公式、关联与受控修改验证.md",
+      "sha256": "1a94903f0f76fee7107073045ca7d68015b43d04fc5f3f74b4d029d39774a2aa",
+      "matches_current_local": true
+    },
+    {
+      "id": "e50652f1-92d2-4c09-b6d8-94896a0a8b0a",
+      "source_path": "knowledge-source/current/场景正文/授权计费、版税分成与收益结算核对.md",
+      "sha256": "276e03ba39de348a2332b083efb644e474a2361027b0b34c9d9f8354620bc348",
+      "matches_current_local": true
+    },
+    {
+      "id": "64d0c334-5535-40f8-9c9f-cb72675a8aaa",
+      "source_path": "knowledge-source/current/场景正文/材料脱敏、对外共享与用途核验.md",
+      "sha256": "75596fbb83d1f5e207ec82a524f5ac32f5d83b714d673953b75c38a45e0ad45f",
+      "matches_current_local": true
+    },
+    {
+      "id": "81310b75-58d7-4120-a258-d9098284b933",
+      "source_path": "knowledge-source/current/场景正文/现金流预测、收付款安排与资金限制辨认.md",
+      "sha256": "fbceefdc82fa8f573a612be930039df8f504d4cebed3978255084562edd44ba8",
+      "matches_current_local": true
+    },
+    {
+      "id": "a98c0f1b-0483-4aa7-994c-8b5aed7bd417",
+      "source_path": "knowledge-source/current/场景正文/融资需求、债务条件与筹资方案准备.md",
+      "sha256": "1032c081d594241352d6ed3dc03f5939058b498af21eb1ac41332a2e7428d185",
+      "matches_current_local": true
+    },
+    {
+      "id": "1af8cb2a-0461-4d95-bef7-d5028e7eedcc",
+      "source_path": "knowledge-source/current/场景正文/计费事件、账单与开票材料核对.md",
+      "sha256": "b56bdb7360f70614bf4b9df0a646a74bcdc84a986cc063846f3285fc6ac90bde",
+      "matches_current_local": true
+    },
+    {
+      "id": "b27dee7c-6289-460b-823a-71ceb500429b",
+      "source_path": "knowledge-source/current/场景正文/课程内容更新、案例替换与教学质量复核.md",
+      "sha256": "4cfb098a7c6993f4a693abb330a36d15eddaed345f2381b896142646362a368a",
+      "matches_current_local": true
+    },
+    {
+      "id": "6e32a7e1-f88c-40cc-98d9-7efbcf64a015",
+      "source_path": "knowledge-source/current/场景正文/预收、储值与客户剩余权益核对.md",
+      "sha256": "c79a134014c6a90f7bec624c18323d918f1e4c8a664f51b4630bfbc3ee91cf80",
+      "matches_current_local": true
+    },
+    {
+      "id": "a601a5b0-527e-454b-9781-3b430cfc5919",
+      "source_path": "knowledge-source/current/场景正文/预算、项目成本与滚动预测准备.md",
+      "sha256": "a441e28afc8aec3ec4aca9a41816c54e1db0c0d69e91224173c11246aae828ae",
+      "matches_current_local": true
+    },
+    {
+      "id": "c9a4805f-1189-4327-9e5b-d362089f01ae",
+      "source_path": "knowledge-source/current/框架正文/工作簿计算与受控修改验证.md",
+      "sha256": "41f476825e364f723276bae7088f68b0e97aaf740508a7498f957e748535f312",
+      "matches_current_local": true
+    },
+    {
+      "id": "42483897-8267-493b-9845-994828032590",
+      "source_path": "knowledge-source/current/框架正文/知识系统的检索、证据组织与查询路由.md",
+      "sha256": "6e5ef241d17225c4d2dac697ff248bedb935f7cb411c1c22be1d10313ab20fe1",
+      "matches_current_local": true
+    },
+    {
+      "id": "1579fb47-60a1-454d-b6b2-81ad18b2f9e3",
+      "source_path": "knowledge-source/current/场景正文/事故复盘、控制再验证与停用决定准备.md",
+      "sha256": "f6e7dcf03919dd616380337363bbed77dc70fb0a9a4ed3ce4243471f06d50c5d",
+      "matches_current_local": true
+    },
+    {
+      "id": "aec2632d-b2e7-4781-9425-faf627fc91dd",
+      "source_path": "knowledge-source/current/场景正文/员工体验、组织调查与群体问题分析.md",
+      "sha256": "5fa0b487ec31576fdceea73cf7ddedd21e29b7aea4cfab43d71c2a1dd50d36fc",
+      "matches_current_local": true
+    },
+    {
+      "id": "2c7ebd7c-aa32-4472-891a-32ca3a4d73bf",
+      "source_path": "knowledge-source/current/场景正文/备份范围、保留与可恢复准备核查.md",
+      "sha256": "154bf3cfd2d9f33f09fe471eaf9382f4ae3457a8358e0d458fe5119962461925",
+      "matches_current_local": true
+    },
+    {
+      "id": "9ad53f75-e5e5-46b8-9ad2-aa2dbad8f008",
+      "source_path": "knowledge-source/current/场景正文/恢复演练与恢复结果验证.md",
+      "sha256": "eb854ee03563e4841839169a2827788b584d1d52618df98f9e1d15fb6c9043ef",
+      "matches_current_local": true
+    },
+    {
+      "id": "3f916866-5d0b-4f40-b755-a13f6a5da0f1",
+      "source_path": "knowledge-source/current/场景正文/招生、教务与学习服务行政支持.md",
+      "sha256": "046e3ade02992500e6074ae0a17c3feb7952fcffcf0c7bf26569883415c4739a",
+      "matches_current_local": true
+    },
+    {
+      "id": "e9164b10-23fa-48f2-8ff7-d92ab7fbb47f",
+      "source_path": "knowledge-source/current/场景正文/数据目录、业务口径与责任定位.md",
+      "sha256": "2f4a8e648351355fb438ad0eb5faac00778f7ba1152b283fa1bd21beec82abec",
+      "matches_current_local": true
+    },
+    {
+      "id": "ab38bc11-d8db-47a8-b928-a4c66350983f",
+      "source_path": "knowledge-source/current/场景正文/旧系统与连接器的最小接入、权限和状态核对.md",
+      "sha256": "56b231850c864934537209bdf3e174af914d1dc669235870f858eddea8891c04",
+      "matches_current_local": true
+    },
+    {
+      "id": "c5db63c6-e97c-4b78-a2a7-6ea05f4bb12b",
+      "source_path": "knowledge-source/current/场景正文/知识材料整理、发布范围与可读性检查.md",
+      "sha256": "73de5bdcc4fd88fdf3216e6887dfc113ea6e5a1e08f34ff22d46d2b3268f25af",
+      "matches_current_local": true
+    },
+    {
+      "id": "329ca06e-a052-4def-a06a-0a32ab86d823",
+      "source_path": "knowledge-source/current/场景正文/证书、域名与关键端点续期核验.md",
+      "sha256": "a658d6ccd6f61d850ae4e9cecef3981c1694d84cb3197b2fc7335e1eda638d3a",
+      "matches_current_local": true
+    },
+    {
+      "id": "58d6611c-c0ef-4e71-8724-0ca6f6dc3673",
+      "source_path": "knowledge-source/current/场景正文/跨境收付汇、汇率与退税材料协同.md",
+      "sha256": "9fb385154d323b6baeabce96033b72039d0f2b5c3a3ec566da0f1c47493003b1",
+      "matches_current_local": true
+    },
+    {
+      "id": "fdf79576-38ce-4319-885b-08092d85c942",
+      "source_path": "knowledge-source/current/场景正文/软件需求澄清、代码辅助与测试修订.md",
+      "sha256": "18a15397cc00f935875e0be634886765ce403fe328ba123a1092c0933f664a21",
+      "matches_current_local": true
+    },
+    {
+      "id": "001271f8-9f2c-464a-9bcb-b190ddd0a9e1",
+      "source_path": "knowledge-source/current/场景正文/需求预测与产销供给计划准备.md",
+      "sha256": "f95ba51e54f63db4699880f68a3063d07114b36d5122f1e93f47c67afddd0343",
+      "matches_current_local": true
+    },
+    {
+      "id": "a88e3804-6585-4414-a2c2-f6c2feb8c78d",
+      "source_path": "knowledge-source/current/场景正文/供应中断、替代来源与外包接续协调.md",
+      "sha256": "eb35ac33bf5b1b8b72ba74a918c99b43fdda3736aa1c209d564422e7e198aae1",
+      "matches_current_local": true
+    },
+    {
+      "id": "8aa30824-3a9d-4891-bdbe-b9edaca7c975",
+      "source_path": "knowledge-source/current/场景正文/生产排程、瓶颈与插单调整.md",
+      "sha256": "00a712ced9eb8e3a2316adf0ff16df2372092cb3770161f2eedaf89dd5b1998c",
+      "matches_current_local": true
+    },
+    {
+      "id": "17c48a01-a06d-4b88-a2ab-908835cf79b5",
+      "source_path": "knowledge-source/current/场景正文/生产班次、设备状态与未完事项交接.md",
+      "sha256": "abcd7b83d329605072c90b660f416f036ea6bd6f60384e21db76e5a45179ca22",
+      "matches_current_local": true
+    },
+    {
+      "id": "d025f5e3-12f4-465d-b09b-e1f7de63160c",
+      "source_path": "knowledge-source/current/场景正文/设备维护判断、工单与备件协同.md",
+      "sha256": "e0c7c11dded0ec760f6b5bb20880d2ed9aaec590080886ef2230e3d5194c0a99",
+      "matches_current_local": true
+    },
+    {
+      "id": "29444037-5d36-416f-8958-ebebba10314b",
+      "source_path": "knowledge-source/current/场景正文/巡检、状态异常与维修需求辨认.md",
+      "sha256": "134640596685e389cd6a71ffd391f7fa66f892f0d921b11c51cc0756cfc0b197",
+      "matches_current_local": true
+    },
+    {
+      "id": "ac7d8eea-01bc-4540-af6f-8da37464fba8",
+      "source_path": "knowledge-source/current/场景正文/检验资料、缺陷识别与放行复核准备.md",
+      "sha256": "87ba29ce11416ddda3b6d1fb88d31dfb39e7e049ac184986661f114543212dbd",
+      "matches_current_local": true
+    },
+    {
+      "id": "2adba78e-ec32-4df5-81b4-425bbceeba98",
+      "source_path": "knowledge-source/current/场景正文/现场作业资料、故障检查与安全升级支持.md",
+      "sha256": "eb74ec4e56929c40a9d21e6de03787b18567cea433bf8969554af3873246dc55",
+      "matches_current_local": true
+    },
+    {
+      "id": "ca117cd7-6f87-4e71-b6f8-1cc260789b21",
+      "source_path": "knowledge-source/current/场景正文/资产建档、技术资料与责任对应.md",
+      "sha256": "7b5f3389446b8409bba3940812d1cc732786370afa5e5e20c1bad0707f2316e8",
+      "matches_current_local": true
+    },
+    {
+      "id": "66b76cf6-a8aa-4054-862f-7de0e18891e2",
+      "source_path": "knowledge-source/current/场景正文/资产利用、维修更新与资本支出比较.md",
+      "sha256": "9d98a1cfb7f5b7a68ff0b4f8453893ef55547632d2ebae16310ee262088e87d1",
+      "matches_current_local": true
+    },
+    {
+      "id": "55207ac2-7401-437f-9929-df6b9b3936a1",
+      "source_path": "knowledge-source/current/场景正文/资产处置、残值与剩余责任交接.md",
+      "sha256": "8fc86a4ff255bd954938cbd2834e70abc7299c6cd3c4dbc1eb3bc09a3b889b4c",
+      "matches_current_local": true
+    },
+    {
+      "id": "384871fa-76f3-4610-a074-9dfc43223fb1",
+      "source_path": "knowledge-source/current/场景正文/需求规格、设计变更与工程评审准备.md",
+      "sha256": "3bb28d86e17480291214c6a5fd3e6b99dfd2fad3dc2e6b0dc5f6cfd9acb092d5",
+      "matches_current_local": true
+    },
+    {
+      "id": "554c16fb-6755-4917-abd8-273457dfc506",
+      "source_path": "knowledge-source/current/场景正文/产品需求、客户洞察与研发优先级准备.md",
+      "sha256": "9aeeb9e671b3ad81e70295862f01ffdd4467bdee55928a4aba72e16635862397",
+      "matches_current_local": true
+    },
+    {
+      "id": "f36aa0b2-cc83-4705-a442-4aec460f864b",
+      "source_path": "knowledge-source/current/场景正文/产品概念、原型与实验结果分析.md",
+      "sha256": "273c6b3e437707f19fb9de700f28800e4744605189f997d5ae1d07554ad2fa82",
+      "matches_current_local": true
+    },
+    {
+      "id": "ed88ecef-933c-4d59-8176-58e8b222d0db",
+      "source_path": "knowledge-source/current/场景正文/产品上市、发布一致性与存量服务安排.md",
+      "sha256": "26731449b398bda8a0e393c6190dd5ca22ba11b74d3f20f1d39d9f4dc4ad29e0",
+      "matches_current_local": true
+    },
+    {
+      "id": "f34b77a7-8657-4eb3-86e2-1125213876e1",
+      "source_path": "knowledge-source/current/场景正文/项目范围、工作量与资源计划.md",
+      "sha256": "244c5505883879d8910c00e7f2cafdfb7111d5a4be9d93668e965d076ae2d85f",
+      "matches_current_local": true
+    },
+    {
+      "id": "a612ccff-5586-4bb2-bbb4-a73eeb80a4e3",
+      "source_path": "knowledge-source/current/场景正文/项目进度、完工成本与风险跟踪.md",
+      "sha256": "12e8e6985dc2fd289e2996618ebb57713ed126370cab6ee7eb73a177bbbf146f",
+      "matches_current_local": true
+    },
+    {
+      "id": "202ac900-ae4f-4f69-89e9-69443cdc841a",
+      "source_path": "knowledge-source/current/场景正文/项目变更、签认与合同义务衔接.md",
+      "sha256": "c99883537eb008af05da9d465244ddd4b09ee317ccc1a2e159cca4f95d77745c",
+      "matches_current_local": true
+    },
+    {
+      "id": "dddd7833-0d61-4916-b8b8-0785c8576889",
+      "source_path": "knowledge-source/current/场景正文/客户问题受理、身份核对与分诊升级.md",
+      "sha256": "fadd0f04bba1f4c295973211a0a534cd72464c9dcfd149d4bb46e1aafadc271f",
+      "matches_current_local": true
+    },
+    {
+      "id": "fcba72ee-70d1-430d-96f9-123cc6de7b1b",
+      "source_path": "knowledge-source/current/场景正文/产品服务答复、解释与客户自助支持.md",
+      "sha256": "3fa7bbc1d47ad7ae5f64009cbc21a86ed6f846cedb4012dc7e1a5b589fce6d2c",
+      "matches_current_local": true
+    },
+    {
+      "id": "31e4f630-56b5-41de-9e41-cf115b6938e0",
+      "source_path": "knowledge-source/current/场景正文/复杂客诉、故障诊断与跨部门协同.md",
+      "sha256": "75ee49da53869f184ba1daf563778df92363af57fb56df2eaa8d4ee1ddfcfcdf",
+      "matches_current_local": true
+    },
+    {
+      "id": "5e2957cd-77f9-4ed0-a5c6-68856fea28b5",
+      "source_path": "knowledge-source/current/场景正文/客户反馈、重复问题与产品改进线索整理.md",
+      "sha256": "4c962de2e981d788e76911600a8a96c5a19ced26bb53c5258de32c853810b408",
+      "matches_current_local": true
+    },
+    {
+      "id": "5b41f8ac-84bc-427b-b987-f30893c63e4a",
+      "source_path": "knowledge-source/current/场景正文/客户使用健康、价值回顾与改进安排.md",
+      "sha256": "923349e833b59dc0bb206ab3821acbbce738b919f9224ebcc49eb9e4c3725162",
+      "matches_current_local": true
+    },
+    {
+      "id": "068b6727-45ff-443b-a84b-a4a2fd15fe4b",
+      "source_path": "knowledge-source/current/场景正文/续约、扩展、降级与客户退出准备.md",
+      "sha256": "1e589d00329fc8da9347a34460a470f4a4a81328394dc1ae56c1ba5f8203d776",
+      "matches_current_local": true
+    }
+  ],
+  "before_history_ids": [
+    "a1558ad5-febe-4fb4-a0d8-747118d660ee",
+    "4a998d59-15ed-4125-b4e5-eac83f8d1c70",
+    "13987a5e-3f4a-4b17-bee8-c8efff801f9f",
+    "e79406f5-ed90-46b5-bc75-75025c0977a5",
+    "6ab3c430-e733-4649-9899-b2ea8a296d96",
+    "f5fa2f36-c9b6-4f42-b8c1-8b1529efc46f",
+    "a9eb281b-3b35-4800-ac2f-72c11ffda226",
+    "17cf5d7e-2046-46f4-b7bf-f53f565f538a",
+    "b7c766d5-7cfc-4f76-8008-d2be57e77147",
+    "0d1259d6-c07d-4fab-9861-72baa15bac49",
+    "d4a65172-38ff-461a-955c-d9a6e5a78d22",
+    "3f226587-65cc-4fa4-a2a3-0c641b87dff5"
+  ],
+  "pending_local_changes": [
+    "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md"
+  ],
+  "journal_sha256": "0d9feecfdad4ab49f2faf8d07aa04b30433d903420d8f7990168f89323b9802d",
+  "review_register_sha256": "60343df6db0b50212a5d160df684f4e12ae292094ce29b143116012742ff7525",
+  "inputs": [
+    {
+      "source_path": "knowledge-source/current/场景正文/客户公开研究、拜访与会谈准备.md",
+      "sha256": "5df72e7be19c52a03975d71250024ae461bd95a95f46688d2eb4ed7c27b5db32"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/线索资格、去重与跟进优先级判断.md",
+      "sha256": "c6011d08aa929b082686e3ba0b0681ca6fccbb77f1806f69f7ab7a4f842572aa"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/销售沟通整理、客户记录与交接.md",
+      "sha256": "fcc7980dc3379f4878f17a754c289b238ec366b8eeed77d6a4addcde4d54b5c4"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/商机跟进、停滞辨认与增购准备.md",
+      "sha256": "3124219068ec1dcbb605521935d27686994e6a1f093b33fd11ad092fca884f20"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/客户入驻、实施启动与首次有效使用.md",
+      "sha256": "e775070554608c3a970c10cf7cab2a7f6ecddfa7faf9422087711e62c052ef7a"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/经销商、渠道伙伴与客户归属协同.md",
+      "sha256": "62da0ede00224cc7a52498d51324db74dfcacbf76b83d24c8cc8d0c83143c514"
+    }
+  ],
+  "uploads": [
+    {
+      "source_path": "knowledge-source/current/场景正文/客户公开研究、拜访与会谈准备.md",
+      "sha256": "5df72e7be19c52a03975d71250024ae461bd95a95f46688d2eb4ed7c27b5db32",
+      "id": "0d8b2d4d-5e54-4769-8f4f-613f1efe752a",
+      "initial_parse_status": "pending"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/线索资格、去重与跟进优先级判断.md",
+      "sha256": "c6011d08aa929b082686e3ba0b0681ca6fccbb77f1806f69f7ab7a4f842572aa",
+      "id": "ecb28841-9f7c-4a4b-9a62-cd27376010f9",
+      "initial_parse_status": "pending"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/销售沟通整理、客户记录与交接.md",
+      "sha256": "fcc7980dc3379f4878f17a754c289b238ec366b8eeed77d6a4addcde4d54b5c4",
+      "id": "3878990c-b6ed-4a74-a34f-a648f2a41766",
+      "initial_parse_status": "pending"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/商机跟进、停滞辨认与增购准备.md",
+      "sha256": "3124219068ec1dcbb605521935d27686994e6a1f093b33fd11ad092fca884f20",
+      "id": "8f782a17-48cd-4e19-99db-bb962e35ddff",
+      "initial_parse_status": "pending"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/客户入驻、实施启动与首次有效使用.md",
+      "sha256": "e775070554608c3a970c10cf7cab2a7f6ecddfa7faf9422087711e62c052ef7a",
+      "id": "134a5e7b-05e3-45c9-bbfa-244687f505f8",
+      "initial_parse_status": "pending"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/经销商、渠道伙伴与客户归属协同.md",
+      "sha256": "62da0ede00224cc7a52498d51324db74dfcacbf76b83d24c8cc8d0c83143c514",
+      "id": "b607aa4e-3313-4668-b5aa-70f252ca8a3d",
+      "initial_parse_status": "pending"
+    }
+  ],
+  "preflight": {
+    "existing_download_hashes_verified": 129,
+    "history_versions": 12,
+    "endpoint_scope_unchanged": true
+  },
+  "status_checks": [
+    {
+      "epoch": 1790707282.0460942,
+      "total": 135,
+      "pending": [
+        {
+          "id": "b607aa4e-3313-4668-b5aa-70f252ca8a3d",
+          "title": "经销商、渠道伙伴与客户归属协同.md",
+          "parse_status": "processing",
+          "enable_status": "disabled",
+          "error_message": ""
+        },
+        {
+          "id": "8f782a17-48cd-4e19-99db-bb962e35ddff",
+          "title": "商机跟进、停滞辨认与增购准备.md",
+          "parse_status": "processing",
+          "enable_status": "disabled",
+          "error_message": ""
+        },
+        {
+          "id": "3878990c-b6ed-4a74-a34f-a648f2a41766",
+          "title": "销售沟通整理、客户记录与交接.md",
+          "parse_status": "processing",
+          "enable_status": "disabled",
+          "error_message": ""
+        }
+      ]
+    },
+    {
+      "epoch": 1790707285.064894,
+      "total": 135,
+      "pending": []
+    }
+  ],
+  "verified_documents": [
+    {
+      "id": "18b854d7-9a21-4e5b-a2d2-8f3912b2167d",
+      "source_path": "knowledge-source/current/框架正文/服务验证、生产边界与例外.md",
+      "sha256": "ad5539d48e0d627fa0774bc799761762a6acb35d51f88a61c4b39a340905187e",
+      "matches_current_local": true
+    },
+    {
+      "id": "444f8559-2794-4813-8521-e9f967e8cf1a",
+      "source_path": "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "sha256": "6067f0a7f81ca6a10459e4d4c1bd5c2157cff78ee66858a9d4f2ee2a9ecc22ec",
+      "matches_current_local": true
+    },
+    {
+      "id": "22ba6372-ad9c-40b6-ba25-11d082471d95",
+      "source_path": "knowledge-source/current/框架正文/公共活动设计与完整执行工具.md",
+      "sha256": "72e0f118aece59b72afc25593ec7fd953fd48a2691d1d318a929a5da212c2975",
+      "matches_current_local": true
+    },
+    {
+      "id": "a0c8915a-f308-4348-ae01-05b819d747c9",
+      "source_path": "knowledge-source/current/框架正文/合作定位与组织关系经营.md",
+      "sha256": "b8c2424288085c853dcf32e49b128bc7c5a84d59a81483707187289bb0f787b3",
+      "matches_current_local": true
+    },
+    {
+      "id": "d9816f48-2882-420b-bac1-9b97b838755d",
+      "source_path": "knowledge-source/current/场景正文/服务承诺前的能力、投入与排期核对.md",
+      "sha256": "f96cd95034bb42ca149c0da4af189e8ab2706a0ef7d1c13386d9fa7ffa2a72b1",
+      "matches_current_local": true
+    },
+    {
+      "id": "1d3b78eb-48c2-4a4c-9a48-40ba351da59b",
+      "source_path": "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md",
+      "sha256": "e6c82ef70bf4de8cf3db4c9d36f1dacd77f995d68b0a92d1d4dc855dadedec38",
+      "matches_current_local": true
+    },
+    {
+      "id": "c0e7660a-19d8-4f70-871e-ddf075fcb309",
+      "source_path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "sha256": "294f60e74d02a0fefb2fd1c792bde062d2bb15c7684c0f96949f70a9680bae13",
+      "matches_current_local": true
+    },
+    {
+      "id": "9767794c-0078-4eae-93d2-d1fb2cae5bc0",
+      "source_path": "knowledge-source/current/场景正文/伙伴能力核实与联合交付安排.md",
+      "sha256": "95c0ef0676f08db45930ad26441aab667163ac46f7ba0aeeb0047005d7dbd0ca",
+      "matches_current_local": true
+    },
+    {
+      "id": "131014a6-1896-4551-b2e8-18406154946d",
+      "source_path": "knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md",
+      "sha256": "3827a1ce9cea1a9cb793a280720efae9aff764bd29d50a5c1b0c15520aff8ab6",
+      "matches_current_local": true
+    },
+    {
+      "id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+      "source_path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+      "sha256": "89b608080ad57b1e0e6a997fac36cbb792e14d838b8f0ec2aa21ea13e0f3d357",
+      "matches_current_local": true
+    },
+    {
+      "id": "96f90877-4377-4ae7-93e5-ca1fbf6d7bf6",
+      "source_path": "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+      "sha256": "1a14faa7a4816c5a92fe16aa6d1a612b63b2e518111ae6bd1d54c3544a01b179",
+      "matches_current_local": true
+    },
+    {
+      "id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+      "source_path": "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md",
+      "sha256": "694e3fe377686d7628d3a4837e4f25207699066bc3f4cafbb144db129aaa0f10",
+      "matches_current_local": false
+    },
+    {
+      "id": "7530d14f-1cfe-42c7-8c60-4d5782e29184",
+      "source_path": "knowledge-source/current/场景正文/客户初次沟通与改造机会澄清.md",
+      "sha256": "2f87cc2f926a8bcef17fd1fcddc7256b3daf5fbf21c1692d883435a04cf50c18",
+      "matches_current_local": true
+    },
+    {
+      "id": "9f766c68-2f8f-455e-b33a-80a9b3cf3c40",
+      "source_path": "knowledge-source/current/场景正文/文章、口播与专业表达初稿制作.md",
+      "sha256": "907ac7ab06d2243f0a2a59f6bde542f1808ce2ee45031128b9099ff85b2addde",
+      "matches_current_local": true
+    },
+    {
+      "id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+      "source_path": "knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md",
+      "sha256": "fce34809b97e855884ca09441b716e96dc06087ae3b1ae85020214553dfa6ab3",
+      "matches_current_local": true
+    },
+    {
+      "id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+      "source_path": "knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md",
+      "sha256": "14af2e1d41ba83aac7df02aec0ab02f4a12d2a43f5fe50dc299c66e12c08664c",
+      "matches_current_local": true
+    },
+    {
+      "id": "5a81b4f4-2632-4299-bcd4-8e76795d33e2",
+      "source_path": "knowledge-source/current/框架正文/经营记录、业务语义与分域权威.md",
+      "sha256": "d5c7221ab2515d1a22eabd3bdb2538689975ca8f60e45c6222748f3acb185139",
+      "matches_current_local": true
+    },
+    {
+      "id": "15badfc0-008c-44a3-9c42-5d7aacd298d0",
+      "source_path": "knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "sha256": "777e731666ac045b47d5c9374cdd141e53d7092185ba172e1ce25a29394311e9",
+      "matches_current_local": true
+    },
+    {
+      "id": "bb6ad48c-b45f-4bec-8f51-cf2657eafab2",
+      "source_path": "knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "sha256": "325bea6a77235c207a2e6f6f3f8cc1fd26afbd0514f6384f4c177a7cde0ead39",
+      "matches_current_local": true
+    },
+    {
+      "id": "a4b5ba85-d673-4e8c-adc6-030662836ee7",
+      "source_path": "knowledge-source/current/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "sha256": "def4a468f27bce238815f4f4f8bf8543aaaf229910e2dd43f344a499533545f0",
+      "matches_current_local": true
+    },
+    {
+      "id": "7fc14f85-0472-4440-b06b-36c4c9b9df58",
+      "source_path": "knowledge-source/current/场景正文/改进价值、总负担与收益归属核验.md",
+      "sha256": "97db9d1a72caf0278f79d6a3b1ce75fa743768b053cb77934d80addd1922fea9",
+      "matches_current_local": true
+    },
+    {
+      "id": "ffb7c5d2-7741-4e25-a83d-4f08e5f68392",
+      "source_path": "knowledge-source/current/场景正文/研究信源、事实核查与证据综合.md",
+      "sha256": "6f6b98bd67256126a24cb4397b833f31749b46d7c3039242fc86596641ddcdd4",
+      "matches_current_local": true
+    },
+    {
+      "id": "2d1f5a3a-bc10-40b4-85a2-64a0874cadbe",
+      "source_path": "knowledge-source/current/场景正文/独立任务能力评价与复训决定.md",
+      "sha256": "1d01686b5a771348354be5cb1c7b4eae0f8e0cc950f44d553a7fabf5ce38c085",
+      "matches_current_local": true
+    },
+    {
+      "id": "9d51ce17-0f71-4259-a9f4-e1508884cb52",
+      "source_path": "knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md",
+      "sha256": "e65097f4564f82d8eb397b9e98ecd2c43617d762b2c144453efd42bbe3e242e8",
+      "matches_current_local": true
+    },
+    {
+      "id": "1de8894f-e853-43d8-a4f4-68954af2df40",
+      "source_path": "knowledge-source/current/场景正文/内容反馈、实验结果与观点复核.md",
+      "sha256": "218c56a917edbacdae054ff8a1510bfaec1831d0ece6f96a282fa52d229a06fa",
+      "matches_current_local": true
+    },
+    {
+      "id": "1f6b9f0b-0633-47d5-a864-75ea8b1a96c3",
+      "source_path": "knowledge-source/current/场景正文/创意方向、脚本与多模态制作准备.md",
+      "sha256": "3f1c26d95b4a43a4bfa83b1a0424d4441963d51b11c075fef42f8dbfa7896ea1",
+      "matches_current_local": true
+    },
+    {
+      "id": "be1206e5-538a-428c-b60d-bfc030f10af9",
+      "source_path": "knowledge-source/current/场景正文/条件化观点、机制与跨案例判断形成.md",
+      "sha256": "bcef9949ed95fc9563513f03a213b0aa709fd21fd92efee0a16be7bccfe969eb",
+      "matches_current_local": true
+    },
+    {
+      "id": "882b726d-a6ca-41d3-a3f8-59330c75a090",
+      "source_path": "knowledge-source/current/场景正文/选题、受众问题与研究范围确定.md",
+      "sha256": "2e3bab43fffa3d96641a6d9e77fbacd6ff045168d929e58c976192079ff501aa",
+      "matches_current_local": true
+    },
+    {
+      "id": "b0733c0e-2458-496a-a2ee-e4a1bca4d0c1",
+      "source_path": "knowledge-source/current/场景正文/岗位任务陪练、变式训练与反馈.md",
+      "sha256": "cbd7f46cef8136e43fe5ababda89906a7bb34fb69d0e2c09865d07bf1c647423",
+      "matches_current_local": true
+    },
+    {
+      "id": "c53ded64-1a82-4cc4-8b16-f8896850c2ee",
+      "source_path": "knowledge-source/current/场景正文/培训环境准备、现场实施与故障应对.md",
+      "sha256": "563116bb3c37abda6803323a36d3c21349fb09807f1610b42918439de57347ae",
+      "matches_current_local": true
+    },
+    {
+      "id": "0cf30fde-88f7-4bcf-9adc-471ced50f1aa",
+      "source_path": "knowledge-source/current/场景正文/培训需求、受众分层与课程范围设计.md",
+      "sha256": "b939e0e803104e2c1a5ab72b25bc322bc5f7e328273c9e2659081df0e9a22042",
+      "matches_current_local": true
+    },
+    {
+      "id": "c27b765a-d730-41f4-b74e-db993981e5b7",
+      "source_path": "knowledge-source/current/场景正文/AI辅助环节接入原业务与上线交接.md",
+      "sha256": "4ee40ce1f360234cf101b99a2e8a6c3dc924a4240323634f14d52ac3e2f0ee6e",
+      "matches_current_local": true
+    },
+    {
+      "id": "0a5e2a05-0f13-499a-bac0-b3634a8b9fdd",
+      "source_path": "knowledge-source/current/场景正文/客户需求适配与销售方案准备.md",
+      "sha256": "7675a2a844102687be1c12a3dbc44a57d20bcc489bb2f2627848ab9ca656a40e",
+      "matches_current_local": true
+    },
+    {
+      "id": "4676514a-c101-40cc-9cfe-ea31920d7c8f",
+      "source_path": "knowledge-source/current/场景正文/知识过期、冲突与业务影响更新.md",
+      "sha256": "8f42c75f2e10a3ef7a6de636155fb347ae0f8c392df0fd0720040e43e49cb106",
+      "matches_current_local": true
+    },
+    {
+      "id": "d214e8dc-8141-42a7-9808-cd0c4a1c583d",
+      "source_path": "knowledge-source/current/场景正文/知识回答质量定位与有针对性的修复.md",
+      "sha256": "e40c94eabc49e011236627f905b85af50e6ebc64dce6a5c692a69c57471e2318",
+      "matches_current_local": true
+    },
+    {
+      "id": "3aef1524-09e3-4089-bf90-5550997543bb",
+      "source_path": "knowledge-source/current/场景正文/交付验收、跨部门接收与项目收尾.md",
+      "sha256": "80d2c006390353c47230a5fc8289e586f6ab9cd496762e04a30ef65b02bcb73d",
+      "matches_current_local": true
+    },
+    {
+      "id": "fc6c4697-f315-4bd8-8f28-654bdac9d9e2",
+      "source_path": "knowledge-source/current/场景正文/订单变更、取消与履约异常协同.md",
+      "sha256": "f6e8ead89d3282718d5f9a9750995f0e43fbf3b126bc01ded264ab1de16f56ba",
+      "matches_current_local": true
+    },
+    {
+      "id": "369cbf15-280f-4600-acbc-b524864a5cc8",
+      "source_path": "knowledge-source/current/框架正文/内容对话、研究组织与局部改稿.md",
+      "sha256": "c9ae01e95e7fac0b5b617949b30b38b958c42eab0bf4db8f6e5a930af652af96",
+      "matches_current_local": true
+    },
+    {
+      "id": "a9920c90-d524-4596-b5f2-e9e741e6f717",
+      "source_path": "knowledge-source/current/场景正文/内容事实源、商业主张与素材权利校核.md",
+      "sha256": "af8697365e5a18a652589b11ada54ad0e6493412e25ebf882d4312b63afb8dd2",
+      "matches_current_local": true
+    },
+    {
+      "id": "f61d9a06-c496-4b89-9ebf-888b39b941d7",
+      "source_path": "knowledge-source/current/场景正文/成熟内容局部修订与作者表达保护.md",
+      "sha256": "e0874f797b3e2c06bb12281b6e9e6a1f63da9a1c6a6b1e638cfb043e0583c989",
+      "matches_current_local": true
+    },
+    {
+      "id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+      "source_path": "knowledge-source/current/培训与专业详解/教案、示范、练习与现场交付.md",
+      "sha256": "c9ff7bb7b23428ba7204f2f1a0d8fc2edd5c87db556c3bc3d10e2c5b6a89bba9",
+      "matches_current_local": true
+    },
+    {
+      "id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+      "source_path": "knowledge-source/current/框架正文/培训需求适配、教学原型与内容分层.md",
+      "sha256": "dfd1d009b870a20c542b27128e15fb4ceba93a0d0b52ba059b2dc6deb2772c3b",
+      "matches_current_local": true
+    },
+    {
+      "id": "f6eb352a-d929-4362-b20d-e2a7fd796acd",
+      "source_path": "knowledge-source/current/框架正文/最低充分路线与工作包裁剪.md",
+      "sha256": "961cddb8b22ca0daf66f9094cf3ec06508806886c68976d6476e3a9d9ee3b329",
+      "matches_current_local": true
+    },
+    {
+      "id": "dd73d42b-6205-413a-95e7-b25cfb17aa26",
+      "source_path": "knowledge-source/current/场景正文/客户方案、服务范围与报价准备.md",
+      "sha256": "9ff7db374435d5c40fc91b53ac4112e8a269f68e2f1c3fca76c8677e6f8a8702",
+      "matches_current_local": true
+    },
+    {
+      "id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+      "source_path": "knowledge-source/current/框架正文/经营问题辨认、行业差异与跨部门协作.md",
+      "sha256": "3ac98bca1c7554312b2c9ccb093c551d740910bb49f63fce4bacea0ce5139527",
+      "matches_current_local": true
+    },
+    {
+      "id": "fbe577d5-6f62-4be3-b01b-feff2e7c867c",
+      "source_path": "knowledge-source/current/框架正文/客户问题澄清与条件化参考.md",
+      "sha256": "911e37375f059b89f4808729fa73eeedc7c5baedd609031a279c2283412f6282",
+      "matches_current_local": true
+    },
+    {
+      "id": "19d577d0-6843-4771-9157-10a7a93aec3e",
+      "source_path": "knowledge-source/current/场景正文/期间关账协调.md",
+      "sha256": "580785279b3acd2a18ed17f37b1f8b9aef784dafbe3975cc5a95c03a381c164f",
+      "matches_current_local": true
+    },
+    {
+      "id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+      "source_path": "knowledge-source/current/场景正文/记录核对与差异调查.md",
+      "sha256": "75a41909f5d79403c4d139c3244c5fb51e49844c7a67db1c09e12c76e345bdb4",
+      "matches_current_local": true
+    },
+    {
+      "id": "9ef712fd-7278-4801-b42e-df81a2a80c65",
+      "source_path": "knowledge-source/current/场景正文/费用报销、垫款与政策例外预审.md",
+      "sha256": "db12a28e25f6f0ec64d31dda6a1d2c5f89b20d9252f62f752d39dbc76567c9dc",
+      "matches_current_local": true
+    },
+    {
+      "id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+      "source_path": "knowledge-source/current/场景正文/采购收货、发票与付款条件预审.md",
+      "sha256": "d15dc146692416b74625953a0f567a83820e4513f51c7c7f3f52c5d762114b33",
+      "matches_current_local": true
+    },
+    {
+      "id": "e31bc4fe-5f98-43df-b89f-a60b7a69571e",
+      "source_path": "knowledge-source/current/场景正文/采购支出异常与控制线索核查.md",
+      "sha256": "ecae56fc2b245a15e9b78bb05baae81292bdf34bfcab5529433312917d539c95",
+      "matches_current_local": true
+    },
+    {
+      "id": "0862f57f-1127-4106-acc6-93640371acc3",
+      "source_path": "knowledge-source/current/场景正文/应收跟进、争议处理与到账确认.md",
+      "sha256": "ad1041be021a9e9981ed999852da9a9d180176fda1159f8b88f0767762d46579",
+      "matches_current_local": true
+    },
+    {
+      "id": "a97c5ce8-b1ed-4935-bea4-76c0d84f345b",
+      "source_path": "knowledge-source/current/场景正文/门店闭店、现金与未完事项交接.md",
+      "sha256": "b2dd6ec7905f0d55eab9c732a1449776dd09ff7d7956b853a5c17325c4dc747a",
+      "matches_current_local": true
+    },
+    {
+      "id": "df81cda4-18dc-49e4-aee1-ef85f995492a",
+      "source_path": "knowledge-source/current/场景正文/考勤、薪酬与员工权益材料核对.md",
+      "sha256": "f7743dfa0b9fb2d611bb14893805302db4753cf4d841add8001e55352b23b7b0",
+      "matches_current_local": true
+    },
+    {
+      "id": "dea9fe93-599d-4b66-8ad0-c522eaf5d4e7",
+      "source_path": "knowledge-source/current/场景正文/采购需求、规格与预算协同.md",
+      "sha256": "d23f435bfa673a7d1f3f14a1636beeef9cbd5735eeebbe59b24d26474158cc5b",
+      "matches_current_local": true
+    },
+    {
+      "id": "d32934ec-a109-4338-afbc-b0a71fcaef08",
+      "source_path": "knowledge-source/current/场景正文/询价、供应方案与全周期成本比较.md",
+      "sha256": "92ee7d85add4efcef3d02b7fb87ac81b580bb73f06d530c82212115fdecb8cc7",
+      "matches_current_local": true
+    },
+    {
+      "id": "cb5105ab-2e5f-4615-9276-28ed7053bfbd",
+      "source_path": "knowledge-source/current/场景正文/供应商发现、资格核实与试供准备.md",
+      "sha256": "3ac1a41349e8bc1b6995e20f6ac8e28d54e5cecf705df40b9d94471d8f8025e8",
+      "matches_current_local": true
+    },
+    {
+      "id": "0e379b69-bd8d-4155-90b3-5c5149ffa5f5",
+      "source_path": "knowledge-source/current/场景正文/可承诺供给、产能与交期准备.md",
+      "sha256": "0b4c153da9da61d625cf27763029cb198583e5b9ef3adc36332ac905cbc50ce8",
+      "matches_current_local": true
+    },
+    {
+      "id": "d4587a2f-04ef-4b2b-b99c-010d02db42bc",
+      "source_path": "knowledge-source/current/场景正文/订单采集、要素核对与确认准备.md",
+      "sha256": "0bf918e4108da3d0e8a6daf8e887222b7bf0a3484c92b873bf3d10f8ccc46b0c",
+      "matches_current_local": true
+    },
+    {
+      "id": "bf325b90-670e-4937-af41-3512f4b3028d",
+      "source_path": "knowledge-source/current/场景正文/库存账实差异与仓储过程调查.md",
+      "sha256": "2c8cb75471125c1300b1ac79cb434d3647663f45a17c0eb9d42182c41dd607ec",
+      "matches_current_local": true
+    },
+    {
+      "id": "bfd34512-89a4-4a8c-a379-bc891edf71f4",
+      "source_path": "knowledge-source/current/场景正文/库存结构、补货与呆滞处置准备.md",
+      "sha256": "0a576bd771cc00abc00c7e834e1fe1bb3cf259debbe0c6040e4116b207433fe0",
+      "matches_current_local": true
+    },
+    {
+      "id": "102ac91a-b347-4730-90a3-e9c4825cce1a",
+      "source_path": "knowledge-source/current/场景正文/运输、装载、派工与服务路线安排.md",
+      "sha256": "b887b5b4c04190a38d53dd726b0e747ccc88f66be2da9992c9a0c53bae75e067",
+      "matches_current_local": true
+    },
+    {
+      "id": "736bba38-9cdb-4524-9aae-9df4cca7c72b",
+      "source_path": "knowledge-source/current/场景正文/交付证明、货损争议与索赔材料准备.md",
+      "sha256": "a3be2e0f2eedba1f4dddf33f813dc30fac591f47a8aed1f1d16878acf0a3578c",
+      "matches_current_local": true
+    },
+    {
+      "id": "228875ba-58a1-497f-800a-786071c980cc",
+      "source_path": "knowledge-source/current/场景正文/退货、保修、退款与补偿处理准备.md",
+      "sha256": "0f1e117df04ce71b2346121e107700d5984c7ce024c29bfe90f1a9e2be65d56b",
+      "matches_current_local": true
+    },
+    {
+      "id": "2036af5c-6464-4bbc-8d14-deb383e008d5",
+      "source_path": "knowledge-source/current/场景正文/批次追溯、召回范围与执行核验.md",
+      "sha256": "315023847641e495ea506dd652b1aef2681b214453e634510809ed25dcf09fe4",
+      "matches_current_local": true
+    },
+    {
+      "id": "1f5fad90-890d-461e-9263-c8e34955b604",
+      "source_path": "knowledge-source/current/场景正文/质量偏差、根因调查与纠正预防措施.md",
+      "sha256": "505de0b0bc07dbe17a65b3d5a8ae22406a031d42e28dce2b7c6fc22edcc6dbd5",
+      "matches_current_local": true
+    },
+    {
+      "id": "ce308019-9be8-4d2a-9285-577dd0f26d32",
+      "source_path": "knowledge-source/current/场景正文/专家隐性经验采集、工作说明与迁移确认.md",
+      "sha256": "667532ca342441098d7ea48c00de0756da21eb88435b7eeee5fe36647d11cd68",
+      "matches_current_local": true
+    },
+    {
+      "id": "287f232c-7fb3-4ce5-8c26-1ee08b4fdbce",
+      "source_path": "knowledge-source/current/场景正文/业务文档与多受众材料起草.md",
+      "sha256": "634def8954bb7f11c248f595ebdf0b583f5abe5df6924cc7cdb4d27381027482",
+      "matches_current_local": true
+    },
+    {
+      "id": "84a3c6de-f9af-4abb-be87-6b5658dfc334",
+      "source_path": "knowledge-source/current/场景正文/业务连续性、共同依赖与应急接续设计.md",
+      "sha256": "f80c6a49860be11305ff9ca126b188d52943a422dd97275c789f7cdd3a47b4e4",
+      "matches_current_local": true
+    },
+    {
+      "id": "7838a5f6-b1c7-43ab-9092-b4bb881c4938",
+      "source_path": "knowledge-source/current/场景正文/交易分类、凭证与会计处理准备.md",
+      "sha256": "25a69b6ada2235ebc3b89ebeda9b92872149eda12ba8d6de25ddc835bec8dd75",
+      "matches_current_local": true
+    },
+    {
+      "id": "5c677571-d2ab-4a8c-bf2f-acb172a5cdd6",
+      "source_path": "knowledge-source/current/场景正文/会议决定、行动与落实跟进.md",
+      "sha256": "3469fabc9fa47b511f2b16eebabfa102d79d6563acaf03a25a8a261dec4bd58d",
+      "matches_current_local": true
+    },
+    {
+      "id": "677e106c-fff4-4758-a434-64b6300d8453",
+      "source_path": "knowledge-source/current/场景正文/会议必要性、会前材料与候选排期.md",
+      "sha256": "5e8605fc8bc6ab88edaee180548b5523a6085489ba171250bfe6a73598b9f9dd",
+      "matches_current_local": true
+    },
+    {
+      "id": "2a1a1278-70cc-4463-b043-000b1126a9fd",
+      "source_path": "knowledge-source/current/场景正文/公开分享、交流活动与企业后续衔接.md",
+      "sha256": "67265231bd997a431e332e29c795c50f585512442be8f61743e442401b73f591",
+      "matches_current_local": true
+    },
+    {
+      "id": "ce695431-a702-4a65-a08e-6f099abb6853",
+      "source_path": "knowledge-source/current/场景正文/内容资产归档、授权再利用与到期处理.md",
+      "sha256": "0d650ecee3939fb615e8addf98e6cb3bd27e95bfc2616236d492bc8c65efa696",
+      "matches_current_local": true
+    },
+    {
+      "id": "394f92fa-8688-4dae-a889-684113077575",
+      "source_path": "knowledge-source/current/场景正文/内部教练、同伴复用与方法推广.md",
+      "sha256": "057b226e37c36226223e3ffe297cf8c772336587969c7425c458dbadbc8d3cb9",
+      "matches_current_local": true
+    },
+    {
+      "id": "9c804fbd-03a7-45d4-a601-140059410a9b",
+      "source_path": "knowledge-source/current/场景正文/发布准备、分发排期与公开更正.md",
+      "sha256": "e1ecbdd9b62b5f594360a4213d6e018d706fe8317d0e1bce9ede4eb5cc12ab76",
+      "matches_current_local": true
+    },
+    {
+      "id": "31669be5-0526-42bd-8577-858d19e8b94f",
+      "source_path": "knowledge-source/current/场景正文/受托资金资产、用途授权与受益人权益核对.md",
+      "sha256": "86eb3d45d8a0b6d4a4feab6d5284547cc27996a1c3ba9a3ab7e225a1561ae35e",
+      "matches_current_local": true
+    },
+    {
+      "id": "6a05edd8-b071-4572-86f4-b44635ee1f68",
+      "source_path": "knowledge-source/current/场景正文/周期工作报告与经营情况说明.md",
+      "sha256": "c789d2c23811b993450893117fa436bb7f1e659dc1714bb6765c12357849bec2",
+      "matches_current_local": true
+    },
+    {
+      "id": "e14f7b0e-4297-4bf3-8e41-84cc10767124",
+      "source_path": "knowledge-source/current/场景正文/多模态制作、后期与版本协同.md",
+      "sha256": "5142d0891dd8a43752af56a427dad8064288a8ea632fd021b6700ff816311dfe",
+      "matches_current_local": true
+    },
+    {
+      "id": "3d7ece70-8f25-4fb5-9537-cfb4bd17c523",
+      "source_path": "knowledge-source/current/场景正文/多渠道、多语言与无障碍内容适配.md",
+      "sha256": "01ab20cecdc1f57dc068860e727337f2dd8104b1e04538687a84209df6cd8ac4",
+      "matches_current_local": true
+    },
+    {
+      "id": "2f10bf1c-8523-446f-9c17-2fd516a8b897",
+      "source_path": "knowledge-source/current/场景正文/多版本文档比对与改动影响检查.md",
+      "sha256": "f2bf2f147b419dd7ab72e444b2f85d9b2f9707bbb9052dcc85004ea2dd8f3d4d",
+      "matches_current_local": true
+    },
+    {
+      "id": "a755fb61-8d26-44c5-ad35-089cf9af237c",
+      "source_path": "knowledge-source/current/场景正文/客户支付异常、退款拒付与渠道结算核验.md",
+      "sha256": "2d0d55232f22b3464fa754ef44515e54ab43732c648322a7cab89245c5769412",
+      "matches_current_local": true
+    },
+    {
+      "id": "dc9fbff3-2738-4746-8115-c88981d6490c",
+      "source_path": "knowledge-source/current/场景正文/岗位采用障碍与经理支持改进.md",
+      "sha256": "31c569156c3352c34ad1f4c7aae876e4c5d3bb5aa8c5fe0ec2762bc8154008ae",
+      "matches_current_local": true
+    },
+    {
+      "id": "ab5c3021-34cd-4a48-ab5c-c8ea75638c83",
+      "source_path": "knowledge-source/current/场景正文/工作簿公式、关联与受控修改验证.md",
+      "sha256": "1a94903f0f76fee7107073045ca7d68015b43d04fc5f3f74b4d029d39774a2aa",
+      "matches_current_local": true
+    },
+    {
+      "id": "e50652f1-92d2-4c09-b6d8-94896a0a8b0a",
+      "source_path": "knowledge-source/current/场景正文/授权计费、版税分成与收益结算核对.md",
+      "sha256": "276e03ba39de348a2332b083efb644e474a2361027b0b34c9d9f8354620bc348",
+      "matches_current_local": true
+    },
+    {
+      "id": "64d0c334-5535-40f8-9c9f-cb72675a8aaa",
+      "source_path": "knowledge-source/current/场景正文/材料脱敏、对外共享与用途核验.md",
+      "sha256": "75596fbb83d1f5e207ec82a524f5ac32f5d83b714d673953b75c38a45e0ad45f",
+      "matches_current_local": true
+    },
+    {
+      "id": "81310b75-58d7-4120-a258-d9098284b933",
+      "source_path": "knowledge-source/current/场景正文/现金流预测、收付款安排与资金限制辨认.md",
+      "sha256": "fbceefdc82fa8f573a612be930039df8f504d4cebed3978255084562edd44ba8",
+      "matches_current_local": true
+    },
+    {
+      "id": "a98c0f1b-0483-4aa7-994c-8b5aed7bd417",
+      "source_path": "knowledge-source/current/场景正文/融资需求、债务条件与筹资方案准备.md",
+      "sha256": "1032c081d594241352d6ed3dc03f5939058b498af21eb1ac41332a2e7428d185",
+      "matches_current_local": true
+    },
+    {
+      "id": "1af8cb2a-0461-4d95-bef7-d5028e7eedcc",
+      "source_path": "knowledge-source/current/场景正文/计费事件、账单与开票材料核对.md",
+      "sha256": "b56bdb7360f70614bf4b9df0a646a74bcdc84a986cc063846f3285fc6ac90bde",
+      "matches_current_local": true
+    },
+    {
+      "id": "b27dee7c-6289-460b-823a-71ceb500429b",
+      "source_path": "knowledge-source/current/场景正文/课程内容更新、案例替换与教学质量复核.md",
+      "sha256": "4cfb098a7c6993f4a693abb330a36d15eddaed345f2381b896142646362a368a",
+      "matches_current_local": true
+    },
+    {
+      "id": "6e32a7e1-f88c-40cc-98d9-7efbcf64a015",
+      "source_path": "knowledge-source/current/场景正文/预收、储值与客户剩余权益核对.md",
+      "sha256": "c79a134014c6a90f7bec624c18323d918f1e4c8a664f51b4630bfbc3ee91cf80",
+      "matches_current_local": true
+    },
+    {
+      "id": "a601a5b0-527e-454b-9781-3b430cfc5919",
+      "source_path": "knowledge-source/current/场景正文/预算、项目成本与滚动预测准备.md",
+      "sha256": "a441e28afc8aec3ec4aca9a41816c54e1db0c0d69e91224173c11246aae828ae",
+      "matches_current_local": true
+    },
+    {
+      "id": "c9a4805f-1189-4327-9e5b-d362089f01ae",
+      "source_path": "knowledge-source/current/框架正文/工作簿计算与受控修改验证.md",
+      "sha256": "41f476825e364f723276bae7088f68b0e97aaf740508a7498f957e748535f312",
+      "matches_current_local": true
+    },
+    {
+      "id": "42483897-8267-493b-9845-994828032590",
+      "source_path": "knowledge-source/current/框架正文/知识系统的检索、证据组织与查询路由.md",
+      "sha256": "6e5ef241d17225c4d2dac697ff248bedb935f7cb411c1c22be1d10313ab20fe1",
+      "matches_current_local": true
+    },
+    {
+      "id": "1579fb47-60a1-454d-b6b2-81ad18b2f9e3",
+      "source_path": "knowledge-source/current/场景正文/事故复盘、控制再验证与停用决定准备.md",
+      "sha256": "f6e7dcf03919dd616380337363bbed77dc70fb0a9a4ed3ce4243471f06d50c5d",
+      "matches_current_local": true
+    },
+    {
+      "id": "aec2632d-b2e7-4781-9425-faf627fc91dd",
+      "source_path": "knowledge-source/current/场景正文/员工体验、组织调查与群体问题分析.md",
+      "sha256": "5fa0b487ec31576fdceea73cf7ddedd21e29b7aea4cfab43d71c2a1dd50d36fc",
+      "matches_current_local": true
+    },
+    {
+      "id": "2c7ebd7c-aa32-4472-891a-32ca3a4d73bf",
+      "source_path": "knowledge-source/current/场景正文/备份范围、保留与可恢复准备核查.md",
+      "sha256": "154bf3cfd2d9f33f09fe471eaf9382f4ae3457a8358e0d458fe5119962461925",
+      "matches_current_local": true
+    },
+    {
+      "id": "9ad53f75-e5e5-46b8-9ad2-aa2dbad8f008",
+      "source_path": "knowledge-source/current/场景正文/恢复演练与恢复结果验证.md",
+      "sha256": "eb854ee03563e4841839169a2827788b584d1d52618df98f9e1d15fb6c9043ef",
+      "matches_current_local": true
+    },
+    {
+      "id": "3f916866-5d0b-4f40-b755-a13f6a5da0f1",
+      "source_path": "knowledge-source/current/场景正文/招生、教务与学习服务行政支持.md",
+      "sha256": "046e3ade02992500e6074ae0a17c3feb7952fcffcf0c7bf26569883415c4739a",
+      "matches_current_local": true
+    },
+    {
+      "id": "e9164b10-23fa-48f2-8ff7-d92ab7fbb47f",
+      "source_path": "knowledge-source/current/场景正文/数据目录、业务口径与责任定位.md",
+      "sha256": "2f4a8e648351355fb438ad0eb5faac00778f7ba1152b283fa1bd21beec82abec",
+      "matches_current_local": true
+    },
+    {
+      "id": "ab38bc11-d8db-47a8-b928-a4c66350983f",
+      "source_path": "knowledge-source/current/场景正文/旧系统与连接器的最小接入、权限和状态核对.md",
+      "sha256": "56b231850c864934537209bdf3e174af914d1dc669235870f858eddea8891c04",
+      "matches_current_local": true
+    },
+    {
+      "id": "c5db63c6-e97c-4b78-a2a7-6ea05f4bb12b",
+      "source_path": "knowledge-source/current/场景正文/知识材料整理、发布范围与可读性检查.md",
+      "sha256": "73de5bdcc4fd88fdf3216e6887dfc113ea6e5a1e08f34ff22d46d2b3268f25af",
+      "matches_current_local": true
+    },
+    {
+      "id": "329ca06e-a052-4def-a06a-0a32ab86d823",
+      "source_path": "knowledge-source/current/场景正文/证书、域名与关键端点续期核验.md",
+      "sha256": "a658d6ccd6f61d850ae4e9cecef3981c1694d84cb3197b2fc7335e1eda638d3a",
+      "matches_current_local": true
+    },
+    {
+      "id": "58d6611c-c0ef-4e71-8724-0ca6f6dc3673",
+      "source_path": "knowledge-source/current/场景正文/跨境收付汇、汇率与退税材料协同.md",
+      "sha256": "9fb385154d323b6baeabce96033b72039d0f2b5c3a3ec566da0f1c47493003b1",
+      "matches_current_local": true
+    },
+    {
+      "id": "fdf79576-38ce-4319-885b-08092d85c942",
+      "source_path": "knowledge-source/current/场景正文/软件需求澄清、代码辅助与测试修订.md",
+      "sha256": "18a15397cc00f935875e0be634886765ce403fe328ba123a1092c0933f664a21",
+      "matches_current_local": true
+    },
+    {
+      "id": "001271f8-9f2c-464a-9bcb-b190ddd0a9e1",
+      "source_path": "knowledge-source/current/场景正文/需求预测与产销供给计划准备.md",
+      "sha256": "f95ba51e54f63db4699880f68a3063d07114b36d5122f1e93f47c67afddd0343",
+      "matches_current_local": true
+    },
+    {
+      "id": "a88e3804-6585-4414-a2c2-f6c2feb8c78d",
+      "source_path": "knowledge-source/current/场景正文/供应中断、替代来源与外包接续协调.md",
+      "sha256": "eb35ac33bf5b1b8b72ba74a918c99b43fdda3736aa1c209d564422e7e198aae1",
+      "matches_current_local": true
+    },
+    {
+      "id": "8aa30824-3a9d-4891-bdbe-b9edaca7c975",
+      "source_path": "knowledge-source/current/场景正文/生产排程、瓶颈与插单调整.md",
+      "sha256": "00a712ced9eb8e3a2316adf0ff16df2372092cb3770161f2eedaf89dd5b1998c",
+      "matches_current_local": true
+    },
+    {
+      "id": "17c48a01-a06d-4b88-a2ab-908835cf79b5",
+      "source_path": "knowledge-source/current/场景正文/生产班次、设备状态与未完事项交接.md",
+      "sha256": "abcd7b83d329605072c90b660f416f036ea6bd6f60384e21db76e5a45179ca22",
+      "matches_current_local": true
+    },
+    {
+      "id": "d025f5e3-12f4-465d-b09b-e1f7de63160c",
+      "source_path": "knowledge-source/current/场景正文/设备维护判断、工单与备件协同.md",
+      "sha256": "e0c7c11dded0ec760f6b5bb20880d2ed9aaec590080886ef2230e3d5194c0a99",
+      "matches_current_local": true
+    },
+    {
+      "id": "29444037-5d36-416f-8958-ebebba10314b",
+      "source_path": "knowledge-source/current/场景正文/巡检、状态异常与维修需求辨认.md",
+      "sha256": "134640596685e389cd6a71ffd391f7fa66f892f0d921b11c51cc0756cfc0b197",
+      "matches_current_local": true
+    },
+    {
+      "id": "ac7d8eea-01bc-4540-af6f-8da37464fba8",
+      "source_path": "knowledge-source/current/场景正文/检验资料、缺陷识别与放行复核准备.md",
+      "sha256": "87ba29ce11416ddda3b6d1fb88d31dfb39e7e049ac184986661f114543212dbd",
+      "matches_current_local": true
+    },
+    {
+      "id": "2adba78e-ec32-4df5-81b4-425bbceeba98",
+      "source_path": "knowledge-source/current/场景正文/现场作业资料、故障检查与安全升级支持.md",
+      "sha256": "eb74ec4e56929c40a9d21e6de03787b18567cea433bf8969554af3873246dc55",
+      "matches_current_local": true
+    },
+    {
+      "id": "ca117cd7-6f87-4e71-b6f8-1cc260789b21",
+      "source_path": "knowledge-source/current/场景正文/资产建档、技术资料与责任对应.md",
+      "sha256": "7b5f3389446b8409bba3940812d1cc732786370afa5e5e20c1bad0707f2316e8",
+      "matches_current_local": true
+    },
+    {
+      "id": "66b76cf6-a8aa-4054-862f-7de0e18891e2",
+      "source_path": "knowledge-source/current/场景正文/资产利用、维修更新与资本支出比较.md",
+      "sha256": "9d98a1cfb7f5b7a68ff0b4f8453893ef55547632d2ebae16310ee262088e87d1",
+      "matches_current_local": true
+    },
+    {
+      "id": "55207ac2-7401-437f-9929-df6b9b3936a1",
+      "source_path": "knowledge-source/current/场景正文/资产处置、残值与剩余责任交接.md",
+      "sha256": "8fc86a4ff255bd954938cbd2834e70abc7299c6cd3c4dbc1eb3bc09a3b889b4c",
+      "matches_current_local": true
+    },
+    {
+      "id": "384871fa-76f3-4610-a074-9dfc43223fb1",
+      "source_path": "knowledge-source/current/场景正文/需求规格、设计变更与工程评审准备.md",
+      "sha256": "3bb28d86e17480291214c6a5fd3e6b99dfd2fad3dc2e6b0dc5f6cfd9acb092d5",
+      "matches_current_local": true
+    },
+    {
+      "id": "554c16fb-6755-4917-abd8-273457dfc506",
+      "source_path": "knowledge-source/current/场景正文/产品需求、客户洞察与研发优先级准备.md",
+      "sha256": "9aeeb9e671b3ad81e70295862f01ffdd4467bdee55928a4aba72e16635862397",
+      "matches_current_local": true
+    },
+    {
+      "id": "f36aa0b2-cc83-4705-a442-4aec460f864b",
+      "source_path": "knowledge-source/current/场景正文/产品概念、原型与实验结果分析.md",
+      "sha256": "273c6b3e437707f19fb9de700f28800e4744605189f997d5ae1d07554ad2fa82",
+      "matches_current_local": true
+    },
+    {
+      "id": "ed88ecef-933c-4d59-8176-58e8b222d0db",
+      "source_path": "knowledge-source/current/场景正文/产品上市、发布一致性与存量服务安排.md",
+      "sha256": "26731449b398bda8a0e393c6190dd5ca22ba11b74d3f20f1d39d9f4dc4ad29e0",
+      "matches_current_local": true
+    },
+    {
+      "id": "f34b77a7-8657-4eb3-86e2-1125213876e1",
+      "source_path": "knowledge-source/current/场景正文/项目范围、工作量与资源计划.md",
+      "sha256": "244c5505883879d8910c00e7f2cafdfb7111d5a4be9d93668e965d076ae2d85f",
+      "matches_current_local": true
+    },
+    {
+      "id": "a612ccff-5586-4bb2-bbb4-a73eeb80a4e3",
+      "source_path": "knowledge-source/current/场景正文/项目进度、完工成本与风险跟踪.md",
+      "sha256": "12e8e6985dc2fd289e2996618ebb57713ed126370cab6ee7eb73a177bbbf146f",
+      "matches_current_local": true
+    },
+    {
+      "id": "202ac900-ae4f-4f69-89e9-69443cdc841a",
+      "source_path": "knowledge-source/current/场景正文/项目变更、签认与合同义务衔接.md",
+      "sha256": "c99883537eb008af05da9d465244ddd4b09ee317ccc1a2e159cca4f95d77745c",
+      "matches_current_local": true
+    },
+    {
+      "id": "dddd7833-0d61-4916-b8b8-0785c8576889",
+      "source_path": "knowledge-source/current/场景正文/客户问题受理、身份核对与分诊升级.md",
+      "sha256": "fadd0f04bba1f4c295973211a0a534cd72464c9dcfd149d4bb46e1aafadc271f",
+      "matches_current_local": true
+    },
+    {
+      "id": "fcba72ee-70d1-430d-96f9-123cc6de7b1b",
+      "source_path": "knowledge-source/current/场景正文/产品服务答复、解释与客户自助支持.md",
+      "sha256": "3fa7bbc1d47ad7ae5f64009cbc21a86ed6f846cedb4012dc7e1a5b589fce6d2c",
+      "matches_current_local": true
+    },
+    {
+      "id": "31e4f630-56b5-41de-9e41-cf115b6938e0",
+      "source_path": "knowledge-source/current/场景正文/复杂客诉、故障诊断与跨部门协同.md",
+      "sha256": "75ee49da53869f184ba1daf563778df92363af57fb56df2eaa8d4ee1ddfcfcdf",
+      "matches_current_local": true
+    },
+    {
+      "id": "5e2957cd-77f9-4ed0-a5c6-68856fea28b5",
+      "source_path": "knowledge-source/current/场景正文/客户反馈、重复问题与产品改进线索整理.md",
+      "sha256": "4c962de2e981d788e76911600a8a96c5a19ced26bb53c5258de32c853810b408",
+      "matches_current_local": true
+    },
+    {
+      "id": "5b41f8ac-84bc-427b-b987-f30893c63e4a",
+      "source_path": "knowledge-source/current/场景正文/客户使用健康、价值回顾与改进安排.md",
+      "sha256": "923349e833b59dc0bb206ab3821acbbce738b919f9224ebcc49eb9e4c3725162",
+      "matches_current_local": true
+    },
+    {
+      "id": "068b6727-45ff-443b-a84b-a4a2fd15fe4b",
+      "source_path": "knowledge-source/current/场景正文/续约、扩展、降级与客户退出准备.md",
+      "sha256": "1e589d00329fc8da9347a34460a470f4a4a81328394dc1ae56c1ba5f8203d776",
+      "matches_current_local": true
+    },
+    {
+      "id": "0d8b2d4d-5e54-4769-8f4f-613f1efe752a",
+      "source_path": "knowledge-source/current/场景正文/客户公开研究、拜访与会谈准备.md",
+      "sha256": "5df72e7be19c52a03975d71250024ae461bd95a95f46688d2eb4ed7c27b5db32",
+      "matches_current_local": true
+    },
+    {
+      "id": "ecb28841-9f7c-4a4b-9a62-cd27376010f9",
+      "source_path": "knowledge-source/current/场景正文/线索资格、去重与跟进优先级判断.md",
+      "sha256": "c6011d08aa929b082686e3ba0b0681ca6fccbb77f1806f69f7ab7a4f842572aa",
+      "matches_current_local": true
+    },
+    {
+      "id": "3878990c-b6ed-4a74-a34f-a648f2a41766",
+      "source_path": "knowledge-source/current/场景正文/销售沟通整理、客户记录与交接.md",
+      "sha256": "fcc7980dc3379f4878f17a754c289b238ec366b8eeed77d6a4addcde4d54b5c4",
+      "matches_current_local": true
+    },
+    {
+      "id": "8f782a17-48cd-4e19-99db-bb962e35ddff",
+      "source_path": "knowledge-source/current/场景正文/商机跟进、停滞辨认与增购准备.md",
+      "sha256": "3124219068ec1dcbb605521935d27686994e6a1f093b33fd11ad092fca884f20",
+      "matches_current_local": true
+    },
+    {
+      "id": "134a5e7b-05e3-45c9-bbfa-244687f505f8",
+      "source_path": "knowledge-source/current/场景正文/客户入驻、实施启动与首次有效使用.md",
+      "sha256": "e775070554608c3a970c10cf7cab2a7f6ecddfa7faf9422087711e62c052ef7a",
+      "matches_current_local": true
+    },
+    {
+      "id": "b607aa4e-3313-4668-b5aa-70f252ca8a3d",
+      "source_path": "knowledge-source/current/场景正文/经销商、渠道伙伴与客户归属协同.md",
+      "sha256": "62da0ede00224cc7a52498d51324db74dfcacbf76b83d24c8cc8d0c83143c514",
+      "matches_current_local": true
+    }
+  ],
+  "verification": {
+    "ready": 135,
+    "download_hashes_match": 135,
+    "current_local_matches": 134,
+    "reviewed_not_imported": 0,
+    "pending_full_text_review": 111,
+    "new_documents": 6,
+    "history_versions": 12,
+    "endpoint_scope_unchanged": true
+  },
+  "native_checks": {
+    "route": "Existing local HTTP client to unchanged native MCP endpoint; not desktop auto-loading.",
+    "calls": [
+      {
+        "tool": "list_knowledge_bases",
+        "arguments": {},
+        "response_sha256": "0059955bdc521768d37d594b5e803f1e2f3def423a50bd884615746798325af1",
+        "response_keys": [
+          "knowledge_bases",
+          "total"
+        ]
+      },
+      {
+        "tool": "list_documents",
+        "arguments": {
+          "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "page": 1,
+          "page_size": 100
+        },
+        "response_sha256": "68fb6bede63db569a63f4d9d20dde244c0425a0f519b6b7c06d65cd69da0b78c",
+        "response_keys": [
+          "documents",
+          "knowledge_base_id",
+          "page",
+          "page_size",
+          "total"
+        ]
+      },
+      {
+        "tool": "list_documents",
+        "arguments": {
+          "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "page": 2,
+          "page_size": 100
+        },
+        "response_sha256": "c51ddbf7ad9088d2e3cd8e3dc5eb809ee6aa854a083ab2cd368c5f09d68b3b29",
+        "response_keys": [
+          "documents",
+          "knowledge_base_id",
+          "page",
+          "page_size",
+          "total"
+        ]
+      },
+      {
+        "tool": "read_document",
+        "arguments": {
+          "knowledge_id": "0d8b2d4d-5e54-4769-8f4f-613f1efe752a",
+          "offset": 0,
+          "limit": 100
+        },
+        "response_sha256": "c523a89a0f3e45ba175a3db5c4635f1be1d4f7524f54772264fec9242446d3da",
+        "response_keys": [
+          "chunks",
+          "display_type",
+          "document",
+          "fetched_chunks",
+          "knowledge_base",
+          "knowledge_id",
+          "knowledge_title",
+          "offset",
+          "page",
+          "page_size",
+          "total_chunks"
+        ]
+      },
+      {
+        "tool": "search_knowledge",
+        "arguments": {
+          "query": "客户集团刚发布了扩店新闻，明天见的是采购，拜访前怎样准备和判断是不是机会",
+          "mode": "hybrid",
+          "limit": 8,
+          "knowledge_base_ids": [
+            "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+          ]
+        },
+        "response_sha256": "8d8a9a381b714cc502f866bf5e2dd63a5089f346c3ff518a3df5370a25a2ba9e",
+        "response_keys": [
+          "count",
+          "display_type",
+          "kb_counts",
+          "knowledge_base_ids",
+          "mode",
+          "queries",
+          "query",
+          "requested_mode",
+          "results"
+        ]
+      },
+      {
+        "tool": "read_document",
+        "arguments": {
+          "knowledge_id": "ecb28841-9f7c-4a4b-9a62-cd27376010f9",
+          "offset": 0,
+          "limit": 100
+        },
+        "response_sha256": "c265e02999e6c80bb9c2cab99464303b99b08532cbf521a4350720ebe2814dd9",
+        "response_keys": [
+          "chunks",
+          "display_type",
+          "document",
+          "fetched_chunks",
+          "knowledge_base",
+          "knowledge_id",
+          "knowledge_title",
+          "offset",
+          "page",
+          "page_size",
+          "total_chunks"
+        ]
+      },
+      {
+        "tool": "search_knowledge",
+        "arguments": {
+          "query": "活动和官网来了同一个人的培训咨询，另一部门又问维护，该怎么去重分配跟进",
+          "mode": "hybrid",
+          "limit": 8,
+          "knowledge_base_ids": [
+            "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+          ]
+        },
+        "response_sha256": "c005eda391acec066667d47d76b00cf06c4f066916c30924f8ebdaca43dc7dbe",
+        "response_keys": [
+          "count",
+          "display_type",
+          "kb_counts",
+          "knowledge_base_ids",
+          "mode",
+          "queries",
+          "query",
+          "requested_mode",
+          "results"
+        ]
+      },
+      {
+        "tool": "read_document",
+        "arguments": {
+          "knowledge_id": "3878990c-b6ed-4a74-a34f-a648f2a41766",
+          "offset": 0,
+          "limit": 100
+        },
+        "response_sha256": "f9ab5dd1a9169931b301be2057e5b45a7f3b23878c954d17dca8ba7f6c4e398c",
+        "response_keys": [
+          "chunks",
+          "display_type",
+          "document",
+          "fetched_chunks",
+          "knowledge_base",
+          "knowledge_id",
+          "knowledge_title",
+          "offset",
+          "page",
+          "page_size",
+          "total_chunks"
+        ]
+      },
+      {
+        "tool": "search_knowledge",
+        "arguments": {
+          "query": "客户说希望月底上线，预算大概八万，同事说研究一下定制，交接记录怎么写",
+          "mode": "hybrid",
+          "limit": 8,
+          "knowledge_base_ids": [
+            "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+          ]
+        },
+        "response_sha256": "809d8b4f284c2f62d8710e788925a7d319158a36dc1a9d7e8f6d5732b64a778d",
+        "response_keys": [
+          "count",
+          "display_type",
+          "kb_counts",
+          "knowledge_base_ids",
+          "mode",
+          "queries",
+          "query",
+          "requested_mode",
+          "results"
+        ]
+      },
+      {
+        "tool": "read_document",
+        "arguments": {
+          "knowledge_id": "8f782a17-48cd-4e19-99db-bb962e35ddff",
+          "offset": 0,
+          "limit": 100
+        },
+        "response_sha256": "14c918d5c4dac7fbd62b0f761200416541891b0ba7ec88f5ba50dfd31eaa3fd6",
+        "response_keys": [
+          "chunks",
+          "display_type",
+          "document",
+          "fetched_chunks",
+          "knowledge_base",
+          "knowledge_id",
+          "knowledge_title",
+          "offset",
+          "page",
+          "page_size",
+          "total_chunks"
+        ]
+      },
+      {
+        "tool": "search_knowledge",
+        "arguments": {
+          "query": "客户看完方案两周没回消息，我该催单还是先查什么",
+          "mode": "hybrid",
+          "limit": 8,
+          "knowledge_base_ids": [
+            "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+          ]
+        },
+        "response_sha256": "d408ca38eec97bb0fd0d94ed063839ad043f4c47d97181ed694690532a6acd87",
+        "response_keys": [
+          "count",
+          "display_type",
+          "kb_counts",
+          "knowledge_base_ids",
+          "mode",
+          "queries",
+          "query",
+          "requested_mode",
+          "results"
+        ]
+      },
+      {
+        "tool": "read_document",
+        "arguments": {
+          "knowledge_id": "134a5e7b-05e3-45c9-bbfa-244687f505f8",
+          "offset": 0,
+          "limit": 100
+        },
+        "response_sha256": "7d296cab17756f4a574df186b336a77bd2317ceac317ac49c42df59ab17590e5",
+        "response_keys": [
+          "chunks",
+          "display_type",
+          "document",
+          "fetched_chunks",
+          "knowledge_base",
+          "knowledge_id",
+          "knowledge_title",
+          "offset",
+          "page",
+          "page_size",
+          "total_chunks"
+        ]
+      },
+      {
+        "tool": "search_knowledge",
+        "arguments": {
+          "query": "十个账号都开好了但员工读不到正式资料，怎样判断客户已经能用起来",
+          "mode": "hybrid",
+          "limit": 8,
+          "knowledge_base_ids": [
+            "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+          ]
+        },
+        "response_sha256": "3245672c2554d6c9ded68cd154e07294432d1606528c9faba71ecac0c828c9d9",
+        "response_keys": [
+          "count",
+          "display_type",
+          "kb_counts",
+          "knowledge_base_ids",
+          "mode",
+          "queries",
+          "query",
+          "requested_mode",
+          "results"
+        ]
+      },
+      {
+        "tool": "read_document",
+        "arguments": {
+          "knowledge_id": "b607aa4e-3313-4668-b5aa-70f252ca8a3d",
+          "offset": 0,
+          "limit": 100
+        },
+        "response_sha256": "6f7c5862e80dd7a15e8755a60c3d70b32791ea416af04e18b7588fc787de5fb2",
+        "response_keys": [
+          "chunks",
+          "display_type",
+          "document",
+          "fetched_chunks",
+          "knowledge_base",
+          "knowledge_id",
+          "knowledge_title",
+          "offset",
+          "page",
+          "page_size",
+          "total_chunks"
+        ]
+      },
+      {
+        "tool": "search_knowledge",
+        "arguments": {
+          "query": "一个伙伴引荐总部，另一个帮门店试用成交，两家都要算客户归属，返利和服务该怎么对",
+          "mode": "hybrid",
+          "limit": 8,
+          "knowledge_base_ids": [
+            "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+          ]
+        },
+        "response_sha256": "63aa4ddb4f0b62f428784662d272bb5d67f3732a131656da3b13ca8234b2ed37",
+        "response_keys": [
+          "count",
+          "display_type",
+          "kb_counts",
+          "knowledge_base_ids",
+          "mode",
+          "queries",
+          "query",
+          "requested_mode",
+          "results"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "id": "0d8b2d4d-5e54-4769-8f4f-613f1efe752a",
+        "source_path": "knowledge-source/current/场景正文/客户公开研究、拜访与会谈准备.md",
+        "query": "客户集团刚发布了扩店新闻，明天见的是采购，拜访前怎样准备和判断是不是机会",
+        "read_chunks": 18,
+        "chunk_indexes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "markers": [
+          {
+            "text": "行业下滑、集团调整和本次业务单元需求是不同层次",
+            "found": true
+          },
+          {
+            "text": "多篇转述同一消息不算多个独立证据",
+            "found": true
+          },
+          {
+            "text": "不因职位高或出席会议就推定已有预算",
+            "found": true
+          },
+          {
+            "text": "常见任务或说法：集团扩店是否代表子公司要买系统；旧新闻还能不能用；见采购还是使用",
+            "found": true
+          },
+          {
+            "text": "每条事实能够指明来源种类和时点；对方可纠正推断；问题能改变下一步，而不是证明准备",
+            "found": true
+          },
+          {
+            "text": "接收方应明确自己接受的对象、范围、版本和用途；有争议或只接受部分时，把剩余问题、",
+            "found": true
+          }
+        ],
+        "all_read_markers_found": true,
+        "target_in_top8": true,
+        "search_hits": [
+          {
+            "knowledge_id": "0d8b2d4d-5e54-4769-8f4f-613f1efe752a",
+            "knowledge_title": "客户公开研究、拜访与会谈准备.md",
+            "score": 0.016393442622950817,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "0d8b2d4d-5e54-4769-8f4f-613f1efe752a",
+            "knowledge_title": "客户公开研究、拜访与会谈准备.md",
+            "score": 0.01579861111111111,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "7530d14f-1cfe-42c7-8c60-4d5782e29184",
+            "knowledge_title": "客户初次沟通与改造机会澄清.md",
+            "score": 0.013322185061315495,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "8f782a17-48cd-4e19-99db-bb962e35ddff",
+            "knowledge_title": "商机跟进、停滞辨认与增购准备.md",
+            "score": 0.013117996044825312,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "1af8cb2a-0461-4d95-bef7-d5028e7eedcc",
+            "knowledge_title": "计费事件、账单与开票材料核对.md",
+            "score": 0.01154040404040404,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "8f782a17-48cd-4e19-99db-bb962e35ddff",
+            "knowledge_title": "商机跟进、停滞辨认与增购准备.md",
+            "score": 0.010808080808080808,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "287f232c-7fb3-4ce5-8c26-1ee08b4fdbce",
+            "knowledge_title": "业务文档与多受众材料起草.md",
+            "score": 0.009887737478411053,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+            "knowledge_title": "培训评价、岗位迁移与经理支持.md",
+            "score": 0.009210526315789473,
+            "query_type": "hybrid"
+          }
+        ]
+      },
+      {
+        "id": "ecb28841-9f7c-4a4b-9a62-cd27376010f9",
+        "source_path": "knowledge-source/current/场景正文/线索资格、去重与跟进优先级判断.md",
+        "query": "活动和官网来了同一个人的培训咨询，另一部门又问维护，该怎么去重分配跟进",
+        "read_chunks": 21,
+        "chunk_indexes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "markers": [
+          {
+            "text": "原始记录为1＋1＋1＝3条",
+            "found": true
+          },
+          {
+            "text": "共2项待分别核实的需求",
+            "found": true
+          },
+          {
+            "text": "预算未知、尚未形成预算和当前联系人不掌握预算",
+            "found": true
+          },
+          {
+            "text": "常见任务或说法：同一人活动和官网重复咨询；一家公司两个部门是否合并；感兴趣但无预",
+            "found": true
+          },
+          {
+            "text": "- **尚需验证或限制的部分**：全自动购买意向或客户价值评分；市场变化、隐私规",
+            "found": true
+          },
+          {
+            "text": "接收方应明确自己接受的对象、范围、版本和用途；有争议或只接受部分时，把剩余问题、",
+            "found": true
+          }
+        ],
+        "all_read_markers_found": true,
+        "target_in_top8": true,
+        "search_hits": [
+          {
+            "knowledge_id": "ecb28841-9f7c-4a4b-9a62-cd27376010f9",
+            "knowledge_title": "线索资格、去重与跟进优先级判断.md",
+            "score": 0.016237314597970336,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "ecb28841-9f7c-4a4b-9a62-cd27376010f9",
+            "knowledge_title": "线索资格、去重与跟进优先级判断.md",
+            "score": 0.015776209677419356,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "394f92fa-8688-4dae-a889-684113077575",
+            "knowledge_title": "内部教练、同伴复用与方法推广.md",
+            "score": 0.014241486068111455,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "0cf30fde-88f7-4bcf-9adc-471ced50f1aa",
+            "knowledge_title": "培训需求、受众分层与课程范围设计.md",
+            "score": 0.012507132260641332,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "1d3b78eb-48c2-4a4c-9a48-40ba351da59b",
+            "knowledge_title": "持续顾问、有限维护与服务范围复审.md",
+            "score": 0.010587281362214757,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "2a1a1278-70cc-4463-b043-000b1126a9fd",
+            "knowledge_title": "公开分享、交流活动与企业后续衔接.md",
+            "score": 0.01051470588235294,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+            "knowledge_title": "培训评价、岗位迁移与经理支持.md",
+            "score": 0.010393569844789357,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+            "knowledge_title": "知识权威、适用冲突与版本更正.md",
+            "score": 0.009333333333333332,
+            "query_type": "hybrid"
+          }
+        ]
+      },
+      {
+        "id": "3878990c-b6ed-4a74-a34f-a648f2a41766",
+        "source_path": "knowledge-source/current/场景正文/销售沟通整理、客户记录与交接.md",
+        "query": "客户说希望月底上线，预算大概八万，同事说研究一下定制，交接记录怎么写",
+        "read_chunks": 23,
+        "chunk_indexes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "markers": [
+          {
+            "text": "不能按整理当天重算",
+            "found": true
+          },
+          {
+            "text": "不能混用不同口径相加或取平均来消除冲突",
+            "found": true
+          },
+          {
+            "text": "先查目标记录实际状态，再处理剩余变化",
+            "found": true
+          },
+          {
+            "text": "常见任务或说法：希望月底上线是否算交期承诺；研究一下是否算答应定制；多个报价互相",
+            "found": true
+          },
+          {
+            "text": "- **指标与人工边界**：记录时间、字段完整度、跟进及时率、错误写入、实际使用",
+            "found": true
+          },
+          {
+            "text": "接收方应明确自己接受的对象、范围、版本和用途；有争议或只接受部分时，把剩余问题、",
+            "found": true
+          }
+        ],
+        "all_read_markers_found": true,
+        "target_in_top8": true,
+        "search_hits": [
+          {
+            "knowledge_id": "3878990c-b6ed-4a74-a34f-a648f2a41766",
+            "knowledge_title": "销售沟通整理、客户记录与交接.md",
+            "score": 0.01609079445145019,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "3878990c-b6ed-4a74-a34f-a648f2a41766",
+            "knowledge_title": "销售沟通整理、客户记录与交接.md",
+            "score": 0.01544477028347996,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "3878990c-b6ed-4a74-a34f-a648f2a41766",
+            "knowledge_title": "销售沟通整理、客户记录与交接.md",
+            "score": 0.015314685314685314,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "369cbf15-280f-4600-acbc-b524864a5cc8",
+            "knowledge_title": "内容对话、研究组织与局部改稿.md",
+            "score": 0.015237691001697792,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "b0733c0e-2458-496a-a2ee-e4a1bca4d0c1",
+            "knowledge_title": "岗位任务陪练、变式训练与反馈.md",
+            "score": 0.010177920986270664,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+            "knowledge_title": "交付验收、跨部门接收与项目收尾.md",
+            "score": 0.009722222222222222,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "384871fa-76f3-4610-a074-9dfc43223fb1",
+            "knowledge_title": "需求规格、设计变更与工程评审准备.md",
+            "score": 0.009459459459459458,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "dd73d42b-6205-413a-95e7-b25cfb17aa26",
+            "knowledge_title": "客户方案、服务范围与报价准备.md",
+            "score": 0.008740942028985507,
+            "query_type": "hybrid"
+          }
+        ]
+      },
+      {
+        "id": "8f782a17-48cd-4e19-99db-bb962e35ddff",
+        "source_path": "knowledge-source/current/场景正文/商机跟进、停滞辨认与增购准备.md",
+        "query": "客户看完方案两周没回消息，我该催单还是先查什么",
+        "read_chunks": 21,
+        "chunk_indexes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "markers": [
+          {
+            "text": "单纯沉默不能在这些解释中自动选一个",
+            "found": true
+          },
+          {
+            "text": "不能用扩容放大未解决负担",
+            "found": true
+          },
+          {
+            "text": "不能只用已成交样本证明排序有效",
+            "found": true
+          },
+          {
+            "text": "常见任务或说法：客户两周不回复该不该催；卡在技术验证还是预算；旧产品没用起来又要",
+            "found": true
+          },
+          {
+            "text": "> 请围绕本篇工作定位处理已经提供或明确批准的材料。最近往来、客户目标、此前承诺",
+            "found": true
+          },
+          {
+            "text": "接收方应明确自己接受的对象、范围、版本和用途；有争议或只接受部分时，把剩余问题、",
+            "found": true
+          }
+        ],
+        "all_read_markers_found": true,
+        "target_in_top8": true,
+        "search_hits": [
+          {
+            "knowledge_id": "8f782a17-48cd-4e19-99db-bb962e35ddff",
+            "knowledge_title": "商机跟进、停滞辨认与增购准备.md",
+            "score": 0.016393442622950817,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+            "knowledge_title": "应收跟进、争议处理与到账确认.md",
+            "score": 0.013765978367748278,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "1d3b78eb-48c2-4a4c-9a48-40ba351da59b",
+            "knowledge_title": "持续顾问、有限维护与服务范围复审.md",
+            "score": 0.011424862057773448,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+            "knowledge_title": "应收跟进、争议处理与到账确认.md",
+            "score": 0.010769230769230769,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "a612ccff-5586-4bb2-bbb4-a73eeb80a4e3",
+            "knowledge_title": "项目进度、完工成本与风险跟踪.md",
+            "score": 0.009722222222222222,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "dd73d42b-6205-413a-95e7-b25cfb17aa26",
+            "knowledge_title": "客户方案、服务范围与报价准备.md",
+            "score": 0.00909090909090909,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "dd73d42b-6205-413a-95e7-b25cfb17aa26",
+            "knowledge_title": "客户方案、服务范围与报价准备.md",
+            "score": 0.008974358974358974,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "554c16fb-6755-4917-abd8-273457dfc506",
+            "knowledge_title": "产品需求、客户洞察与研发优先级准备.md",
+            "score": 0.008433734939759036,
+            "query_type": "hybrid"
+          }
+        ]
+      },
+      {
+        "id": "134a5e7b-05e3-45c9-bbfa-244687f505f8",
+        "source_path": "knowledge-source/current/场景正文/客户入驻、实施启动与首次有效使用.md",
+        "query": "十个账号都开好了但员工读不到正式资料，怎样判断客户已经能用起来",
+        "read_chunks": 17,
+        "chunk_indexes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "markers": [
+          {
+            "text": "3÷10＝30%",
+            "found": true
+          },
+          {
+            "text": "5－3＝2人",
+            "found": true
+          },
+          {
+            "text": "不能把合成数据验证写成生产就绪",
+            "found": true
+          },
+          {
+            "text": "常见任务或说法：账号都开了但正式资料无权读；演示成功员工不会用；客户资料迟迟不给",
+            "found": true
+          },
+          {
+            "text": "- **指标与人工边界**：激活周期、首轮通过、配置错误、阻塞、按期上线；技术开",
+            "found": true
+          },
+          {
+            "text": "接收方应明确自己接受的对象、范围、版本和用途；有争议或只接受部分时，把剩余问题、",
+            "found": true
+          }
+        ],
+        "all_read_markers_found": true,
+        "target_in_top8": true,
+        "search_hits": [
+          {
+            "knowledge_id": "134a5e7b-05e3-45c9-bbfa-244687f505f8",
+            "knowledge_title": "客户入驻、实施启动与首次有效使用.md",
+            "score": 0.016393442622950817,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "134a5e7b-05e3-45c9-bbfa-244687f505f8",
+            "knowledge_title": "客户入驻、实施启动与首次有效使用.md",
+            "score": 0.015132827324478178,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "dddd7833-0d61-4916-b8b8-0785c8576889",
+            "knowledge_title": "客户问题受理、身份核对与分诊升级.md",
+            "score": 0.0109375,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "c0e7660a-19d8-4f70-871e-ddf075fcb309",
+            "knowledge_title": "服务终止、客户接管与剩余责任移交.md",
+            "score": 0.010669274228596261,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+            "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+            "score": 0.009859154929577464,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "dddd7833-0d61-4916-b8b8-0785c8576889",
+            "knowledge_title": "客户问题受理、身份核对与分诊升级.md",
+            "score": 0.008433734939759036,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "287f232c-7fb3-4ce5-8c26-1ee08b4fdbce",
+            "knowledge_title": "业务文档与多受众材料起草.md",
+            "score": 0.008333333333333333,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "7530d14f-1cfe-42c7-8c60-4d5782e29184",
+            "knowledge_title": "客户初次沟通与改造机会澄清.md",
+            "score": 0.008045977011494253,
+            "query_type": "hybrid"
+          }
+        ]
+      },
+      {
+        "id": "b607aa4e-3313-4668-b5aa-70f252ca8a3d",
+        "source_path": "knowledge-source/current/场景正文/经销商、渠道伙伴与客户归属协同.md",
+        "query": "一个伙伴引荐总部，另一个帮门店试用成交，两家都要算客户归属，返利和服务该怎么对",
+        "read_chunks": 20,
+        "chunk_indexes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "markers": [
+          {
+            "text": "100000－20000＝80000元",
+            "found": true
+          },
+          {
+            "text": "80000×5%＝4000元",
+            "found": true
+          },
+          {
+            "text": "没有排他约定不编排他权",
+            "found": true
+          },
+          {
+            "text": "常见任务或说法：两家伙伴都说客户归自己；总部引荐门店独立采购；跨区域价差是否违规",
+            "found": true
+          },
+          {
+            "text": "**输入、处理与可用产物。** 合成场景中甲引荐总部，乙为分店完成试用，分店独立",
+            "found": true
+          },
+          {
+            "text": "接收方应明确自己接受的对象、范围、版本和用途；有争议或只接受部分时，把剩余问题、",
+            "found": true
+          }
+        ],
+        "all_read_markers_found": true,
+        "target_in_top8": true,
+        "search_hits": [
+          {
+            "knowledge_id": "b607aa4e-3313-4668-b5aa-70f252ca8a3d",
+            "knowledge_title": "经销商、渠道伙伴与客户归属协同.md",
+            "score": 0.01631411951348493,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "b607aa4e-3313-4668-b5aa-70f252ca8a3d",
+            "knowledge_title": "经销商、渠道伙伴与客户归属协同.md",
+            "score": 0.016208355367530406,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "c27b765a-d730-41f4-b74e-db993981e5b7",
+            "knowledge_title": "AI辅助环节接入原业务与上线交接.md",
+            "score": 0.010393569844789357,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "31e4f630-56b5-41de-9e41-cf115b6938e0",
+            "knowledge_title": "复杂客诉、故障诊断与跨部门协同.md",
+            "score": 0.009999999999999998,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "287f232c-7fb3-4ce5-8c26-1ee08b4fdbce",
+            "knowledge_title": "业务文档与多受众材料起草.md",
+            "score": 0.009515774027879677,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+            "knowledge_title": "免费投入、客户价值与服务经济性.md",
+            "score": 0.009270315091210613,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "394f92fa-8688-4dae-a889-684113077575",
+            "knowledge_title": "内部教练、同伴复用与方法推广.md",
+            "score": 0.009210526315789473,
+            "query_type": "hybrid"
+          },
+          {
+            "knowledge_id": "9767794c-0078-4eae-93d2-d1fb2cae5bc0",
+            "knowledge_title": "伙伴能力核实与联合交付安排.md",
+            "score": 0.009023066485753052,
+            "query_type": "hybrid"
+          }
+        ]
+      }
+    ],
+    "inventory": {
+      "total": 135,
+      "pages": [
+        100,
+        35
+      ],
+      "unique_ids_verified": true
+    },
+    "summary": {
+      "calls": 15,
+      "new_documents": 6,
+      "all_chunks_read": 120,
+      "full_read_markers_verified": 6,
+      "natural_queries_found_target": 6,
+      "scope": "Targeted checks on six added documents, not a blind trial, whole-corpus accuracy or business adoption."
+    }
+  }
+}

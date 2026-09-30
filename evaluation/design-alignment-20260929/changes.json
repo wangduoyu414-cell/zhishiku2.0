@@ -1,0 +1,121 @@
+{
+  "files": [
+    {
+      "path": "knowledge-source/current/场景正文/研究信源、事实核查与证据综合.md",
+      "before_path": "evaluation/design-alignment-20260929/before/knowledge-source/current/场景正文/研究信源、事实核查与证据综合.md",
+      "sha256": "6f6b98bd67256126a24cb4397b833f31749b46d7c3039242fc86596641ddcdd4",
+      "after_sha256": "6f6b98bd67256126a24cb4397b833f31749b46d7c3039242fc86596641ddcdd4",
+      "before_lines": 117,
+      "after_lines": 117,
+      "changed": false
+    },
+    {
+      "path": "knowledge-source/current/场景正文/改进价值、总负担与收益归属核验.md",
+      "before_path": "evaluation/design-alignment-20260929/before/knowledge-source/current/场景正文/改进价值、总负担与收益归属核验.md",
+      "sha256": "86ac3ba2764db33fa26f4d1d52920cf7f4d58a29f5dbdb933a87a213d8435f89",
+      "after_sha256": "97db9d1a72caf0278f79d6a3b1ce75fa743768b053cb77934d80addd1922fea9",
+      "before_lines": 181,
+      "after_lines": 189,
+      "changed": true
+    },
+    {
+      "path": "knowledge-source/current/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "before_path": "evaluation/design-alignment-20260929/before/knowledge-source/current/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "sha256": "6c42e8f1eaa69bb62de7acb60c911c57fec647ccde3d55c2fe0c182fb836110f",
+      "after_sha256": "def4a468f27bce238815f4f4f8bf8543aaaf229910e2dd43f344a499533545f0",
+      "before_lines": 137,
+      "after_lines": 151,
+      "changed": true
+    },
+    {
+      "path": "knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "before_path": "evaluation/design-alignment-20260929/before/knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "sha256": "fd10f8307977c5fb264918d4ef9aac5d6e4aa3b01aa673fd286d995dc0ca0d71",
+      "after_sha256": "325bea6a77235c207a2e6f6f3f8cc1fd26afbd0514f6384f4c177a7cde0ead39",
+      "before_lines": 191,
+      "after_lines": 203,
+      "changed": true
+    },
+    {
+      "path": "knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "before_path": "evaluation/design-alignment-20260929/before/knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "sha256": "9358a064fa9311e199fe33b0f3b6947c8a6e94f6ba59722a47e351903992e2a1",
+      "after_sha256": "777e731666ac045b47d5c9374cdd141e53d7092185ba172e1ce25a29394311e9",
+      "before_lines": 183,
+      "after_lines": 189,
+      "changed": true
+    },
+    {
+      "path": "knowledge-source/current/框架正文/经营记录、业务语义与分域权威.md",
+      "before_path": "evaluation/design-alignment-20260929/before/knowledge-source/current/框架正文/经营记录、业务语义与分域权威.md",
+      "sha256": "666700f616f3eedb352f6c606ae79957fefa16020b9a95e6e92ea3daaf7b0310",
+      "after_sha256": "d5c7221ab2515d1a22eabd3bdb2538689975ca8f60e45c6222748f3acb185139",
+      "before_lines": 124,
+      "after_lines": 128,
+      "changed": true
+    },
+    {
+      "path": "knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md",
+      "before_path": "evaluation/design-alignment-20260929/before/knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md",
+      "sha256": "b0c6b8a99f4d519b5a554c4a55ae12c4f3138df77c66819c60b2d499c75c38a2",
+      "after_sha256": "14af2e1d41ba83aac7df02aec0ab02f4a12d2a43f5fe50dc299c66e12c08664c",
+      "before_lines": 306,
+      "after_lines": 310,
+      "changed": true
+    },
+    {
+      "path": "knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md",
+      "before_path": "evaluation/design-alignment-20260929/before/knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md",
+      "sha256": "f8378d75a09a1914c3cadfdb194382654a60898b726f1982c5b8b0d6c71eabcf",
+      "after_sha256": "fce34809b97e855884ca09441b716e96dc06087ae3b1ae85020214553dfa6ab3",
+      "before_lines": 711,
+      "after_lines": 735,
+      "changed": true
+    },
+    {
+      "path": "knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md",
+      "before_path": "evaluation/design-alignment-20260929/before/knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md",
+      "sha256": "827e4cc770a5da29a80c32b6ecfa95be3339741e8e75d1d99e86898ff71960b6",
+      "after_sha256": "e65097f4564f82d8eb397b9e98ecd2c43617d762b2c144453efd42bbe3e242e8",
+      "before_lines": 107,
+      "after_lines": 111,
+      "changed": true
+    },
+    {
+      "path": "knowledge-source/current/场景正文/独立任务能力评价与复训决定.md",
+      "before_path": "evaluation/design-alignment-20260929/before/knowledge-source/current/场景正文/独立任务能力评价与复训决定.md",
+      "sha256": "5913fd5b787f2b029e8e37115297f992b9f3036db4294467bd450538ab019087",
+      "after_sha256": "1d01686b5a771348354be5cb1c7b4eae0f8e0cc950f44d553a7fabf5ce38c085",
+      "before_lines": 107,
+      "after_lines": 109,
+      "changed": true
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-service-advisor/references/training-and-adoption.md",
+      "before_path": "evaluation/design-alignment-20260929/before/.agents/skills/enterprise-ai-service-advisor/references/training-and-adoption.md",
+      "sha256": "18829ced60655bb33272afda25b449e975ce612d9d3c2c3ea8f93de160c58cda",
+      "after_sha256": "1dca1d00cfacb1d4a196d69805c0fb017f3b2fa432f94f7395ae23cc9cdcdb6c",
+      "before_lines": 34,
+      "after_lines": 34,
+      "changed": true
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-content-dialogue/references/writing-and-revision.md",
+      "before_path": "evaluation/design-alignment-20260929/before/.agents/skills/enterprise-ai-content-dialogue/references/writing-and-revision.md",
+      "sha256": "75309188f7dab49e0354a4972718149eb8180f32c2669bc30be9305a8593b5cc",
+      "after_sha256": "735e985a9c598421a9cd20038217f8a34988c0358d9ac5f6721eb6dfb11e66b4",
+      "before_lines": 76,
+      "after_lines": 80,
+      "changed": true
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-content-dialogue/references/personal-voice-profile.md",
+      "before_path": "evaluation/design-alignment-20260929/before/.agents/skills/enterprise-ai-content-dialogue/references/personal-voice-profile.md",
+      "sha256": "64dee94409d58cdb7790dbaa9932331d0462682b4c48b224af86b2663fdb2aa6",
+      "after_sha256": "b6b1569150c114491e1b04fa4f3374695c8a228294d798ffd8fbf4c56590ee8b",
+      "before_lines": 119,
+      "after_lines": 121,
+      "changed": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "<document knowledge_id=\"ffb7c5d2-7741-4e25-a83d-4f08e5f68392\" title=\"研究信源、事实核查与证据综合.md\" total_chunks=\"15\" fetched=\"1\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/场景正文/研究信源、事实核查与证据综合.md; source_sha256: 6f6b98bd67256126a24cb4397b833f31749b46d7c3039242fc86596641ddcdd4</metadata>\n<chunk chunk_id=\"2d8a1a20-129f-47dc-b1d2-88e6305aea37\" chunk_index=\"0\" type=\"text\">\n<content># 研究信源、事实核查与证据综合\n\n**分类：**内容研究与表达 / 选题研究与观点。\n\n**定位：**为一个具体问题找出真正支持或挑战判断的资料，把主张、依据、证据性质、适用范围和未知连起来。找到链接、读到摘要与读完相关原文不是同一件事。</content>\n</chunk>\n</document>"
+    }
+  ],
+  "structuredContent": {
+    "chunks": [
+      {
+        "chunk_id": "2d8a1a20-129f-47dc-b1d2-88e6305aea37",
+        "chunk_index": 0,
+        "chunk_type": "text",
+        "content": "# 研究信源、事实核查与证据综合\n\n**分类：**内容研究与表达 / 选题研究与观点。\n\n**定位：**为一个具体问题找出真正支持或挑战判断的资料，把主张、依据、证据性质、适用范围和未知连起来。找到链接、读到摘要与读完相关原文不是同一件事。\n\n",
+        "end_at": 122,
+        "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "knowledge_id": "ffb7c5d2-7741-4e25-a83d-4f08e5f68392",
+        "parent_chunk_id": "b2c8f590-f2f2-4333-8ccb-4396d69b0d3c",
+        "seq": 1,
+        "start_at": 0
+      }
+    ],
+    "display_type": "knowledge_chunks_list",
+    "document": {
+      "id": "ffb7c5d2-7741-4e25-a83d-4f08e5f68392",
+      "title": "研究信源、事实核查与证据综合.md",
+      "file_name": "研究信源、事实核查与证据综合.md",
+      "file_type": "md",
+      "parse_status": "completed",
+      "created_at": "2026-09-29T01:22:40-04:00",
+      "updated_at": "2026-09-29T01:22:58-04:00"
+    },
+    "fetched_chunks": 1,
+    "knowledge_base": {
+      "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "name": "zhishiku-native-pilot-v1"
+    },
+    "knowledge_id": "ffb7c5d2-7741-4e25-a83d-4f08e5f68392",
+    "knowledge_title": "研究信源、事实核查与证据综合.md",
+    "next_offset": 1,
+    "offset": 0,
+    "page": 1,
+    "page_size": 1,
+    "total_chunks": 15
+  }
+}

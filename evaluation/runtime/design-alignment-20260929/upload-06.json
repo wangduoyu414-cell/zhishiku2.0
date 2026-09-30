@@ -1,0 +1,57 @@
+{
+  "source_path": "knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+  "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+  "sha256": "325bea6a77235c207a2e6f6f3f8cc1fd26afbd0514f6384f4c177a7cde0ead39",
+  "bytes": 13730,
+  "review_status": "full_text_reviewed_with_changes",
+  "use_status": "qualified_with_unresolved_source_or_rule",
+  "existing_discovery_lines": [],
+  "upload_http_status": 200,
+  "upload_response": {
+    "data": {
+      "id": "bb6ad48c-b45f-4bec-8f51-cf2657eafab2",
+      "tenant_id": 1,
+      "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "tags": null,
+      "type": "file",
+      "title": "知识访问变更、撤权删除与派生传播核验.md",
+      "description": "",
+      "source": "",
+      "channel": "api",
+      "parse_status": "pending",
+      "pending_subtasks_count": 0,
+      "summary_status": "none",
+      "enable_status": "disabled",
+      "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+      "file_name": "知识访问变更、撤权删除与派生传播核验.md",
+      "folder_path": "",
+      "file_type": "md",
+      "file_size": 13730,
+      "file_hash": "4541e38974824f95592bd594269122fb",
+      "file_path": "resource://uOea3tovp7qWw1puHPAgsg",
+      "storage_size": 0,
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+        "source_sha256": "325bea6a77235c207a2e6f6f3f8cc1fd26afbd0514f6384f4c177a7cde0ead39"
+      },
+      "custom_metadata": {},
+      "last_faq_import_result": null,
+      "created_at": "2026-09-29T01:22:40.92585-04:00",
+      "updated_at": "2026-09-29T01:22:40.92585-04:00",
+      "processed_at": null,
+      "error_message": "",
+      "deleted_at": null,
+      "knowledge_base_name": ""
+    },
+    "success": true
+  }
+}

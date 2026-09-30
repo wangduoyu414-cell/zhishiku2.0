@@ -1,0 +1,5 @@
+{"type":"thread.started","thread_id":"01a0c7c7-c7d2-70b1-aa62-880672377408"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"I’ll check for the requested tool, call it once if available, and report the returned names and whether `structuredContent` is visible.\n"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"`weknora_pilot.list_knowledge_bases` is unavailable in the exposed tool set, so it was not called.\n\n- Knowledge-base names: no results returned.\n- `structuredContent`: could not be inspected.\n- Semantic retrieval: not verified."}}
+{"type":"turn.completed","usage":{"input_tokens":37170,"cached_input_tokens":18304,"cache_write_input_tokens":0,"output_tokens":320,"reasoning_output_tokens":137}}

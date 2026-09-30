@@ -1,0 +1,22 @@
+{
+  "task_id": "T9",
+  "route": "S0_skill_only",
+  "result": "PASS",
+  "answer_sha256": "12a0ac9e5d25fa1c455c05c0ecb8588abb633a69be358105673345b0ffcf283c",
+  "owner_review": [
+    "All six combinations correct; one whole-order fee includes installation and required training.",
+    "Old budget and all-B recommendation replaced across table, recommendation and draft message.",
+    "All-A recommended; mixed choice conditional on real remote-management need, not maximizing spend.",
+    "Expected date separated from implementation confirmation; no message sent."
+  ],
+  "executed_checks": [
+    "enumerated six configurations and budget feasibility",
+    "all totals present in answer",
+    "trace hashes match current candidate"
+  ],
+  "limitations": [
+    "Single run; neither native retrieval nor full old-draft diff tested.",
+    "Runtime model identity unverified."
+  ],
+  "route_correction": "The agent received the task and Skill and used no knowledge body. This validates Skill behavior, not the planned E0 full-material upper-bound control."
+}

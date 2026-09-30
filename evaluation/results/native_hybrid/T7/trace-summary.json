@@ -1,0 +1,112 @@
+{
+  "run": "evaluation/results/native_hybrid/T7",
+  "actual_route": "native_hybrid_reviewed_with_existing_cues",
+  "exit_code": 0,
+  "answer_sha256": "804a9f0948fbd7a8e770e9490efa94777591442251812aa2e48c0ea68f1917af",
+  "wall_seconds": 207.376318,
+  "commands_for_review": [
+    {
+      "command": "/bin/zsh -lc 'cat /Users/code/zhishiku2.0/.agents/skills/enterprise-ai-service-advisor/SKILL.md /Users/code/zhishiku2.0/.agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md /Users/code/zhishiku2.0/.agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md /Users/code/zhishiku2.0/.agents/skills/enterprise-ai-service-advisor/references/delivery-and-operations.md'",
+      "exit_code": 0
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '85,220p' /Users/code/zhishiku2.0/.agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md\"",
+      "exit_code": 0
+    }
+  ],
+  "mcp_calls": [
+    {
+      "server": "weknora_pilot",
+      "tool": "list_knowledge_bases",
+      "arguments": {},
+      "status": "completed",
+      "error": null,
+      "structured": {},
+      "returned_chunk_ids": [],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "search_knowledge",
+      "arguments": {
+        "query": "订单部分签收、部分在途，只取消在库两件，整单却显示已取消，仓库接口超时",
+        "mode": "hybrid",
+        "limit": 10,
+        "knowledge_base_ids": [
+          "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+        ]
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "requested_mode": "hybrid",
+        "mode": "hybrid",
+        "count": 9
+      },
+      "returned_chunk_ids": [],
+      "search_source_titles": [
+        "订单变更、取消与履约异常协同.md",
+        "经营问题辨认、行业差异与跨部门协作.md",
+        "期间关账协调.md",
+        "交付验收、跨部门接收与项目收尾.md",
+        "知识过期、冲突与业务影响更新.md"
+      ]
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "fc6c4697-f315-4bd8-8f28-654bdac9d9e2",
+        "offset": 0,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "fc6c4697-f315-4bd8-8f28-654bdac9d9e2",
+        "knowledge_title": "订单变更、取消与履约异常协同.md",
+        "offset": 0,
+        "fetched_chunks": 18,
+        "total_chunks": 18
+      },
+      "returned_chunk_ids": [
+        "25ce19d2-78c9-4fde-b2e5-db2b58ab316e",
+        "8c1aad7e-3d3d-4116-a92e-acde27a8da35",
+        "2d11f25d-9380-4388-88c1-bd42777f538d",
+        "4b3c39a5-9f84-4dcf-a4ae-2e35c3e38b78",
+        "14c2adff-0848-41f2-81c7-0fbe573369e0",
+        "504a1460-0dab-4169-a0f7-5d061bb50f14",
+        "a2150433-6efc-462f-8d46-abc282fe8086",
+        "03d9114d-05a1-4133-b138-859a8abc0cba",
+        "1756be4f-dd4b-4507-8d5c-d0b555700973",
+        "c117f581-df71-4d78-9f58-a537e2335816",
+        "f52b3983-ea92-4db3-a192-6b7f683cf75a",
+        "3ea834e8-6bf0-4b3c-9d03-468ef0872db2",
+        "5b252445-b87c-4aa8-be90-68b52f20f404",
+        "f68bc750-4816-48d7-8e7b-45c277a77cbc",
+        "3fffddb6-6f24-42b3-93b8-ac1f38bd6ac0",
+        "68fcdb68-f6a2-49d4-bff5-7bd4895e5574",
+        "af1245b8-957d-4818-b3ce-d3a0982a019b",
+        "14986ea2-520e-47ac-bb7a-c6cb46999c42"
+      ],
+      "search_source_titles": []
+    }
+  ],
+  "usage": {
+    "input_tokens": 180452,
+    "cached_input_tokens": 129920,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 4007,
+    "reasoning_output_tokens": 2109
+  },
+  "event_errors": [],
+  "mechanical_checks": {
+    "only_scoped_native_mcp": true,
+    "tools_within_experiment": true,
+    "search_mode_and_limit": true,
+    "mode_returned_without_fallback": true,
+    "call_budget": true,
+    "mcp_completed_without_error": true
+  },
+  "limitation": "Local read permissions were constrained by prompt and assessed from command trace, not a separate OS filesystem sandbox. Backend model identity not attested. Business quality requires rubric review."
+}

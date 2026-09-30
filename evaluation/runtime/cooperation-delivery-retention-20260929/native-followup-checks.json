@@ -1,0 +1,17 @@
+{
+  "pass": true,
+  "current_document_id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+  "old_document_id": "6ab3c430-e733-4649-9899-b2ea8a296d96",
+  "only_new_title_listed": true,
+  "restored_options_and_guards_read": [
+    "符合适用条件的匿名化",
+    "覆盖未来用途及期限的有效许可",
+    "到期停止相应用途",
+    "隔离限用",
+    "不以事后同意追认既往越权"
+  ],
+  "fetched_chunks": 3,
+  "total_chunks": 63,
+  "old_version_read_denied": true,
+  "scope": "Changed sentence and adjacent guards through native MCP; not full-document or business rerun."
+}

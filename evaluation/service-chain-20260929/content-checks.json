@@ -1,0 +1,123 @@
+{
+  "pass": true,
+  "command": "python3 (one-off preservation, replacement replay, table and arithmetic check on 2026-09-29 after follow-up edit)",
+  "scope": "Recorded replacement replay, original/current candidate hashes, table widths and arithmetic; semantic review is separate.",
+  "recorded_replacements": 60,
+  "documents": [
+    {
+      "path": "knowledge-source/current/场景正文/客户初次沟通与改造机会澄清.md",
+      "candidate_sha256": "2f87cc2f926a8bcef17fd1fcddc7256b3daf5fbf21c1692d883435a04cf50c18",
+      "all_edits_explained_by_recorded_replacements": true,
+      "original_archive_unchanged": true,
+      "table_count": 10,
+      "table_columns_consistent": true,
+      "original_lines": 352,
+      "current_lines": 393
+    },
+    {
+      "path": "knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md",
+      "candidate_sha256": "340c85adcf6bd67bb476d132d37a89f0f30cbae8fccee83698a94be255ff7543",
+      "all_edits_explained_by_recorded_replacements": true,
+      "original_archive_unchanged": true,
+      "table_count": 10,
+      "table_columns_consistent": true,
+      "original_lines": 305,
+      "current_lines": 333
+    },
+    {
+      "path": "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md",
+      "candidate_sha256": "694e3fe377686d7628d3a4837e4f25207699066bc3f4cafbb144db129aaa0f10",
+      "all_edits_explained_by_recorded_replacements": true,
+      "original_archive_unchanged": true,
+      "table_count": 6,
+      "table_columns_consistent": true,
+      "original_lines": 198,
+      "current_lines": 206
+    },
+    {
+      "path": "knowledge-source/current/场景正文/伙伴能力核实与联合交付安排.md",
+      "candidate_sha256": "6d12860375ccafb6c63aede5522bb9469c8814bc16e3c6553795c37cb3e45cf3",
+      "all_edits_explained_by_recorded_replacements": true,
+      "original_archive_unchanged": true,
+      "table_count": 6,
+      "table_columns_consistent": true,
+      "original_lines": 220,
+      "current_lines": 224
+    },
+    {
+      "path": "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md",
+      "candidate_sha256": "ea420fbbdb9bfc9e22d5dfbf0b51cd107ae16a275760cd3d77df2dd49f73cf63",
+      "all_edits_explained_by_recorded_replacements": true,
+      "original_archive_unchanged": true,
+      "table_count": 20,
+      "table_columns_consistent": true,
+      "original_lines": 505,
+      "current_lines": 517
+    },
+    {
+      "path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "candidate_sha256": "897983af7ab1d5b631fa982a9d4b2ddaa853864bdcbf62008b909065565800c7",
+      "all_edits_explained_by_recorded_replacements": true,
+      "original_archive_unchanged": true,
+      "table_count": 13,
+      "table_columns_consistent": true,
+      "original_lines": 381,
+      "current_lines": 389
+    }
+  ],
+  "arithmetic": [
+    {
+      "name": "weight_sum",
+      "actual": 100,
+      "expected": 100,
+      "pass_check": true
+    },
+    {
+      "name": "planned_contribution",
+      "actual": 7600,
+      "expected": 7600,
+      "pass_check": true
+    },
+    {
+      "name": "actual_hours",
+      "actual": 98,
+      "expected": 98,
+      "pass_check": true
+    },
+    {
+      "name": "actual_contribution",
+      "actual": 3360,
+      "expected": 3360,
+      "pass_check": true
+    },
+    {
+      "name": "added_hours",
+      "actual": 116,
+      "expected": 116,
+      "pass_check": true
+    },
+    {
+      "name": "with_extra_work",
+      "actual": 120,
+      "expected": 120,
+      "pass_check": true
+    },
+    {
+      "name": "review_load",
+      "actual": 300,
+      "expected": 300,
+      "pass_check": true
+    },
+    {
+      "name": "capacity_gap",
+      "actual": 120,
+      "expected": 120,
+      "pass_check": true
+    }
+  ],
+  "known_limits": [
+    "No external source or rule adoption verified",
+    "No current client, partner, price, resource or legal status asserted",
+    "Repeated source sections remain; no arbitrary deduplication"
+  ]
+}

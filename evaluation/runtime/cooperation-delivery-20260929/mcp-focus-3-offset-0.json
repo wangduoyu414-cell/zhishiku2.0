@@ -1,0 +1,87 @@
+{
+  "tool": "read_document",
+  "arguments": {
+    "knowledge_id": "13987a5e-3f4a-4b17-bee8-c8efff801f9f",
+    "query": "价值判断公式",
+    "offset": 0,
+    "limit": 20
+  },
+  "started_epoch": 1790669462.454792,
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 12,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "<document knowledge_id=\"13987a5e-3f4a-4b17-bee8-c8efff801f9f\" title=\"合作定位与组织关系经营.md\" total_chunks=\"88\" fetched=\"3\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/框架正文/合作定位与组织关系经营.md; source_sha256: 8a0d4ba0485ac4c1256c2ef3274ebab9d46abba8c3a7bd73efc46590447cf8d1</metadata>\n<query>价值判断公式</query>\n<chunk chunk_id=\"2f873111-1a99-450e-8f41-8620035458dc\" chunk_index=\"36\" type=\"text\" role=\"context_before\">\n<content>| **资产**     | **具体表现**                                   | **为什么形成壁垒**                       |\n|--------------|------------------------------------------------|------------------------------------------|\n| 生态伙伴资产 | 互补专家、技术平台、实施伙伴与支持机构         | 让小团队能承接更完整的需求而不过度扩张。 |\n\n六类资产是可积累的对象，不是每次活动都必须更新六套记录。按实际新增信息和获准用途复用或更新；聚合、匿名化或脱敏不自动产生共享或公开许可。小样本、稀有问题及已知到场名单仍可能反推企业，必要时减少细分、合并描述或不反馈该项。</content>\n</chunk>\n<match_snippet>... #### 价值判断公式 &gt; **长期合作价值** &gt; &gt; 长期合作价值 ≈ 组织信任 × 企业相关性 × 交付可信度 × 成果回流质量 ÷ 合作摩擦与风险。任何乘数接近零，整体价值都会迅速下降。 这个公式意味着：高流量不能弥补低信任；强内容不能弥补没有后续机制；销售能力不能弥补交付不足；单次成交也不能弥补组织关系受损。 **关系式性质：**这是来源用于提醒长期共建依赖的定性比喻，未给变量量纲、量表、样本或已验证模 ...</match_snippet>\n<chunk chunk_id=\"179912fb-a378-4818-af30-cf54054659a3\" chunk_index=\"37\" type=\"text\" role=\"match\">\n<content>#### 价值判断公式\n\n> **长期合作价值**\n>\n> 长期合作价值 ≈ 组织信任 × 企业相关性 × 交付可信度 × 成果回流质量 ÷ 合作摩擦与风险。任何乘数接近零，整体价值都会迅速下降。\n\n这个公式意味着：高流量不能弥补低信任；强内容不能弥补没有后续机制；销售能力不能弥补交付不足；单次成交也不能弥补组织关系受损。\n\n**关系式性质：**这是来源用于提醒长期共建依赖的定性比喻，未给变量量纲、量表、样本或已验证模型，不能代入分数算收益、比较组织高低或处理零分母。上句“没有后续机制”限定于已选择的连续合作目标；独立课程或咨询可按自身目标完成。</content>\n</chunk>\n<chunk chunk_id=\"a16bea47-55ab-453d-bc63-1ebbf835c414\" chunk_index=\"38\" type=\"text\" role=\"context_after\">\n<content>## 原指引：长期原则与关键取舍\n\n### 长期原则与关键取舍\n\n原则不是口号，而是在利益冲突、资源有限和合作模糊时用于做选择的规则。以下原则应转化为团队纪律。\n\n#### 原则一：从组织职责出发，而不是从自身产品出发\n\n首次沟通先理解组织方正在服务谁、需要形成什么成果、内部如何决策，再决定主题与形式。不要先展示产品清单和标准课件。\n\n> **行为要求**\n>\n> 当内容方向与组织目标冲突时，优先修改内容；若无法保持专业与价值，则不勉强合作。</content>\n</chunk>\n</document>"
+        }
+      ],
+      "structuredContent": {
+        "chunks": [
+          {
+            "chunk_id": "2f873111-1a99-450e-8f41-8620035458dc",
+            "chunk_index": 36,
+            "chunk_type": "text",
+            "content": "| **资产**     | **具体表现**                                   | **为什么形成壁垒**                       |\n|--------------|------------------------------------------------|------------------------------------------|\n| 生态伙伴资产 | 互补专家、技术平台、实施伙伴与支持机构         | 让小团队能承接更完整的需求而不过度扩张。 |\n\n六类资产是可积累的对象，不是每次活动都必须更新六套记录。按实际新增信息和获准用途复用或更新；聚合、匿名化或脱敏不自动产生共享或公开许可。小样本、稀有问题及已知到场名单仍可能反推企业，必要时减少细分、合并描述或不反馈该项。\n\n",
+            "end_at": 5204,
+            "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+            "knowledge_id": "13987a5e-3f4a-4b17-bee8-c8efff801f9f",
+            "parent_chunk_id": "b882e7d5-994a-4f42-8dcd-eb7886c4c329",
+            "role": "context_before",
+            "seq": 1,
+            "start_at": 5027
+          },
+          {
+            "chunk_id": "179912fb-a378-4818-af30-cf54054659a3",
+            "chunk_index": 37,
+            "chunk_type": "text",
+            "content": "#### 价值判断公式\n\n> **长期合作价值**\n>\n> 长期合作价值 ≈ 组织信任 × 企业相关性 × 交付可信度 × 成果回流质量 ÷ 合作摩擦与风险。任何乘数接近零，整体价值都会迅速下降。\n\n这个公式意味着：高流量不能弥补低信任；强内容不能弥补没有后续机制；销售能力不能弥补交付不足；单次成交也不能弥补组织关系受损。\n\n**关系式性质：**这是来源用于提醒长期共建依赖的定性比喻，未给变量量纲、量表、样本或已验证模型，不能代入分数算收益、比较组织高低或处理零分母。上句“没有后续机制”限定于已选择的连续合作目标；独立课程或咨询可按自身目标完成。\n\n",
+            "end_at": 5482,
+            "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+            "knowledge_id": "13987a5e-3f4a-4b17-bee8-c8efff801f9f",
+            "match_snippet": "... #### 价值判断公式 > **长期合作价值** > > 长期合作价值 ≈ 组织信任 × 企业相关性 × 交付可信度 × 成果回流质量 ÷ 合作摩擦与风险。任何乘数接近零，整体价值都会迅速下降。 这个公式意味着：高流量不能弥补低信任；强内容不能弥补没有后续机制；销售能力不能弥补交付不足；单次成交也不能弥补组织关系受损。 **关系式性质：**这是来源用于提醒长期共建依赖的定性比喻，未给变量量纲、量表、样本或已验证模 ...",
+            "parent_chunk_id": "b882e7d5-994a-4f42-8dcd-eb7886c4c329",
+            "role": "match",
+            "seq": 2,
+            "start_at": 5204
+          },
+          {
+            "chunk_id": "a16bea47-55ab-453d-bc63-1ebbf835c414",
+            "chunk_index": 38,
+            "chunk_type": "text",
+            "content": "## 原指引：长期原则与关键取舍\n\n### 长期原则与关键取舍\n\n原则不是口号，而是在利益冲突、资源有限和合作模糊时用于做选择的规则。以下原则应转化为团队纪律。\n\n#### 原则一：从组织职责出发，而不是从自身产品出发\n\n首次沟通先理解组织方正在服务谁、需要形成什么成果、内部如何决策，再决定主题与形式。不要先展示产品清单和标准课件。\n\n> **行为要求**\n>\n> 当内容方向与组织目标冲突时，优先修改内容；若无法保持专业与价值，则不勉强合作。\n\n",
+            "end_at": 5707,
+            "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+            "knowledge_id": "13987a5e-3f4a-4b17-bee8-c8efff801f9f",
+            "parent_chunk_id": "b882e7d5-994a-4f42-8dcd-eb7886c4c329",
+            "role": "context_after",
+            "seq": 3,
+            "start_at": 5482
+          }
+        ],
+        "display_type": "knowledge_chunks_list",
+        "document": {
+          "id": "13987a5e-3f4a-4b17-bee8-c8efff801f9f",
+          "title": "合作定位与组织关系经营.md",
+          "file_name": "合作定位与组织关系经营.md",
+          "file_type": "md",
+          "parse_status": "completed",
+          "created_at": "2026-09-29T04:09:40-04:00",
+          "updated_at": "2026-09-29T04:10:15-04:00"
+        },
+        "fetched_chunks": 3,
+        "knowledge_base": {
+          "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "name": "zhishiku-native-pilot-v1"
+        },
+        "knowledge_id": "13987a5e-3f4a-4b17-bee8-c8efff801f9f",
+        "knowledge_title": "合作定位与组织关系经营.md",
+        "match_count": 1,
+        "query": "价值判断公式",
+        "total_chunks": 88,
+        "truncated": false
+      }
+    }
+  }
+}

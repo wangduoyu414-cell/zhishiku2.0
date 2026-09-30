@@ -1,0 +1,57 @@
+{
+  "source_path": "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md",
+  "snapshot_path": "evaluation/corpora/native-42-20260929/candidate-6/框架正文/免费投入、客户价值与服务经济性.md",
+  "sha256": "694e3fe377686d7628d3a4837e4f25207699066bc3f4cafbb144db129aaa0f10",
+  "bytes": 15383,
+  "review_status": "full_text_reviewed_with_changes",
+  "use_status": "qualified_with_unresolved_source_or_rule",
+  "existing_discovery_lines": [],
+  "upload_http_status": 200,
+  "upload_response": {
+    "data": {
+      "id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+      "tenant_id": 1,
+      "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "tags": null,
+      "type": "file",
+      "title": "免费投入、客户价值与服务经济性.md",
+      "description": "",
+      "source": "",
+      "channel": "api",
+      "parse_status": "pending",
+      "pending_subtasks_count": 0,
+      "summary_status": "none",
+      "enable_status": "disabled",
+      "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+      "file_name": "免费投入、客户价值与服务经济性.md",
+      "folder_path": "",
+      "file_type": "md",
+      "file_size": 15383,
+      "file_hash": "9b13c582e63ce4c3ae5a23629f9a9bb4",
+      "file_path": "resource://tTKtluaWeXSui_hLRoTYGA",
+      "storage_size": 0,
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md",
+        "source_sha256": "694e3fe377686d7628d3a4837e4f25207699066bc3f4cafbb144db129aaa0f10"
+      },
+      "custom_metadata": {},
+      "last_faq_import_result": null,
+      "created_at": "2026-09-29T02:30:06.336642-04:00",
+      "updated_at": "2026-09-29T02:30:06.336642-04:00",
+      "processed_at": null,
+      "error_message": "",
+      "deleted_at": null,
+      "knowledge_base_name": ""
+    },
+    "success": true
+  }
+}

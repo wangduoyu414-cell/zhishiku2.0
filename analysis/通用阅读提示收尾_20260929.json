@@ -1,0 +1,186 @@
+{
+  "status": "APPLIED_AND_CHECKED_PENDING_NATIVE_SYNC",
+  "scope": "Replace generation-history wrappers and one observed obsolete chapter lookup with explicit business scope and source checks; preserve business numbers, rules and examples.",
+  "files": [
+    {
+      "path": "knowledge-source/current/场景正文/伙伴能力核实与联合交付安排.md",
+      "before_snapshot": "evaluation/corpora/reader-guidance-20260929/before/场景正文/伙伴能力核实与联合交付安排.md",
+      "before_sha256": "1fcb9fb66e3137137f069b2f5838784cb80e913677a22f2d98fa6f5fa52dcf8b",
+      "after_sha256": "3581bdb6b546d2479f464c1c982431ac5384a630f92ea51e6abafdd2c2e75cad",
+      "edits": [
+        {
+          "old": "> 新版阅读提示：原定义、类型、S/C/W、指标、人工边界与来源继续保留。新增问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "new": "> 使用范围：问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实，也不按固定问题数量判断完整性。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/正文历史说明收尾_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/客户方案、服务范围与报价准备.md",
+      "before_snapshot": "evaluation/corpora/reader-guidance-20260929/before/场景正文/客户方案、服务范围与报价准备.md",
+      "before_sha256": "1503bf912fbda38f33218cae550848bf14e06a4567e7446111f6af6f5edf7a45",
+      "after_sha256": "6586c465015ad3654275b11969ccc55e8248099a31183ee084123174b26b90e6",
+      "edits": [
+        {
+          "old": "> 新版阅读提示：原定义、类型、S/C/W、指标、人工边界与来源继续保留。新增问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "new": "> 使用范围：问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实，也不按固定问题数量判断完整性。",
+          "occurrences": 3,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/正文历史说明收尾_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md",
+      "before_snapshot": "evaluation/corpora/reader-guidance-20260929/before/场景正文/持续顾问、有限维护与服务范围复审.md",
+      "before_sha256": "ead9dd35112d523d8b95b8278594ad0a1fbe29df9c1fe2a314842d43171a7621",
+      "after_sha256": "922af8ba4563ed810a0af6ff92927e86e7675ea0805e0fd07649d5c633bb0e77",
+      "edits": [
+        {
+          "old": "> 新版阅读提示：原定义、类型、S/C/W、指标、人工边界与来源继续保留。新增问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "new": "> 使用范围：问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实，也不按固定问题数量判断完整性。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/全库收尾修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "before_snapshot": "evaluation/corpora/reader-guidance-20260929/before/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "before_sha256": "8532bcffeff3a73c5825fcaed000865e8739cae8757bab87e379ecd541118451",
+      "after_sha256": "dbf82c3c03e08eb9c3594ddf2ece7b7a713a671aee6843b15b067c994b21cecd",
+      "edits": [
+        {
+          "old": "> 新版阅读提示：原定义、类型、S/C/W、指标、人工边界与来源继续保留。新增问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "new": "> 使用范围：问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实，也不按固定问题数量判断完整性。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/正文历史说明收尾_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md",
+      "before_snapshot": "evaluation/corpora/reader-guidance-20260929/before/框架正文/团队能力、证据与可承诺范围.md",
+      "before_sha256": "44346644b571a6b0556bac16e841bc9f0b7dc2fb8ad1d7423ab36c59ffb0736c",
+      "after_sha256": "cd34245ff738fafb3d85973633504d3073e193286e7acf59ee0d5cb6951a311a",
+      "edits": [
+        {
+          "old": "> 新版阅读提示：原定义、类型、S/C/W、指标、人工边界与来源继续保留。新增问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "new": "> 使用范围：问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实，也不按固定问题数量判断完整性。",
+          "occurrences": 2,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/正文历史说明收尾_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "before_snapshot": "evaluation/corpora/reader-guidance-20260929/before/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "before_sha256": "bd255205ad7550bcc8d7d71cc49cc2be600d82dc20784d68a4a25e26466f85b5",
+      "after_sha256": "03ce702bbe653f841ce9080bd4684e5d0dfe669daa125e241b4ced01066bb903",
+      "edits": [
+        {
+          "old": "> 新版阅读提示：原定义、类型、S/C/W、指标、人工边界与来源继续保留。新增问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "new": "> 使用范围：问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实，也不按固定问题数量判断完整性。",
+          "occurrences": 2,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/消费检查发现的正文修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+      "before_snapshot": "evaluation/corpora/reader-guidance-20260929/before/框架正文/工作包、成熟度与参考交付物.md",
+      "before_sha256": "1a14faa7a4816c5a92fe16aa6d1a612b63b2e518111ae6bd1d54c3544a01b179",
+      "after_sha256": "c4fbf70606858c0034fc01d46753565ae3694f90f737aa9d372fa644ec40ad07",
+      "edits": [
+        {
+          "old": "这是原文重整阅读本，不是新场景卡、当前客户事实或已启用的系统规则。下文来源正文保留原词、数字、规范强度及适用限制；本次新增说明与来源正文分开。原章节号用于对读，末尾给出当前文件入口。",
+          "new": "本篇解释工作包、成熟度与参考交付物的关系；方法和示例不构成当前客户事实或已启用的系统规则。不同层次按各自适用范围使用，不直接换算为已具备的交付能力。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-09.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/最低充分路线与工作包裁剪.md",
+      "before_snapshot": "evaluation/corpora/reader-guidance-20260929/before/框架正文/最低充分路线与工作包裁剪.md",
+      "before_sha256": "4f67ead86209b436f6f147ec9265575bfe5d13c6adf09454c7213652d0bfddb9",
+      "after_sha256": "bd0e35cc43259e06c0649a220aebd40752c0c5b9f47c889e9b3c278dfe0498d4",
+      "edits": [
+        {
+          "old": "> 新版阅读提示：原定义、类型、S/C/W、指标、人工边界与来源继续保留。新增问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "new": "> 使用范围：问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实，也不按固定问题数量判断完整性。",
+          "occurrences": 2,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/正文历史说明收尾_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md",
+      "before_snapshot": "evaluation/corpora/reader-guidance-20260929/before/框架正文/知识权威、适用冲突与版本更正.md",
+      "before_sha256": "cce58ac42e7cb1a80146040ab3319cfaa7ef9fcfd3a1d65183e7bdeb9cf6f9e8",
+      "after_sha256": "cadbe7ef8583da761c43496c44d2902bbb2b9b3b9c7f8be96a4ac4dff432cccf",
+      "edits": [
+        {
+          "old": "表中第56、57、58、59、61、68章为更早母稿的历史定位，本篇没有逐项取得并复核对应完整版本。当前可直接执行的检查是：产品取正式说明并在获准环境验证；法规核有权发布文本、对象、地域和生效条件；案例核原发布者、分母、期间和自报性质；研究核原文方法、样本、排除和结论边界。缺正文或现行证据就保留未知，不把章号当作已读证明。",
+          "new": "动态信息按来源、对象、时点和使用条件核对。下表给出可直接采用的检查；未取得正文或现行证据时，保留相应未知，不把资料名称或摘要当作已经核验的结论。",
+          "occurrences": 1,
+          "kind": "obsolete_chapter_lookup_to_explicit_check"
+        },
+        {
+          "old": "| 信息类型 | 历史章节如何处理 | 当前使用时看哪里 | 复核频率 |",
+          "new": "| 信息类型 | 历史资料如何使用 | 当前使用时看哪里 | 复核频率 |",
+          "occurrences": 1,
+          "kind": "obsolete_chapter_lookup_to_explicit_check"
+        },
+        {
+          "old": "记录日期的产品资料、当前官方说明与客户管理员实际环境检查",
+          "new": "记录日期的产品资料、当前官方说明与客户管理员在获准环境中的验证",
+          "occurrences": 1,
+          "kind": "obsolete_chapter_lookup_to_explicit_check"
+        },
+        {
+          "old": "第 61、68 章 + 当前官方文本 + 法务/合规复核",
+          "new": "有权发布的当前文本；核适用对象、地域、生效条件，并由法务/合规复核",
+          "occurrences": 1,
+          "kind": "obsolete_chapter_lookup_to_explicit_check"
+        },
+        {
+          "old": "第 58、59 章的证据标签与适用边界",
+          "new": "原发布者与直接材料；核分母、期间、自报或独立验证性质及适用边界",
+          "occurrences": 1,
+          "kind": "obsolete_chapter_lookup_to_explicit_check"
+        },
+        {
+          "old": "第 56、57 章",
+          "new": "研究原文的方法、样本、排除条件和结论边界",
+          "occurrences": 1,
+          "kind": "obsolete_chapter_lookup_to_explicit_check"
+        }
+      ],
+      "removed_metadata_numbers": {
+        "56": 2,
+        "57": 2,
+        "58": 2,
+        "59": 2,
+        "61": 2,
+        "68": 2
+      },
+      "prior_review_evidence": "analysis/正文历史说明收尾_20260929.json",
+      "source_gap": "Earlier chapters 56/57/58/59/61/68 were not recovered by this edit; the lookup history remains in this journal and the unchanged original."
+    }
+  ],
+  "validation": {
+    "exact_replay": true,
+    "business_numbers_preserved": true,
+    "owner_reviewed_both_replacements": true,
+    "owner_reviewed_dynamic_reference_replacement": true
+  }
+}

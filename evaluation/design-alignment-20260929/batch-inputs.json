@@ -1,0 +1,61 @@
+{
+  "scope": "Eight pending documents; hashes are inventory only, full reading still required.",
+  "files": [
+    {
+      "path": "knowledge-source/current/场景正文/研究信源、事实核查与证据综合.md",
+      "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/研究信源、事实核查与证据综合.md",
+      "original_sha256": "6f6b98bd67256126a24cb4397b833f31749b46d7c3039242fc86596641ddcdd4",
+      "before_sha256": "6f6b98bd67256126a24cb4397b833f31749b46d7c3039242fc86596641ddcdd4",
+      "lines": 117
+    },
+    {
+      "path": "knowledge-source/current/场景正文/改进价值、总负担与收益归属核验.md",
+      "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/改进价值、总负担与收益归属核验.md",
+      "original_sha256": "86ac3ba2764db33fa26f4d1d52920cf7f4d58a29f5dbdb933a87a213d8435f89",
+      "before_sha256": "86ac3ba2764db33fa26f4d1d52920cf7f4d58a29f5dbdb933a87a213d8435f89",
+      "lines": 181
+    },
+    {
+      "path": "knowledge-source/current/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "original_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "original_sha256": "6c42e8f1eaa69bb62de7acb60c911c57fec647ccde3d55c2fe0c182fb836110f",
+      "before_sha256": "6c42e8f1eaa69bb62de7acb60c911c57fec647ccde3d55c2fe0c182fb836110f",
+      "lines": 137
+    },
+    {
+      "path": "knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "original_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "original_sha256": "fd10f8307977c5fb264918d4ef9aac5d6e4aa3b01aa673fd286d995dc0ca0d71",
+      "before_sha256": "fd10f8307977c5fb264918d4ef9aac5d6e4aa3b01aa673fd286d995dc0ca0d71",
+      "lines": 191
+    },
+    {
+      "path": "knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "original_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "original_sha256": "9358a064fa9311e199fe33b0f3b6947c8a6e94f6ba59722a47e351903992e2a1",
+      "before_sha256": "9358a064fa9311e199fe33b0f3b6947c8a6e94f6ba59722a47e351903992e2a1",
+      "lines": 183
+    },
+    {
+      "path": "knowledge-source/current/框架正文/经营记录、业务语义与分域权威.md",
+      "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/经营记录、业务语义与分域权威.md",
+      "original_sha256": "666700f616f3eedb352f6c606ae79957fefa16020b9a95e6e92ea3daaf7b0310",
+      "before_sha256": "666700f616f3eedb352f6c606ae79957fefa16020b9a95e6e92ea3daaf7b0310",
+      "lines": 124
+    },
+    {
+      "path": "knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md",
+      "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/培训评价、岗位迁移与经理支持.md",
+      "original_sha256": "b0c6b8a99f4d519b5a554c4a55ae12c4f3138df77c66819c60b2d499c75c38a2",
+      "before_sha256": "b0c6b8a99f4d519b5a554c4a55ae12c4f3138df77c66819c60b2d499c75c38a2",
+      "lines": 306
+    },
+    {
+      "path": "knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md",
+      "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/知识权威、适用冲突与版本更正.md",
+      "original_sha256": "f8378d75a09a1914c3cadfdb194382654a60898b726f1982c5b8b0d6c71eabcf",
+      "before_sha256": "f8378d75a09a1914c3cadfdb194382654a60898b726f1982c5b8b0d6c71eabcf",
+      "lines": 711
+    }
+  ]
+}

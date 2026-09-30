@@ -1,0 +1,14 @@
+{
+  "ollama_model_digest_after_weknora_pull": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+  "weknora_health": {
+    "status": 200,
+    "body": "{\"status\":\"ok\"}"
+  },
+  "upstream_clean": true,
+  "root_status_counts": {
+    " M": 1,
+    " D": 153,
+    "??": 9
+  },
+  "runtime_size_observation": "du -sh .runtime returned 9.6G before business run completion"
+}

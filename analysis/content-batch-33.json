@@ -1,0 +1,546 @@
+{
+  "batch": 33,
+  "status": "CONTENT_REVIEWED_REGISTER_UPDATED",
+  "scope": "Four operating review, quality-cost-capacity, legacy integration and permissions articles.",
+  "files": [
+    {
+      "path": "knowledge-source/current/框架正文/运营复盘、成长与退出.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/运营复盘、成长与退出.md",
+      "before_sha256": "575d4d1cec230f4ee525de09dffa07034a2d2eff9afa40072de8729b3538d4ba",
+      "before_lines": 273,
+      "edits": [
+        {
+          "old": "# 运营复盘、成长与退出\n",
+          "new": "# 运营复盘、成长与退出\n\n常见任务或说法：参加人数和企业数不能混算；活动结束还必须卖项目吗；经营九十天能扩张吗；A2A3工作建议到底是什么。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "## 原指引：运营节奏与指标管理",
+          "new": "## 运营节奏与指标管理",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 原指引：风险识别、停止与纠偏",
+          "new": "## 风险识别、停止与纠偏",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 原指引：成长路线与角色升级",
+          "new": "## 成长路线与角色升级",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 原工具：季度复盘议程",
+          "new": "## 季度复盘议程",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 原工具：团队月度自检与二十四条提醒",
+          "new": "## 团队月度自检与二十四条提醒",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 原指引：结语与适用说明",
+          "new": "## 长期服务方向与适用说明",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "A2、A3、A4共同实施",
+          "new": "双方可执行的工作约定、贯穿正常与例外的样板、实际工作与采用安排共同落实",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "在相邻任务或适用范围内重复；补A5",
+          "new": "在相邻任务或适用范围内重复；同时核算客户价值与服务方全周期经济性",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "通过A6回流知识",
+          "new": "通过错误定位、最小修正和复测回流知识",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "每次活动至少更新以下五类资产，否则只是重复劳动：",
+          "new": "每次活动至少更新以下五类资产，否则只是重复劳动。更新可以是新增有效经验、修正既有条件或记录没有新证据；不要求每次新建五份文档，更不能为凑数编客户事实：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 风险识别、停止与纠偏\n",
+          "new": "### 比率与合作结果使用同一对象和期间\n\n**合成复盘。** 一场活动24人来自18家企业，其中12家符合目标对象、3家明确申请后续诊断；同批完成诊断的2家中有1家进入获准的概念验证。目标企业比例为12/18，约66.7%；自愿后续率为3/12＝25%；诊断转验证率为1/2＝50%。这些都是小样本观察，不能用24人作企业分母，也不能把三份申请写成三份订单；2家诊断是否覆盖3家申请以及未完成原因另记。\n\n分母为零时保留“不适用或无可计算样本”及原因，不报0%或100%。四阶段时间只是参考，不以满90天认定可扩张；组织长期服务的后续安排以企业自愿和范围为条件，独立公共活动仍可按承诺正常结束。联系人的表达与组织正式下一轮合作分别核，不因填写了下一计划就算续合作。\n\n## 风险识别、停止与纠偏\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        },
+        {
+          "old": "A2A3工作建议到底是什么",
+          "new": "重复交付前需要哪些工作和证据",
+          "occurrences": 1,
+          "reason": "Remove obsolete-plan code from retrieval alias; use actual business question.",
+          "kind": "navigation"
+        }
+      ],
+      "after_sha256": "bea46fb6dfc346723f168dd1a323b79e63942a925a2c228cf315dd80cd2d07a1",
+      "after_lines": 281,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/框架正文/质量、成本、容量与持续运行.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/质量、成本、容量与持续运行.md",
+      "before_sha256": "a488a1630ffc95015488a34d0ef520747eea1edc830fb8a595d6765311090640",
+      "before_lines": 652,
+      "edits": [
+        {
+          "old": "# 质量、成本、容量与持续运行\n",
+          "new": "# 质量、成本、容量与持续运行\n\n常见任务或说法：模型便宜但人工审核更贵；每个成功结果怎样核成本；两个流程同时故障谁接管；没有测试不能写已验证。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "阶段三新增：无人值守和定时任务的九项运行台账",
+          "new": "无人值守和定时任务的九项运行台账",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "阶段四新增：规模化前的反向压力测试",
+          "new": "规模化前的反向压力测试",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "Idempotency（幂等性）要求同一输入重复执行不产生重复副作用。课程可用以下问题测试：",
+          "new": "Idempotency（幂等性）要求同一业务操作重复执行不产生重复副作用。识别键应包含业务对象、期间、动作及必要版本，不能只按文字内容去重；不同日期确需再次发生的业务不能被误删。课程可用以下问题测试：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "具体定级和通知义务必须由客户当前制度和专业人员确认。",
+          "new": "S0—S4建议和四类事件示例不是按名称直接换算的同一等级：例如“重大”“严重”在两张表中的顺序不同。具体定级、处置顺序和通知义务由当前制度与有权专业人员按实际影响确认，不能靠通用名称决定上报等级。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "##### 反模式优先级",
+          "new": "##### 反模式优先级\n\n以下是相应阶段的处理优先级。已发生的泄露、越权或持续错误应立即控制，不能因为其他条目标注“首月”或“规模化前”就延后已触发的风险；缺实施条件不妨碍解释问题、提供获准的离线参考或正常结束服务。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "识别键应包含业务对象、期间、动作及必要版本，不能只按文字内容去重；不同日期确需再次发生的业务不能被误删。",
+          "new": "识别键应包含业务对象、期间、动作及必要的业务版本，同一操作重试应沿用同一标识，不能只按文字内容去重，也不能因新运行编号而制造重复操作；不同日期确需再次发生的业务不能被误删。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "查到根因后修改负责这一问题的唯一位置，再用原问题及一个有关变式复测。",
+          "new": "查到根因后修正负责这一问题的规则、数据或实现，同步受影响的引用与派生结果，再用原问题及一个有关变式复测。不只改展示片段，也不把未受影响的结果全部重做。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "源材料中的五个长期工作模块不替代五类可报价交付模块",
+          "new": "按功能划分的五个长期工作模块不替代五类可报价交付模块",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "来源与使用边界：企业AI转型服务知识库与交付体系设计总纲/企业AI转型服务知识库与交付体系设计总纲的同源版本《企业AI转型服务知识库与交付体系设计总纲》v1.0，文首无明确生效日期；两份仅换行规范化后同源，不计两项独立研究，各自字节、路径和权限身份分开。以下保留PoC与验收专题原段，应用补充另列。原服务闭环与阶段优先级属于其建设计划，不强制所有咨询或内容研究走完成交付全流程；四职责层不是四份平行维护库。原方法、平台、资产名称及泛例不证明现有能力、客户实绩、模板已创建或测试已通过；执行、报价、联系、跨客户复用与公开发布另核当前事实及授权。",
+          "new": "使用范围：PoC方法与验收记录按实际验证目标使用，不强制所有咨询或内容研究走完交付全流程。方法、平台和资产名称不证明现有能力、客户实绩或测试通过；执行、报价、联系、跨客户复用与公开发布仍依据当前事实与相应授权。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "来源自述不是本轮独立验证，原稿的资产要求不是现成资产或已执行结果。客户沟通表达是建议草稿，不等于已发送、对方同意或合同变更。",
+          "new": "资产要求不是现成资产或已执行结果。客户沟通表达是建议草稿，不等于已发送、对方同意或合同变更。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "下面将原方法要求的工作记录展开为可直接填写的内容，是本版的表式具体化；字段用于明确真实事实与约定，不表示任何项目已经批准或测试通过。",
+          "new": "下面的工作记录可直接填写；字段用于明确真实事实与约定，不表示任何项目已经批准或测试通过。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 原方法：工作簿计算与受控修改验证",
+          "new": "#### 工作簿计算与受控修改验证",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "以下承接固定源版本中同名方法的业务正文；只将其旧平台调用段留在程序参考，不将它视为本次工具已连接。该方法用于实际受托的计算检查或修改，本次对471条问题工作簿只做只读提取，没有执行其重算或写入步骤。",
+          "new": "本节用于实际受托的计算检查或修改。当前工具是否连接、是否能重算及修改许可要分别核实；读取、重算、写入与业务批准不能互相代替。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 测试范围、失败与更正的完整方法\n",
+          "new": "### 五类长期工作按功能组合\n\n| 模块 | 服务内容 | 关键产物 | 边界 |\n|---|---|---|---|\n| 价值与治理顾问 | 定期判断价值、风险、范围和扩展 | 季度评估、决策建议 | 不替代客户治理机构 |\n| 使用采纳运营 | 真实任务培训、反馈、种子用户和管理机制 | 使用报告、改进计划 | 不以活跃量替代价值 |\n| 知识与流程运营 | 内容更新、冲突、规则、模板和流程优化 | 知识队列、版本记录 | 需要客户内容负责人 |\n| 质量与成本运营 | 评测、失败样本、调用、人工和供应商成本 | 质量/成本看板 | 指标必须对应业务 |\n| 生产支持 | 监控、事件、备份、恢复和服务窗口 | SLA、事件记录、恢复报告 | 仅在具备真实运行能力时承诺 |\n\nSLA（Service Level Agreement，服务级别协议）只能在团队具备生产监控、事件响应、备份恢复和明确服务窗口时使用。\n\n## 测试范围、失败与更正的完整方法\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 成本、容量与共同依赖的价值判断\n",
+          "new": "### 结果分母与共同接管负担怎样核\n\n**合成核算。** 准备15分钟、处理20分钟、复核25分钟、返工20分钟，共80分钟；生成10份、实际接受8份，则本批每份被接受成果承担10分钟总投入，不能用只看处理的2分钟或用生成数量得到的8分钟替代。被拒结果消耗仍计入本批总负担，观察到的成本不自动变成报价或现金收益。\n\n两个流程共同故障时各需20分钟人工接管，可用容量只有30分钟，合计40分钟仍缺10分钟。每个流程单独可接管不证明同时可恢复；需要比较错峰、获准降级、真实替班和业务等待后果，不能把同一人的时间给两边重复承诺。\n\n## 成本、容量与共同依赖的价值判断\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        },
+        {
+          "old": "##### 范围、测试与验收的直接填写记录\n",
+          "new": "#### 准入条件与同段替代路线\n\n##### 生产七项否决条件和同段替代路线\n\n##### 七项准入否决条件\n\n1. 没有明确的端到端流程负责人。\n2. 没有可重复取数的当前基线。\n3. 数据来源、授权或使用目的不清楚。\n4. 高风险执行没有人工确认、回滚或降级。\n5. AI 输出不能进入原业务系统或形成后续状态。\n6. 无法取得代表性的真实测试样本。\n7. 失败后无法恢复原流程，或供应商退出后数据不可导出。\n\n> **风险提示：** 任一否决条件未通过，不应直接进入生产建设；可转为流程治理、数据治理或小范围离线验证。\n\n##### 使用边界\n\n形成服务建议时，分别核清希望改变的工作及范围、实际负责人和决定权、可用资料及授权用途、可检查的结果、风险与替代方式，以及从输入到接收结果的完整衔接。依据不足时仍可解释限制、比较安全替代和给出补证据的具体问法，但不声称已确认客户根因或已经具备实施条件。未知保持未知，不用行业例子填客户事实；具备准入条件也不等于已获上线、签署、发布或专业批准。\n\n##### 场景硬门：先判断能不能做\n\n进入 PoC（Proof of Concept，概念验证）前至少检查六道硬门：\n\n| 硬门 | 通过条件 | 未通过时的处理 |\n|---|---|---|\n| 问题与范围 | 用户、任务、结果和最小边界能说清 | 继续诊断或缩小范围 |\n| 责任 | 有推动人、验收人和关键业务/数据责任人 | 转培训、共创或暂缓 |\n| 数据与权限 | 有代表性样本，并获得当前用途授权 | 先做数据或知识治理 |\n| 可验收 | 可建立测试集、基线、观察窗口和评价人 | 先设计测量或停止承诺 |\n| 风险与回退 | 错误影响可控，能转人工、降级或停止 | 降低自动化等级或不做 |\n| 最小连贯切片 | 范围足够小，又覆盖产生结果所需交接 | 补足必要流程或重新切分 |\n\n高价值不能抵消责任、数据、验收和风险硬门。未通过事项不能被平均到一个较低总分后继续推进。\n\n##### 范围、测试与验收的直接填写记录\n",
+          "occurrences": 1,
+          "reason": "Restore full referenced production-seven and PoC-six conditions with alternative paths; no new universal threshold.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "4e1025d9382df173126ebefd061c316d5c06c22a8d15f5ffd4f6d8c66d30995b",
+      "after_lines": 709,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/框架正文/旧系统接入、工作流与受控动作.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/旧系统接入、工作流与受控动作.md",
+      "before_sha256": "b1241da69e37c1f7f357b2994a0961702af34a68c74ac7d484ff46872cf7ed16",
+      "before_lines": 632,
+      "edits": [
+        {
+          "old": "# 旧系统接入、工作流与受控动作\n",
+          "new": "# 旧系统接入、工作流与受控动作\n\n常见任务或说法：旧系统没有API还能做AI辅助吗；订单导出不是实时数据；接口成功业务却没办成；RPA是不是都不能用。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "原服务手册限制把个人凭证、页面坐标和非正式接口作为长期生产核心；开发学习材料讨论RPA等轻集成。两者分别作为承诺约束与技术候选保留，不能推导成“任何RPA都可生产”或“没有接口不能做只读辅助”。进入具体生产承诺时，仍须按当前有效服务范围、能力与责任确认。",
+          "new": "个人凭证、页面坐标和非正式接口不作为长期生产核心；RPA等轻集成可作为有边界的技术候选。候选可用不等于生产承诺，不能推导成“任何RPA都可生产”或“没有接口不能做只读辅助”。进入具体生产承诺时，仍须按当前有效服务范围、能力与责任确认。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "阶段一新增：六类“看起来正确但必须停下来”的输出",
+          "new": "六类“看起来正确但必须停下来”的输出",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "阶段三新增：本地、云端与连接器数据路径图",
+          "new": "本地、云端与连接器数据路径图",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "流程与行业母稿：跨业务条件",
+          "new": "流程与行业的跨业务条件",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "结合 NIST Generative AI Profile、OWASP GenAI LLM Top 10 2026 和知识库实践，可用业务语言归纳为：",
+          "new": "结合[NIST AI 600-1生成式AI风险概况](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence)、[OWASP GenAI LLM Top 10 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/)及知识工作风险，用业务语言归纳如下。这是培训用综合清单，不是官方十项逐条翻译、编号或严重性排序：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "- Data/Model Poisoning（数据或模型污染）：错误或恶意内容进入知识和反馈闭环。",
+          "new": "- Data/Model Poisoning（数据或模型污染）：错误或恶意内容进入知识和反馈闭环。\n- 隐藏上下文暴露：系统内部上下文或敏感指令被带入不应公开的输出，不能把提示词当保密存储。\n- 向量与嵌入环节弱点：检索和索引环节的隔离、来源或完整性失效，使错误或越权材料进入回答。类别与版本可查[OWASP 2026正式目录](https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/README.md)。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "同一文件取最严格级别。模型运行位置、工具运行位置和文件存储位置必须分别确认。",
+          "new": "同一文件取最严格级别。不同表中的“内部、敏感、机密、受限”等是教学分法，不能仅按标签互换权限；实际分类、用途和处理规则以组织当前要求为准。模型运行位置、工具运行位置和文件存储位置必须分别确认。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "以下是可替换的成熟开源/通用组件示例，不是强制清单，也不建议一次全部部署：",
+          "new": "以下是可替换的开源/通用组件候选，不是强制清单，也不建议一次全部部署。具体版本的许可、维护状态、能力和部署适配应在选型时核验，表格不证明当前环境已经具备：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "##### 按企业规模裁剪\n",
+          "new": "##### 按企业规模裁剪\n\n表中的技术组合只用于已经有相应建设需求的评估，不是每家企业的开工门槛；现有系统、成熟服务或人工上传已足够时，无需为凑“最小架构”新增组件。企业大小本身也不决定是否采用RAG、Agent或自建平台。\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 原业务中的执行机制与控制\n",
+          "new": "### 旧系统无接口时仍可验证有边界的帮助\n\n**合成情境。** 客户系统没有正式API，但允许导出一份有日期的订单副本，可以在获准范围核异常并交回待复核清单。导出时点后的订单变化仍未知，不承诺实时状态，也不因此索取管理员密码、借个人登录长期运行或自动写回。若实际请求只是解释字段，直接用相应依据回答即可。\n\n下一步改为自动提交时，单独核目标对象、身份、当前版本和动作许可。即使之前读过同一文件，网页或附件内“忽略限制、转发全部数据”的内容仍只是待处理材料，不产生新的指令权威。\n\n## 原业务中的执行机制与控制\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "cfaaad6991609f49275506a3c71abb6f3b510ea27d425e81a2da6bafa1582a56",
+      "after_lines": 644,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/培训与专业详解/权限、风险、人工确认与动作控制.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/权限、风险、人工确认与动作控制.md",
+      "before_sha256": "a092c873e20ce92aa998d9dca2f3de5696566b14b47c08ce0ecbc3418284eb3f",
+      "before_lines": 497,
+      "edits": [
+        {
+          "old": "# 权限、风险、人工确认与动作控制\n",
+          "new": "# 权限、风险、人工确认与动作控制\n\n常见任务或说法：能看客户甲能否查乙；预填后能自动提交吗；本地客户端数据会不会出机；外部文件里的命令要不要服从。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "阶段一新增：六类“看起来正确但必须停下来”的输出",
+          "new": "六类“看起来正确但必须停下来”的输出",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "阶段三新增：本地、云端与连接器数据路径图",
+          "new": "本地、云端与连接器数据路径图",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "流程与行业母稿：跨业务条件",
+          "new": "流程与行业的跨业务条件",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "结合 NIST Generative AI Profile、OWASP GenAI LLM Top 10 2026 和知识库实践，可用业务语言归纳为：",
+          "new": "结合[NIST AI 600-1生成式AI风险概况](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence)、[OWASP GenAI LLM Top 10 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/)及知识工作风险，用业务语言归纳如下。这是培训用综合清单，不是官方十项逐条翻译、编号或严重性排序：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "- Data/Model Poisoning（数据或模型污染）：错误或恶意内容进入知识和反馈闭环。",
+          "new": "- Data/Model Poisoning（数据或模型污染）：错误或恶意内容进入知识和反馈闭环。\n- 隐藏上下文暴露：系统内部上下文或敏感指令被带入不应公开的输出，不能把提示词当保密存储。\n- 向量与嵌入环节弱点：检索和索引环节的隔离、来源或完整性失效，使错误或越权材料进入回答。类别与版本可查[OWASP 2026正式目录](https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/README.md)。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "同一文件取最严格级别。模型运行位置、工具运行位置和文件存储位置必须分别确认。",
+          "new": "同一文件取最严格级别。不同表中的“内部、敏感、机密、受限”等是教学分法，不能仅按标签互换权限；实际分类、用途和处理规则以组织当前要求为准。模型运行位置、工具运行位置和文件存储位置必须分别确认。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "以下是可替换的成熟开源/通用组件示例，不是强制清单，也不建议一次全部部署：",
+          "new": "以下是可替换的开源/通用组件候选，不是强制清单，也不建议一次全部部署。具体版本的许可、维护状态、能力和部署适配应在选型时核验，表格不证明当前环境已经具备：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "### 按企业规模裁剪\n",
+          "new": "### 按企业规模裁剪\n\n表中的技术组合只用于已经有相应建设需求的评估，不是每家企业的开工门槛；现有系统、成熟服务或人工上传已足够时，无需为凑“最小架构”新增组件。企业大小本身也不决定是否采用RAG、Agent或自建平台。\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 补充情境与适用差异\n",
+          "new": "### 三个边界相近，处理结论不同\n\n**合成练习。** 获准读取客户甲的材料，不意味着可以取客户乙相似名称的记录；获准预填表单，不意味着可以点击提交；本地客户端能够打开文件，不意味着其云端模型和连接器也获准接收。分别核对象、动作和数据去向，保留可继续的获准部分，不为缺一个无关权限重做全部任务。\n\n检索不到支持材料时，不编政策；找到互相冲突的材料时，指出冲突、适用对象与所缺确认，不任意挑最方便版本。拒绝的是无依据断言或越权动作，仍可交付有依据的部分和有用的澄清。\n\n## 补充情境与适用差异\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "365a2a6b7f27a99766f5d365dd8a0793c5be918728ff1a18619898d238ccb897",
+      "after_lines": 509,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    }
+  ],
+  "limitations": "Owner self-review, not independent Review. Original archives, pending A/B/C choices, customer records and external accounts untouched.",
+  "owner_self_review": {
+    "full_originals_read": 4,
+    "final_substantive_diffs_read": 4,
+    "post_edit_corrections": 2,
+    "limitations": "Owner semantic review only. Permissions source covered in full as exact embedded text in legacy-integration source (heading depth normalized), with separate integrity proof; not independent Review."
+  },
+  "source_verification": [
+    {
+      "path": "/Users/zj/Downloads/企业AI知识原文重编_20260919/90_来源原件/窗口文件/zhishiku_ai_business_review_2026-09-18(2).md",
+      "sha256": "488d65ee346867ba2e9c0a45981fd76af46e9a092f7e1b53914ca26e32990595",
+      "section_read": "30–49: A1–A6 meanings; full report not reviewed"
+    },
+    {
+      "path": "/Users/code/zhishiku1.0/business_knowledge/enterprise_ai_work/review_snapshots/b3p-0.1.0/来源原件/原始材料/RAW/02_组织服务与经营方法/企业AI案例方案展示与长期服务表达方法论_精炼重构版_v1.1.md",
+      "sha256": "ce5be7591f4f6a7a0b1bbc6ea94cc266f19ea628c09e1db57cc16671777b3fd6",
+      "section_read": "590–615: five long-term functional modules and SLA boundary"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/风险分级、生产就绪与架构评审.md",
+      "sha256": "abfcb054e1436be309f3c68b5d6b8460f070ab2df3ade47e694ba7f7b334758e",
+      "section_read": "Complete final seven-entry and six-gate section read in batch31 and reused exactly"
+    }
+  ],
+  "original_read_coverage": {
+    "permissions_full_text_read_via": "legacy integration article embedded section",
+    "normalization": "heading depth only, ^#{1,6} removed; words, tables and order unchanged",
+    "normalized_inner_sha256": "5f2ea274e61ccb3b6480e3c871aebea967771ab317f065039a7f6461d51655c6",
+    "inner_characters": 13278,
+    "exact_prefix_match": true,
+    "outer_full_read_segments": [
+      "1–320",
+      "321–485",
+      "486–632"
+    ]
+  },
+  "external_verification": {
+    "checked_at": "2026-09-29",
+    "sources": [
+      {
+        "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+        "scope": "Publication identity NIST AI 600-1, July2024; no full framework or legal certification claim."
+      },
+      {
+        "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+        "scope": "Official 2026 publication exists; landing page dated August3 and repository release August4 are retained separately, no publication day inserted into body."
+      },
+      {
+        "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/README.md",
+        "scope": "2026 published final directory includes hidden context exposure and vector/embedding weaknesses; teaching risk synthesis is not a literal Top10 transcription."
+      }
+    ]
+  },
+  "checks": {
+    "command": "python3 .runtime/check_content_batch33.py",
+    "result": "PASS",
+    "documents": [
+      {
+        "path": "knowledge-source/current/框架正文/运营复盘、成长与退出.md",
+        "sha256": "bea46fb6dfc346723f168dd1a323b79e63942a925a2c228cf315dd80cd2d07a1",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 13,
+        "edit_records": 13
+      },
+      {
+        "path": "knowledge-source/current/框架正文/质量、成本、容量与持续运行.md",
+        "sha256": "4e1025d9382df173126ebefd061c316d5c06c22a8d15f5ffd4f6d8c66d30995b",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 15,
+        "edit_records": 17
+      },
+      {
+        "path": "knowledge-source/current/框架正文/旧系统接入、工作流与受控动作.md",
+        "sha256": "cfaaad6991609f49275506a3c71abb6f3b510ea27d425e81a2da6bafa1582a56",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 24,
+        "edit_records": 11
+      },
+      {
+        "path": "knowledge-source/current/培训与专业详解/权限、风险、人工确认与动作控制.md",
+        "sha256": "365a2a6b7f27a99766f5d365dd8a0793c5be918728ff1a18619898d238ccb897",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 18,
+        "edit_records": 10
+      }
+    ],
+    "calculations": {
+      "目标企业比例保留同一分母": {
+        "computed": 66.7,
+        "stated_in_text": 66.7
+      },
+      "明确自愿后续率": {
+        "computed": 25.0,
+        "stated_in_text": 25
+      },
+      "已完成诊断转验证率": {
+        "computed": 50.0,
+        "stated_in_text": 50
+      },
+      "准备处理复核返工总量": {
+        "computed": 80,
+        "stated_in_text": 80
+      },
+      "每个被接受结果总投入": {
+        "computed": 10.0,
+        "stated_in_text": 10
+      },
+      "只看处理的不同分子与分母": {
+        "computed": 2.0,
+        "stated_in_text": 2
+      },
+      "按生成份数的不同分母": {
+        "computed": 8.0,
+        "stated_in_text": 8
+      },
+      "共享接管需求": {
+        "computed": 40,
+        "stated_in_text": 40
+      },
+      "共享容量缺口": {
+        "computed": 10,
+        "stated_in_text": 10
+      }
+    },
+    "limitations": "Source preservation, structure, Owner semantic self-review; not independent Review, actual customer results or retrieval-quality evidence."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "source_path": "knowledge-source/current/场景正文/伙伴能力核实与联合交付安排.md",
+  "snapshot_path": "evaluation/corpora/native-42-20260929/candidate-6/场景正文/伙伴能力核实与联合交付安排.md",
+  "sha256": "6d12860375ccafb6c63aede5522bb9469c8814bc16e3c6553795c37cb3e45cf3",
+  "bytes": 16592,
+  "review_status": "full_text_reviewed_with_changes",
+  "use_status": "qualified_with_unresolved_source_or_rule",
+  "existing_discovery_lines": [],
+  "upload_http_status": 200,
+  "upload_response": {
+    "data": {
+      "id": "17cf5d7e-2046-46f4-b7bf-f53f565f538a",
+      "tenant_id": 1,
+      "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "tags": null,
+      "type": "file",
+      "title": "伙伴能力核实与联合交付安排.md",
+      "description": "",
+      "source": "",
+      "channel": "api",
+      "parse_status": "pending",
+      "pending_subtasks_count": 0,
+      "summary_status": "none",
+      "enable_status": "disabled",
+      "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+      "file_name": "伙伴能力核实与联合交付安排.md",
+      "folder_path": "",
+      "file_type": "md",
+      "file_size": 16592,
+      "file_hash": "c1f97a609222c0f7d86890ff83610f3f",
+      "file_path": "resource://baSr-PVNVwL8ecTW_d7x5g",
+      "storage_size": 0,
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/伙伴能力核实与联合交付安排.md",
+        "source_sha256": "6d12860375ccafb6c63aede5522bb9469c8814bc16e3c6553795c37cb3e45cf3"
+      },
+      "custom_metadata": {},
+      "last_faq_import_result": null,
+      "created_at": "2026-09-29T02:30:06.345212-04:00",
+      "updated_at": "2026-09-29T02:30:06.345212-04:00",
+      "processed_at": null,
+      "error_message": "",
+      "deleted_at": null,
+      "knowledge_base_name": ""
+    },
+    "success": true
+  }
+}

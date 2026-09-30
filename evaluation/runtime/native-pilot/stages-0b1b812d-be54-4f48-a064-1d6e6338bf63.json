@@ -1,0 +1,106 @@
+{
+  "data": {
+    "attempt": 1,
+    "current_attempt": 1,
+    "current_stage": "embedding",
+    "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+    "latest_attempt": 1,
+    "parse_status": "processing",
+    "trace": {
+      "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+      "attempt": 1,
+      "span_id": "24099201837f445485e346ddf3b8e8d1",
+      "name": "knowledge_processing",
+      "kind": "root",
+      "status": "running",
+      "started_at": "2026-09-22T03:09:59.396759-04:00",
+      "created_at": "2026-09-22T07:09:59.396826Z",
+      "updated_at": "2026-09-22T07:09:59.396826Z",
+      "children": [
+        {
+          "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+          "attempt": 1,
+          "span_id": "43de768d4278483da4a3a904bbd53955",
+          "parent_span_id": "24099201837f445485e346ddf3b8e8d1",
+          "name": "docreader",
+          "kind": "stage",
+          "status": "done",
+          "input": {
+            "file_name": "经营问题辨认、行业差异与跨部门协作.md",
+            "file_type": "md",
+            "is_url": false
+          },
+          "output": {
+            "images_found": 0,
+            "is_audio": false,
+            "text_length": 1271401
+          },
+          "started_at": "2026-09-22T03:09:59.398569-04:00",
+          "finished_at": "2026-09-22T03:09:59.41452-04:00",
+          "duration_ms": 15,
+          "created_at": "2026-09-22T07:09:59.399465Z",
+          "updated_at": "2026-09-22T07:09:59.414752Z"
+        },
+        {
+          "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+          "attempt": 1,
+          "span_id": "4ddb73c902064eb6bfe2b0f0f905339e",
+          "parent_span_id": "24099201837f445485e346ddf3b8e8d1",
+          "name": "chunking",
+          "kind": "stage",
+          "status": "done",
+          "input": {
+            "chunks_planned": 2260
+          },
+          "output": {
+            "chunks_written": 2260,
+            "total_text_chars": 2753975
+          },
+          "started_at": "2026-09-22T03:10:00.118254-04:00",
+          "finished_at": "2026-09-22T03:10:00.220428-04:00",
+          "duration_ms": 102,
+          "created_at": "2026-09-22T07:10:00.118283Z",
+          "updated_at": "2026-09-22T07:10:00.220458Z"
+        },
+        {
+          "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+          "attempt": 1,
+          "span_id": "50782c719b5f45b4887764b8c9f38c99",
+          "parent_span_id": "24099201837f445485e346ddf3b8e8d1",
+          "name": "embedding",
+          "kind": "stage",
+          "status": "running",
+          "input": {
+            "chunks_to_embed": 2121,
+            "dim": 1024,
+            "model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81"
+          },
+          "started_at": "2026-09-22T03:10:00.22084-04:00",
+          "created_at": "2026-09-22T07:10:00.220858Z",
+          "updated_at": "2026-09-22T07:10:00.220858Z"
+        },
+        {
+          "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+          "attempt": 1,
+          "span_id": "",
+          "name": "multimodal",
+          "kind": "stage",
+          "status": "pending",
+          "created_at": "2026-09-22T03:13:23.17626-04:00",
+          "updated_at": "2026-09-22T03:13:23.17626-04:00"
+        },
+        {
+          "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+          "attempt": 1,
+          "span_id": "",
+          "name": "postprocess",
+          "kind": "stage",
+          "status": "pending",
+          "created_at": "2026-09-22T03:13:23.17626-04:00",
+          "updated_at": "2026-09-22T03:13:23.17626-04:00"
+        }
+      ]
+    }
+  },
+  "success": true
+}

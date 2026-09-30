@@ -1,0 +1,210 @@
+{
+  "run": "evaluation/results/native_semantic/T7",
+  "actual_route": "native_semantic_reviewed_with_existing_cues",
+  "exit_code": 0,
+  "answer_sha256": "b24c05e988bfdcdebd8310d10b5a4d509d45ebc11f4e75e97abee37e5517ce7f",
+  "wall_seconds": 318.21798495900003,
+  "commands_for_review": [
+    {
+      "command": "/bin/zsh -lc 'cat .agents/skills/enterprise-ai-service-advisor/SKILL.md .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md .agents/skills/enterprise-ai-service-advisor/references/delivery-and-operations.md'",
+      "exit_code": 0
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '100,240p' .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md\"",
+      "exit_code": 0
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '77,103p' .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md\"",
+      "exit_code": 0
+    }
+  ],
+  "mcp_calls": [
+    {
+      "server": "weknora_pilot",
+      "tool": "list_knowledge_bases",
+      "arguments": {},
+      "status": "completed",
+      "error": null,
+      "structured": {},
+      "returned_chunk_ids": [],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "search_knowledge",
+      "arguments": {
+        "knowledge_base_ids": [
+          "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+        ],
+        "mode": "semantic",
+        "limit": 10,
+        "query": "订单部分签收、部分在途，只取消在库两件，整单却显示已取消，仓库接口超时"
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "requested_mode": "semantic",
+        "mode": "semantic",
+        "count": 10
+      },
+      "returned_chunk_ids": [],
+      "search_source_titles": [
+        "订单变更、取消与履约异常协同.md",
+        "经营问题辨认、行业差异与跨部门协作.md",
+        "期间关账协调.md",
+        "交付验收、跨部门接收与项目收尾.md"
+      ]
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "fc6c4697-f315-4bd8-8f28-654bdac9d9e2",
+        "offset": 0,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "fc6c4697-f315-4bd8-8f28-654bdac9d9e2",
+        "knowledge_title": "订单变更、取消与履约异常协同.md",
+        "offset": 0,
+        "fetched_chunks": 18,
+        "total_chunks": 18
+      },
+      "returned_chunk_ids": [
+        "25ce19d2-78c9-4fde-b2e5-db2b58ab316e",
+        "8c1aad7e-3d3d-4116-a92e-acde27a8da35",
+        "2d11f25d-9380-4388-88c1-bd42777f538d",
+        "4b3c39a5-9f84-4dcf-a4ae-2e35c3e38b78",
+        "14c2adff-0848-41f2-81c7-0fbe573369e0",
+        "504a1460-0dab-4169-a0f7-5d061bb50f14",
+        "a2150433-6efc-462f-8d46-abc282fe8086",
+        "03d9114d-05a1-4133-b138-859a8abc0cba",
+        "1756be4f-dd4b-4507-8d5c-d0b555700973",
+        "c117f581-df71-4d78-9f58-a537e2335816",
+        "f52b3983-ea92-4db3-a192-6b7f683cf75a",
+        "3ea834e8-6bf0-4b3c-9d03-468ef0872db2",
+        "5b252445-b87c-4aa8-be90-68b52f20f404",
+        "f68bc750-4816-48d7-8e7b-45c277a77cbc",
+        "3fffddb6-6f24-42b3-93b8-ac1f38bd6ac0",
+        "68fcdb68-f6a2-49d4-bff5-7bd4895e5574",
+        "af1245b8-957d-4818-b3ce-d3a0982a019b",
+        "14986ea2-520e-47ac-bb7a-c6cb46999c42"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "search_knowledge",
+      "arguments": {
+        "knowledge_base_ids": [
+          "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+        ],
+        "mode": "semantic",
+        "limit": 10,
+        "query": "仓库取消请求超时，执行结果未知，如何核实原请求、决定是否重试并交接"
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "requested_mode": "semantic",
+        "mode": "semantic",
+        "count": 10
+      },
+      "returned_chunk_ids": [],
+      "search_source_titles": [
+        "订单变更、取消与履约异常协同.md",
+        "期间关账协调.md",
+        "经营问题辨认、行业差异与跨部门协作.md",
+        "交付验收、跨部门接收与项目收尾.md",
+        "客户方案、服务范围与报价准备.md",
+        "知识过期、冲突与业务影响更新.md",
+        "教案、示范、练习与现场交付.md"
+      ]
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+        "offset": 0,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+        "knowledge_title": "交付验收、跨部门接收与项目收尾.md",
+        "offset": 0,
+        "next_offset": 20,
+        "fetched_chunks": 20,
+        "total_chunks": 23
+      },
+      "returned_chunk_ids": [
+        "1c02c239-61d6-4ceb-9dcf-64dd08174f52",
+        "07179c8a-1e37-4147-83c7-a39ff3ef2579",
+        "bb1dc114-6c04-4958-bea6-ee453917df4a",
+        "e594239a-06c5-449f-af38-544ee2df8e03",
+        "517b84b7-b356-4e7f-9c8f-7182a5b03201",
+        "31acf2b7-f220-40fa-bbab-0b9bc432adb7",
+        "1a97e933-5cda-4d79-8a1e-7b6072685948",
+        "55bfb2bd-c380-47ac-b49a-125e3f2ff06f",
+        "b109b8e8-775c-4f13-95df-5cfdf2e4c8a7",
+        "9c642621-b633-41cb-9cf7-fa590b65921b",
+        "a9b87df7-ef89-4b38-9468-04301bba51c4",
+        "a144b289-614b-4cb3-b502-6aacd9b97fd4",
+        "e332ad39-4e22-4278-8b0a-d87f8e2dbca5",
+        "d92978a8-0246-41f6-b1e7-0bc58f82c317",
+        "6a65e4ec-5596-44aa-9fa4-2109ec0e9f42",
+        "4aa10752-0627-4c1e-9485-45ab0016722d",
+        "26239a10-f5bf-4dc8-85c3-b8dd3e1e7fdf",
+        "8f7386eb-70fa-476a-8cae-b2d7588f9491",
+        "6c9a1fa9-6778-415b-a7d8-e65b4b7e24da",
+        "4e4f4261-719b-4532-a365-c6a4300c8e6b"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+        "offset": 20,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+        "knowledge_title": "交付验收、跨部门接收与项目收尾.md",
+        "offset": 20,
+        "fetched_chunks": 3,
+        "total_chunks": 23
+      },
+      "returned_chunk_ids": [
+        "c892f9ad-2c6e-4d4c-bb0d-21af87e76aa7",
+        "098bbcb4-1938-4a3a-8621-69a0b044fdc1",
+        "6943d9a6-aaa5-4d59-b835-479b6023be61"
+      ],
+      "search_source_titles": []
+    }
+  ],
+  "usage": {
+    "input_tokens": 360456,
+    "cached_input_tokens": 296448,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5747,
+    "reasoning_output_tokens": 3105
+  },
+  "event_errors": [],
+  "mechanical_checks": {
+    "only_scoped_native_mcp": true,
+    "tools_within_experiment": true,
+    "search_mode_and_limit": true,
+    "mode_returned_without_fallback": true,
+    "call_budget": true,
+    "mcp_completed_without_error": true
+  },
+  "limitation": "Local read permissions were constrained by prompt and assessed from command trace, not a separate OS filesystem sandbox. Backend model identity not attested. Business quality requires rubric review."
+}

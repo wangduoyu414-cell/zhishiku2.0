@@ -1,0 +1,803 @@
+{
+  "reviewer": "root",
+  "date": "2026-09-22",
+  "documents": [
+    {
+      "current_path": "knowledge-source/current/场景正文/成熟内容局部修订与作者表达保护.md",
+      "original_sha256": "a852a0771d14a162d89198199bd682081f43060400d6fa3a4f60535a32295990",
+      "current_sha256": "e0874f797b3e2c06bb12281b6e9e6a1f63da9a1c6a6b1e638cfb043e0583c989",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 103,
+        "original_characters": 3268
+      },
+      "preservation_check": "All original lines retained in order; insertion-only diff verified. This is not proof of recovery of missing historical sources.",
+      "business_changes": [],
+      "discovery_changes": [
+        "新增一行常见任务或说法；不作为排除其他用途的标签"
+      ],
+      "use_status": "reviewed_for_current_reference",
+      "limitations": [
+        "不是独立专业审定或真实业务效果验证"
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/内容事实源、商业主张与素材权利校核.md",
+      "original_sha256": "86bef55a61d2b99604d6cb3796446d8fd92a9020f7da37f2fed54edf085b629a",
+      "current_sha256": "af8697365e5a18a652589b11ada54ad0e6493412e25ebf882d4312b63afb8dd2",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 100,
+        "original_characters": 3453
+      },
+      "preservation_check": "All original lines retained in order; insertion-only diff verified. This is not proof of recovery of missing historical sources.",
+      "business_changes": [],
+      "discovery_changes": [
+        "新增一行常见任务或说法；不作为排除其他用途的标签"
+      ],
+      "use_status": "reviewed_for_current_reference",
+      "limitations": [
+        "不是独立专业审定或真实业务效果验证"
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md",
+      "original_sha256": "d9af79784c5b78360a53659c95f4eb2ebbee8cc94893d71c51d57517ff4b3874",
+      "current_sha256": "827e4cc770a5da29a80c32b6ecfa95be3339741e8e75d1d99e86898ff71960b6",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 105,
+        "original_characters": 3555
+      },
+      "preservation_check": "All original lines retained in order; insertion-only diff verified. This is not proof of recovery of missing historical sources.",
+      "business_changes": [],
+      "discovery_changes": [
+        "新增一行常见任务或说法；不作为排除其他用途的标签"
+      ],
+      "use_status": "reviewed_for_current_reference",
+      "limitations": [
+        "不是独立专业审定或真实业务效果验证"
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/框架正文/客户问题澄清与条件化参考.md",
+      "original_sha256": "1216a5ead53a6631fa9eea393289c0fba236aba611dadb0cedb7cf731ba44e32",
+      "current_sha256": "911e37375f059b89f4808729fa73eeedc7c5baedd609031a279c2283412f6282",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 305,
+        "original_characters": 8582
+      },
+      "preservation_check": "All original lines retained in order; insertion-only diff verified. This is not proof of recovery of missing historical sources.",
+      "business_changes": [
+        "两处原有暂缓歧义旁补同源适用提示，保留原句和未决效力"
+      ],
+      "discovery_changes": [
+        "新增一行常见任务或说法；不作为排除其他用途的标签"
+      ],
+      "use_status": "qualified_with_unresolved_rule",
+      "limitations": [
+        "不是独立专业审定或真实业务效果验证"
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/知识过期、冲突与业务影响更新.md",
+      "original_sha256": "e832232cb2b4177f9b429d0d3d296ee4735ab797dbc90dd8f00cf57e528d5d21",
+      "current_sha256": "8f42c75f2e10a3ef7a6de636155fb347ae0f8c392df0fd0720040e43e49cb106",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 195,
+        "original_characters": 4495
+      },
+      "preservation_check": "Insertion-only diff; all original rows, conditions and examples retained in order.",
+      "business_changes": [
+        "将批准/执行核对与合同谈判/附件核对分为相邻独立表，解释可以并存；保留所有原始表格行"
+      ],
+      "discovery_changes": [
+        "新增常见任务或说法"
+      ],
+      "use_status": "reviewed_for_current_reference",
+      "limitations": [
+        "未独立审定专业规则，未进行平台运行验证"
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/框架正文/内容对话、研究组织与局部改稿.md",
+      "original_sha256": "1ae21376037381616e4097b887f83c58773d50164c6a60ca406fba367462d693",
+      "current_sha256": "c9ae01e95e7fac0b5b617949b30b38b958c42eab0bf4db8f6e5a930af652af96",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 317,
+        "original_characters": 8601
+      },
+      "preservation_check": "Insertion-only diff verified; all original lines retained.",
+      "business_changes": [
+        "A1完整练习附近补合成身份，保留个人表达档案及全部例子"
+      ],
+      "discovery_changes": [
+        "Added one natural-language discovery line"
+      ],
+      "use_status": "reviewed_for_current_reference",
+      "limitations": [
+        "作者偏好仍按实际任务和原稿采用，不虚构第一手经历"
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/框架正文/培训需求适配、教学原型与内容分层.md",
+      "original_sha256": "e2998d6fec133e935ebe3be068811922626ecedcd3c4abca92a09130817909ab",
+      "current_sha256": "dfd1d009b870a20c542b27128e15fb4ceba93a0d0b52ba059b2dc6deb2772c3b",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 368,
+        "original_characters": 11684
+      },
+      "preservation_check": "Insertion-only diff verified; all original lines retained.",
+      "business_changes": [
+        "解释F稿指原培训方法材料；产品当前/本轮失败限定为输入材料历史记录，未升级为本次实测"
+      ],
+      "discovery_changes": [
+        "Added one natural-language discovery line"
+      ],
+      "use_status": "qualified_with_unverified_dynamic_claims",
+      "limitations": [
+        "旧产品状态未重新实测；本批不证明全历史恢复或专业审定"
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/客户方案、服务范围与报价准备.md",
+      "original_sha256": "e5d05c0ee909e4d730e3e40dd7d5548bb5d104c784be79bc38daa4d2a0f7f6f6",
+      "current_sha256": "9ff7db374435d5c40fc91b53ac4112e8a269f68e2f1c3fca76c8677e6f8a8702",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 908,
+        "original_characters": 23723
+      },
+      "business_changes": [
+        "明确旧称与原五类服务对应；九处数字模块指代改成业务名称，未改定义或收费边界",
+        "两处旧call_instruction维护声明、plain_read及旧操作名标为历史来源，说明当前按篇内方法核条件，不假称现行接口"
+      ],
+      "discovery_changes": [
+        "新增一行常见任务或说法"
+      ],
+      "use_status": "reviewed_for_current_reference",
+      "limitations": [
+        "当前能力、价格、合同与业务效果仍需实际记录；不证明历史全部来源恢复"
+      ],
+      "executed_checks": [
+        "All Arabic-number tokens unchanged",
+        "100-point rubric sums to 100",
+        "Code fences balanced"
+      ],
+      "diff_ranges": [
+        {
+          "op": "insert",
+          "old_lines": [
+            2,
+            1
+          ],
+          "new_lines": [
+            2,
+            3
+          ]
+        },
+        {
+          "op": "insert",
+          "old_lines": [
+            21,
+            20
+          ],
+          "new_lines": [
+            23,
+            24
+          ]
+        },
+        {
+          "op": "replace",
+          "old_lines": [
+            33,
+            33
+          ],
+          "new_lines": [
+            37,
+            37
+          ]
+        },
+        {
+          "op": "replace",
+          "old_lines": [
+            78,
+            80
+          ],
+          "new_lines": [
+            82,
+            84
+          ]
+        },
+        {
+          "op": "replace",
+          "old_lines": [
+            82,
+            82
+          ],
+          "new_lines": [
+            86,
+            86
+          ]
+        },
+        {
+          "op": "replace",
+          "old_lines": [
+            89,
+            89
+          ],
+          "new_lines": [
+            93,
+            93
+          ]
+        },
+        {
+          "op": "replace",
+          "old_lines": [
+            109,
+            109
+          ],
+          "new_lines": [
+            113,
+            113
+          ]
+        },
+        {
+          "op": "replace",
+          "old_lines": [
+            185,
+            185
+          ],
+          "new_lines": [
+            189,
+            189
+          ]
+        },
+        {
+          "op": "replace",
+          "old_lines": [
+            208,
+            208
+          ],
+          "new_lines": [
+            212,
+            212
+          ]
+        },
+        {
+          "op": "replace",
+          "old_lines": [
+            215,
+            215
+          ],
+          "new_lines": [
+            219,
+            219
+          ]
+        },
+        {
+          "op": "replace",
+          "old_lines": [
+            352,
+            352
+          ],
+          "new_lines": [
+            356,
+            356
+          ]
+        },
+        {
+          "op": "replace",
+          "old_lines": [
+            839,
+            839
+          ],
+          "new_lines": [
+            843,
+            843
+          ]
+        }
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/培训环境准备、现场实施与故障应对.md",
+      "original_sha256": "563116bb3c37abda6803323a36d3c21349fb09807f1610b42918439de57347ae",
+      "current_sha256": "563116bb3c37abda6803323a36d3c21349fb09807f1610b42918439de57347ae",
+      "review_status": "full_text_reviewed_unchanged",
+      "read_scope": {
+        "original_lines": 93,
+        "original_characters": 3191
+      },
+      "business_changes": [],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "Current article remains byte-identical to preserved source after complete reading.",
+      "limitations": [
+        "Methods and synthetic teaching examples only; not actual classroom or workplace outcome evidence."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/培训需求、受众分层与课程范围设计.md",
+      "original_sha256": "b939e0e803104e2c1a5ab72b25bc322bc5f7e328273c9e2659081df0e9a22042",
+      "current_sha256": "b939e0e803104e2c1a5ab72b25bc322bc5f7e328273c9e2659081df0e9a22042",
+      "review_status": "full_text_reviewed_unchanged",
+      "read_scope": {
+        "original_lines": 98,
+        "original_characters": 3867
+      },
+      "business_changes": [],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "Current article remains byte-identical to preserved source after complete reading.",
+      "limitations": [
+        "Methods and synthetic teaching examples only; not actual classroom or workplace outcome evidence."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/课程内容更新、案例替换与教学质量复核.md",
+      "original_sha256": "4cfb098a7c6993f4a693abb330a36d15eddaed345f2381b896142646362a368a",
+      "current_sha256": "4cfb098a7c6993f4a693abb330a36d15eddaed345f2381b896142646362a368a",
+      "review_status": "full_text_reviewed_unchanged",
+      "read_scope": {
+        "original_lines": 80,
+        "original_characters": 2658
+      },
+      "business_changes": [],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "Current article remains byte-identical to preserved source after complete reading.",
+      "limitations": [
+        "Methods and synthetic teaching examples only; not actual classroom or workplace outcome evidence."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/客户需求适配与销售方案准备.md",
+      "original_sha256": "5b383b3dbac96c043c46119b02d6bd9a3fb6be602c6b4b23fd55031b7282b2fa",
+      "current_sha256": "7675a2a844102687be1c12a3dbc44a57d20bcc489bb2f2627848ab9ca656a40e",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 129,
+        "original_characters": 3068
+      },
+      "business_changes": [
+        "将未核能力、投标、越权放行、动态资源、补偿五类承诺问题分表；总适用范围与证据限制单列，不移除任何原始行。"
+      ],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS: all original lines retained in sequence; insertion-only diff.",
+      "limitations": [
+        "未开展真实业务效果或独立专业审定；未恢复缺失历史来源。"
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/知识材料整理、发布范围与可读性检查.md",
+      "original_sha256": "7d7b33ae7f205f703eefac139b4f083b41740be3e7e366d47ec249a899c84768",
+      "current_sha256": "73de5bdcc4fd88fdf3216e6887dfc113ea6e5a1e08f34ff22d46d2b3268f25af",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 149,
+        "original_characters": 3257
+      },
+      "business_changes": [
+        "将资源控制与离职代理变更、日常复用与跨业务查询分表；保留原有共同角色及每类核验对象。"
+      ],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS: all original lines retained in sequence; insertion-only diff.",
+      "limitations": [
+        "未开展真实业务效果或独立专业审定；未恢复缺失历史来源。"
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/框架正文/工作簿计算与受控修改验证.md",
+      "original_sha256": "04270473f64b7007924f438acc02dab4ccfbf585310fc30c28676328b4e62b62",
+      "current_sha256": "41f476825e364f723276bae7088f68b0e97aaf740508a7498f957e748535f312",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 31,
+        "original_characters": 931
+      },
+      "business_changes": [
+        "标明471条工作簿只读提取为原材料历史状态，本轮未重验，不改通用工作簿方法。"
+      ],
+      "discovery_changes": [],
+      "use_status": "qualified_with_unverified_historical_claims",
+      "preservation_check": "PASS: insertion-only diff or original byte equality verified.",
+      "limitations": [
+        "仅核对通用方法及合成例子逻辑；未做当前产品命令、实际事故、证书或恢复环境验证。"
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/证书、域名与关键端点续期核验.md",
+      "original_sha256": "a658d6ccd6f61d850ae4e9cecef3981c1694d84cb3197b2fc7335e1eda638d3a",
+      "current_sha256": "a658d6ccd6f61d850ae4e9cecef3981c1694d84cb3197b2fc7335e1eda638d3a",
+      "review_status": "full_text_reviewed_unchanged",
+      "read_scope": {
+        "original_lines": 96,
+        "original_characters": 2328
+      },
+      "business_changes": [],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS: insertion-only diff or original byte equality verified.",
+      "limitations": [
+        "仅核对通用方法及合成例子逻辑；未做当前产品命令、实际事故、证书或恢复环境验证。"
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/恢复演练与恢复结果验证.md",
+      "original_sha256": "1a30d6ae21e94c157433e7c19458094ec1ac85c3d1711ad73bf5b50094b3341d",
+      "current_sha256": "eb854ee03563e4841839169a2827788b584d1d52618df98f9e1d15fb6c9043ef",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 107,
+        "original_characters": 2457
+      },
+      "business_changes": [
+        "分开备份准备缺口、破坏误操作后的恢复和原主题适用范围，全部原行保留。"
+      ],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS: insertion-only diff or original byte equality verified.",
+      "limitations": [
+        "仅核对通用方法及合成例子逻辑；未做当前产品命令、实际事故、证书或恢复环境验证。"
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/备份范围、保留与可恢复准备核查.md",
+      "original_sha256": "2459b4c90e2308693366e2e5e09b379a79b9109ecdb580710116a65f2dc37bc9",
+      "current_sha256": "154bf3cfd2d9f33f09fe471eaf9382f4ae3457a8358e0d458fe5119962461925",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 113,
+        "original_characters": 2551
+      },
+      "business_changes": [
+        "同源重复的恢复问题分表同步处理，保留备份准备与实际演练的职责差异。"
+      ],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS: insertion-only diff or original byte equality verified.",
+      "limitations": [
+        "仅核对通用方法及合成例子逻辑；未做当前产品命令、实际事故、证书或恢复环境验证。"
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/框架正文/知识系统的检索、证据组织与查询路由.md",
+      "original_sha256": "7777bd2cdf10fb847c30dd30ee4853e00124db93c161ac632ea4317e4873f98e",
+      "current_sha256": "6e5ef241d17225c4d2dac697ff248bedb935f7cb411c1c22be1d10313ab20fe1",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 773,
+        "original_characters": 19745
+      },
+      "business_changes": [
+        "限定CSV主本、旧章号和历史统计的原语境；代码样例不冒称WeKnora标签",
+        "补充L0—L4含义；E1—E5原定义缺失明确待核",
+        "标明旧产品版本未复验；核三项法规日期并引用官方，欧盟按条款区分"
+      ],
+      "discovery_changes": [],
+      "use_status": "qualified_with_historical_gaps_and_dynamic_claims",
+      "preservation_check": "PASS: all original lines retained in sequence (insertion-only diff).",
+      "limitations": [
+        "Content migration review only; not current platform implementation proof, full historical-source recovery or independent professional approval."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/旧系统与连接器的最小接入、权限和状态核对.md",
+      "original_sha256": "d4e7a2b06094b17be1b1c99404547771e93057a17dbbf80e142aa2355cd21212",
+      "current_sha256": "56b231850c864934537209bdf3e174af914d1dc669235870f858eddea8891c04",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 187,
+        "original_characters": 4372
+      },
+      "business_changes": [
+        "分开多套记录、源头采集、纸电重复与接口重试的不同机制",
+        "原缺损“—分级”旁按已读权限详解162–176行补入完整L0—L4控制表，保留原缺损身份"
+      ],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS: all original lines retained in sequence (insertion-only diff).",
+      "limitations": [
+        "Content migration review only; not current platform implementation proof, full historical-source recovery or independent professional approval."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/AI辅助环节接入原业务与上线交接.md",
+      "original_sha256": "e2bcba07959b4ed9734d6e68598fccccff797243ffc752f0c472c550a18279ed",
+      "current_sha256": "4ee40ce1f360234cf101b99a2e8a6c3dc924a4240323634f14d52ac3e2f0ee6e",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 194,
+        "original_characters": 6869
+      },
+      "business_changes": [
+        "展开五处服务模块数字指代，解释五个旧别称与同篇五类服务对应；保持独立培训、七项生产条件、部分接受与收费边界。"
+      ],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS: bounded_replacements; all Arabic number tokens retained.",
+      "limitations": [
+        "No live business or platform effectiveness test; professional approval not implied."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/数据目录、业务口径与责任定位.md",
+      "original_sha256": "6b0228ea816830522ce7999b2e31206df9695cc90c4288933ff117724aa56e45",
+      "current_sha256": "2f4a8e648351355fb438ad0eb5faac00778f7ba1152b283fa1bd21beec82abec",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 197,
+        "original_characters": 4650
+      },
+      "business_changes": [
+        "将合并运行、餐饮出成率、经营汇报等情形独立分表，保留各来源语义和原主题条件。"
+      ],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS: insertion_only; all Arabic number tokens retained.",
+      "limitations": [
+        "No live business or platform effectiveness test; professional approval not implied."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/会议决定、行动与落实跟进.md",
+      "original_sha256": "3469fabc9fa47b511f2b16eebabfa102d79d6563acaf03a25a8a261dec4bd58d",
+      "current_sha256": "3469fabc9fa47b511f2b16eebabfa102d79d6563acaf03a25a8a261dec4bd58d",
+      "review_status": "full_text_reviewed_unchanged",
+      "read_scope": {
+        "original_lines": 220,
+        "original_characters": 5971
+      },
+      "business_changes": [],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS: exact original bytes or one declared symbol expansion.",
+      "limitations": [
+        "Synthetic teaching and generic methods only; no current meeting, product or workplace outcome verified."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/会议必要性、会前材料与候选排期.md",
+      "original_sha256": "042f59d0507cfd60e2367207b664c8ab18de3e73c1f637f60eb4c19f3d5b1ebf",
+      "current_sha256": "5e8605fc8bc6ab88edaee180548b5523a6085489ba171250bfe6a73598b9f9dd",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 104,
+        "original_characters": 3215
+      },
+      "business_changes": [
+        "把未解释的S展开为短期改善并保留原符号；不改变可先澄清讨论、决定权限、时区和不自动邀请/取消的限制。"
+      ],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS: exact original bytes or one declared symbol expansion.",
+      "limitations": [
+        "Synthetic teaching and generic methods only; no current meeting, product or workplace outcome verified."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/专家隐性经验采集、工作说明与迁移确认.md",
+      "original_sha256": "667532ca342441098d7ea48c00de0756da21eb88435b7eeee5fe36647d11cd68",
+      "current_sha256": "667532ca342441098d7ea48c00de0756da21eb88435b7eeee5fe36647d11cd68",
+      "review_status": "full_text_reviewed_no_change",
+      "read_scope": {
+        "original_lines": 93,
+        "original_characters": 2872
+      },
+      "business_changes": [],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS original bytes unchanged or insertion-only original-line preservation.",
+      "limitations": [
+        "Original full text read in preceding context; missing combined-output ranges separately read. No real organizational result or current professional rule independently established."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/内部教练、同伴复用与方法推广.md",
+      "original_sha256": "057b226e37c36226223e3ffe297cf8c772336587969c7425c458dbadbc8d3cb9",
+      "current_sha256": "057b226e37c36226223e3ffe297cf8c772336587969c7425c458dbadbc8d3cb9",
+      "review_status": "full_text_reviewed_no_change",
+      "read_scope": {
+        "original_lines": 85,
+        "original_characters": 2679
+      },
+      "business_changes": [],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS original bytes unchanged or insertion-only original-line preservation.",
+      "limitations": [
+        "Original full text read in preceding context; missing combined-output ranges separately read. No real organizational result or current professional rule independently established."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/岗位任务陪练、变式训练与反馈.md",
+      "original_sha256": "cbd7f46cef8136e43fe5ababda89906a7bb34fb69d0e2c09865d07bf1c647423",
+      "current_sha256": "cbd7f46cef8136e43fe5ababda89906a7bb34fb69d0e2c09865d07bf1c647423",
+      "review_status": "full_text_reviewed_no_change",
+      "read_scope": {
+        "original_lines": 91,
+        "original_characters": 2923
+      },
+      "business_changes": [],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS original bytes unchanged or insertion-only original-line preservation.",
+      "limitations": [
+        "Original full text read in preceding context; missing combined-output ranges separately read. No real organizational result or current professional rule independently established."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/岗位采用障碍与经理支持改进.md",
+      "original_sha256": "b9cfd5fb8dfdc8f0688e9feba2410d3de76ee139cbc70c6415d3c6d2cd8d0464",
+      "current_sha256": "31c569156c3352c34ad1f4c7aae876e4c5d3bb5aa8c5fe0ec2762bc8154008ae",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 94,
+        "original_characters": 2908
+      },
+      "business_changes": [
+        "Qualified the historical adoption-project statement: method carried forward, no execution or outcome evidence supplied."
+      ],
+      "discovery_changes": [],
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "preservation_check": "PASS original bytes unchanged or insertion-only original-line preservation.",
+      "limitations": [
+        "Original full text read in preceding context; missing combined-output ranges separately read. No real organizational result or current professional rule independently established."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/工作簿公式、关联与受控修改验证.md",
+      "original_sha256": "59ad93a911479dc32b6e5df2770fd92fb38fcd65f12a8b796f96ce1212f9a29d",
+      "current_sha256": "1a94903f0f76fee7107073045ca7d68015b43d04fc5f3f74b4d029d39774a2aa",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 95,
+        "original_characters": 3275
+      },
+      "business_changes": [
+        "补全Excel精度主张的官方出处与具体含义；区分471条旧工作簿的历史记录；展开C/W。"
+      ],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS insertion-only diff, all original lines retained in order.",
+      "limitations": [
+        "Full text read; specific official-source claims checked where cited. No real spreadsheet calculation, professional approval, recovery exercise or production change performed."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/材料脱敏、对外共享与用途核验.md",
+      "original_sha256": "541b5ec73c126cb0a29c92ae630d95f0432cabacae0f6a94b80ab4466c63f4ef",
+      "current_sha256": "75596fbb83d1f5e207ec82a524f5ac32f5d83b714d673953b75c38a45e0ad45f",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 87,
+        "original_characters": 3639
+      },
+      "business_changes": [
+        "补明敏感映射的单独受控交付，补表头与C/W含义；核第6/13/14/73条并补来源定位。"
+      ],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS insertion-only diff, all original lines retained in order.",
+      "limitations": [
+        "Full text read; specific official-source claims checked where cited. No real spreadsheet calculation, professional approval, recovery exercise or production change performed."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/软件需求澄清、代码辅助与测试修订.md",
+      "original_sha256": "9db25acbd6a97cc8dc7dd6ebd865c96265c9793b352adf34f6d46c3814d0c6dd",
+      "current_sha256": "18a15397cc00f935875e0be634886765ce403fe328ba123a1092c0933f664a21",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 101,
+        "original_characters": 2625
+      },
+      "business_changes": [
+        "明确原文‘本轮不构建’属于历史编校语境，不覆盖未来用户有效授权。"
+      ],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS insertion-only diff, all original lines retained in order.",
+      "limitations": [
+        "Full text read; specific official-source claims checked where cited. No real spreadsheet calculation, professional approval, recovery exercise or production change performed."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/业务连续性、共同依赖与应急接续设计.md",
+      "original_sha256": "ee2fb9d188ee237ebba669300d126c545856c2c10f0e4750433dc4c4f7905bf4",
+      "current_sha256": "f80c6a49860be11305ff9ca126b188d52943a422dd97275c789f7cdd3a47b4e4",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 106,
+        "original_characters": 4407
+      },
+      "business_changes": [
+        "补NIST主题页定位，保留E4历史身份未恢复的限制；展开C/W。"
+      ],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS insertion-only diff, all original lines retained in order.",
+      "limitations": [
+        "Full text read; specific official-source claims checked where cited. No real spreadsheet calculation, professional approval, recovery exercise or production change performed."
+      ]
+    },
+    {
+      "current_path": "knowledge-source/current/场景正文/事故复盘、控制再验证与停用决定准备.md",
+      "original_sha256": "2e9106fae80f4c6c6ac464144211395d96058c38d57f9f80bd697b7c42fc201e",
+      "current_sha256": "f6e7dcf03919dd616380337363bbed77dc70fb0a9a4ed3ce4243471f06d50c5d",
+      "review_status": "full_text_reviewed_with_changes",
+      "read_scope": {
+        "original_lines": 114,
+        "original_characters": 2727
+      },
+      "business_changes": [
+        "解释‘唯一位置’是责任边界，不阻止必要跨模块合同、配置和验证联动。"
+      ],
+      "discovery_changes": [],
+      "use_status": "reviewed_for_current_reference",
+      "preservation_check": "PASS insertion-only diff, all original lines retained in order.",
+      "limitations": [
+        "Full text read; specific official-source claims checked where cited. No real spreadsheet calculation, professional approval, recovery exercise or production change performed."
+      ]
+    }
+  ],
+  "executed_checks": {
+    "insertion_only_source_preservation": "PASS",
+    "training_and_revision_synthetic_arithmetic": {
+      "result": "PASS",
+      "totals": [
+        56000,
+        59000,
+        62000,
+        74000
+      ],
+      "budget_60000_feasible": [
+        56000,
+        59000
+      ]
+    },
+    "framework_arithmetic": "PASS: 66000-14000=52000; 200-80=120 hours; both courses 90 minutes; six percentage rows 100%",
+    "additional_training_timings": "PASS: 120,315,120,20 minute example schedules",
+    "expert_coach_adoption_arithmetic": "PASS: 96,78/60;480/180;270/180;6500/6300;300/180 or200/180 depending on stated interpretation;58.3%,87.5%,85.7%.",
+    "integration_incident": "First pre-write assertion selected a different similarly named framework through an overbroad glob; no file written. Corrected exact filename and verified target hash.",
+    "workbook_redaction_continuity_arithmetic": "PASS:300/30,350/35,400/40,restore350/35;40+60=100,4+6=10,7+9!=10;45 and75 backlog,45 processed."
+  },
+  "professional_fact_check": {
+    "article": "内容事实源、商业主张与素材权利校核",
+    "source": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+    "scope": "核对标识办法第2、10、14条涉及主体范围、用户声明/不得恶意删除标识与施行日期；未审定全部法律/合同适用",
+    "result": "原文所述与已读取正式文本一致，未改写该法律段落"
+  },
+  "additional_fact_checks": [
+    {
+      "scope": "Three legal date nodes in retrieval framework only; not customer applicability.",
+      "sources": [
+        "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+        "https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm",
+        "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start"
+      ],
+      "result": "Domestic effective dates supported. EU 2026-08-02 explicitly qualified by provision-specific dates and amendments. Old product snapshot not revalidated."
+    },
+    {
+      "date": "2026-09-22",
+      "source": "https://support.microsoft.com/en-us/excel/change-formula-recalculation-iteration-or-precision-in-excel",
+      "scope": "15 significant digits, recalculation vs cached values, desktop vs web calculation setting scope"
+    },
+    {
+      "date": "2026-09-22",
+      "source": "https://www.samr.gov.cn/wljys/gzzd/art/2023/art_3ef1e889c1e644d4b65b5f5c7f432386.html",
+      "scope": "Articles6,13,14,73 text; no case-specific legal conclusion"
+    },
+    {
+      "date": "2026-09-22",
+      "source": "https://csrc.nist.gov/Topics/Security-and-Privacy/security-programs-and-operations/contingency-planning",
+      "scope": "Alternate equipment, short-term manual processing, alternate site; historic E4 identity remains unrecovered"
+    }
+  ]
+}

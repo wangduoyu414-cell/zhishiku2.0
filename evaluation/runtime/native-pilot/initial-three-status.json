@@ -1,0 +1,65 @@
+[
+  {
+    "id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+    "title": "记录核对与差异调查.md",
+    "type": "file",
+    "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+    "parse_status": "processing",
+    "enable_status": "disabled",
+    "summary_status": "none",
+    "pending_subtasks_count": 0,
+    "error_message": "",
+    "download_sha256": "75a41909f5d79403c4d139c3244c5fb51e49844c7a67db1c09e12c76e345bdb4",
+    "source_sha256": "75a41909f5d79403c4d139c3244c5fb51e49844c7a67db1c09e12c76e345bdb4",
+    "chunks_response_keys": [
+      "data",
+      "page",
+      "page_size",
+      "success",
+      "total"
+    ],
+    "chunk_total": 45
+  },
+  {
+    "id": "19d577d0-6843-4771-9157-10a7a93aec3e",
+    "title": "期间关账协调.md",
+    "type": "file",
+    "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+    "parse_status": "completed",
+    "enable_status": "enabled",
+    "summary_status": "none",
+    "pending_subtasks_count": 0,
+    "error_message": "",
+    "download_sha256": "580785279b3acd2a18ed17f37b1f8b9aef784dafbe3975cc5a95c03a381c164f",
+    "source_sha256": "580785279b3acd2a18ed17f37b1f8b9aef784dafbe3975cc5a95c03a381c164f",
+    "chunks_response_keys": [
+      "data",
+      "page",
+      "page_size",
+      "success",
+      "total"
+    ],
+    "chunk_total": 17
+  },
+  {
+    "id": "fbe577d5-6f62-4be3-b01b-feff2e7c867c",
+    "title": "客户问题澄清与条件化参考.md",
+    "type": "file",
+    "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+    "parse_status": "completed",
+    "enable_status": "enabled",
+    "summary_status": "none",
+    "pending_subtasks_count": 0,
+    "error_message": "",
+    "download_sha256": "911e37375f059b89f4808729fa73eeedc7c5baedd609031a279c2283412f6282",
+    "source_sha256": "911e37375f059b89f4808729fa73eeedc7c5baedd609031a279c2283412f6282",
+    "chunks_response_keys": [
+      "data",
+      "page",
+      "page_size",
+      "success",
+      "total"
+    ],
+    "chunk_total": 37
+  }
+]

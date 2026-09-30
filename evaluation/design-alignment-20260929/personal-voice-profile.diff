@@ -1,0 +1,11 @@
+--- evaluation/design-alignment-20260929/before/.agents/skills/enterprise-ai-content-dialogue/references/personal-voice-profile.md
++++ .agents/skills/enterprise-ai-content-dialogue/references/personal-voice-profile.md
+@@ -6,6 +6,8 @@
+ 本档案中的所有列表都是「已见过的有效选项」，不是全集；
+ 新成品中出现新的有效动作时，把动作加进例证，不修改生成规则。
+ 内容与档案冲突时，以内容效果为准，并回来修订档案。
++
++在场证据和真实场景以当前可核材料为准。没有用户亲历材料时，明确保留这个缺口；外部研究、厂商自报和合成推演使用各自真实身份，不能改写成“我做过、我见过”。“第一手在场证据”验收项据此标为尚未具备，不为通过风格检查制造事实，也不因缺少亲历材料就停止有充分依据的研究表达。
+ 
+ ## 一、不变量（必须在场，位置与形式不限）
+ 

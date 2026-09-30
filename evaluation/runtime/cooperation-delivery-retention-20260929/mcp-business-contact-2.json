@@ -1,0 +1,84 @@
+{
+  "tool": "read_document",
+  "arguments": {
+    "knowledge_id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+    "query": "拒绝"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 4,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "<document knowledge_id=\"3e779004-3f11-4ac6-9c93-d1a0efe1b23d\" title=\"企业自愿联系、资料授权与合作边界.md\" total_chunks=\"63\" fetched=\"3\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md; source_sha256: 89b608080ad57b1e0e6a997fac36cbb792e14d838b8f0ec2aa21ea13e0f3d357</metadata>\n<query>拒绝</query>\n<chunk chunk_id=\"bbff4ef0-be0b-4c2e-badd-3c4728a5024f\" chunk_index=\"23\" type=\"text\" role=\"context_before\">\n<content>#### 商业深化的正确顺序\n\n以下七步适用于确需深化的企业事项，按已有事实复用已完成环节；单次服务可以正常结束，不靠新增项目证明价值。\n\n1. 复述问题：确认你理解的是企业的业务问题，而不是直接替换成自己的产品语言。\n2. 限定范围：选择一个能在有限时间内验证的任务，明确不做什么。\n3. 确认条件：数据、人员、权限、风险、时间和决策路径。\n4. 定义结果：约定第一个可观察的效果、使用方式和退出条件。\n5. 提出小步方案：问题或条件不清时优先提供诊断或概念验证；范围已清且证据与接受条件具备时可直接约定相称交付，不无依据出售大而全项目。\n6. 独立签约：企业与服务团队明确费用、责任、保密和交付。\n7. 持续复盘：验证通过后再扩大范围，并在授权后形成案例。</content>\n</chunk>\n<match_snippet>... #### 跟进纪律 - 只跟进明确申请并同意联系的企业。 - 第一次联系围绕企业自己提出的问题，不发送泛化销售资料。 - 先提供判断价值，再提出商业建议。 - 每次沟通明确当前结论；确需下一步时再明确负责人和时间，也可以确认自行应用、观察或本次结束。 - 长期没有负责人、条件或时间表的机会可内部观察、降低投入或结束；低频不代替联系许可，已拒绝联系的对象不能继续推送。 - 在现有获准的事项记录或客户关系管理系统中记录来源组织、授权范围、问题阶段和保密级别；不为套用指引新建一套平行状态。 ...</match_snippet>\n<chunk chunk_id=\"4f0d8f56-3b08-4fab-9cab-142dab70f9c8\" chunk_index=\"24\" type=\"text\" role=\"match\">\n<content>#### 跟进纪律\n\n- 只跟进明确申请并同意联系的企业。\n\n- 第一次联系围绕企业自己提出的问题，不发送泛化销售资料。\n\n- 先提供判断价值，再提出商业建议。\n\n- 每次沟通明确当前结论；确需下一步时再明确负责人和时间，也可以确认自行应用、观察或本次结束。\n\n- 长期没有负责人、条件或时间表的机会可内部观察、降低投入或结束；低频不代替联系许可，已拒绝联系的对象不能继续推送。\n\n- 在现有获准的事项记录或客户关系管理系统中记录来源组织、授权范围、问题阶段和保密级别；不为套用指引新建一套平行状态。</content>\n</chunk>\n<chunk chunk_id=\"2d66319d-2186-4cc9-98c9-b1367ab7e308\" chunk_index=\"25\" type=\"text\" role=\"context_after\">\n<content>#### 与组织方保持正确反馈\n\n组织方需要了解活动是否产生价值，但企业商业秘密和独立交易也必须受到保护。反馈以实际约定、必要范围和可识别性为准。下表“可以反馈”是候选信息，聚合或匿名化不自动产生共享许可；小样本、稀有问题及已知到场名单可能反推企业，应减少细分、合并描述或不反馈该项，不能披露逐家企业的未授权细节。</content>\n</chunk>\n</document>"
+        }
+      ],
+      "structuredContent": {
+        "chunks": [
+          {
+            "chunk_id": "bbff4ef0-be0b-4c2e-badd-3c4728a5024f",
+            "chunk_index": 23,
+            "chunk_type": "text",
+            "content": "#### 商业深化的正确顺序\n\n以下七步适用于确需深化的企业事项，按已有事实复用已完成环节；单次服务可以正常结束，不靠新增项目证明价值。\n\n1. 复述问题：确认你理解的是企业的业务问题，而不是直接替换成自己的产品语言。\n2. 限定范围：选择一个能在有限时间内验证的任务，明确不做什么。\n3. 确认条件：数据、人员、权限、风险、时间和决策路径。\n4. 定义结果：约定第一个可观察的效果、使用方式和退出条件。\n5. 提出小步方案：问题或条件不清时优先提供诊断或概念验证；范围已清且证据与接受条件具备时可直接约定相称交付，不无依据出售大而全项目。\n6. 独立签约：企业与服务团队明确费用、责任、保密和交付。\n7. 持续复盘：验证通过后再扩大范围，并在授权后形成案例。\n\n",
+            "end_at": 2846,
+            "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+            "knowledge_id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+            "parent_chunk_id": "459837f6-b698-4c4b-9f1c-9db9e5a694e0",
+            "role": "context_before",
+            "seq": 1,
+            "start_at": 2514
+          },
+          {
+            "chunk_id": "4f0d8f56-3b08-4fab-9cab-142dab70f9c8",
+            "chunk_index": 24,
+            "chunk_type": "text",
+            "content": "#### 跟进纪律\n\n- 只跟进明确申请并同意联系的企业。\n\n- 第一次联系围绕企业自己提出的问题，不发送泛化销售资料。\n\n- 先提供判断价值，再提出商业建议。\n\n- 每次沟通明确当前结论；确需下一步时再明确负责人和时间，也可以确认自行应用、观察或本次结束。\n\n- 长期没有负责人、条件或时间表的机会可内部观察、降低投入或结束；低频不代替联系许可，已拒绝联系的对象不能继续推送。\n\n- 在现有获准的事项记录或客户关系管理系统中记录来源组织、授权范围、问题阶段和保密级别；不为套用指引新建一套平行状态。\n\n",
+            "end_at": 3098,
+            "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+            "knowledge_id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+            "match_snippet": "... #### 跟进纪律 - 只跟进明确申请并同意联系的企业。 - 第一次联系围绕企业自己提出的问题，不发送泛化销售资料。 - 先提供判断价值，再提出商业建议。 - 每次沟通明确当前结论；确需下一步时再明确负责人和时间，也可以确认自行应用、观察或本次结束。 - 长期没有负责人、条件或时间表的机会可内部观察、降低投入或结束；低频不代替联系许可，已拒绝联系的对象不能继续推送。 - 在现有获准的事项记录或客户关系管理系统中记录来源组织、授权范围、问题阶段和保密级别；不为套用指引新建一套平行状态。 ...",
+            "parent_chunk_id": "459837f6-b698-4c4b-9f1c-9db9e5a694e0",
+            "role": "match",
+            "seq": 2,
+            "start_at": 2846
+          },
+          {
+            "chunk_id": "2d66319d-2186-4cc9-98c9-b1367ab7e308",
+            "chunk_index": 25,
+            "chunk_type": "text",
+            "content": "#### 与组织方保持正确反馈\n\n组织方需要了解活动是否产生价值，但企业商业秘密和独立交易也必须受到保护。反馈以实际约定、必要范围和可识别性为准。下表“可以反馈”是候选信息，聚合或匿名化不自动产生共享许可；小样本、稀有问题及已知到场名单可能反推企业，应减少细分、合并描述或不反馈该项，不能披露逐家企业的未授权细节。\n\n",
+            "end_at": 3257,
+            "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+            "knowledge_id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+            "parent_chunk_id": "459837f6-b698-4c4b-9f1c-9db9e5a694e0",
+            "role": "context_after",
+            "seq": 3,
+            "start_at": 3098
+          }
+        ],
+        "display_type": "knowledge_chunks_list",
+        "document": {
+          "id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+          "title": "企业自愿联系、资料授权与合作边界.md",
+          "file_name": "企业自愿联系、资料授权与合作边界.md",
+          "file_type": "md",
+          "parse_status": "completed",
+          "created_at": "2026-09-29T04:24:37-04:00",
+          "updated_at": "2026-09-29T04:24:44-04:00"
+        },
+        "fetched_chunks": 3,
+        "knowledge_base": {
+          "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "name": "zhishiku-native-pilot-v1"
+        },
+        "knowledge_id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+        "knowledge_title": "企业自愿联系、资料授权与合作边界.md",
+        "match_count": 1,
+        "query": "拒绝",
+        "total_chunks": 63,
+        "truncated": false
+      }
+    }
+  }
+}

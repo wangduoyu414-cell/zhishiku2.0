@@ -1,0 +1,9 @@
+[
+  "INFO [2026-09-22 03:09:27.452] [279d8713-d5e3-414c-a3dc-1f2984f8b455] knowledgebase_search_fusion.go:17[classifyRetrievalResults] | Retrieval results, engine: sqlite, retriever: vector, count: 99",
+  "INFO [2026-09-22 03:09:27.452] [279d8713-d5e3-414c-a3dc-1f2984f8b455] knowledgebase_search.go:271[HybridSearch] | Result count before fusion: vector=99, keyword=0",
+  "INFO [2026-09-22 03:09:27.495] [5c429a98-51bd-466a-939c-87b2645a2f39] knowledgebase_search_fusion.go:17[classifyRetrievalResults] | Retrieval results, engine: sqlite, retriever: keywords, count: 85",
+  "INFO [2026-09-22 03:09:27.495] [5c429a98-51bd-466a-939c-87b2645a2f39] knowledgebase_search.go:271[HybridSearch] | Result count before fusion: vector=0, keyword=85",
+  "INFO [2026-09-22 03:09:27.566] [dd5d20dc-7b18-4adf-b8be-e541aa28f5db] knowledgebase_search_fusion.go:17[classifyRetrievalResults] | Retrieval results, engine: sqlite, retriever: vector, count: 99",
+  "INFO [2026-09-22 03:09:27.566] [dd5d20dc-7b18-4adf-b8be-e541aa28f5db] knowledgebase_search_fusion.go:17[classifyRetrievalResults] | Retrieval results, engine: sqlite, retriever: keywords, count: 85",
+  "INFO [2026-09-22 03:09:27.566] [dd5d20dc-7b18-4adf-b8be-e541aa28f5db] knowledgebase_search.go:271[HybridSearch] | Result count before fusion: vector=99, keyword=85"
+]

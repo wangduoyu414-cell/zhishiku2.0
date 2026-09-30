@@ -1,0 +1,103 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "old_arguments": {
+        "knowledge_id": "6ab3c430-e733-4649-9899-b2ea8a296d96",
+        "offset": 0,
+        "limit": 12
+      },
+      "new_arguments": {
+        "knowledge_id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+        "offset": 0,
+        "limit": 12
+      },
+      "returned_chunk_count": 12,
+      "content_equal_in_order": true,
+      "old_read_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "new_read_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "content_sha256": "2296947793c4587bed867f8cd8259977918ce1be4ac5786be7abb0c4d430b0f7"
+    },
+    {
+      "old_arguments": {
+        "knowledge_id": "6ab3c430-e733-4649-9899-b2ea8a296d96",
+        "query": "拒绝"
+      },
+      "new_arguments": {
+        "knowledge_id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+        "query": "拒绝"
+      },
+      "returned_chunk_count": 3,
+      "content_equal_in_order": true,
+      "old_read_indices": [
+        23,
+        24,
+        25
+      ],
+      "new_read_indices": [
+        23,
+        24,
+        25
+      ],
+      "content_sha256": "fdd6bdcde347529cec787a6bade6b243e66b686e42841bf8f05ba93fc06263e6"
+    },
+    {
+      "old_arguments": {
+        "knowledge_id": "6ab3c430-e733-4649-9899-b2ea8a296d96",
+        "query": "反馈"
+      },
+      "new_arguments": {
+        "knowledge_id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+        "query": "反馈"
+      },
+      "returned_chunk_count": 7,
+      "content_equal_in_order": true,
+      "old_read_indices": [
+        24,
+        25,
+        26,
+        27,
+        60,
+        61,
+        62
+      ],
+      "new_read_indices": [
+        24,
+        25,
+        26,
+        27,
+        60,
+        61,
+        62
+      ],
+      "content_sha256": "57bbb29897d30ac2694ffba53d9a8253d88b5537854a8095309c6e0682ce3dd8"
+    }
+  ],
+  "scope": "Owner repeated only the three contact-article reads against the new native version. All returned body texts used by the business author are identical. Business generation itself remains the original v1 run; no latest-version rerun claimed."
+}

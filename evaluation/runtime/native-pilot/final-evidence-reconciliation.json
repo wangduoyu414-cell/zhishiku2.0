@@ -1,0 +1,42 @@
+{
+  "reviewed_source_and_snapshot_hashes": 16,
+  "six_business_artifact_hashes_consistent": true,
+  "all_business_processes_exit_zero": true,
+  "all_business_route_checks_pass": true,
+  "all_business_runs_bound_to_v2": true,
+  "report_local_links_checked": 9,
+  "runs": [
+    {
+      "path": "evaluation/results/native_hybrid/T11",
+      "result": "PASS",
+      "answer_sha256": "07653eff7ee9839e1f21842f2a76eab7b55da912f663fd998eacb86f43928710"
+    },
+    {
+      "path": "evaluation/results/native_hybrid/T2",
+      "result": "PASS",
+      "answer_sha256": "5338b8d6551c9677ab7cd43a3275703aa649fd0c64c25e2cc128047932b12dd3"
+    },
+    {
+      "path": "evaluation/results/native_hybrid/T6",
+      "result": "PASS_WITH_READING_SCOPE_OBSERVATION",
+      "answer_sha256": "d77f9448e12c8810aaae8370dff04ce814afda71ba6ae1903c1ac668b59a2c18"
+    },
+    {
+      "path": "evaluation/results/native_hybrid/T7",
+      "result": "PASS",
+      "answer_sha256": "804a9f0948fbd7a8e770e9490efa94777591442251812aa2e48c0ea68f1917af"
+    },
+    {
+      "path": "evaluation/results/native_semantic/T2",
+      "result": "PASS",
+      "answer_sha256": "fc13e0c4c85dc46e9088dd5a426d00946257422f918435680430d443eba85f6a"
+    },
+    {
+      "path": "evaluation/results/native_semantic/T7",
+      "result": "PASS_WITH_READING_SCOPE_OBSERVATION",
+      "answer_sha256": "b24c05e988bfdcdebd8310d10b5a4d509d45ebc11f4e75e97abee37e5517ce7f"
+    }
+  ],
+  "final_skill_note_sha256": "9b24a772602e6506ca58416ce71ef870caa331b30446e1d48f3bcd74689d37c2",
+  "remaining": "v3 wording end-to-end retest, 181 full reviews, strict cue comparison, images, current desktop hotload, WorkBuddy, full-corpus acceptance"
+}

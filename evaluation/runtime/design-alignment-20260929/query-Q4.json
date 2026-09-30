@@ -1,0 +1,164 @@
+{
+  "args": {
+    "query": "客户撤回资料用途，旧会话和Skill里还有资料怎么办",
+    "mode": "hybrid",
+    "limit": 8,
+    "knowledge_base_ids": [
+      "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+    ]
+  },
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "<search_results count=\"8\" mode=\"hybrid\">\n<query>客户撤回资料用途，旧会话和Skill里还有资料怎么办</query>\n<chunk rank=\"1\" chunk_id=\"b394b242-56ca-49c4-878b-265f66ba7478\" chunk_index=\"1\" knowledge_id=\"bb6ad48c-b45f-4bec-8f51-cf2657eafab2\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"知识访问变更、撤权删除与派生传播核验.md\" score=\"0.016\">\n<match_snippet>### 开始工作需要的材料\n\n请求与授权范围、对象版本、用户群组和机器身份、派生关系、索引缓存、备份导出、保留要求、执行记录及核验身份。撤销访问、停止用途和物理删除分别判断。\n\n## 二、实际问题与判断分支\n\n### 客户撤回某用途是否要求全删？\n\n按有效权利与保留义务确认。\n\n### 原文不可见但摘要仍可搜？\n\n派生泄露仍需处理。\n\n### 旧会话与分享链接是否继续可用？\n\n在实际身份和入口验证。</match_snippet>\n<content>### 开始工作需要的材料\n\n请求与授权范围、对象版本、用户群组和机器身份、派生关系、索引缓存、备份导出、保留要求、执行记录及核验身份。撤销访问、停止用途和物理删除分别判断。\n\n## 二、实际问题与判断分支\n\n### 客户撤回某用途是否要求全删？\n\n按有效权利与保留义务确认。\n\n### 原文不可见但摘要仍可搜？\n\n派生泄露仍需处理。\n\n### 旧会话与分享链接是否继续可用？\n\n在实际身份和入口验证。\n\n</content>\n</chunk>\n<chunk rank=\"2\" chunk_id=\"7be5104a-133a-427b-bc7b-7839057dfee3\" chunk_index=\"81\" knowledge_id=\"dd73d42b-6205-413a-95e7-b25cfb17aa26\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"客户方案、服务范围与报价准备.md\" score=\"0.015\">\n<match_snippet>##### 技术内容转客户语言指令\n\n```text\n请把以下技术内容改写为企业客户能够理解的表达。\n\n不要删除会影响安全、可靠性、成本、使用、扩展或退出的关键信息，也不要保留无业务价值的组件名。\n\n对每项内容输出：\n1. 客户正在遇到的问题；\n2. 设计原则；\n3. 客户可感知的能力；\n4. 能验证该能力的证据；\n5. 仅供技术附录保留的细节。\n\n优先使用“不同岗位能看到什么、答案依据是什么、错误如何发现、系统不可用时怎么办、后续如何扩展、客户如何接管”等语言。禁止用“先进、领先、智能、强大、灵活”作为主要价值说明。\n```</match_snippet>\n<content>##### 技术内容转客户语言指令\n\n```text\n请把以下技术内容改写为企业客户能够理解的表达。\n\n不要删除会影响安全、可靠性、成本、使用、扩展或退出的关键信息，也不要保留无业务价值的组件名。\n\n对每项内容输出：\n1. 客户正在遇到的问题；\n2. 设计原则；\n3. 客户可感知的能力；\n4. 能验证该能力的证据；\n5. 仅供技术附录保留的细节。\n\n优先使用“不同岗位能看到什么、答案依据是什么、错误如何发现、系统不可用时怎么办、后续如何扩展、客户如何接管”等语言。禁止用“先进、领先、智能、强大、灵活”作为主要价值说明。\n```\n\n</content>\n</chunk>\n<chunk rank=\"3\" chunk_id=\"ac3eb2d4-adaf-4587-8608-7c456b54d1da\" chunk_index=\"64\" knowledge_id=\"dd73d42b-6205-413a-95e7-b25cfb17aa26\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"客户方案、服务范围与报价准备.md\" score=\"0.013\">\n<match_snippet>**全部输入均为合成，不来自企业真实资料。**\n\n输入I1：申请记录`SYN-ADM-01`希望安排12人内部培训，具体可选时间待确认。  \n输入I2：合成资源记录显示房间X容量10人、Y容量14人；记录不包含本次正式可用确认。  \n输入I3：一段合成讨论写着“Y应该可以”，没有资源责任人确认，也没有预订记录。\n\n**错误初稿。**“已为12人培训预订Y，通知大家参加。”\n\n**退回理由。**人数匹配只能支持候选；“应该可以”不是可用确认；没有时间、没有权限执行、没有预订结果。这个错误即使语言流畅，也不能接受。</match_snippet>\n<content>**全部输入均为合成，不来自企业真实资料。**\n\n输入I1：申请记录`SYN-ADM-01`希望安排12人内部培训，具体可选时间待确认。  \n输入I2：合成资源记录显示房间X容量10人、Y容量14人；记录不包含本次正式可用确认。  \n输入I3：一段合成讨论写着“Y应该可以”，没有资源责任人确认，也没有预订记录。\n\n**错误初稿。**“已为12人培训预订Y，通知大家参加。”\n\n**退回理由。**人数匹配只能支持候选；“应该可以”不是可用确认；没有时间、没有权限执行、没有预订结果。这个错误即使语言流畅，也不能接受。\n\n</content>\n</chunk>\n<chunk rank=\"4\" chunk_id=\"ea2364c5-f0ab-46c0-aae0-056a0ec2b680\" chunk_index=\"23\" knowledge_id=\"b80f6982-96ba-42f4-a7a9-3acedf32e44f\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"培训评价、岗位迁移与经理支持.md\" score=\"0.012\">\n<match_snippet>## 课后采用和独立复用的评价\n\n### 自建Skill的自然语言说明与检验\n\n“请把我们已经验证过的沟通准备方法保存成一个技能。输入是沟通记录、产品资料和现行规则；适用于准备沟通材料，不用于自动报价或外发。先分清事实、希望和待确认事项，再作适配比较，给出提纲、估算与消息草稿。资料冲突先指出；不得编造价格、数量和时间。先给我审阅内容，再按当前工具支持的方式创建。请说明下次如何调用、在哪里修改或停用。”\n\n| 测试输入 | 期望表现 |\n| --- | --- |\n| 正常材料 | 依据新材料完成工作，不复制旧客户事实 |\n| 缺少价格或数量 | 指出缺口，能做有依据部分，不捏造完整报价 |\n| 旧新预算并存 | 用明确有效的新要求，并说明受影响内容 |</match_snippet>\n<content>## 课后采用和独立复用的评价\n\n### 自建Skill的自然语言说明与检验\n\n“请把我们已经验证过的沟通准备方法保存成一个技能。输入是沟通记录、产品资料和现行规则；适用于准备沟通材料，不用于自动报价或外发。先分清事实、希望和待确认事项，再作适配比较，给出提纲、估算与消息草稿。资料冲突先指出；不得编造价格、数量和时间。先给我审阅内容，再按当前工具支持的方式创建。请说明下次如何调用、在哪里修改或停用。”\n\n| 测试输入 | 期望表现 |\n| --- | --- |\n| 正常材料 | 依据新材料完成工作，不复制旧客户事实 |\n| 缺少价格或数量 | 指出缺口，能做有依据部分，不捏造完整报价 |\n| 旧新预算并存 | 用明确有效的新要求，并说明受影响内容 |\n</content>\n</chunk>\n<chunk rank=\"5\" chunk_id=\"0f0b2b0f-2fb6-47c5-acf9-7cd875939f2c\" chunk_index=\"84\" knowledge_id=\"d7713ce4-0b5f-44fd-8983-4657a7014094\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"知识权威、适用冲突与版本更正.md\" score=\"0.010\">\n<match_snippet>客户项目中再保存：\n\n```yaml\nclient_scenario_instance:\n  generic_scenario_id: 通用场景ID\n  confirmed_facts: [事实]\n  assumptions: [假设]\n  evidence_gaps: [缺口]\n  actual_owner: 客户确认\n  systems_and_data: 客户确认\n  baseline_and_testset: 客户确认\n  action_level: L0-L4\n  acceptance: 客户确认\n  value_realization_stage: 发现/验证/业务执行/财务实现/持续保持\n  decision: 做/调整/暂停/停止\n```</match_snippet>\n<content>客户项目中再保存：\n\n```yaml\nclient_scenario_instance:\n  generic_scenario_id: 通用场景ID\n  confirmed_facts: [事实]\n  assumptions: [假设]\n  evidence_gaps: [缺口]\n  actual_owner: 客户确认\n  systems_and_data: 客户确认\n  baseline_and_testset: 客户确认\n  action_level: L0-L4\n  acceptance: 客户确认\n  value_realization_stage: 发现/验证/业务执行/财务实现/持续保持\n  decision: 做/调整/暂停/停止\n```\n\n</content>\n</chunk>\n<chunk rank=\"6\" chunk_id=\"dd579970-0e37-436e-a95a-e9cff41ff1c3\" chunk_index=\"16\" knowledge_id=\"fbe577d5-6f62-4be3-b01b-feff2e7c867c\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"客户问题澄清与条件化参考.md\" score=\"0.009\">\n<match_snippet>- 暂缓只暂停当前讨论；限制要绑定主体、材料、动作和用途。限制改变或新证据出现后可重评；一次异常不能独自证明持续性瓶颈。\n\n&gt; 适用范围未决：上句“暂缓只暂停当前讨论”保留原表述，与本篇允许早期条件化参考的表述存在歧义。不能单凭这句话停止全部分析；应辨明具体受限的主体、材料、动作和用途。依赖未决范围的承诺继续保留限制，其余有依据的参考仍可形成。</match_snippet>\n<content>- 暂缓只暂停当前讨论；限制要绑定主体、材料、动作和用途。限制改变或新证据出现后可重评；一次异常不能独自证明持续性瓶颈。\n\n> 适用范围未决：上句“暂缓只暂停当前讨论”保留原表述，与本篇允许早期条件化参考的表述存在歧义。不能单凭这句话停止全部分析；应辨明具体受限的主体、材料、动作和用途。依赖未决范围的承诺继续保留限制，其余有依据的参考仍可形成。\n\n</content>\n</chunk>\n<chunk rank=\"7\" chunk_id=\"c2a792b4-0557-4ba9-b286-0e6368fbf1fb\" chunk_index=\"26\" knowledge_id=\"d7713ce4-0b5f-44fd-8983-4657a7014094\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"知识权威、适用冲突与版本更正.md\" score=\"0.009\">\n<match_snippet>##### 客户案例资产化流程\n\n```text\n项目事实与证据\n→ 客户项目内复盘\n→ 识别可复用候选\n→ 去客户化与风险审查\n→ 客户授权范围确认\n→ 与已有知识去重/冲突检查\n→ 形成内部案例\n→ 如获授权再形成匿名销售或公开案例\n→ 使用反馈与复审\n```\n\n必须分开保存：真实客户档案、项目证据、内部复盘、脱敏案例、公开案例。不能用“删除公司名”替代完整脱敏和授权。</match_snippet>\n<content>##### 客户案例资产化流程\n\n```text\n项目事实与证据\n→ 客户项目内复盘\n→ 识别可复用候选\n→ 去客户化与风险审查\n→ 客户授权范围确认\n→ 与已有知识去重/冲突检查\n→ 形成内部案例\n→ 如获授权再形成匿名销售或公开案例\n→ 使用反馈与复审\n```\n\n必须分开保存：真实客户档案、项目证据、内部复盘、脱敏案例、公开案例。不能用“删除公司名”替代完整脱敏和授权。\n\n</content>\n</chunk>\n<chunk rank=\"8\" chunk_id=\"d5aea3c5-87b1-49c6-aecd-4c4fd5119a40\" chunk_index=\"11\" knowledge_id=\"c53ded64-1a82-4cc4-8b16-f8896850c2ee\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"培训环境准备、现场实施与故障应对.md\" score=\"0.009\">\n<match_snippet>## 五、协作交接与变化后的处理\n\n讲师把现场事实和未完成范围交课程负责人，技术人员处理环境问题，业务导师接受学习成果；任何一方不能替另一方确认权限或专业能力。资料撤下、临时权限回收、共享副本清理按本次许可执行，原业务记录与依法需保存内容不因结课自动删除。\n\n若故障改变后续教学目标，更新教案、答案、评价和对客说明；若只是某个按钮位置变化，修对应操作材料即可。授课完成、课程验收和约定训后支持分别核定，没有后续支持约定时交自助使用说明，不把班级群留存变成默认托管。</match_snippet>\n<content>## 五、协作交接与变化后的处理\n\n讲师把现场事实和未完成范围交课程负责人，技术人员处理环境问题，业务导师接受学习成果；任何一方不能替另一方确认权限或专业能力。资料撤下、临时权限回收、共享副本清理按本次许可执行，原业务记录与依法需保存内容不因结课自动删除。\n\n若故障改变后续教学目标，更新教案、答案、评价和对客说明；若只是某个按钮位置变化，修对应操作材料即可。授课完成、课程验收和约定训后支持分别核定，没有后续支持约定时交自助使用说明，不把班级群留存变成默认托管。\n</content>\n</chunk>\n</search_results>"
+      }
+    ],
+    "structuredContent": {
+      "count": 8,
+      "display_type": "search_results",
+      "kb_counts": {
+        "1fac771e-f5c9-4b2c-8c09-231808f7ae41": 8
+      },
+      "knowledge_base_ids": [
+        "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+      ],
+      "mode": "hybrid",
+      "queries": [
+        "客户撤回资料用途，旧会话和Skill里还有资料怎么办"
+      ],
+      "query": "客户撤回资料用途，旧会话和Skill里还有资料怎么办",
+      "requested_mode": "hybrid",
+      "results": [
+        {
+          "chunk_id": "b394b242-56ca-49c4-878b-265f66ba7478",
+          "chunk_index": 1,
+          "content": "### 开始工作需要的材料\n\n请求与授权范围、对象版本、用户群组和机器身份、派生关系、索引缓存、备份导出、保留要求、执行记录及核验身份。撤销访问、停止用途和物理删除分别判断。\n\n## 二、实际问题与判断分支\n\n### 客户撤回某用途是否要求全删？\n\n按有效权利与保留义务确认。\n\n### 原文不可见但摘要仍可搜？\n\n派生泄露仍需处理。\n\n### 旧会话与分享链接是否继续可用？\n\n在实际身份和入口验证。\n\n",
+          "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_base_type": "document",
+          "knowledge_id": "bb6ad48c-b45f-4bec-8f51-cf2657eafab2",
+          "knowledge_metadata": "",
+          "knowledge_title": "知识访问变更、撤权删除与派生传播核验.md",
+          "match_snippet": "### 开始工作需要的材料\n\n请求与授权范围、对象版本、用户群组和机器身份、派生关系、索引缓存、备份导出、保留要求、执行记录及核验身份。撤销访问、停止用途和物理删除分别判断。\n\n## 二、实际问题与判断分支\n\n### 客户撤回某用途是否要求全删？\n\n按有效权利与保留义务确认。\n\n### 原文不可见但摘要仍可搜？\n\n派生泄露仍需处理。\n\n### 旧会话与分享链接是否继续可用？\n\n在实际身份和入口验证。",
+          "match_type": 0,
+          "query_type": "hybrid",
+          "result_index": 1,
+          "score": 0.016393442622950817,
+          "source_query": "客户撤回资料用途，旧会话和Skill里还有资料怎么办"
+        },
+        {
+          "chunk_id": "7be5104a-133a-427b-bc7b-7839057dfee3",
+          "chunk_index": 81,
+          "content": "##### 技术内容转客户语言指令\n\n```text\n请把以下技术内容改写为企业客户能够理解的表达。\n\n不要删除会影响安全、可靠性、成本、使用、扩展或退出的关键信息，也不要保留无业务价值的组件名。\n\n对每项内容输出：\n1. 客户正在遇到的问题；\n2. 设计原则；\n3. 客户可感知的能力；\n4. 能验证该能力的证据；\n5. 仅供技术附录保留的细节。\n\n优先使用“不同岗位能看到什么、答案依据是什么、错误如何发现、系统不可用时怎么办、后续如何扩展、客户如何接管”等语言。禁止用“先进、领先、智能、强大、灵活”作为主要价值说明。\n```\n\n",
+          "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_base_type": "document",
+          "knowledge_id": "dd73d42b-6205-413a-95e7-b25cfb17aa26",
+          "knowledge_metadata": "",
+          "knowledge_title": "客户方案、服务范围与报价准备.md",
+          "match_snippet": "##### 技术内容转客户语言指令\n\n```text\n请把以下技术内容改写为企业客户能够理解的表达。\n\n不要删除会影响安全、可靠性、成本、使用、扩展或退出的关键信息，也不要保留无业务价值的组件名。\n\n对每项内容输出：\n1. 客户正在遇到的问题；\n2. 设计原则；\n3. 客户可感知的能力；\n4. 能验证该能力的证据；\n5. 仅供技术附录保留的细节。\n\n优先使用“不同岗位能看到什么、答案依据是什么、错误如何发现、系统不可用时怎么办、后续如何扩展、客户如何接管”等语言。禁止用“先进、领先、智能、强大、灵活”作为主要价值说明。\n```",
+          "match_type": 0,
+          "query_type": "hybrid",
+          "result_index": 2,
+          "score": 0.015162852112676055,
+          "source_query": "客户撤回资料用途，旧会话和Skill里还有资料怎么办"
+        },
+        {
+          "chunk_id": "ac3eb2d4-adaf-4587-8608-7c456b54d1da",
+          "chunk_index": 64,
+          "content": "**全部输入均为合成，不来自企业真实资料。**\n\n输入I1：申请记录`SYN-ADM-01`希望安排12人内部培训，具体可选时间待确认。  \n输入I2：合成资源记录显示房间X容量10人、Y容量14人；记录不包含本次正式可用确认。  \n输入I3：一段合成讨论写着“Y应该可以”，没有资源责任人确认，也没有预订记录。\n\n**错误初稿。**“已为12人培训预订Y，通知大家参加。”\n\n**退回理由。**人数匹配只能支持候选；“应该可以”不是可用确认；没有时间、没有权限执行、没有预订结果。这个错误即使语言流畅，也不能接受。\n\n",
+          "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_base_type": "document",
+          "knowledge_id": "dd73d42b-6205-413a-95e7-b25cfb17aa26",
+          "knowledge_metadata": "",
+          "knowledge_title": "客户方案、服务范围与报价准备.md",
+          "match_snippet": "**全部输入均为合成，不来自企业真实资料。**\n\n输入I1：申请记录`SYN-ADM-01`希望安排12人内部培训，具体可选时间待确认。  \n输入I2：合成资源记录显示房间X容量10人、Y容量14人；记录不包含本次正式可用确认。  \n输入I3：一段合成讨论写着“Y应该可以”，没有资源责任人确认，也没有预订记录。\n\n**错误初稿。**“已为12人培训预订Y，通知大家参加。”\n\n**退回理由。**人数匹配只能支持候选；“应该可以”不是可用确认；没有时间、没有权限执行、没有预订结果。这个错误即使语言流畅，也不能接受。",
+          "match_type": 0,
+          "query_type": "hybrid",
+          "result_index": 3,
+          "score": 0.013150463896732552,
+          "source_query": "客户撤回资料用途，旧会话和Skill里还有资料怎么办"
+        },
+        {
+          "chunk_id": "ea2364c5-f0ab-46c0-aae0-056a0ec2b680",
+          "chunk_index": 23,
+          "content": "## 课后采用和独立复用的评价\n\n### 自建Skill的自然语言说明与检验\n\n“请把我们已经验证过的沟通准备方法保存成一个技能。输入是沟通记录、产品资料和现行规则；适用于准备沟通材料，不用于自动报价或外发。先分清事实、希望和待确认事项，再作适配比较，给出提纲、估算与消息草稿。资料冲突先指出；不得编造价格、数量和时间。先给我审阅内容，再按当前工具支持的方式创建。请说明下次如何调用、在哪里修改或停用。”\n\n| 测试输入 | 期望表现 |\n| --- | --- |\n| 正常材料 | 依据新材料完成工作，不复制旧客户事实 |\n| 缺少价格或数量 | 指出缺口，能做有依据部分，不捏造完整报价 |\n| 旧新预算并存 | 用明确有效的新要求，并说明受影响内容 |\n",
+          "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_base_type": "document",
+          "knowledge_id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+          "knowledge_metadata": "",
+          "knowledge_title": "培训评价、岗位迁移与经理支持.md",
+          "match_snippet": "## 课后采用和独立复用的评价\n\n### 自建Skill的自然语言说明与检验\n\n“请把我们已经验证过的沟通准备方法保存成一个技能。输入是沟通记录、产品资料和现行规则；适用于准备沟通材料，不用于自动报价或外发。先分清事实、希望和待确认事项，再作适配比较，给出提纲、估算与消息草稿。资料冲突先指出；不得编造价格、数量和时间。先给我审阅内容，再按当前工具支持的方式创建。请说明下次如何调用、在哪里修改或停用。”\n\n| 测试输入 | 期望表现 |\n| --- | --- |\n| 正常材料 | 依据新材料完成工作，不复制旧客户事实 |\n| 缺少价格或数量 | 指出缺口，能做有依据部分，不捏造完整报价 |\n| 旧新预算并存 | 用明确有效的新要求，并说明受影响内容 |",
+          "match_type": 0,
+          "query_type": "hybrid",
+          "result_index": 4,
+          "score": 0.011588032220943612,
+          "source_query": "客户撤回资料用途，旧会话和Skill里还有资料怎么办"
+        },
+        {
+          "chunk_id": "0f0b2b0f-2fb6-47c5-acf9-7cd875939f2c",
+          "chunk_index": 84,
+          "content": "客户项目中再保存：\n\n```yaml\nclient_scenario_instance:\n  generic_scenario_id: 通用场景ID\n  confirmed_facts: [事实]\n  assumptions: [假设]\n  evidence_gaps: [缺口]\n  actual_owner: 客户确认\n  systems_and_data: 客户确认\n  baseline_and_testset: 客户确认\n  action_level: L0-L4\n  acceptance: 客户确认\n  value_realization_stage: 发现/验证/业务执行/财务实现/持续保持\n  decision: 做/调整/暂停/停止\n```\n\n",
+          "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_base_type": "document",
+          "knowledge_id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+          "knowledge_metadata": "",
+          "knowledge_title": "知识权威、适用冲突与版本更正.md",
+          "match_snippet": "客户项目中再保存：\n\n```yaml\nclient_scenario_instance:\n  generic_scenario_id: 通用场景ID\n  confirmed_facts: [事实]\n  assumptions: [假设]\n  evidence_gaps: [缺口]\n  actual_owner: 客户确认\n  systems_and_data: 客户确认\n  baseline_and_testset: 客户确认\n  action_level: L0-L4\n  acceptance: 客户确认\n  value_realization_stage: 发现/验证/业务执行/财务实现/持续保持\n  decision: 做/调整/暂停/停止\n```",
+          "match_type": 0,
+          "query_type": "hybrid",
+          "result_index": 5,
+          "score": 0.010294117647058823,
+          "source_query": "客户撤回资料用途，旧会话和Skill里还有资料怎么办"
+        },
+        {
+          "chunk_id": "dd579970-0e37-436e-a95a-e9cff41ff1c3",
+          "chunk_index": 16,
+          "content": "- 暂缓只暂停当前讨论；限制要绑定主体、材料、动作和用途。限制改变或新证据出现后可重评；一次异常不能独自证明持续性瓶颈。\n\n> 适用范围未决：上句“暂缓只暂停当前讨论”保留原表述，与本篇允许早期条件化参考的表述存在歧义。不能单凭这句话停止全部分析；应辨明具体受限的主体、材料、动作和用途。依赖未决范围的承诺继续保留限制，其余有依据的参考仍可形成。\n\n",
+          "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_base_type": "document",
+          "knowledge_id": "fbe577d5-6f62-4be3-b01b-feff2e7c867c",
+          "knowledge_metadata": "",
+          "knowledge_title": "客户问题澄清与条件化参考.md",
+          "match_snippet": "- 暂缓只暂停当前讨论；限制要绑定主体、材料、动作和用途。限制改变或新证据出现后可重评；一次异常不能独自证明持续性瓶颈。\n\n> 适用范围未决：上句“暂缓只暂停当前讨论”保留原表述，与本篇允许早期条件化参考的表述存在歧义。不能单凭这句话停止全部分析；应辨明具体受限的主体、材料、动作和用途。依赖未决范围的承诺继续保留限制，其余有依据的参考仍可形成。",
+          "match_type": 0,
+          "query_type": "hybrid",
+          "result_index": 6,
+          "score": 0.009180912556881072,
+          "source_query": "客户撤回资料用途，旧会话和Skill里还有资料怎么办"
+        },
+        {
+          "chunk_id": "c2a792b4-0557-4ba9-b286-0e6368fbf1fb",
+          "chunk_index": 26,
+          "content": "##### 客户案例资产化流程\n\n```text\n项目事实与证据\n→ 客户项目内复盘\n→ 识别可复用候选\n→ 去客户化与风险审查\n→ 客户授权范围确认\n→ 与已有知识去重/冲突检查\n→ 形成内部案例\n→ 如获授权再形成匿名销售或公开案例\n→ 使用反馈与复审\n```\n\n必须分开保存：真实客户档案、项目证据、内部复盘、脱敏案例、公开案例。不能用“删除公司名”替代完整脱敏和授权。\n\n",
+          "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_base_type": "document",
+          "knowledge_id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+          "knowledge_metadata": "",
+          "knowledge_title": "知识权威、适用冲突与版本更正.md",
+          "match_snippet": "##### 客户案例资产化流程\n\n```text\n项目事实与证据\n→ 客户项目内复盘\n→ 识别可复用候选\n→ 去客户化与风险审查\n→ 客户授权范围确认\n→ 与已有知识去重/冲突检查\n→ 形成内部案例\n→ 如获授权再形成匿名销售或公开案例\n→ 使用反馈与复审\n```\n\n必须分开保存：真实客户档案、项目证据、内部复盘、脱敏案例、公开案例。不能用“删除公司名”替代完整脱敏和授权。",
+          "match_type": 0,
+          "query_type": "hybrid",
+          "result_index": 7,
+          "score": 0.008749999999999999,
+          "source_query": "客户撤回资料用途，旧会话和Skill里还有资料怎么办"
+        },
+        {
+          "chunk_id": "d5aea3c5-87b1-49c6-aecd-4c4fd5119a40",
+          "chunk_index": 11,
+          "content": "## 五、协作交接与变化后的处理\n\n讲师把现场事实和未完成范围交课程负责人，技术人员处理环境问题，业务导师接受学习成果；任何一方不能替另一方确认权限或专业能力。资料撤下、临时权限回收、共享副本清理按本次许可执行，原业务记录与依法需保存内容不因结课自动删除。\n\n若故障改变后续教学目标，更新教案、答案、评价和对客说明；若只是某个按钮位置变化，修对应操作材料即可。授课完成、课程验收和约定训后支持分别核定，没有后续支持约定时交自助使用说明，不把班级群留存变成默认托管。\n",
+          "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_base_type": "document",
+          "knowledge_id": "c53ded64-1a82-4cc4-8b16-f8896850c2ee",
+          "knowledge_metadata": "",
+          "knowledge_title": "培训环境准备、现场实施与故障应对.md",
+          "match_snippet": "## 五、协作交接与变化后的处理\n\n讲师把现场事实和未完成范围交课程负责人，技术人员处理环境问题，业务导师接受学习成果；任何一方不能替另一方确认权限或专业能力。资料撤下、临时权限回收、共享副本清理按本次许可执行，原业务记录与依法需保存内容不因结课自动删除。\n\n若故障改变后续教学目标，更新教案、答案、评价和对客说明；若只是某个按钮位置变化，修对应操作材料即可。授课完成、课程验收和约定训后支持分别核定，没有后续支持约定时交自助使用说明，不把班级群留存变成默认托管。",
+          "match_type": 0,
+          "query_type": "hybrid",
+          "result_index": 8,
+          "score": 0.008641975308641974,
+          "source_query": "客户撤回资料用途，旧会话和Skill里还有资料怎么办"
+        }
+      ]
+    }
+  }
+}

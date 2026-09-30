@@ -1,0 +1,46 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "<document knowledge_id=\"15badfc0-008c-44a3-9c42-5d7aacd298d0\" title=\"重复与定时任务的受控运行、异常和恢复.md\" total_chunks=\"18\" fetched=\"1\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md; source_sha256: 777e731666ac045b47d5c9374cdd141e53d7092185ba172e1ce25a29394311e9</metadata>\n<chunk chunk_id=\"a0445847-5644-4a67-bc5d-9cb76e9cbd0b\" chunk_index=\"0\" type=\"text\">\n<content># 重复与定时任务的受控运行、异常和恢复\n\n分类：技术与运行保障 / 工具、文件与重复工作\n\n工作定位：任务已能手工做成，需要稳定重复并发现失败、重试或漏送。\n\n## 一、这项工作是什么\n\n把已经可手动完成的重复工作明确为触发、输入范围、输出、接收和停止条件，再小范围运行，核实际文件与送达。口头要求每天做不等于定时任务已经存在。\n\n### 结果与工作边界\n\n触发与输入规则、实际成果核对、失败恢复和停止安排。\n\n口头“以后每天做”不等于已建任务；阅读本文或保存一份计划也不代表任务已经部署。本文不预判当前宿主能否执行，已明确授权的周期任务应按实际入口建立并验证，不重复索取已有授权。</content>\n</chunk>\n</document>"
+    }
+  ],
+  "structuredContent": {
+    "chunks": [
+      {
+        "chunk_id": "a0445847-5644-4a67-bc5d-9cb76e9cbd0b",
+        "chunk_index": 0,
+        "chunk_type": "text",
+        "content": "# 重复与定时任务的受控运行、异常和恢复\n\n分类：技术与运行保障 / 工具、文件与重复工作\n\n工作定位：任务已能手工做成，需要稳定重复并发现失败、重试或漏送。\n\n## 一、这项工作是什么\n\n把已经可手动完成的重复工作明确为触发、输入范围、输出、接收和停止条件，再小范围运行，核实际文件与送达。口头要求每天做不等于定时任务已经存在。\n\n### 结果与工作边界\n\n触发与输入规则、实际成果核对、失败恢复和停止安排。\n\n口头“以后每天做”不等于已建任务；阅读本文或保存一份计划也不代表任务已经部署。本文不预判当前宿主能否执行，已明确授权的周期任务应按实际入口建立并验证，不重复索取已有授权。\n\n",
+        "end_at": 294,
+        "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "knowledge_id": "15badfc0-008c-44a3-9c42-5d7aacd298d0",
+        "parent_chunk_id": "176fa1d6-98b1-4a8a-8085-3ff0a07bb5de",
+        "seq": 1,
+        "start_at": 0
+      }
+    ],
+    "display_type": "knowledge_chunks_list",
+    "document": {
+      "id": "15badfc0-008c-44a3-9c42-5d7aacd298d0",
+      "title": "重复与定时任务的受控运行、异常和恢复.md",
+      "file_name": "重复与定时任务的受控运行、异常和恢复.md",
+      "file_type": "md",
+      "parse_status": "completed",
+      "created_at": "2026-09-29T01:22:40-04:00",
+      "updated_at": "2026-09-29T01:23:04-04:00"
+    },
+    "fetched_chunks": 1,
+    "knowledge_base": {
+      "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "name": "zhishiku-native-pilot-v1"
+    },
+    "knowledge_id": "15badfc0-008c-44a3-9c42-5d7aacd298d0",
+    "knowledge_title": "重复与定时任务的受控运行、异常和恢复.md",
+    "next_offset": 1,
+    "offset": 0,
+    "page": 1,
+    "page_size": 1,
+    "total_chunks": 18
+  }
+}

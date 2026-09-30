@@ -1,0 +1,167 @@
+[
+  {
+    "source_path": "knowledge-source/current/场景正文/记录核对与差异调查.md",
+    "snapshot_path": "evaluation/corpora/pilot-20260922/场景正文/记录核对与差异调查.md",
+    "sha256": "75a41909f5d79403c4d139c3244c5fb51e49844c7a67db1c09e12c76e345bdb4",
+    "review_status": "full_text_reviewed_with_changes",
+    "use_status": "reviewed_for_current_reference",
+    "upload_http_status": 200,
+    "upload_response": {
+      "data": {
+        "id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+        "tenant_id": 1,
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "tags": null,
+        "type": "file",
+        "title": "记录核对与差异调查.md",
+        "description": "",
+        "source": "",
+        "channel": "api",
+        "parse_status": "pending",
+        "pending_subtasks_count": 0,
+        "summary_status": "none",
+        "enable_status": "disabled",
+        "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+        "file_name": "记录核对与差异调查.md",
+        "folder_path": "",
+        "file_type": "md",
+        "file_size": 30677,
+        "file_hash": "5d96c81e3df010a86ee12243f8d34e69",
+        "file_path": "resource://S4tBMDo_u0A3HvruZ0ee0Q",
+        "storage_size": 0,
+        "metadata": {
+          "process_overrides": {
+            "enable_multimodel": false,
+            "graph_enabled": false,
+            "question_generation_config": {
+              "enabled": false,
+              "question_count": 0
+            },
+            "summary_enabled": false
+          },
+          "source_path": "knowledge-source/current/场景正文/记录核对与差异调查.md",
+          "source_sha256": "75a41909f5d79403c4d139c3244c5fb51e49844c7a67db1c09e12c76e345bdb4"
+        },
+        "custom_metadata": {},
+        "last_faq_import_result": null,
+        "created_at": "2026-09-22T03:08:24.647591-04:00",
+        "updated_at": "2026-09-22T03:08:24.647591-04:00",
+        "processed_at": null,
+        "error_message": "",
+        "deleted_at": null,
+        "knowledge_base_name": ""
+      },
+      "success": true
+    }
+  },
+  {
+    "source_path": "knowledge-source/current/场景正文/期间关账协调.md",
+    "snapshot_path": "evaluation/corpora/pilot-20260922/场景正文/期间关账协调.md",
+    "sha256": "580785279b3acd2a18ed17f37b1f8b9aef784dafbe3975cc5a95c03a381c164f",
+    "review_status": "full_text_reviewed_with_changes",
+    "use_status": "reviewed_for_current_reference",
+    "upload_http_status": 200,
+    "upload_response": {
+      "data": {
+        "id": "19d577d0-6843-4771-9157-10a7a93aec3e",
+        "tenant_id": 1,
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "tags": null,
+        "type": "file",
+        "title": "期间关账协调.md",
+        "description": "",
+        "source": "",
+        "channel": "api",
+        "parse_status": "pending",
+        "pending_subtasks_count": 0,
+        "summary_status": "none",
+        "enable_status": "disabled",
+        "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+        "file_name": "期间关账协调.md",
+        "folder_path": "",
+        "file_type": "md",
+        "file_size": 12305,
+        "file_hash": "6785da328fab28de84d9515f0527ec25",
+        "file_path": "resource://N5vPXPRWh_n5AcHHzBmkhg",
+        "storage_size": 0,
+        "metadata": {
+          "process_overrides": {
+            "enable_multimodel": false,
+            "graph_enabled": false,
+            "question_generation_config": {
+              "enabled": false,
+              "question_count": 0
+            },
+            "summary_enabled": false
+          },
+          "source_path": "knowledge-source/current/场景正文/期间关账协调.md",
+          "source_sha256": "580785279b3acd2a18ed17f37b1f8b9aef784dafbe3975cc5a95c03a381c164f"
+        },
+        "custom_metadata": {},
+        "last_faq_import_result": null,
+        "created_at": "2026-09-22T03:08:24.665245-04:00",
+        "updated_at": "2026-09-22T03:08:24.665245-04:00",
+        "processed_at": null,
+        "error_message": "",
+        "deleted_at": null,
+        "knowledge_base_name": ""
+      },
+      "success": true
+    }
+  },
+  {
+    "source_path": "knowledge-source/current/框架正文/客户问题澄清与条件化参考.md",
+    "snapshot_path": "evaluation/corpora/pilot-20260922/框架正文/客户问题澄清与条件化参考.md",
+    "sha256": "911e37375f059b89f4808729fa73eeedc7c5baedd609031a279c2283412f6282",
+    "review_status": "full_text_reviewed_with_changes",
+    "use_status": "qualified_with_unresolved_rule",
+    "upload_http_status": 200,
+    "upload_response": {
+      "data": {
+        "id": "fbe577d5-6f62-4be3-b01b-feff2e7c867c",
+        "tenant_id": 1,
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "tags": null,
+        "type": "file",
+        "title": "客户问题澄清与条件化参考.md",
+        "description": "",
+        "source": "",
+        "channel": "api",
+        "parse_status": "pending",
+        "pending_subtasks_count": 0,
+        "summary_status": "none",
+        "enable_status": "disabled",
+        "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+        "file_name": "客户问题澄清与条件化参考.md",
+        "folder_path": "",
+        "file_type": "md",
+        "file_size": 22569,
+        "file_hash": "9ca0213ed58d620592518319b87564cc",
+        "file_path": "resource://tMBlqwSKLzTOSb3pulF97g",
+        "storage_size": 0,
+        "metadata": {
+          "process_overrides": {
+            "enable_multimodel": false,
+            "graph_enabled": false,
+            "question_generation_config": {
+              "enabled": false,
+              "question_count": 0
+            },
+            "summary_enabled": false
+          },
+          "source_path": "knowledge-source/current/框架正文/客户问题澄清与条件化参考.md",
+          "source_sha256": "911e37375f059b89f4808729fa73eeedc7c5baedd609031a279c2283412f6282"
+        },
+        "custom_metadata": {},
+        "last_faq_import_result": null,
+        "created_at": "2026-09-22T03:08:24.670247-04:00",
+        "updated_at": "2026-09-22T03:08:24.670247-04:00",
+        "processed_at": null,
+        "error_message": "",
+        "deleted_at": null,
+        "knowledge_base_name": ""
+      },
+      "success": true
+    }
+  }
+]

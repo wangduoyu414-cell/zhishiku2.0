@@ -1,0 +1,17 @@
+{
+  "data": {
+    "task_id": "kg_move_1_1790659354523_9e661ee1_1fac771ef5c",
+    "source_kb_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+    "target_kb_id": "c051c9ea-14ff-4ab6-875a-fcc71bf0de65",
+    "status": "completed",
+    "progress": 100,
+    "total": 1,
+    "processed": 1,
+    "failed": 0,
+    "message": "Moved 1/1 knowledge items",
+    "error": "",
+    "created_at": 0,
+    "updated_at": 1790659354
+  },
+  "success": true
+}

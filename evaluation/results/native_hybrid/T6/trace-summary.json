@@ -1,0 +1,235 @@
+{
+  "run": "evaluation/results/native_hybrid/T6",
+  "actual_route": "native_hybrid_reviewed_with_existing_cues",
+  "exit_code": 0,
+  "answer_sha256": "d77f9448e12c8810aaae8370dff04ce814afda71ba6ae1903c1ac668b59a2c18",
+  "wall_seconds": 339.737808541,
+  "commands_for_review": [
+    {
+      "command": "/bin/zsh -lc 'cat /Users/code/zhishiku2.0/.agents/skills/enterprise-ai-content-dialogue/SKILL.md /Users/code/zhishiku2.0/.agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-work-contract.md /Users/code/zhishiku2.0/.agents/skills/enterprise-ai-content-dialogue/references/research-and-evidence.md /Users/code/zhishiku2.0/.agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-knowledge-access.md /Users/code/zhishiku2.0/.agents/skills/enterprise-ai-content-dialogue/references/writing-and-revision.md'",
+      "exit_code": 0
+    },
+    {
+      "command": "/bin/zsh -lc 'cat /Users/code/zhishiku2.0/.agents/skills/enterprise-ai-content-dialogue/references/research-and-evidence.md /Users/code/zhishiku2.0/.agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-knowledge-access.md'",
+      "exit_code": 0
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '100,220p' /Users/code/zhishiku2.0/.agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-work-contract.md\"",
+      "exit_code": 0
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '80,105p' /Users/code/zhishiku2.0/.agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-work-contract.md\"",
+      "exit_code": 0
+    }
+  ],
+  "mcp_calls": [
+    {
+      "server": "weknora_pilot",
+      "tool": "list_knowledge_bases",
+      "arguments": {},
+      "status": "completed",
+      "error": null,
+      "structured": {},
+      "returned_chunk_ids": [],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "search_knowledge",
+      "arguments": {
+        "query": "厂商自报20条咨询平均起草时间从12分钟降到5分钟，没测复核发送异常，如何判断可借鉴范围",
+        "mode": "hybrid",
+        "limit": 10,
+        "knowledge_base_ids": [
+          "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+        ]
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "requested_mode": "hybrid",
+        "mode": "hybrid",
+        "count": 10
+      },
+      "returned_chunk_ids": [],
+      "search_source_titles": [
+        "最低充分路线与工作包裁剪.md",
+        "教案、示范、练习与现场交付.md",
+        "客户方案、服务范围与报价准备.md",
+        "经营问题辨认、行业差异与跨部门协作.md",
+        "客户问题澄清与条件化参考.md",
+        "记录核对与差异调查.md",
+        "内容对话、研究组织与局部改稿.md",
+        "内容事实源、商业主张与素材权利校核.md"
+      ]
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "369cbf15-280f-4600-acbc-b524864a5cc8",
+        "offset": 0,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "369cbf15-280f-4600-acbc-b524864a5cc8",
+        "knowledge_title": "内容对话、研究组织与局部改稿.md",
+        "offset": 0,
+        "next_offset": 20,
+        "fetched_chunks": 20,
+        "total_chunks": 34
+      },
+      "returned_chunk_ids": [
+        "1ac59064-85f3-4c06-b8d0-c202c974f300",
+        "bf24c445-0d13-4a4d-a62d-17eeda19043f",
+        "67eb1774-f978-4b6f-9a4e-2e3b1d467327",
+        "5f344e19-2798-4d0e-87ed-54c59b10420e",
+        "ac29a6e8-ee74-44ba-9441-cbcf7b9ebf1b",
+        "ad01867b-9e37-4013-8d83-14a6f5e4df64",
+        "63ead39a-5fc8-42a7-99df-06b90f8e8313",
+        "8ee77908-74ab-4d74-8220-5c78c303d2c8",
+        "25fd5967-dabf-4dec-aeda-1d483e124d9b",
+        "37bde033-e1a8-4553-ad11-acfe6d02e0a9",
+        "119c407e-e377-423d-ab62-10ab6834a7c5",
+        "deb41655-4a17-4b79-abbd-df4fe7be908e",
+        "d47acc43-0713-4c16-a76f-df16d046498e",
+        "e917d93a-394d-4e47-b246-76d9ab1f5bff",
+        "91b8517f-b470-424e-aad5-228cd1b6faf1",
+        "7f55a4a3-035f-4d24-9255-68681b821228",
+        "4ea23321-8cdf-4e61-99da-ba57d61106f3",
+        "cfd9fab9-8905-497d-b2bc-e91fc633acf0",
+        "71f0388e-b04d-4477-973b-d24315cb6232",
+        "827ce1da-5db9-4c82-8e56-963a1c9625a8"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "a9920c90-d524-4596-b5f2-e9e741e6f717",
+        "offset": 0,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "a9920c90-d524-4596-b5f2-e9e741e6f717",
+        "knowledge_title": "内容事实源、商业主张与素材权利校核.md",
+        "offset": 0,
+        "fetched_chunks": 15,
+        "total_chunks": 15
+      },
+      "returned_chunk_ids": [
+        "173a668e-cb13-47db-881f-1993a7a01972",
+        "af035e8f-45de-4396-b145-85f8092ffd40",
+        "2a441192-2fee-4c3d-85fe-64f6eb9d98a1",
+        "45727928-5221-4a57-b206-ae1cbee24a6a",
+        "f7660a08-9cda-4d4e-8567-4386d821af5a",
+        "31796312-6825-4c31-9fbb-2d966c4d6a55",
+        "1038ea2c-1f37-4ee7-9601-845f5f62ae41",
+        "0460aa00-1937-45dd-bec8-8804cd4e59ab",
+        "a8491bec-93ef-4868-a9ac-1bb4ba71fb6c",
+        "99942862-b7d6-4b31-a64c-00ee253d8741",
+        "2012ed8e-24c9-4914-853a-b77ccf5f2747",
+        "a68df08b-460d-4684-841d-e8c203d58dc2",
+        "db934799-8345-4e5a-8619-7857e4994d85",
+        "8d64eb99-181f-443d-8375-0d0bcd27c38e",
+        "00f6409e-51b3-4231-b34f-3d6a09e0cb72"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "search_knowledge",
+      "arguments": {
+        "query": "外部案例研究如何区分厂商自报与自有交付，检查样本基线、替代解释和迁移条件",
+        "mode": "hybrid",
+        "limit": 10,
+        "knowledge_base_ids": [
+          "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+        ]
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "requested_mode": "hybrid",
+        "mode": "hybrid",
+        "count": 10
+      },
+      "returned_chunk_ids": [],
+      "search_source_titles": [
+        "教案、示范、练习与现场交付.md",
+        "经营问题辨认、行业差异与跨部门协作.md",
+        "内容事实源、商业主张与素材权利校核.md"
+      ]
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+        "query": "从局部省时到整体更忙",
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+        "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+        "fetched_chunks": 3,
+        "total_chunks": 2121,
+        "truncated": false
+      },
+      "returned_chunk_ids": [
+        "6042a872-ab33-4d4d-b670-8d8beca9f7c6",
+        "431edff8-cea9-43f2-95cf-6a8c7e200371",
+        "107dc700-2507-4204-932c-f13abb06bd53"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+        "query": "案例数字的使用纪律",
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+        "knowledge_title": "教案、示范、练习与现场交付.md",
+        "fetched_chunks": 3,
+        "total_chunks": 356,
+        "truncated": false
+      },
+      "returned_chunk_ids": [
+        "2e16d2ae-4760-4f69-8e38-ea6c7b2c2482",
+        "9f11c134-a8af-4199-b0ac-c032377d9074",
+        "b9d673bb-651c-4334-8e22-73b6ece5a715"
+      ],
+      "search_source_titles": []
+    }
+  ],
+  "usage": {
+    "input_tokens": 498472,
+    "cached_input_tokens": 418048,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 7611,
+    "reasoning_output_tokens": 4742
+  },
+  "event_errors": [],
+  "mechanical_checks": {
+    "only_scoped_native_mcp": true,
+    "tools_within_experiment": true,
+    "search_mode_and_limit": true,
+    "mode_returned_without_fallback": true,
+    "call_budget": true,
+    "mcp_completed_without_error": true
+  },
+  "limitation": "Local read permissions were constrained by prompt and assessed from command trace, not a separate OS filesystem sandbox. Backend model identity not attested. Business quality requires rubric review."
+}

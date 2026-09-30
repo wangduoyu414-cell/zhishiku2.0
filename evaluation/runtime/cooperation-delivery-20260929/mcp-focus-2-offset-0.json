@@ -1,0 +1,87 @@
+{
+  "tool": "read_document",
+  "arguments": {
+    "knowledge_id": "e79406f5-ed90-46b5-bc75-75025c0977a5",
+    "query": "一次合作的标准交付包",
+    "offset": 0,
+    "limit": 20
+  },
+  "started_epoch": 1790669462.445778,
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 11,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "<document knowledge_id=\"e79406f5-ed90-46b5-bc75-75025c0977a5\" title=\"公共活动设计与完整执行工具.md\" total_chunks=\"52\" fetched=\"3\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/框架正文/公共活动设计与完整执行工具.md; source_sha256: 00ea3eb81ea24f82df48c632e291b8e335cc76cda4b218af7336f0d817786a7b</metadata>\n<query>一次合作的标准交付包</query>\n<chunk chunk_id=\"304d31ad-a6a4-4428-8f3a-cad1f5cb866c\" chunk_index=\"14\" type=\"text\" role=\"context_before\">\n<content>#### 内容设计规律\n\n- 对象优先：同一主题对决策者、负责人和使用者的内容深度不同。\n\n- 问题优先：从企业任务和决策出发，而不是从工具功能出发。\n\n- 行动优先：内容不求覆盖最多，而求实现本次明确结果；下一步可以是自行实践、观察或结束，不默认追加服务。\n\n- 价值与风险并列：既说明可能收益，也说明条件、限制和治理要求。\n\n- 方法中立：教企业如何判断不同路线，不制造只有单一产品可行的印象。\n\n- 语言可理解：英文术语、长词汇和技术概念在首次出现时给出中文解释。\n\n- 结果可衡量：至少能检查参与、理解、行动或后续申请中的一项。\n\n##### 建议的标准化比例</content>\n</chunk>\n<match_snippet>... - 结果可衡量：至少能检查参与、理解、行动或后续申请中的一项。 ##### 建议的标准化比例 &gt; **60%—20%—20%** &gt; &gt; 约60%保留为经过验证的核心方法与内容，约20%根据组织目标和表达口径调整，约20%根据参与企业的能力阶段和互动需求调整。标准化保证质量，有限定制保证相关性。 #### 一次合作的标准交付包 四阶段保留供选用，只交付本次约定部分；没有持续服务时“持续期”不适用。资料发送、诊断联系、持续公开内容与案例使用分清用途，单次资料许可不等于持续推送。匿名化需求摘要仍须符合接收范围，避免小样本反推企业。 ...</match_snippet>\n<chunk chunk_id=\"f0767730-76cb-4a2b-b07d-c3be678c1451\" chunk_index=\"15\" type=\"text\" role=\"match\">\n<content>- 结果可衡量：至少能检查参与、理解、行动或后续申请中的一项。\n\n##### 建议的标准化比例\n\n> **60%—20%—20%**\n>\n> 约60%保留为经过验证的核心方法与内容，约20%根据组织目标和表达口径调整，约20%根据参与企业的能力阶段和互动需求调整。标准化保证质量，有限定制保证相关性。\n\n#### 一次合作的标准交付包\n\n四阶段保留供选用，只交付本次约定部分；没有持续服务时“持续期”不适用。资料发送、诊断联系、持续公开内容与案例使用分清用途，单次资料许可不等于持续推送。匿名化需求摘要仍须符合接收范围，避免小样本反推企业。</content>\n</chunk>\n<chunk chunk_id=\"ae869522-459f-40b8-8351-11452afbe732\" chunk_index=\"16\" type=\"text\" role=\"context_after\">\n<content>| **阶段** | **服务团队建议承担的内容**                                                             |\n|----------|----------------------------------------------------------------------------------------|</content>\n</chunk>\n</document>"
+        }
+      ],
+      "structuredContent": {
+        "chunks": [
+          {
+            "chunk_id": "304d31ad-a6a4-4428-8f3a-cad1f5cb866c",
+            "chunk_index": 14,
+            "chunk_type": "text",
+            "content": "#### 内容设计规律\n\n- 对象优先：同一主题对决策者、负责人和使用者的内容深度不同。\n\n- 问题优先：从企业任务和决策出发，而不是从工具功能出发。\n\n- 行动优先：内容不求覆盖最多，而求实现本次明确结果；下一步可以是自行实践、观察或结束，不默认追加服务。\n\n- 价值与风险并列：既说明可能收益，也说明条件、限制和治理要求。\n\n- 方法中立：教企业如何判断不同路线，不制造只有单一产品可行的印象。\n\n- 语言可理解：英文术语、长词汇和技术概念在首次出现时给出中文解释。\n\n- 结果可衡量：至少能检查参与、理解、行动或后续申请中的一项。\n\n##### 建议的标准化比例\n\n",
+            "end_at": 2009,
+            "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+            "knowledge_id": "e79406f5-ed90-46b5-bc75-75025c0977a5",
+            "parent_chunk_id": "96cc8732-7908-4955-9780-9e8357a28b16",
+            "role": "context_before",
+            "seq": 1,
+            "start_at": 1723
+          },
+          {
+            "chunk_id": "f0767730-76cb-4a2b-b07d-c3be678c1451",
+            "chunk_index": 15,
+            "chunk_type": "text",
+            "content": "- 结果可衡量：至少能检查参与、理解、行动或后续申请中的一项。\n\n##### 建议的标准化比例\n\n> **60%—20%—20%**\n>\n> 约60%保留为经过验证的核心方法与内容，约20%根据组织目标和表达口径调整，约20%根据参与企业的能力阶段和互动需求调整。标准化保证质量，有限定制保证相关性。\n\n#### 一次合作的标准交付包\n\n四阶段保留供选用，只交付本次约定部分；没有持续服务时“持续期”不适用。资料发送、诊断联系、持续公开内容与案例使用分清用途，单次资料许可不等于持续推送。匿名化需求摘要仍须符合接收范围，避免小样本反推企业。\n\n",
+            "end_at": 2232,
+            "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+            "knowledge_id": "e79406f5-ed90-46b5-bc75-75025c0977a5",
+            "match_snippet": "... - 结果可衡量：至少能检查参与、理解、行动或后续申请中的一项。 ##### 建议的标准化比例 > **60%—20%—20%** > > 约60%保留为经过验证的核心方法与内容，约20%根据组织目标和表达口径调整，约20%根据参与企业的能力阶段和互动需求调整。标准化保证质量，有限定制保证相关性。 #### 一次合作的标准交付包 四阶段保留供选用，只交付本次约定部分；没有持续服务时“持续期”不适用。资料发送、诊断联系、持续公开内容与案例使用分清用途，单次资料许可不等于持续推送。匿名化需求摘要仍须符合接收范围，避免小样本反推企业。 ...",
+            "parent_chunk_id": "96cc8732-7908-4955-9780-9e8357a28b16",
+            "role": "match",
+            "seq": 2,
+            "start_at": 1960
+          },
+          {
+            "chunk_id": "ae869522-459f-40b8-8351-11452afbe732",
+            "chunk_index": 16,
+            "chunk_type": "text",
+            "content": "| **阶段** | **服务团队建议承担的内容**                                                             |\n|----------|----------------------------------------------------------------------------------------|\n",
+            "end_at": 2423,
+            "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+            "knowledge_id": "e79406f5-ed90-46b5-bc75-75025c0977a5",
+            "parent_chunk_id": "96cc8732-7908-4955-9780-9e8357a28b16",
+            "role": "context_after",
+            "seq": 3,
+            "start_at": 2232
+          }
+        ],
+        "display_type": "knowledge_chunks_list",
+        "document": {
+          "id": "e79406f5-ed90-46b5-bc75-75025c0977a5",
+          "title": "公共活动设计与完整执行工具.md",
+          "file_name": "公共活动设计与完整执行工具.md",
+          "file_type": "md",
+          "parse_status": "completed",
+          "created_at": "2026-09-29T04:09:40-04:00",
+          "updated_at": "2026-09-29T04:10:11-04:00"
+        },
+        "fetched_chunks": 3,
+        "knowledge_base": {
+          "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "name": "zhishiku-native-pilot-v1"
+        },
+        "knowledge_id": "e79406f5-ed90-46b5-bc75-75025c0977a5",
+        "knowledge_title": "公共活动设计与完整执行工具.md",
+        "match_count": 1,
+        "query": "一次合作的标准交付包",
+        "total_chunks": 52,
+        "truncated": false
+      }
+    }
+  }
+}

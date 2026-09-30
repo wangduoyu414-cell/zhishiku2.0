@@ -1,0 +1,180 @@
+{
+  "search_queries": [
+    {
+      "query_id": "Q2",
+      "query": "知识正文更新以后，怎样确认检索到的是新版本",
+      "mode": "hybrid",
+      "count": 8,
+      "expected_title": "知识源同步、漏事件发现与补偿核对.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "知识源同步、漏事件发现与补偿核对.md",
+        "知识权威、适用冲突与版本更正.md",
+        "知识权威、适用冲突与版本更正.md",
+        "知识权威、适用冲突与版本更正.md",
+        "知识权威、适用冲突与版本更正.md",
+        "知识权威、适用冲突与版本更正.md",
+        "知识权威、适用冲突与版本更正.md",
+        "知识源同步、漏事件发现与补偿核对.md"
+      ]
+    },
+    {
+      "query_id": "Q3",
+      "query": "提高效率以后工资没少，能不能说企业完全没获得价值",
+      "mode": "semantic",
+      "count": 8,
+      "expected_title": "改进价值、总负担与收益归属核验.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "改进价值、总负担与收益归属核验.md",
+        "记录核对与差异调查.md",
+        "改进价值、总负担与收益归属核验.md",
+        "改进价值、总负担与收益归属核验.md",
+        "服务承诺前的能力、投入与排期核对.md",
+        "文章、口播与专业表达初稿制作.md",
+        "内容对话、研究组织与局部改稿.md",
+        "服务承诺前的能力、投入与排期核对.md"
+      ]
+    },
+    {
+      "query_id": "Q4",
+      "query": "客户撤回资料用途，旧会话和Skill里还有资料怎么办",
+      "mode": "hybrid",
+      "count": 8,
+      "expected_title": "知识访问变更、撤权删除与派生传播核验.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "知识访问变更、撤权删除与派生传播核验.md",
+        "客户方案、服务范围与报价准备.md",
+        "客户方案、服务范围与报价准备.md",
+        "培训评价、岗位迁移与经理支持.md",
+        "知识权威、适用冲突与版本更正.md",
+        "客户问题澄清与条件化参考.md",
+        "知识权威、适用冲突与版本更正.md",
+        "培训环境准备、现场实施与故障应对.md"
+      ]
+    },
+    {
+      "query_id": "Q5",
+      "query": "436卡 317 候选",
+      "mode": "keyword",
+      "count": 8,
+      "expected_title": "知识权威、适用冲突与版本更正.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "知识权威、适用冲突与版本更正.md",
+        "教案、示范、练习与现场交付.md",
+        "经营问题辨认、行业差异与跨部门协作.md",
+        "知识权威、适用冲突与版本更正.md",
+        "教案、示范、练习与现场交付.md",
+        "客户问题澄清与条件化参考.md",
+        "知识权威、适用冲突与版本更正.md",
+        "教案、示范、练习与现场交付.md"
+      ]
+    },
+    {
+      "query_id": "Q6",
+      "query": "过期日报补跑，邮件发送超时要不要重新执行",
+      "mode": "semantic",
+      "count": 8,
+      "expected_title": "重复与定时任务的受控运行、异常和恢复.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "重复与定时任务的受控运行、异常和恢复.md",
+        "知识过期、冲突与业务影响更新.md",
+        "知识过期、冲突与业务影响更新.md",
+        "重复与定时任务的受控运行、异常和恢复.md",
+        "知识源同步、漏事件发现与补偿核对.md",
+        "知识过期、冲突与业务影响更新.md",
+        "交付验收、跨部门接收与项目收尾.md",
+        "期间关账协调.md"
+      ]
+    }
+  ],
+  "old_versions": [
+    {
+      "knowledge_id": "3f226587-65cc-4fa4-a2a3-0c641b87dff5",
+      "blocked": true
+    },
+    {
+      "knowledge_id": "d4a65172-38ff-461a-955c-d9a6e5a78d22",
+      "blocked": true
+    }
+  ],
+  "focused_reads": [
+    {
+      "title": "教案、练习与完整教学材料制作.md",
+      "id": "9d51ce17-0f71-4259-a9f4-e1508884cb52",
+      "marker_found": true,
+      "fetched_chunks": 9,
+      "total_chunks": 16,
+      "truncated": false,
+      "next_offset": null
+    },
+    {
+      "title": "独立任务能力评价与复训决定.md",
+      "id": "2d1f5a3a-bc10-40b4-85a2-64a0874cadbe",
+      "marker_found": true,
+      "fetched_chunks": 3,
+      "total_chunks": 15,
+      "truncated": false,
+      "next_offset": null
+    },
+    {
+      "title": "知识源同步、漏事件发现与补偿核对.md",
+      "id": "a4b5ba85-d673-4e8c-adc6-030662836ee7",
+      "marker_found": true,
+      "fetched_chunks": 10,
+      "total_chunks": 14,
+      "truncated": false,
+      "next_offset": null
+    },
+    {
+      "title": "知识访问变更、撤权删除与派生传播核验.md",
+      "id": "bb6ad48c-b45f-4bec-8f51-cf2657eafab2",
+      "marker_found": true,
+      "fetched_chunks": 4,
+      "total_chunks": 21,
+      "truncated": false,
+      "next_offset": null
+    },
+    {
+      "title": "改进价值、总负担与收益归属核验.md",
+      "id": "7fc14f85-0472-4440-b06b-36c4c9b9df58",
+      "marker_found": true,
+      "fetched_chunks": 7,
+      "total_chunks": 29,
+      "truncated": false,
+      "next_offset": null
+    },
+    {
+      "title": "培训评价、岗位迁移与经理支持.md",
+      "id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+      "marker_found": true,
+      "fetched_chunks": 3,
+      "total_chunks": 36,
+      "truncated": false,
+      "next_offset": null
+    },
+    {
+      "title": "重复与定时任务的受控运行、异常和恢复.md",
+      "id": "15badfc0-008c-44a3-9c42-5d7aacd298d0",
+      "marker_found": true,
+      "fetched_chunks": 8,
+      "total_chunks": 18,
+      "truncated": false,
+      "next_offset": null
+    },
+    {
+      "title": "知识权威、适用冲突与版本更正.md",
+      "id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+      "marker_found": true,
+      "fetched_chunks": 3,
+      "total_chunks": 88,
+      "truncated": false,
+      "next_offset": null
+    }
+  ],
+  "first_reads": 12,
+  "scope": "Readability, old-version exclusion, and selected amendment presence. Not overall retrieval accuracy, tag effect, or full business acceptance."
+}

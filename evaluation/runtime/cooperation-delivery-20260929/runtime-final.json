@@ -1,0 +1,14 @@
+{
+  "binary": "/Users/code/zhishiku2.0/.runtime/weknora-build/WeKnora-lite",
+  "binary_sha256": "85a9dcdf83ba014a5370a07a2f161f80060478a4a92e99b0f0dd53fafa4d366e",
+  "pid": 68155,
+  "listener": "COMMAND     PID USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME\nWeKnora-l 68155   zj    8u  IPv4 0x81bc8c81e4723de1      0t0  TCP 127.0.0.1:18080 (LISTEN)\n",
+  "upstream_commit": "33c0333ec9474a6d090bab346e1d631a842bafaf",
+  "upstream_clean": true,
+  "root_git_summary": {
+    "tracked_deletions": 153,
+    "untracked_roots": 9,
+    "modified_gitignore": true
+  },
+  "scope": "Current process, binary and upstream facts; no long-term availability or model-identity claim."
+}

@@ -1,0 +1,447 @@
+{
+  "batch": 27,
+  "status": "CONTENT_REVIEWED_REGISTER_UPDATED",
+  "scope": "Six management signals, anomalies, decision alternatives, decision learning, strategic scenarios and shared-resource articles.",
+  "files": [
+    {
+      "path": "knowledge-source/current/场景正文/经营变化信号与管理简报.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/经营变化信号与管理简报.md",
+      "before_sha256": "4dc25f0e4c2d2768d26e52ea107a98a3fb3f8489d2e243e80831a5299a7c8c24",
+      "before_lines": 264,
+      "edits": [
+        {
+          "old": "# 经营变化信号与管理简报\n",
+          "new": "# 经营变化信号与管理简报\n\n常见任务或说法：看到供应商降价能否说利润增加；公布日期与生效日期；多家转发是不是多份独立证据；客户问价是否代表已经流失。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "原课例的时间和条数保留为课例",
+          "new": "教学例中的时间和条数只限定该例",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "来源按权威性与日期排序；",
+          "new": "先核来源主体、对象、适用期间、版本与生效条件，再按与本次决定的相关性组织；权威或日期较新不自动覆盖另一范围的有效证据；",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 信号改变到哪一步，结论就改到哪一步\n\n保留发生、发布、取得、适用和实际执行的不同时间。供应商宣布下月成本变化，先影响条件测算；采购尚未实际按新价发生时，不计为已实现收益。客户提出自做初稿，也不能直接计为失单。\n\n本篇合成例中，售价仍为150、成本实际满足70时，单位直接贡献才由50变80；若另获准售价110，则同口径贡献为40，低于原50。不能把不同价格条件下的结果拼成一条“利润增长”结论，固定费用、业务量和回款仍另核。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "2ee379a3c47586974c3b81d2f6a2f0fac525181c69f25cb22b934b1f1d899088",
+      "after_lines": 272,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/经营异常辨认与改进行动选择.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/经营异常辨认与改进行动选择.md",
+      "before_sha256": "a993912159a76c1a38fa2dd42c3609b0895716420cbbd3c8e16544c7ccfb35ff",
+      "before_lines": 154,
+      "edits": [
+        {
+          "old": "# 经营异常辨认与改进行动选择\n",
+          "new": "# 经营异常辨认与改进行动选择\n\n常见任务或说法：生成速度翻倍但审核积压；重复申请是否算新增任务；销量上升贡献反而下降；异常是不是AI造成的。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "短期改善看能否使当前工作更好完成，C看归因记录和规则能否减少复发，W看未排除原因及长期副作用。",
+          "new": "短期改善看能否使当前工作更好完成，长期积累看归因记录和规则能否减少复发；未排除原因及长期副作用仍需观察。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 必须建立反事实\n",
+          "new": "### 必须建立反事实\n\n以下用于声称某项干预造成了改善或损失时，不能把前后变化直接归给AI。一般异常定位先完成必要的事实核对，不要求每个简单问题先建完整因果模型。\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 先分清工作量，再判断瓶颈与动作\n\n输入记录数、去重后有效任务、进入复核数和被接收结果分别核。批量生成的重复项可能消耗检查时间，不能仅从总生成量扣除后就假定复核负担全部消失；明确去重在哪一步发生、由谁处理及需要多少时间。\n\n本篇每日40件、复核25件的示例，原有有效且同难度任务在不返工、产能稳定条件下每天积压15件。发现10件重复后，只有重复在进入同一复核队列前有效去除且复核容量不受影响，才按30减25得到新增积压5件。修正工作量不等于瓶颈已经解除。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "630c6cb7f7166e95bb1c5d6301349782c4b463ac51f40bf99f6ac557ea56987e",
+      "after_lines": 164,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/经营方案比较与决策备忘.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/经营方案比较与决策备忘.md",
+      "before_sha256": "10d00f56d2bf5a6a9b64a74a22bd82faa1ed8def5d255511f90fb67e0c80c69e",
+      "before_lines": 320,
+      "edits": [
+        {
+          "old": "# 经营方案比较与决策备忘\n",
+          "new": "# 经营方案比较与决策备忘\n\n常见任务或说法：六周要交付却推荐十周定制；方案分数高但硬条件不满足；岗位工具、工作流和定制如何分；缺失数据能否填零。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "上文三种落地方式不涵盖全部改法。",
+          "new": "岗位工具融入、现有体系AI工作流改造和垂直定制三种方式不涵盖全部改法。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "选择岗位AI辅助时，沿用上文岗位融入定义，并说明输入、复核以及结果怎样进入现有工作，不只发账号。选择现有体系工作流改造时，除上文AI实质增量与非AI模块边界外，还须核实连接、权限、日志、异常、结果接收与运行责任。定制沿用上文六项条件；更高自主动作另核逐动作授权、工程、风险、接管和恢复，不因选择定制就整体放权或默认进入生产。",
+          "new": "三种方式的范围与定制条件如下，单独比较本篇方案时也应同时核对。岗位工具融入要说明输入、复核以及结果怎样进入现有工作，不只发账号；工作流改造还须核实连接、权限、日志、异常、结果接收与运行责任。更高自主动作另核逐动作授权、工程、风险、接管和恢复，不因选择定制就整体放权或默认进入生产。\n\n#### 三种方式的定义与定制条件\n\n##### 通用 AI 工具与 Agent 岗位融入\n\n目标是让员工在真实岗位中稳定完成高价值任务，并把个人技巧转化为团队可以复用的方法。它可以包含企业工具部署、账号权限、岗位训练、工作坊、模板、质量标准、轻量 Agent 和限定周期的验收性采用观察，但不默认包含跨系统生产集成、复杂异常恢复或正式运维。\n\n##### 基于企业现有办公与 SaaS 体系的 AI 增强工作流改造\n\n**正式名称：** 基于企业现有办公与 SaaS 体系的 AI 增强工作流改造  \n**以下统一简称：** 现有体系 AI 工作流改造\n\n正式定义：\n\n> **以企业已经使用的办公协同、业务 SaaS、身份权限、数据和操作入口为主要运行载体，重新设计业务流程，并在确有价值的理解、生成、分类、提取、检索或辅助判断环节嵌入 AI；同时结合确定性规则、自动化连接、人工复核和异常处理，形成可运行、可衡量、可治理、可维护、可交接的业务工作流。**\n\n边界：\n\n- 至少一个关键环节必须由 AI 产生实质业务价值，但不要求所有节点使用 AI。\n- 能用确定性规则稳定完成的计算、校验、路由和状态变更，不强行交给大模型。\n- “基于现有体系”不等于只能使用平台内置 AI；可以通过正式接口和受控连接接入外部模型、Agent 或专用组件。\n- 仅有账号开通、普通软件配置、数据迁移或完全不含 AI 的自动化，不属于本模块。\n- 当专用业务逻辑、复杂数据工程、独立应用界面、行业模型或专门运行架构成为核心时，进入垂直定制。\n\n##### 垂直业务流程 AI 深度定制\n\n目标是围绕通用平台和成熟产品无法充分满足的高价值业务环节，建设专用 AI 业务能力或定制系统。它可以包含行业规则、专用界面、数据工程、多模态处理、复杂集成、专用评测和现场共创。\n\n垂直定制必须满足：\n\n- 原有平台和成熟产品确实不足。\n- 业务价值能够覆盖工程、治理和维护成本。\n- 流程、责任人、领域专家和真实用户明确。\n- 数据合法可用，评价方式和人工责任可定义。\n- 项目能够形成客户价值，并具有行业知识、组件、评测或案例沉淀意义。\n- 核心团队或具名伙伴能够承担相应工程和运行责任。\n\n三种方式没有升级顺序。项目应直接选择满足结果的最低充分方式，也可以采用“现有体系前台＋垂直定制后端”的混合架构，但必须分别定义范围、接口、责任和维护主体。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "短期改善看是否减少决策返工并取得有用下一步，C看可复用的假设与被否决理由，W看敏感未知。",
+          "new": "短期改善看是否减少决策返工并取得有用下一步，长期积累看可复用的假设与被否决理由，持续观察会改变选择的敏感未知。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 决策备忘录\n",
+          "new": "### 决策备忘录\n\n下面模板的3个选项与后续“至少两个”用于练习比较，不是虚构备选的理由。实际工作保留真实可行路线及最强替代；不做或暂缓若违反已明确义务，须说明其不可行和后果，不能当作无代价选项。\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 一项条件变化后，哪些选择要重做\n\n先定位改变了资格、必要功能、时间、资源、费用还是可接受后果，再只重算相关选项与建议。失效路线可以保留在备忘中说明被排除理由，不能继续进入加权排名；未经证实可补的能力保持待核，不能自动视为已满足。\n\n本篇六周目标的合成例，新增必须读特定文件这一条件后，原工具A不具备即不再充分。应核合作B能否满足资料与责任条件；十周的定制C仍不满足当前期限，不因A失效就自动变可行。没有合格选项时如实交出约束冲突，供有权者决定改范围、改期限或不做。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "9a42b8509f2d1d3ff9935c7c4e005c506fdbe5b9c2b2939f65616ade10c47b94",
+      "after_lines": 368,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/决策结果复盘与经营假设更新.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/决策结果复盘与经营假设更新.md",
+      "before_sha256": "2b811c500f1527ac40531ed14a3cea33048b88aa8d238ab4b4db8fe982d60db3",
+      "before_lines": 133,
+      "edits": [
+        {
+          "old": "# 决策结果复盘与经营假设更新\n",
+          "new": "# 决策结果复盘与经营假设更新\n\n常见任务或说法：结果差是否当初决策就错；后来才知道与当时漏看如何区分；违规做出好成果是否能推广；复盘改哪里。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "**把修复放回唯一维护位置。**",
+          "new": "**把修复放回相应的权威维护位置。**",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "一个规则改动同步到受影响任务/表达",
+          "new": "确认该规则由谁维护及适用范围，再把改动同步到受影响任务和表达",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 把当时可知、实际执行和后来证据分开\n\n复盘用当时可取得的信息判断决策过程，用实际动作判断执行，用结果检验假设，避免只按输赢倒推责任。后来才出现的事实不改写成当时已知；后来找回的旧通知，要核当时是否可取得、是否进入必需核对及为何遗漏。\n\n本篇供应中断例发现旧通知已说明共用仓储依赖，应修正“当时无法预见”的解释并补依赖核对；区域停电和实际到货记录仍按事实保留。未经许可上传客户材料得到好结果，也不支持把该做法推广，补救与效果评价分别处理。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "9e32b3e1d1a935eede28b43207bc247f0d60c5b5f9fcce351b4a09330741528e",
+      "after_lines": 141,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/战略假设、竞争变化与情景推演.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/战略假设、竞争变化与情景推演.md",
+      "before_sha256": "3e52b74264df13c1bcd94ef1a6e215aa1a729d907800385dc2c0f07029397b79",
+      "before_lines": 263,
+      "edits": [
+        {
+          "old": "# 战略假设、竞争变化与情景推演\n",
+          "new": "# 战略假设、竞争变化与情景推演\n\n常见任务或说法：单份成本下降但客户买得少；五次访谈能否说明所有失单原因；三周和四周数据能否直接比较；要不要跟随竞争降价。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "S关注近期可调整工作与损失控制，C关注假设—证据—结果的学习，W保留需求、因果、可复制性和长期供给条件。",
+          "new": "短期关注可调整工作与损失控制，长期积累假设、证据与结果之间的学习；需求、因果、可复制性和长期供给条件仍需观察。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 第一层：战略目标与约束\n",
+          "new": "### 第一层：战略目标与约束\n\n以下用于确需重看战略方向与项目组合时；单项竞争消息或已有明确目标的比较，可以只核影响当次选择的条件，不要求先完成企业全景设计。\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "### 必须建立反事实\n",
+          "new": "### 必须建立反事实\n\n以下针对干预效果归因。仿真和条件情景可以说明假设下的可能结果，不能因模型计算完整就当作已识别现实因果；无法区分影响时保留解释与限制。\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 时间窗口变化不能只改图表标题\n\n比较价格、单位成本、收入、贡献和购买数量时，先对齐期间、客户与服务范围。三周与四周总额不直接推经营趋势，也不能简单按周线性外推而不核节假日、交付节奏和需求差异；原算术正确仍可能不支持原结论。\n\n本篇合成例撤回跨期下降判断后，保留已核单价、单位成本和受访者原话。三位自做初稿与两位预算收紧只说明非随机受访样本中的不同原因，不能用五人比例估计全部市场或认定AI的因果贡献。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "3a4528c9255c9ebf26b4832548982fa1e1657c0171c2a40cbd9f0de45515e609",
+      "after_lines": 275,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/目标、举措与跨部门依赖安排.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/目标、举措与跨部门依赖安排.md",
+      "before_sha256": "521fff7c082cf38645f57847b0530088dae80aa676a46b4be6436b933bad64a4",
+      "before_lines": 142,
+      "edits": [
+        {
+          "old": "# 目标、举措与跨部门依赖安排\n",
+          "new": "# 目标、举措与跨部门依赖安排\n\n常见任务或说法：三个项目抢一个专家；可用二十四小时却承诺三十六小时；缩范围未批准能否重排；传文件是否算交接完成。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "### 第三层：能力、价值流与资源\n",
+          "new": "### 第三层：能力、价值流与资源\n\n以下从能力与决策两个角度检查必要依赖；层级编号不要求本次补建其他层。一个共享专家冲突可直接在现有计划上处理，跨项目关系复杂时再展开相应地图。\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "长期积累是稳定接合面与跨岗能力，W是待确认标准、实际时长和代理权限。",
+          "new": "长期积累是稳定接合面与跨岗能力；待确认标准、实际时长和代理权限仍需核实。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 资源释放要落实到可用时段与被接受范围\n\n总工时够用以后还要核先后依赖、指定时间窗口与实际能力，同一小时不能被不同计划重复使用。范围缩小只有获得适当确认、接受标准同步明确后，才改变安排基线；讨论中的缩减可单列候选。\n\n本篇专家例中，24小时对原36小时需求少12小时。A从16改为获准的12后，A加B恰为24，C的8小时仍需另排。部分完成B只有其子范围独立有用且接收者同意才成立，不把发送材料、承诺接收和实际接受合并成“完成”。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "056ba43a1a51e4286f6e342fad3340e7ad411e450916db0a0f1af53553b94538",
+      "after_lines": 152,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    }
+  ],
+  "limitations": "Owner self-review, not independent Review. Original archives, pending A/B/C choices, customer records and external accounts untouched.",
+  "owner_self_review": {
+    "full_originals_read": 6,
+    "final_substantive_diffs_read": 6,
+    "post_edit_corrections": 0,
+    "notes": [
+      "All six complete originals and final differences read. Kept original conditional economics; no pending business policy adjudicated.",
+      "Restored missing route definitions and all six custom-delivery conditions verbatim from existing framework; no dangling up-text dependency remains in the edited paragraph.",
+      "Preserved nonrandom sample and unequal-window reversal; arithmetic is conditional, not realized profit or causal effect."
+    ]
+  },
+  "cross_article_addition_sources": [
+    {
+      "path": "knowledge-source/current/框架正文/最低充分路线与工作包裁剪.md",
+      "sha256": "961cddb8b22ca0daf66f9094cf3ec06508806886c68976d6476e3a9d9ee3b329",
+      "section": "三种落地方式",
+      "copied_to": "经营方案比较与决策备忘.md",
+      "scope": "Three route definitions, boundaries and six original customization conditions; no disputed commercial funnel copied."
+    }
+  ],
+  "checks": {
+    "command": "python3 .runtime/check_content_batch27.py",
+    "result": "PASS",
+    "documents": [
+      {
+        "path": "knowledge-source/current/场景正文/经营变化信号与管理简报.md",
+        "sha256": "2ee379a3c47586974c3b81d2f6a2f0fac525181c69f25cb22b934b1f1d899088",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 3,
+        "edit_records": 4
+      },
+      {
+        "path": "knowledge-source/current/场景正文/经营异常辨认与改进行动选择.md",
+        "sha256": "630c6cb7f7166e95bb1c5d6301349782c4b463ac51f40bf99f6ac557ea56987e",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 3,
+        "edit_records": 4
+      },
+      {
+        "path": "knowledge-source/current/场景正文/经营方案比较与决策备忘.md",
+        "sha256": "9a42b8509f2d1d3ff9935c7c4e005c506fdbe5b9c2b2939f65616ade10c47b94",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 5,
+        "edit_records": 6
+      },
+      {
+        "path": "knowledge-source/current/场景正文/决策结果复盘与经营假设更新.md",
+        "sha256": "9e32b3e1d1a935eede28b43207bc247f0d60c5b5f9fcce351b4a09330741528e",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 3,
+        "edit_records": 4
+      },
+      {
+        "path": "knowledge-source/current/场景正文/战略假设、竞争变化与情景推演.md",
+        "sha256": "3a4528c9255c9ebf26b4832548982fa1e1657c0171c2a40cbd9f0de45515e609",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 5,
+        "edit_records": 5
+      },
+      {
+        "path": "knowledge-source/current/场景正文/目标、举措与跨部门依赖安排.md",
+        "sha256": "056ba43a1a51e4286f6e342fad3340e7ad411e450916db0a0f1af53553b94538",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 3,
+        "edit_records": 4
+      }
+    ],
+    "calculations": {
+      "原单位直接贡献": {
+        "computed": 50,
+        "stated_in_text": 50
+      },
+      "条件不变时单位直接贡献": {
+        "computed": 80,
+        "stated_in_text": 80
+      },
+      "新售价下贡献": {
+        "computed": 40,
+        "stated_in_text": 40
+      },
+      "新售价下贡献减少": {
+        "computed": 10,
+        "stated_in_text": 10
+      },
+      "生成提速后的每日积压": {
+        "computed": 15,
+        "stated_in_text": 15
+      },
+      "稳定无返工窗口积压": {
+        "computed": 75,
+        "stated_in_text": 75
+      },
+      "去重后的有效任务": {
+        "computed": 30,
+        "stated_in_text": 30
+      },
+      "去重后每日积压": {
+        "computed": 5,
+        "stated_in_text": 5
+      },
+      "去重后窗口积压": {
+        "computed": 25,
+        "stated_in_text": 25
+      },
+      "上期销量贡献": {
+        "computed": 3000,
+        "stated_in_text": 3000
+      },
+      "本期销量贡献": {
+        "computed": 2250,
+        "stated_in_text": 2250
+      },
+      "新增销量": {
+        "computed": 50,
+        "stated_in_text": 50
+      },
+      "贡献减少": {
+        "computed": 750,
+        "stated_in_text": 750
+      },
+      "原上期收入": {
+        "computed": 20000,
+        "stated_in_text": 20000
+      },
+      "原上期贡献": {
+        "computed": 8000,
+        "stated_in_text": 8000
+      },
+      "原本期收入": {
+        "computed": 12000,
+        "stated_in_text": 12000
+      },
+      "原本期贡献": {
+        "computed": 7200,
+        "stated_in_text": 7200
+      },
+      "单位贡献变化": {
+        "computed": 40,
+        "stated_in_text": 40
+      },
+      "原未对齐窗口的总额差": {
+        "computed": 800,
+        "stated_in_text": 800
+      },
+      "原总工时": {
+        "computed": 36,
+        "stated_in_text": 36
+      },
+      "原工时缺口": {
+        "computed": 12,
+        "stated_in_text": 12
+      },
+      "安排A后余量": {
+        "computed": 8,
+        "stated_in_text": 8
+      },
+      "获准缩范围后余量": {
+        "computed": 12,
+        "stated_in_text": 12
+      },
+      "获准释放工时": {
+        "computed": 4,
+        "stated_in_text": 4
+      }
+    },
+    "limitations": "Source preservation, structure, Owner semantic self-review; not independent Review, actual customer results or retrieval-quality evidence."
+  }
+}

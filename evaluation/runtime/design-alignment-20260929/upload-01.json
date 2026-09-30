@@ -1,0 +1,59 @@
+{
+  "source_path": "knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md",
+  "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/场景正文/教案、练习与完整教学材料制作.md",
+  "sha256": "e65097f4564f82d8eb397b9e98ecd2c43617d762b2c144453efd42bbe3e242e8",
+  "bytes": 10538,
+  "review_status": "full_text_reviewed_with_changes",
+  "use_status": "reviewed_for_current_reference",
+  "existing_discovery_lines": [
+    "常见任务或说法：不要只有课程大纲，要可发的练习和答案；换一组条件怎么判；交给另一位讲师也能讲。"
+  ],
+  "upload_http_status": 200,
+  "upload_response": {
+    "data": {
+      "id": "9d51ce17-0f71-4259-a9f4-e1508884cb52",
+      "tenant_id": 1,
+      "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "tags": null,
+      "type": "file",
+      "title": "教案、练习与完整教学材料制作.md",
+      "description": "",
+      "source": "",
+      "channel": "api",
+      "parse_status": "pending",
+      "pending_subtasks_count": 0,
+      "summary_status": "none",
+      "enable_status": "disabled",
+      "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+      "file_name": "教案、练习与完整教学材料制作.md",
+      "folder_path": "",
+      "file_type": "md",
+      "file_size": 10538,
+      "file_hash": "12dee4338763b2efb4b5b2d91d5e8cd5",
+      "file_path": "resource://lBBU9J4OVhxkSViOKnHAXA",
+      "storage_size": 0,
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md",
+        "source_sha256": "e65097f4564f82d8eb397b9e98ecd2c43617d762b2c144453efd42bbe3e242e8"
+      },
+      "custom_metadata": {},
+      "last_faq_import_result": null,
+      "created_at": "2026-09-29T01:22:40.869694-04:00",
+      "updated_at": "2026-09-29T01:22:40.869694-04:00",
+      "processed_at": null,
+      "error_message": "",
+      "deleted_at": null,
+      "knowledge_base_name": ""
+    },
+    "success": true
+  }
+}

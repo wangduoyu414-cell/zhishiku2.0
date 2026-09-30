@@ -1,0 +1,106 @@
+{
+  "data": {
+    "attempt": 1,
+    "current_attempt": 1,
+    "current_stage": "embedding",
+    "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+    "latest_attempt": 1,
+    "parse_status": "processing",
+    "trace": {
+      "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+      "attempt": 1,
+      "span_id": "7c6c1ae90057470d89b4afc1c0744a42",
+      "name": "knowledge_processing",
+      "kind": "root",
+      "status": "running",
+      "started_at": "2026-09-22T03:09:59.453172-04:00",
+      "created_at": "2026-09-22T07:09:59.453253Z",
+      "updated_at": "2026-09-22T07:09:59.453253Z",
+      "children": [
+        {
+          "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+          "attempt": 1,
+          "span_id": "745e5d4508d44bdd815305b846d1ea62",
+          "parent_span_id": "7c6c1ae90057470d89b4afc1c0744a42",
+          "name": "docreader",
+          "kind": "stage",
+          "status": "done",
+          "input": {
+            "file_name": "教案、示范、练习与现场交付.md",
+            "file_type": "md",
+            "is_url": false
+          },
+          "output": {
+            "images_found": 0,
+            "is_audio": false,
+            "text_length": 114593
+          },
+          "started_at": "2026-09-22T03:09:59.455305-04:00",
+          "finished_at": "2026-09-22T03:09:59.466918-04:00",
+          "duration_ms": 11,
+          "created_at": "2026-09-22T07:09:59.456095Z",
+          "updated_at": "2026-09-22T07:09:59.467257Z"
+        },
+        {
+          "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+          "attempt": 1,
+          "span_id": "13907a836cbd49d382bc93fc4bc8db5a",
+          "parent_span_id": "7c6c1ae90057470d89b4afc1c0744a42",
+          "name": "chunking",
+          "kind": "stage",
+          "status": "done",
+          "input": {
+            "chunks_planned": 372
+          },
+          "output": {
+            "chunks_written": 372,
+            "total_text_chars": 273522
+          },
+          "started_at": "2026-09-22T03:09:59.554268-04:00",
+          "finished_at": "2026-09-22T03:09:59.569129-04:00",
+          "duration_ms": 14,
+          "created_at": "2026-09-22T07:09:59.555259Z",
+          "updated_at": "2026-09-22T07:09:59.5695Z"
+        },
+        {
+          "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+          "attempt": 1,
+          "span_id": "104641d5d35b46f1a67e7ed5fcfc581f",
+          "parent_span_id": "7c6c1ae90057470d89b4afc1c0744a42",
+          "name": "embedding",
+          "kind": "stage",
+          "status": "running",
+          "input": {
+            "chunks_to_embed": 356,
+            "dim": 1024,
+            "model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81"
+          },
+          "started_at": "2026-09-22T03:09:59.570106-04:00",
+          "created_at": "2026-09-22T07:09:59.570709Z",
+          "updated_at": "2026-09-22T07:09:59.570709Z"
+        },
+        {
+          "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+          "attempt": 1,
+          "span_id": "",
+          "name": "multimodal",
+          "kind": "stage",
+          "status": "pending",
+          "created_at": "2026-09-22T03:13:23.183231-04:00",
+          "updated_at": "2026-09-22T03:13:23.183231-04:00"
+        },
+        {
+          "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+          "attempt": 1,
+          "span_id": "",
+          "name": "postprocess",
+          "kind": "stage",
+          "status": "pending",
+          "created_at": "2026-09-22T03:13:23.183231-04:00",
+          "updated_at": "2026-09-22T03:13:23.183231-04:00"
+        }
+      ]
+    }
+  },
+  "success": true
+}

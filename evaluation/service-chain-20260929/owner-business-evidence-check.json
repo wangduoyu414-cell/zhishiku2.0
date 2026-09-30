@@ -1,0 +1,280 @@
+{
+  "pass": true,
+  "command": "python3 (one-off Owner trace, source-identity and arithmetic check, 2026-09-29)",
+  "answer_sha256_at_owner_full_read": "b7c3efc926330029c13942afc007605688da9690bfed6503ffb8d241221af814",
+  "events_sha256": "a8103feb6891d779dfe9e1bcd2080d7ce57a8a753e3a03e75a81ad1d05dcf408",
+  "call_counts": {
+    "mcp__weknora_pilot__list_knowledge_bases": 1,
+    "mcp__weknora_pilot__search_knowledge": 4,
+    "mcp__weknora_pilot__read_document": 7
+  },
+  "read_calls": [
+    {
+      "seq": 5,
+      "knowledge_id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+      "title": "免费投入、客户价值与服务经济性.md",
+      "arguments": {
+        "knowledge_id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+        "query": "项目贡献"
+      },
+      "chunk_indices": [
+        16,
+        17,
+        18,
+        27,
+        28,
+        29
+      ],
+      "total_chunks": 37,
+      "next_offset": null,
+      "truncated": false
+    },
+    {
+      "seq": 6,
+      "knowledge_id": "a9eb281b-3b35-4800-ac2f-72c11ffda226",
+      "title": "持续顾问、有限维护与服务范围复审.md",
+      "arguments": {
+        "knowledge_id": "a9eb281b-3b35-4800-ac2f-72c11ffda226",
+        "query": "单次"
+      },
+      "chunk_indices": [
+        21,
+        22,
+        23,
+        30,
+        31,
+        32
+      ],
+      "total_chunks": 117,
+      "next_offset": null,
+      "truncated": false
+    },
+    {
+      "seq": 7,
+      "knowledge_id": "f5fa2f36-c9b6-4f42-b8c1-8b1529efc46f",
+      "title": "服务终止、客户接管与剩余责任移交.md",
+      "arguments": {
+        "knowledge_id": "f5fa2f36-c9b6-4f42-b8c1-8b1529efc46f",
+        "query": "跟进纪律"
+      },
+      "chunk_indices": [
+        45,
+        46,
+        47,
+        48
+      ],
+      "total_chunks": 75,
+      "next_offset": null,
+      "truncated": false
+    },
+    {
+      "seq": 8,
+      "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+      "title": "交付验收、跨部门接收与项目收尾.md",
+      "arguments": {
+        "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+        "query": "收尾"
+      },
+      "chunk_indices": [
+        0,
+        1,
+        14,
+        15,
+        16
+      ],
+      "total_chunks": 23,
+      "next_offset": null,
+      "truncated": false
+    },
+    {
+      "seq": 10,
+      "knowledge_id": "a9eb281b-3b35-4800-ac2f-72c11ffda226",
+      "title": "持续顾问、有限维护与服务范围复审.md",
+      "arguments": {
+        "knowledge_id": "a9eb281b-3b35-4800-ac2f-72c11ffda226",
+        "offset": 0,
+        "limit": 12
+      },
+      "chunk_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "total_chunks": 117,
+      "next_offset": 12,
+      "truncated": null
+    },
+    {
+      "seq": 11,
+      "knowledge_id": "0d1259d6-c07d-4fab-9861-72baa15bac49",
+      "title": "服务承诺前的能力、投入与排期核对.md",
+      "arguments": {
+        "knowledge_id": "0d1259d6-c07d-4fab-9861-72baa15bac49",
+        "query": "进入托管"
+      },
+      "chunk_indices": [
+        10,
+        11,
+        12
+      ],
+      "total_chunks": 54,
+      "next_offset": null,
+      "truncated": false
+    },
+    {
+      "seq": 12,
+      "knowledge_id": "a9eb281b-3b35-4800-ac2f-72c11ffda226",
+      "title": "持续顾问、有限维护与服务范围复审.md",
+      "arguments": {
+        "knowledge_id": "a9eb281b-3b35-4800-ac2f-72c11ffda226",
+        "offset": 12,
+        "limit": 10
+      },
+      "chunk_indices": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "total_chunks": 117,
+      "next_offset": 22,
+      "truncated": null
+    }
+  ],
+  "unique_read_chunks": {
+    "4fc7abd1-38bb-4388-b574-dd6d231b24af": [
+      16,
+      17,
+      18,
+      27,
+      28,
+      29
+    ],
+    "a9eb281b-3b35-4800-ac2f-72c11ffda226": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      30,
+      31,
+      32
+    ],
+    "f5fa2f36-c9b6-4f42-b8c1-8b1529efc46f": [
+      45,
+      46,
+      47,
+      48
+    ],
+    "3aef1524-09e3-4089-bf90-5550997543bb": [
+      0,
+      1,
+      14,
+      15,
+      16
+    ],
+    "0d1259d6-c07d-4fab-9861-72baa15bac49": [
+      10,
+      11,
+      12
+    ]
+  },
+  "unique_document_count": 5,
+  "returned_chunks": 46,
+  "unique_chunks": 45,
+  "arithmetic": [
+    {
+      "name": "labor",
+      "actual": 3000,
+      "expected": 3000,
+      "passed": true
+    },
+    {
+      "name": "observed_cost",
+      "actual": 4000,
+      "expected": 4000,
+      "passed": true
+    },
+    {
+      "name": "observed_contribution",
+      "actual": 2000,
+      "expected": 2000,
+      "passed": true
+    },
+    {
+      "name": "duplicate",
+      "actual": 750,
+      "expected": 750,
+      "passed": true
+    },
+    {
+      "name": "remaining_estimate",
+      "actual": 300,
+      "expected": 300,
+      "passed": true
+    },
+    {
+      "name": "forecast",
+      "actual": 1700,
+      "expected": 1700,
+      "passed": true
+    },
+    {
+      "name": "stated_cash_receipts_less_stated_cash_outlay",
+      "actual": 5000,
+      "expected": 5000,
+      "passed": true
+    },
+    {
+      "name": "observed_rate",
+      "actual": 33.33,
+      "expected": 33.33,
+      "passed": true
+    },
+    {
+      "name": "forecast_rate",
+      "actual": 28.33,
+      "expected": 28.33,
+      "passed": true
+    }
+  ],
+  "limits": [
+    "Checks recorded native returns and source hashes; not independent full-host activity audit",
+    "Partial document reads, not whole-document consumption",
+    "The author is still finishing its usage record; final candidate must match this answer and event hash or be rechecked"
+  ]
+}

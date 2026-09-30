@@ -1,0 +1,156 @@
+{
+  "pass": true,
+  "scope": "Final correspondence of this batch, not whole migration completion",
+  "changed_and_reviewed_candidate_files": 13,
+  "review_status_counts": {
+    "full_text_reviewed_with_changes": 54,
+    "full_text_reviewed_no_change": 16,
+    "pending_full_text_review": 171,
+    "full_text_reviewed_unchanged": 5
+  },
+  "reviewed_total": 75,
+  "remaining_full_text_reviews": 171,
+  "native_current_documents": 36,
+  "native_archived_versions": 2,
+  "current_documents_match_review_snapshot_and_download_evidence": true,
+  "patch_sha256": "9f9b0f01554e4b4470e57344719b700aef30532c1eee157ca7ed21bd12260475",
+  "binary_sha256": "85a9dcdf83ba014a5370a07a2f161f80060478a4a92e99b0f0dd53fafa4d366e",
+  "pid_at_runtime_verification": 68155,
+  "content_business_result": "PASS",
+  "content_protocol_result": "COMPLETE_EVIDENCE_WITH_DECLARED_GAPS",
+  "training_business_result": "PASS",
+  "behavior_runs_registered": 19,
+  "local_document_links_checked": 44,
+  "broken_local_links": [],
+  "upstream_commit": "33c0333ec9474a6d090bab346e1d631a842bafaf",
+  "upstream_clean": true,
+  "root_status_counts": {
+    " M": 1,
+    " D": 153,
+    "??": 9
+  },
+  "evidence_files": [
+    {
+      "path": "evaluation/design-alignment-20260929/changes.json",
+      "sha256": "e8da3f7ff350c68e6d3364a4d54347ae6af43168c52d6239eec0a6b7d440d7b8"
+    },
+    {
+      "path": "evaluation/design-alignment-20260929/content-preservation-check.json",
+      "sha256": "0e410255e655f22603f4554d873bc673e6010de440de2c03f28f534382dc0fe6"
+    },
+    {
+      "path": "knowledge-source/review-register.json",
+      "sha256": "4e35b576845685cf2a29aaa38af79dbf70d1568e625236385647773a26b57504"
+    },
+    {
+      "path": "evaluation/corpora/native-36-20260929/manifest.json",
+      "sha256": "bb8e0a9526427f4ecc0e5dd34caca037982d90cedba55ca6cad3965d1544b9b8"
+    },
+    {
+      "path": "evaluation/runtime/design-alignment-20260929/ready-and-preservation.json",
+      "sha256": "5f038df58abe165afb527fb7f88521c3067ec3b4d170c8f76c46c5dd5ef1d5c8"
+    },
+    {
+      "path": "evaluation/runtime/design-alignment-20260929/native-checks.json",
+      "sha256": "d5cdadfa58c6b3971b7c6edc5b5dbe425ec74c814be9823a5853e3b4a4a0c141"
+    },
+    {
+      "path": "evaluation/runtime/design-alignment-20260929/query-training-app.json",
+      "sha256": "cd188c05866842857cbed7809942a5e4d0147afb22e3c6fa35a5bba59c0235cb"
+    },
+    {
+      "path": "evaluation/runtime/design-alignment-20260929/independent-review.json",
+      "sha256": "3741c3b95261d0f30778ffae00e6894c5792766affe88a6c2d62edbf32e47cbc"
+    },
+    {
+      "path": "evaluation/runtime/design-alignment-20260929/lite-move-tests.json",
+      "sha256": "b402578c1273afed3eb2c0f33a73666d9a3b421e592dd3bebce85e05999cd90d"
+    },
+    {
+      "path": "evaluation/runtime/design-alignment-20260929/lite-patched-metadata-build.json",
+      "sha256": "63dbcddb013249ffe5cb7566b5d3faad35317404dd6222704b7fb9b07aa434e6"
+    },
+    {
+      "path": "evaluation/runtime/design-alignment-20260929/final-runtime.json",
+      "sha256": "62548d443a98189ec7fcef67cc934535ab75697b833beb1b6cacdda5900ee998"
+    },
+    {
+      "path": "evaluation/runtime/design-alignment-20260929/final-runtime-native-check.json",
+      "sha256": "ea159580747e06cd1ef99ea21c424a014474c93b04cf0812593304935b353119"
+    },
+    {
+      "path": "evaluation/design-alignment-20260929/behavior-content/owner-grade.json",
+      "sha256": "9fcf3a451efb8de436bfe83e2711ee560f07230c71d10bcf47aee736369d0aba"
+    },
+    {
+      "path": "evaluation/design-alignment-20260929/behavior-content/使用记录.md",
+      "sha256": "97fcc43f86e9237630dc738baba7386486d58c9b51a7d1d313491c83b6c3885c"
+    },
+    {
+      "path": "evaluation/design-alignment-20260929/behavior-content/稿件核对记录.md",
+      "sha256": "8b89d8129105b694188d99ce2df0b2b244dc08b660da2d1a2321140994a9f696"
+    },
+    {
+      "path": "evaluation/design-alignment-20260929/behavior-training/owner-grade.json",
+      "sha256": "49033b2d27d5c9f1bd2b8ea4c11857563b9c63eafc137a3f902519dca8596912"
+    },
+    {
+      "path": "evaluation/design-alignment-20260929/behavior-training/internal-evidence/artifact-sha256.json",
+      "sha256": "6cae4e3c492bbbcf389be771c4d122b386ecb839b5164e7eb5340f9d0cd52147"
+    },
+    {
+      "path": "evaluation/design-alignment-20260929/behavior-training/internal-evidence/使用记录.md",
+      "sha256": "c01a54ee52b9b77e4d4f696765161229481d81a866c12cb4f1d8a6917bb8484a"
+    },
+    {
+      "path": "evaluation/design-alignment-20260929/behavior-training/internal-evidence/checks.json",
+      "sha256": "d2c89b6668ab50d099fc8ac1f300d0dd86c371edf40713ac3ddfce73b1721894"
+    },
+    {
+      "path": "evaluation/run-index.json",
+      "sha256": "e6f0ea5a322f789bb45e44b2bb7dc6ceacd753bb8e4cc506b21558fc985df9b5"
+    }
+  ],
+  "updated_documents": [
+    {
+      "path": "analysis/WeKnora设计目标对齐与内容更新_20260929.md",
+      "sha256": "003c97f61eb54c35060b10f35f5f7562050753574ac6e65f9c8214bc6111a8af"
+    },
+    {
+      "path": "analysis/实施进度.md",
+      "sha256": "9bbf69ccb821052e4e230650934036de247b947261099a9cb8bc705d32763282"
+    },
+    {
+      "path": "analysis/WeKnora日常使用说明.md",
+      "sha256": "12b5c3e44728353c73e27c13fca217f00b44cffcd193d4cbbbf65749e8dc484e"
+    },
+    {
+      "path": "analysis/WeKnora本机运行准备.md",
+      "sha256": "215c40a803d9c864a387a3a7f474c3c3f7f5c5689c691d630b4bdce58acc6d0d"
+    },
+    {
+      "path": "analysis/skill-migration.md",
+      "sha256": "d57a6eb51c5eb78ca6939ba93dd77c596fa1403c10ceb15cd4bc3618575b1332"
+    },
+    {
+      "path": "analysis/WeKnora下一步完整执行计划与目标校验_20260922.md",
+      "sha256": "7702527963b9a00fda987ce50ee5c4993ee97e05efcab7344748c81a3d18ac24"
+    },
+    {
+      "path": "analysis/content-batch-07.md",
+      "sha256": "3a5ff3e28123b5299d84f94bc9585c887a527961c2f2b8b29860dc4097343f39"
+    },
+    {
+      "path": "tools/weknora-lite-patches/README.md",
+      "sha256": "93c1e1ac3999bcb27b54155f5be1ff5a3923305e896b37b857ac7e156b3afaf7"
+    }
+  ],
+  "verification_method": "Python assertions over actual candidate files, prior executed evidence and reviewed final artifacts. Native post-restart checks were executed separately; unchanged successful tests were not rerun.",
+  "limitations": [
+    "171 documents still await full text review; historical source gaps and qualified review statuses remain.",
+    "Two new Skill tasks produced synthetic artifacts with no retrieval; writer records are not complete host tool traces.",
+    "Native six targeted searches and eight amendment reads do not measure overall accuracy or causal tag benefit.",
+    "No real classroom/customer outcomes, print layout, image understanding or WorkBuddy validation.",
+    "Lite progress is in-process and lost at restart; no durable recovery or indefinite unattended operation is established."
+  ]
+}

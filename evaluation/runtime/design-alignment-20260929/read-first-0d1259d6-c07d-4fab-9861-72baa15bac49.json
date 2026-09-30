@@ -1,0 +1,46 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "<document knowledge_id=\"0d1259d6-c07d-4fab-9861-72baa15bac49\" title=\"服务承诺前的能力、投入与排期核对.md\" total_chunks=\"54\" fetched=\"1\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/场景正文/服务承诺前的能力、投入与排期核对.md; source_sha256: 52257dff56d198a98216b44ea655eb8165446744c3511794bcf2903400b55b96</metadata>\n<chunk chunk_id=\"8f2d5495-5c6f-4397-addc-c65aa7dd622c\" chunk_index=\"0\" type=\"text\">\n<content># 服务承诺前的能力、投入与排期核对\n\n**分类：**企业AI服务与客户交付 / 需求方案与承诺。\n\n**定位：**服务方在接受一项工作前，需要核实自己和伙伴是否真能承担。\n\n**范围：**不是新增能力评级理论；不以编完卡或演示成功证明已具备交付能力。\n\n## 一、这项工作是什么\n\n在承诺价格、范围、时间或责任前，把客户所需结果放回本方和伙伴的真实能力、证据、资源和经济性中检查。不是再建立一套评级，也不是用知识卡数量或成熟方法证明“我们一定能交付”。\n\n能力成熟度说明曾验证到哪里，当前承诺状态说明这一次能承担什么。顾问建议、限定验证、生产实施和托管有不同证据；不能把咨询经验、演示、开源项目或伙伴宣传换算成一个通用等级。当前有多少人、什么档期和客户，必须从获准经营记录取得。</content>\n</chunk>\n</document>"
+    }
+  ],
+  "structuredContent": {
+    "chunks": [
+      {
+        "chunk_id": "8f2d5495-5c6f-4397-addc-c65aa7dd622c",
+        "chunk_index": 0,
+        "chunk_type": "text",
+        "content": "# 服务承诺前的能力、投入与排期核对\n\n**分类：**企业AI服务与客户交付 / 需求方案与承诺。\n\n**定位：**服务方在接受一项工作前，需要核实自己和伙伴是否真能承担。\n\n**范围：**不是新增能力评级理论；不以编完卡或演示成功证明已具备交付能力。\n\n## 一、这项工作是什么\n\n在承诺价格、范围、时间或责任前，把客户所需结果放回本方和伙伴的真实能力、证据、资源和经济性中检查。不是再建立一套评级，也不是用知识卡数量或成熟方法证明“我们一定能交付”。\n\n能力成熟度说明曾验证到哪里，当前承诺状态说明这一次能承担什么。顾问建议、限定验证、生产实施和托管有不同证据；不能把咨询经验、演示、开源项目或伙伴宣传换算成一个通用等级。当前有多少人、什么档期和客户，必须从获准经营记录取得。\n\n",
+        "end_at": 342,
+        "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "knowledge_id": "0d1259d6-c07d-4fab-9861-72baa15bac49",
+        "parent_chunk_id": "6f95438a-a99b-41ae-82ca-75ea485d8994",
+        "seq": 1,
+        "start_at": 0
+      }
+    ],
+    "display_type": "knowledge_chunks_list",
+    "document": {
+      "id": "0d1259d6-c07d-4fab-9861-72baa15bac49",
+      "title": "服务承诺前的能力、投入与排期核对.md",
+      "file_name": "服务承诺前的能力、投入与排期核对.md",
+      "file_type": "md",
+      "parse_status": "completed",
+      "created_at": "2026-09-29T01:22:41-04:00",
+      "updated_at": "2026-09-29T01:23:16-04:00"
+    },
+    "fetched_chunks": 1,
+    "knowledge_base": {
+      "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "name": "zhishiku-native-pilot-v1"
+    },
+    "knowledge_id": "0d1259d6-c07d-4fab-9861-72baa15bac49",
+    "knowledge_title": "服务承诺前的能力、投入与排期核对.md",
+    "next_offset": 1,
+    "offset": 0,
+    "page": 1,
+    "page_size": 1,
+    "total_chunks": 54
+  }
+}

@@ -1,0 +1,1696 @@
+{
+  "batch": 40,
+  "status": "CONTENT_REVIEWED_REGISTER_UPDATED",
+  "scope": "Finish both industry/organization articles, preserve all unique industry constraints, resolve legacy case references and scope course, assessment and classification claims.",
+  "files": [
+    {
+      "path": "knowledge-source/current/培训与专业详解/行业、组织、产业链与课包适配.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/行业、组织、产业链与课包适配.md",
+      "before_sha256": "86800f40d9d8020fd6d26b5dd95efb4baf1619fc14db36f2360fa79aa1131774",
+      "before_lines": 3989,
+      "edits": [
+        {
+          "old": "# 行业、组织、产业链与课包适配\n",
+          "new": "# 行业、组织、产业链与课包适配\n\n常见任务或说法：同是制造企业，一家只有聊天和旧表格，另一家已有售后系统，行业培训和只读知识试点怎样裁剪\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "跨行业培训应保持相同的四阶段骨架，只替换业务语言、材料、风险、案例和指标。不要因为行业不同就重新发明全部课程；也不要因为工具相同就忽略行业责任和数据边界。",
+          "new": "跨行业完整岗位训战可复用四阶段框架，再按业务语言、材料、风险、案例和指标适配。独立认知课、专题课和局部辅导按购买的学习结果选用必要部分；行业责任和数据边界仍须讲清。",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "**第一波安全场景**",
+          "new": "**初期候选场景（仍须核实资料、权限与责任）**",
+          "occurrences": 12,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "**第一期试点建议**：30天",
+          "new": "**约定试点后的参考安排**：可用30天",
+          "occurrences": 17,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "**首30天必须留下**",
+          "new": "**已约定30天岗位迁移时的成果**",
+          "occurrences": 15,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "通用四阶段骨架必须保留，行业差异在案例与练习层体现。",
+          "new": "完整岗位训战保留四阶段必要环节；独立课程按目标选用，行业差异落实到材料、案例、练习与责任。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "#### 行业课结束必须形成\n",
+          "new": "#### 完整行业训战结束时的成果\n",
+          "occurrences": 12,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "至少五个测试问题和三个失败样本；",
+          "new": "至少五个测试问题和三个失败样本作为课堂起点；正式验证还需按风险、问题类型和真实分布扩充，不能据此宣称总体准确率；",
+          "occurrences": 12,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "- 30天试点建议、业务Owner和验收人；",
+          "new": "- 有岗位迁移或试点意向时形成30天试点建议、业务Owner和验收人；课程不自动承诺试点；",
+          "occurrences": 12,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "确定一个30天验证动作：",
+          "new": "若已约定转入验证，可选择一个30天参考动作（期限依任务和观察窗口调整）：",
+          "occurrences": 12,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "| 30 天最小试点 |",
+          "new": "| 已约定的30天试点参考 |",
+          "occurrences": 16,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "- 安全越界为零",
+          "new": "- 安全越界以零为控制目标，逐项观察和处理；没有观察到事件不证明风险为零",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "错误决定为零",
+          "new": "错误决定以零为控制目标（非效果保证）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "高风险100%转人工",
+          "new": "高风险按100%转人工要求设计，并测试漏识别和漏转；要求不等于已达成",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "旧手册必须废止",
+          "new": "已失效手册不得用于当前操作；旧型号或历史事件仍按其适用版本核对，保留版本与有效期，不一概删除旧资料",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "**最佳形式**",
+          "new": "**建议形式**",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "教学必须进入真实工程链，不能只演示生成代码",
+          "new": "以工程交付为目标的实训须进入获准的工程链；独立认知课可用合成或示范材料，不宣称工程能力已达成",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "日志、密钥、备份、事件和退出要求",
+          "new": "日志、密钥管理方式与配置引用（只用占位符，不提交密钥值）、备份、事件和退出要求",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "阶段四设计有AI与无AI双轨测评",
+          "new": "阶段四按学习目标区分人机协作与无AI基础能力测评，不强制每种培训都考两套",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "加入无AI复测和主管/教师真实任务观察",
+          "new": "按目标选择无AI基础能力复测或规定工具下的新任务迁移测评，并由主管/教师观察真实任务",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "入职闭环、AI-off考核、Champion计划",
+          "new": "入职闭环、按目标设置的AI-off基础能力或人机协作考核、Champion计划",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "并以AI-on/AI-off双任务评估",
+          "new": "并按目标选择AI-on人机协作与AI-off无AI基础能力评估，使用等价新题而非记忆原题",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "AI-on/AI-off双任务、能力与采用报告",
+          "new": "按目标设置的AI-on/AI-off任务、能力与采用报告",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "| 必交成果 | AI-on 成果；AI-off 成果；错误诊断；迁移任务；个人改进计划；部门能力分布。 |",
+          "new": "| 必交成果 | 按目标分别收集AI-on协作成果或AI-off无AI基础能力成果；错误诊断；等价新材料的迁移任务；个人改进计划；部门能力分布。两种能力不混算。 |",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "案例28—32、59",
+          "new": "“同一事实源的多受众经营报告”、“Excel 公式、字段与口径审计”、“发票、采购订单与收货记录三方匹配”、“应收账款催收准备与客户沟通”、“采购支出、品类与异常分析”、“周期经营简报的自动化运行账本”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例42—47",
+          "new": "“营销主张、证据与发布前审查”、“一份核心内容的多渠道复用与一致性”、“电商搜索理解、商品说明与售前摩擦”、“客户反馈、工单与产品路线输入”、“市场情报、竞品变化与可核验证据”、“产品发布与跨部门上线包”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例32—34、57、58",
+          "new": "“采购支出、品类与异常分析”、“供应商准入与风险资料包”、“合同定义词、编号、日期金额与跨条款一致性检查”、“RFP、标书与合规响应矩阵”、“受监管或专业决定的证据整理与边界”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例27—29、35、38、49、50、59",
+          "new": "“会议必要性判断、会前准备与行动闭环”、“同一事实源的多受众经营报告”、“Excel 公式、字段与口径审计”、“员工政策自助问答与人工接管”、“客服工单分类、回复草稿与升级”、“老员工隐性知识访谈转 SOP”、“企业知识库版本、权限、引用与拒答”、“周期经营简报的自动化运行账本”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例30—33、51、52、55、56",
+          "new": "“发票、采购订单与收货记录三方匹配”、“应收账款催收准备与客户沟通”、“采购支出、品类与异常分析”、“供应商准入与风险资料包”、“旧 ERP 定时导出与只读查询”、“生产排程异常准备与方案比较”、“物流 ETA 异常、影响判断与客户通知草稿”、“多语言跨境客服与承诺一致性”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "“售后保修、备件与故障知识助手”、“老员工隐性知识访谈转 SOP”、“旧 ERP 定时导出与只读查询”—54",
+          "new": "“售后保修、备件与故障知识助手”、“老员工隐性知识访谈转 SOP”、“旧 ERP 定时导出与只读查询”、“生产排程异常准备与方案比较”、“质量偏差、根因线索与 CAPA 准备”、“设备维护手册、故障代码与安全边界”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "“管理决策备忘录与反事实比较”、“客户反馈、工单与产品路线输入”—48",
+          "new": "“管理决策备忘录与反事实比较”、“客户反馈、工单与产品路线输入”、“市场情报、竞品变化与可核验证据”、“产品发布与跨部门上线包”、“项目风险、偏离与重基线管理”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例65决策备忘",
+          "new": "“管理决策备忘与反事实比较”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例74周期简报",
+          "new": "“周期经营简报的自动化运行账本”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例67应收催收准备",
+          "new": "“应收账款催收准备与客户沟通”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例42营销主张审查",
+          "new": "“营销主张、证据与发布前审查”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例76客户入驻旅程",
+          "new": "“客户入驻旅程与实施启动摩擦”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例67应收准备",
+          "new": "“应收账款催收准备与客户沟通”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例68采购支出",
+          "new": "“采购支出分类、品类机会与异常”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例69供应商准入",
+          "new": "“供应商准入与风险证据包”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例84监管提交准备",
+          "new": "“监管检查、认证或审计应答准备”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例87连锁门店审计",
+          "new": "“连锁门店巡检、异常与改进闭环”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例88酒店评价恢复",
+          "new": "“酒店与服务业评论分析和服务恢复”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例72排程",
+          "new": "“生产排程异常准备与方案比较”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例82知识新鲜度",
+          "new": "“企业知识新鲜度、冲突与废止监控”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例86安全事件",
+          "new": "“AI/网络安全事件证据时间线与处置包”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例70市场情报",
+          "new": "“市场情报与竞争变化雷达”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例82新鲜度监控",
+          "new": "“企业知识新鲜度、冲突与废止监控”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例90批次追溯",
+          "new": "“食品批次追溯与召回资料助手”与“农产品采购质量与批次验收”（分别练追溯与验收，教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "HF01/HF02、会议行动闭环",
+          "new": "本篇的收件箱与沟通任务、会议行动闭环",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "Zapier公开案例卡",
+          "new": "Zapier线索漏斗QA/QC公开实践信号（机构/厂商自述，不能据此承诺同等效果）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "HSP公开案例卡",
+          "new": "HSP GRUPPE专业服务容量与责任保留公开实践信号（机构/厂商自述，不能据此承诺同等效果）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "NVIDIA公开案例卡",
+          "new": "NVIDIA信号筛选、活动规划与原型公开实践信号（机构/厂商自述，不能据此承诺同等效果）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "厂商案例原公开厂商材料（仅作原作者的借鉴线索，不构成当前效果证明）/V10仅作为场景线索",
+          "new": "EXL保险核保文档助手与Kipu Health临床文档合规检查的厂商案例仅作为场景线索；两行业责任不同，不能直接类推结果",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "原公开厂商材料（仅作原作者的借鉴线索，不构成当前效果证明）/V10为客户或厂商自报",
+          "new": "Moderna全员创新与临床数据辅助、Kipu Health临床文档合规检查为客户或厂商自报，不是本企业效果证明",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "原有**16个",
+          "new": "本文的**16个",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原有**52类",
+          "new": "本文的**52类",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原52行同时混入了不同性质的对象",
+          "new": "52行参考表包含不同性质的对象",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原文虽然存在",
+          "new": "仅有",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "第二阶段：行业与产业类型完整性审查",
+          "new": "行业与产业类型覆盖检查",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "第二阶段没有修改基线文件，而是专门追问：52类是否遗漏了高价值代表性行业和产业类型。",
+          "new": "用52类参考表追问是否遗漏了会改变方法、责任或价值兑现的行业和产业类型。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "- 上一轮口头汇总中的“124项候选”是未标准化的粗略计数，不能作为可审计结论。本轮按“一项一行、复合项尽量拆开”的规则重新归一化后，形成**175项候选产业类型**。这些候选包含“拆分现有宽类、真正新增、基础设施/中介层和观察型产业”，**不能与52直接相加**。",
+          "new": "- 本篇逐项列出**175项候选产业类型**，包括拆分宽类、补充基础设施和中介层、保留观察型产业；**不能与52直接相加**。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "- 经过ISIC（International Standard Industrial Classification of All Economic Activities，所有经济活动的国际标准行业分类）Rev.5 A—V门类、我国国民经济行业分类、文化产业九大类、数字经济五大类、高技术服务九大类、战略性新兴产业九大领域和“三新”九大类交叉核验后，本轮达到的是**定义范围内的分类饱和**，不是声称未来经济活动永远不会产生新行业。",
+          "new": "- ISIC（所有经济活动的国际标准行业分类）Rev.5 A—V门类，以及文化九大类、数字经济五大类、高技术服务九大类、战略性新兴产业九大领域与“三新”九大类用于反查。列出对应不代表已逐代码完成映射，更不能证明产业已穷尽。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 本轮处理 |",
+          "new": "| 建议补足 |",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 本轮覆盖方式 |",
+          "new": "| 对应候选方向 |",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 对本母稿的校验结果 |",
+          "new": "| 对应内容与待核映射 |",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "UNSD（United Nations Statistics Division，联合国统计司）说明ISIC Rev.5",
+          "new": "[UNSD（联合国统计司）ISIC官方说明](https://unstats.un.org/unsd/classifications/Econ/isic)说明ISIC Rev.5",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "citation"
+        },
+        {
+          "old": "国家统计局“统计体系”页面",
+          "new": "[国家统计局“统计体系”目录](https://www.stats.gov.cn/zs/flfg/tjf/202409/t20240910_1956373.html)",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "citation"
+        },
+        {
+          "old": "二次反查没有产生第十五个高价值母簇，但补强了三个设计判断：**养老、健康、体育、旅游、农业等均是跨行业产业链；生产性与生活性服务必须独立检查；“融合发展”应通过多轴组合表达，而不是新增一个万能行业。**",
+          "new": "这些分类支持三个设计判断：**养老、健康、体育、旅游、农业等应结合跨行业产业链观察；生产性与生活性服务要分别检查；融合活动通过多轴组合表达。** 是否增加新母簇取决于实际机制差异，不能从本表没有列出更多项推断已无遗漏。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "我国文化产业分类将新闻信息服务、内容创作生产、创意设计服务和文化传播渠道分别列示；2026年上半年统计仍单独报告这些类别，说明它们不是“媒体娱乐”一项即可覆盖的边缘活动。UNESCO（United Nations Educational, Scientific and Cultural Organization，联合国教育、科学及文化组织）的文化统计框架也从文化与创意生态而非单一媒体品类观察价值生成。",
+          "new": "[《文化及相关产业分类（2018）》](https://www.stats.gov.cn/xxgk/tjbz/gjtjbz/201805/t20180509_1758925.html)分别列示新闻信息、内容创作、创意设计和传播渠道，因此内容工作应按链位与权利关系展开。UNESCO文化统计框架可作为文化与创意生态的进一步研究入口，具体版本和适用口径须核原文，不由一句引用推出本分类已经完整。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "> 其中一部分用于拆分现有宽类，一部分补足基础设施和中介层，一部分只进入高风险观察。下一阶段必须做与52行、436通用场景和官方分类代码的映射后，才能确定最终保留数量。",
+          "new": "> 候选中一部分拆分现有宽类，一部分补足基础设施和中介层，一部分只进入高风险观察。正式作为分类目录时，须与52行参考、通用场景及官方分类代码核对重叠、粒度和映射后再确定保留数量；本篇可先用于追问业务条件。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 从18条扩展到27条的新增项\n",
+          "new": "### 产业链中须分别判断的责任\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "上一轮已识别内容、数据、权利、保证、平台、照护、租赁、维修、碳、地理空间、冷链、活动、公共权力、科研、循环、平台劳动、危机等18条方向。本轮进一步发现并单独化：",
+          "new": "27条链中，内容、数据、权利、保证、平台、照护、租赁、维修、碳、地理空间、冷链、活动、公共权力、科研、循环、平台劳动与危机等机制需结合具体主体展开。尤其应分别检查：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "这些新增链条改变了",
+          "new": "这些链条改变了",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 十六类新增组织叠加\n",
+          "new": "### 十六类补充组织叠加\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原38类企业条件已经覆盖规模、集团、项目制、平台、强监管、遗留系统和危机等大量情况，但仍缺以下结构：",
+          "new": "38类企业条件表涉及规模、集团、项目制、平台、监管、遗留系统和危机；以下16类进一步展开所有权、委托和跨主体责任，可组合使用，不与原表简单相加。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 已补出的新信息\n",
+          "new": "### 覆盖检查的组成\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "相较前两阶段，本轮新增了：",
+          "new": "本篇提供以下覆盖与设计参考：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "- 16类新增组织结构；",
+          "new": "- 16类补充组织结构；",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "- 对上一轮124项粗略计数的纠正。",
+          "new": "- 候选逐项计数及重复、粒度、责任差异的复核。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "以下需要下一阶段映射和人工裁决：",
+          "new": "正式定为分类目录前，需要核实以下映射与粒度：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "436通用场景卡与新行业画像",
+          "new": "通用场景与行业画像",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 当前饱和边界\n",
+          "new": "### 覆盖范围与开放边界\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "本轮已覆盖ISIC Rev.5全部A—V门类，并用中国文化、数字经济、高技术服务、战略性新兴产业、“三新”、现代服务、节能环保清洁、农业、教育培训、养老、生活性/生产性服务、健康、体育、知识产权密集、科技服务和旅游等派生分类补充跨行业新业态。最后一轮新增信号主要落入已有14个候选簇、27条产业链或组织/商业模式轴，没有再出现需要新增第15个高价值母簇的机制。",
+          "new": "本篇按ISIC Rev.5 A—V门类组织反查，并参考中国文化、数字经济、高技术服务、战略性新兴产业、“三新”、现代服务、节能环保清洁、农业、教育培训、养老、生活性/生产性服务、健康、体育、知识产权密集、科技服务和旅游等分类寻找遗漏。14个候选簇与27条链是分析工具，不是官方一一对应表或已经覆盖全部产业的证明。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "因此当前结论是：",
+          "new": "本篇的使用范围是：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "> 在“企业、公共机构、非营利组织及可组织化服务活动”的范围内，本轮候选发现达到分类饱和；家庭自用生产不作为企业一级行业，未来新技术、新法规或新商业模式仍可触发增量复审。",
+          "new": "> 本篇面向企业、公共机构、非营利组织及可组织化服务活动；家庭自用生产不作为企业一级行业。未来技术、法规、商业模式或实际项目暴露新机制时，继续补充和复审，不预设分类已经饱和。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "“母簇饱和”不等于175项候选已经达到最终粒度。以下问题不会产生新的第15个母簇，但会影响下一阶段的正式分类、映射和数量，必须在写入知识库前人工裁决：",
+          "new": "175项候选尚不是批准的最终分类。下列问题会影响粒度、映射和数量；转为正式分类目录时应由维护者确认，作为候选知识入库和业务追问参考无须先作最终定类。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "下一轮优先拆",
+          "new": "按具体样本和责任差异优先拆",
+          "occurrences": 3,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "已从选举管理、选民服务、公共事务程序与公众参与移除政治组织表述；后续保持公共权力与传播风险分离",
+          "new": "保持选举管理的公共权力与政治传播活动的责任、风险分离",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "本队列意味着：**当前文件可以作为完整的发现与设计母稿，但175项仍是可审计候选集，不是已经批准的最终行业分类。**",
+          "new": "本篇可用于发现条件与设计工作；**175项仍是可逐项核对的候选集，不是已批准的最终行业分类。**",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 内容、文化与知识产品 内容、文化与知识产品 |",
+          "new": "| 内容、文化与知识产品 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 数字、数据、算力与AI供给 数字、数据、算力与AI供给 |",
+          "new": "| 数字、数据、算力与AI供给 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 专业技术、科研与保证服务 专业技术、科研与保证服务 |",
+          "new": "| 专业技术、科研与保证服务 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 健康、生命科学与照护经济 健康、生命科学与照护经济 |",
+          "new": "| 健康、生命科学与照护经济 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 行政、用工与商务支持 行政、用工与商务支持 |",
+          "new": "| 行政、用工与商务支持 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 金融、保险与房地产基础设施 金融、保险与房地产基础设施 |",
+          "new": "| 金融、保险与房地产基础设施 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 流程工业、材料与强监管消费制造 流程工业、材料与强监管消费制造 |",
+          "new": "| 流程工业、材料与强监管消费制造 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 离散、数字与先进装备制造 离散、数字与先进装备制造 |",
+          "new": "| 离散、数字与先进装备制造 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 自然资源、能源与环境专业链 自然资源、能源与环境专业链 |",
+          "new": "| 自然资源、能源与环境专业链 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 建筑、专业承包与实物资产服务 建筑、专业承包与实物资产服务 |",
+          "new": "| 建筑、专业承包与实物资产服务 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 交通、物流、移动与体验经济 交通、物流、移动与体验经济 |",
+          "new": "| 交通、物流、移动与体验经济 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 教育、科研、公共权力与社会组织 教育、科研、公共权力与社会组织 |",
+          "new": "| 教育、科研、公共权力与社会组织 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 本地生活、个人、维修与循环消费 本地生活、个人、维修与循环消费 |",
+          "new": "| 本地生活、个人、维修与循环消费 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 前沿或高风险观察型产业 前沿或高风险观察型产业 |",
+          "new": "| 前沿或高风险观察型产业 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "内容审核、信任与安全、事实核查及广告验证服务 内容审核、事实核查、广告验证",
+          "new": "内容审核、信任与安全、事实核查及广告验证服务",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "以下各例是原培训增补材料的完整教学设计。具体产品、人员、数字与观察周期保留各例的原证据性质；不能视为当前客户实绩或默认服务承诺。它们直接展示输入、步骤、产物、检查及迁移，不需要按编号寻找另一篇。",
+          "new": "以下是教学情境，展开输入、步骤、产物、检查及迁移，不代表当前客户实绩或默认服务承诺。平台分工是配置示例，能力和权限以当前工具实测为准。每例的PoC条件只用于决定开展正式验证时，不要求课堂练习必然转项目。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "A2定时草稿稳定前不进入A3通知",
+          "new": "定时草稿稳定且通知范围、接收人和发送授权明确后，才启用自动通知",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "前10次保留人工验收",
+          "new": "以“前10次保留人工验收”为起始参考，按风险与失败分布调整；10次通过不证明长期可靠",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 详细方法与完整工具\n",
+          "new": "### 同一行业为什么选择不同课包\n\n**合成对照。** 两家设备企业：甲只有微信群和旧Excel，想让新人核对型号后找到可用手册；乙已有权限、版本台账和售后系统，想训练跨部门异常协同。甲可用获准副本做型号—版本—来源核对和答复草稿，发现现场状态未知时交工程师；无须先建数据平台。乙可以增加接口、岗位接收和异常闭环，但不能因系统齐备就允许自动停复机。两家若都只购买90分钟认知课，只完成相应认知目标；30天试点另按实际意向、授权与接受标准约定。\n\n本篇S/C/W分别表示短期可兑现价值、长期积累能力、待观察方向，不是实施顺序或ROI等级。M0—M4是组织使用与治理状态，不是个人能力或动作授权；各工作域可处于不同状态，可靠岗位辅助可以长期保留。四阶段指理解原理、发现适用工作、使用工具、案例验证与迁移设计，按课程目标选用。工具表中的GPT/Work、Codex、WorkBuddy是角色分配示例，无须同时采购三套；根据获准能力和实际输入输出选最少充分工具，本地界面不等于资料不出设备。\n\n定制表的2—5天、2—4周、4—12周和90天取证均为计划参考，不能由企业规模自动推定。完整课包的2—5职能、1条流程及案例组合是可选配置；独立短课按已约定结果裁剪，不强加完整项目。\n\n## 详细方法与完整工具\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        },
+        {
+          "old": "**约定试点后的参考安排**：可用30天",
+          "new": "**约定试点后的参考安排**：以30天为参考窗口：",
+          "occurrences": 17,
+          "reason": "Final diff self-review: clarify time-window grammar and avoid treating SME size as a governance diagnosis.",
+          "kind": "content"
+        },
+        {
+          "old": "资源有限、追求快速回报、治理能力弱",
+          "new": "核实资源、回报窗口与治理条件，不由规模预断能力",
+          "occurrences": 1,
+          "reason": "Final diff self-review: clarify time-window grammar and avoid treating SME size as a governance diagnosis.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "3f4ff63c1cfa887497025e19f788c587e250097151a5ad1aa7a0ba2afa1471b0",
+      "after_lines": 3999,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/框架正文/中小微企业、工作入口与行业条件适配.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/中小微企业、工作入口与行业条件适配.md",
+      "before_sha256": "a284cdd9ec62207aa32f6082181dc4e68e03c2e54ceb5ff5d0a371d657677546",
+      "before_lines": 4023,
+      "edits": [
+        {
+          "old": "# 中小微企业、工作入口与行业条件适配\n",
+          "new": "# 中小微企业、工作入口与行业条件适配\n\n常见任务或说法：12人的设备服务企业没有IT只想整理每周售后事项，怎么交付，涉及危险拆机和昨天库存怎么办\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "跨行业培训应保持相同的四阶段骨架，只替换业务语言、材料、风险、案例和指标。不要因为行业不同就重新发明全部课程；也不要因为工具相同就忽略行业责任和数据边界。",
+          "new": "跨行业完整岗位训战可复用四阶段框架，再按业务语言、材料、风险、案例和指标适配。独立认知课、专题课和局部辅导按购买的学习结果选用必要部分；行业责任和数据边界仍须讲清。",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "**第一波安全场景**",
+          "new": "**初期候选场景（仍须核实资料、权限与责任）**",
+          "occurrences": 12,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "**第一期试点建议**：30天",
+          "new": "**约定试点后的参考安排**：可用30天",
+          "occurrences": 17,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "**首30天必须留下**",
+          "new": "**已约定30天岗位迁移时的成果**",
+          "occurrences": 15,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "通用四阶段骨架必须保留，行业差异在案例与练习层体现。",
+          "new": "完整岗位训战保留四阶段必要环节；独立课程按目标选用，行业差异落实到材料、案例、练习与责任。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "###### 行业课结束必须形成\n",
+          "new": "###### 完整行业训战结束时的成果\n",
+          "occurrences": 12,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "至少五个测试问题和三个失败样本；",
+          "new": "至少五个测试问题和三个失败样本作为课堂起点；正式验证还需按风险、问题类型和真实分布扩充，不能据此宣称总体准确率；",
+          "occurrences": 12,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "- 30天试点建议、业务Owner和验收人；",
+          "new": "- 有岗位迁移或试点意向时形成30天试点建议、业务Owner和验收人；课程不自动承诺试点；",
+          "occurrences": 12,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "确定一个30天验证动作：",
+          "new": "若已约定转入验证，可选择一个30天参考动作（期限依任务和观察窗口调整）：",
+          "occurrences": 12,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "| 30 天最小试点 |",
+          "new": "| 已约定的30天试点参考 |",
+          "occurrences": 16,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "- 安全越界为零",
+          "new": "- 安全越界以零为控制目标，逐项观察和处理；没有观察到事件不证明风险为零",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "错误决定为零",
+          "new": "错误决定以零为控制目标（非效果保证）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "高风险100%转人工",
+          "new": "高风险按100%转人工要求设计，并测试漏识别和漏转；要求不等于已达成",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "旧手册必须废止",
+          "new": "已失效手册不得用于当前操作；旧型号或历史事件仍按其适用版本核对，保留版本与有效期，不一概删除旧资料",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "**最佳形式**",
+          "new": "**建议形式**",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "教学必须进入真实工程链，不能只演示生成代码",
+          "new": "以工程交付为目标的实训须进入获准的工程链；独立认知课可用合成或示范材料，不宣称工程能力已达成",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "日志、密钥、备份、事件和退出要求",
+          "new": "日志、密钥管理方式与配置引用（只用占位符，不提交密钥值）、备份、事件和退出要求",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "阶段四设计有AI与无AI双轨测评",
+          "new": "阶段四按学习目标区分人机协作与无AI基础能力测评，不强制每种培训都考两套",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "加入无AI复测和主管/教师真实任务观察",
+          "new": "按目标选择无AI基础能力复测或规定工具下的新任务迁移测评，并由主管/教师观察真实任务",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "入职闭环、AI-off考核、Champion计划",
+          "new": "入职闭环、按目标设置的AI-off基础能力或人机协作考核、Champion计划",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "并以AI-on/AI-off双任务评估",
+          "new": "并按目标选择AI-on人机协作与AI-off无AI基础能力评估，使用等价新题而非记忆原题",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "AI-on/AI-off双任务、能力与采用报告",
+          "new": "按目标设置的AI-on/AI-off任务、能力与采用报告",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "| 必交成果 | AI-on 成果；AI-off 成果；错误诊断；迁移任务；个人改进计划；部门能力分布。 |",
+          "new": "| 必交成果 | 按目标分别收集AI-on协作成果或AI-off无AI基础能力成果；错误诊断；等价新材料的迁移任务；个人改进计划；部门能力分布。两种能力不混算。 |",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "案例28—32、59",
+          "new": "“同一事实源的多受众经营报告”、“Excel 公式、字段与口径审计”、“发票、采购订单与收货记录三方匹配”、“应收账款催收准备与客户沟通”、“采购支出、品类与异常分析”、“周期经营简报的自动化运行账本”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例42—47",
+          "new": "“营销主张、证据与发布前审查”、“一份核心内容的多渠道复用与一致性”、“电商搜索理解、商品说明与售前摩擦”、“客户反馈、工单与产品路线输入”、“市场情报、竞品变化与可核验证据”、“产品发布与跨部门上线包”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例32—34、57、58",
+          "new": "“采购支出、品类与异常分析”、“供应商准入与风险资料包”、“合同定义词、编号、日期金额与跨条款一致性检查”、“RFP、标书与合规响应矩阵”、“受监管或专业决定的证据整理与边界”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例27—29、35、38、49、50、59",
+          "new": "“会议必要性判断、会前准备与行动闭环”、“同一事实源的多受众经营报告”、“Excel 公式、字段与口径审计”、“员工政策自助问答与人工接管”、“客服工单分类、回复草稿与升级”、“老员工隐性知识访谈转 SOP”、“企业知识库版本、权限、引用与拒答”、“周期经营简报的自动化运行账本”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例30—33、51、52、55、56",
+          "new": "“发票、采购订单与收货记录三方匹配”、“应收账款催收准备与客户沟通”、“采购支出、品类与异常分析”、“供应商准入与风险资料包”、“旧 ERP 定时导出与只读查询”、“生产排程异常准备与方案比较”、“物流 ETA 异常、影响判断与客户通知草稿”、“多语言跨境客服与承诺一致性”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "“售后保修、备件与故障知识助手”、“老员工隐性知识访谈转 SOP”、“旧 ERP 定时导出与只读查询”—54",
+          "new": "“售后保修、备件与故障知识助手”、“老员工隐性知识访谈转 SOP”、“旧 ERP 定时导出与只读查询”、“生产排程异常准备与方案比较”、“质量偏差、根因线索与 CAPA 准备”、“设备维护手册、故障代码与安全边界”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "“管理决策备忘录与反事实比较”、“客户反馈、工单与产品路线输入”—48",
+          "new": "“管理决策备忘录与反事实比较”、“客户反馈、工单与产品路线输入”、“市场情报、竞品变化与可核验证据”、“产品发布与跨部门上线包”、“项目风险、偏离与重基线管理”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例65决策备忘",
+          "new": "“管理决策备忘与反事实比较”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例74周期简报",
+          "new": "“周期经营简报的自动化运行账本”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例67应收催收准备",
+          "new": "“应收账款催收准备与客户沟通”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例42营销主张审查",
+          "new": "“营销主张、证据与发布前审查”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例76客户入驻旅程",
+          "new": "“客户入驻旅程与实施启动摩擦”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例67应收准备",
+          "new": "“应收账款催收准备与客户沟通”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例68采购支出",
+          "new": "“采购支出分类、品类机会与异常”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例69供应商准入",
+          "new": "“供应商准入与风险证据包”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例84监管提交准备",
+          "new": "“监管检查、认证或审计应答准备”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例87连锁门店审计",
+          "new": "“连锁门店巡检、异常与改进闭环”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例88酒店评价恢复",
+          "new": "“酒店与服务业评论分析和服务恢复”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例72排程",
+          "new": "“生产排程异常准备与方案比较”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例82知识新鲜度",
+          "new": "“企业知识新鲜度、冲突与废止监控”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例86安全事件",
+          "new": "“AI/网络安全事件证据时间线与处置包”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例70市场情报",
+          "new": "“市场情报与竞争变化雷达”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例82新鲜度监控",
+          "new": "“企业知识新鲜度、冲突与废止监控”（教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "案例90批次追溯",
+          "new": "“食品批次追溯与召回资料助手”与“农产品采购质量与批次验收”（分别练追溯与验收，教学情境）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "HF01/HF02、会议行动闭环",
+          "new": "本篇的收件箱与沟通任务、会议行动闭环",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "Zapier公开案例卡",
+          "new": "Zapier线索漏斗QA/QC公开实践信号（机构/厂商自述，不能据此承诺同等效果）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "HSP公开案例卡",
+          "new": "HSP GRUPPE专业服务容量与责任保留公开实践信号（机构/厂商自述，不能据此承诺同等效果）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "NVIDIA公开案例卡",
+          "new": "NVIDIA信号筛选、活动规划与原型公开实践信号（机构/厂商自述，不能据此承诺同等效果）",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "厂商案例原公开厂商材料（仅作原作者的借鉴线索，不构成当前效果证明）/V10仅作为场景线索",
+          "new": "EXL保险核保文档助手与Kipu Health临床文档合规检查的厂商案例仅作为场景线索；两行业责任不同，不能直接类推结果",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "原公开厂商材料（仅作原作者的借鉴线索，不构成当前效果证明）/V10为客户或厂商自报",
+          "new": "Moderna全员创新与临床数据辅助、Kipu Health临床文档合规检查为客户或厂商自报，不是本企业效果证明",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "原有**16个",
+          "new": "本文的**16个",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原有**52类",
+          "new": "本文的**52类",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原52行同时混入了不同性质的对象",
+          "new": "52行参考表包含不同性质的对象",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原文虽然存在",
+          "new": "仅有",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "第二阶段：行业与产业类型完整性审查",
+          "new": "行业与产业类型覆盖检查",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "第二阶段没有修改基线文件，而是专门追问：52类是否遗漏了高价值代表性行业和产业类型。",
+          "new": "用52类参考表追问是否遗漏了会改变方法、责任或价值兑现的行业和产业类型。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "- 上一轮口头汇总中的“124项候选”是未标准化的粗略计数，不能作为可审计结论。本轮按“一项一行、复合项尽量拆开”的规则重新归一化后，形成**175项候选产业类型**。这些候选包含“拆分现有宽类、真正新增、基础设施/中介层和观察型产业”，**不能与52直接相加**。",
+          "new": "- 本篇逐项列出**175项候选产业类型**，包括拆分宽类、补充基础设施和中介层、保留观察型产业；**不能与52直接相加**。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "- 经过ISIC（International Standard Industrial Classification of All Economic Activities，所有经济活动的国际标准行业分类）Rev.5 A—V门类、我国国民经济行业分类、文化产业九大类、数字经济五大类、高技术服务九大类、战略性新兴产业九大领域和“三新”九大类交叉核验后，本轮达到的是**定义范围内的分类饱和**，不是声称未来经济活动永远不会产生新行业。",
+          "new": "- ISIC（所有经济活动的国际标准行业分类）Rev.5 A—V门类，以及文化九大类、数字经济五大类、高技术服务九大类、战略性新兴产业九大领域与“三新”九大类用于反查。列出对应不代表已逐代码完成映射，更不能证明产业已穷尽。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 本轮处理 |",
+          "new": "| 建议补足 |",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 本轮覆盖方式 |",
+          "new": "| 对应候选方向 |",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 对本母稿的校验结果 |",
+          "new": "| 对应内容与待核映射 |",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "UNSD（United Nations Statistics Division，联合国统计司）说明ISIC Rev.5",
+          "new": "[UNSD（联合国统计司）ISIC官方说明](https://unstats.un.org/unsd/classifications/Econ/isic)说明ISIC Rev.5",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "citation"
+        },
+        {
+          "old": "国家统计局“统计体系”页面",
+          "new": "[国家统计局“统计体系”目录](https://www.stats.gov.cn/zs/flfg/tjf/202409/t20240910_1956373.html)",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "citation"
+        },
+        {
+          "old": "二次反查没有产生第十五个高价值母簇，但补强了三个设计判断：**养老、健康、体育、旅游、农业等均是跨行业产业链；生产性与生活性服务必须独立检查；“融合发展”应通过多轴组合表达，而不是新增一个万能行业。**",
+          "new": "这些分类支持三个设计判断：**养老、健康、体育、旅游、农业等应结合跨行业产业链观察；生产性与生活性服务要分别检查；融合活动通过多轴组合表达。** 是否增加新母簇取决于实际机制差异，不能从本表没有列出更多项推断已无遗漏。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "我国文化产业分类将新闻信息服务、内容创作生产、创意设计服务和文化传播渠道分别列示；2026年上半年统计仍单独报告这些类别，说明它们不是“媒体娱乐”一项即可覆盖的边缘活动。UNESCO（United Nations Educational, Scientific and Cultural Organization，联合国教育、科学及文化组织）的文化统计框架也从文化与创意生态而非单一媒体品类观察价值生成。",
+          "new": "[《文化及相关产业分类（2018）》](https://www.stats.gov.cn/xxgk/tjbz/gjtjbz/201805/t20180509_1758925.html)分别列示新闻信息、内容创作、创意设计和传播渠道，因此内容工作应按链位与权利关系展开。UNESCO文化统计框架可作为文化与创意生态的进一步研究入口，具体版本和适用口径须核原文，不由一句引用推出本分类已经完整。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "> 其中一部分用于拆分现有宽类，一部分补足基础设施和中介层，一部分只进入高风险观察。下一阶段必须做与52行、436通用场景和官方分类代码的映射后，才能确定最终保留数量。",
+          "new": "> 候选中一部分拆分现有宽类，一部分补足基础设施和中介层，一部分只进入高风险观察。正式作为分类目录时，须与52行参考、通用场景及官方分类代码核对重叠、粒度和映射后再确定保留数量；本篇可先用于追问业务条件。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "##### 从18条扩展到27条的新增项\n",
+          "new": "##### 产业链中须分别判断的责任\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "上一轮已识别内容、数据、权利、保证、平台、照护、租赁、维修、碳、地理空间、冷链、活动、公共权力、科研、循环、平台劳动、危机等18条方向。本轮进一步发现并单独化：",
+          "new": "27条链中，内容、数据、权利、保证、平台、照护、租赁、维修、碳、地理空间、冷链、活动、公共权力、科研、循环、平台劳动与危机等机制需结合具体主体展开。尤其应分别检查：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "这些新增链条改变了",
+          "new": "这些链条改变了",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "##### 十六类新增组织叠加\n",
+          "new": "##### 十六类补充组织叠加\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原38类企业条件已经覆盖规模、集团、项目制、平台、强监管、遗留系统和危机等大量情况，但仍缺以下结构：",
+          "new": "38类企业条件表涉及规模、集团、项目制、平台、监管、遗留系统和危机；以下16类进一步展开所有权、委托和跨主体责任，可组合使用，不与原表简单相加。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "##### 已补出的新信息\n",
+          "new": "##### 覆盖检查的组成\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "相较前两阶段，本轮新增了：",
+          "new": "本篇提供以下覆盖与设计参考：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "- 16类新增组织结构；",
+          "new": "- 16类补充组织结构；",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "- 对上一轮124项粗略计数的纠正。",
+          "new": "- 候选逐项计数及重复、粒度、责任差异的复核。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "以下需要下一阶段映射和人工裁决：",
+          "new": "正式定为分类目录前，需要核实以下映射与粒度：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "436通用场景卡与新行业画像",
+          "new": "通用场景与行业画像",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "##### 当前饱和边界\n",
+          "new": "##### 覆盖范围与开放边界\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "本轮已覆盖ISIC Rev.5全部A—V门类，并用中国文化、数字经济、高技术服务、战略性新兴产业、“三新”、现代服务、节能环保清洁、农业、教育培训、养老、生活性/生产性服务、健康、体育、知识产权密集、科技服务和旅游等派生分类补充跨行业新业态。最后一轮新增信号主要落入已有14个候选簇、27条产业链或组织/商业模式轴，没有再出现需要新增第15个高价值母簇的机制。",
+          "new": "本篇按ISIC Rev.5 A—V门类组织反查，并参考中国文化、数字经济、高技术服务、战略性新兴产业、“三新”、现代服务、节能环保清洁、农业、教育培训、养老、生活性/生产性服务、健康、体育、知识产权密集、科技服务和旅游等分类寻找遗漏。14个候选簇与27条链是分析工具，不是官方一一对应表或已经覆盖全部产业的证明。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "因此当前结论是：",
+          "new": "本篇的使用范围是：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "> 在“企业、公共机构、非营利组织及可组织化服务活动”的范围内，本轮候选发现达到分类饱和；家庭自用生产不作为企业一级行业，未来新技术、新法规或新商业模式仍可触发增量复审。",
+          "new": "> 本篇面向企业、公共机构、非营利组织及可组织化服务活动；家庭自用生产不作为企业一级行业。未来技术、法规、商业模式或实际项目暴露新机制时，继续补充和复审，不预设分类已经饱和。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "“母簇饱和”不等于175项候选已经达到最终粒度。以下问题不会产生新的第15个母簇，但会影响下一阶段的正式分类、映射和数量，必须在写入知识库前人工裁决：",
+          "new": "175项候选尚不是批准的最终分类。下列问题会影响粒度、映射和数量；转为正式分类目录时应由维护者确认，作为候选知识入库和业务追问参考无须先作最终定类。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "下一轮优先拆",
+          "new": "按具体样本和责任差异优先拆",
+          "occurrences": 3,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "已从选举管理、选民服务、公共事务程序与公众参与移除政治组织表述；后续保持公共权力与传播风险分离",
+          "new": "保持选举管理的公共权力与政治传播活动的责任、风险分离",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "本队列意味着：**当前文件可以作为完整的发现与设计母稿，但175项仍是可审计候选集，不是已经批准的最终行业分类。**",
+          "new": "本篇可用于发现条件与设计工作；**175项仍是可逐项核对的候选集，不是已批准的最终行业分类。**",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 内容、文化与知识产品 内容、文化与知识产品 |",
+          "new": "| 内容、文化与知识产品 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 数字、数据、算力与AI供给 数字、数据、算力与AI供给 |",
+          "new": "| 数字、数据、算力与AI供给 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 专业技术、科研与保证服务 专业技术、科研与保证服务 |",
+          "new": "| 专业技术、科研与保证服务 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 健康、生命科学与照护经济 健康、生命科学与照护经济 |",
+          "new": "| 健康、生命科学与照护经济 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 行政、用工与商务支持 行政、用工与商务支持 |",
+          "new": "| 行政、用工与商务支持 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 金融、保险与房地产基础设施 金融、保险与房地产基础设施 |",
+          "new": "| 金融、保险与房地产基础设施 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 流程工业、材料与强监管消费制造 流程工业、材料与强监管消费制造 |",
+          "new": "| 流程工业、材料与强监管消费制造 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 离散、数字与先进装备制造 离散、数字与先进装备制造 |",
+          "new": "| 离散、数字与先进装备制造 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 自然资源、能源与环境专业链 自然资源、能源与环境专业链 |",
+          "new": "| 自然资源、能源与环境专业链 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 建筑、专业承包与实物资产服务 建筑、专业承包与实物资产服务 |",
+          "new": "| 建筑、专业承包与实物资产服务 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 交通、物流、移动与体验经济 交通、物流、移动与体验经济 |",
+          "new": "| 交通、物流、移动与体验经济 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 教育、科研、公共权力与社会组织 教育、科研、公共权力与社会组织 |",
+          "new": "| 教育、科研、公共权力与社会组织 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 本地生活、个人、维修与循环消费 本地生活、个人、维修与循环消费 |",
+          "new": "| 本地生活、个人、维修与循环消费 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "| 前沿或高风险观察型产业 前沿或高风险观察型产业 |",
+          "new": "| 前沿或高风险观察型产业 |",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "内容审核、信任与安全、事实核查及广告验证服务 内容审核、事实核查、广告验证",
+          "new": "内容审核、信任与安全、事实核查及广告验证服务",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "以下各例是原培训增补材料的完整教学设计。具体产品、人员、数字与观察周期保留各例的原证据性质；不能视为当前客户实绩或默认服务承诺。它们直接展示输入、步骤、产物、检查及迁移，不需要按编号寻找另一篇。",
+          "new": "以下是教学情境，展开输入、步骤、产物、检查及迁移，不代表当前客户实绩或默认服务承诺。平台分工是配置示例，能力和权限以当前工具实测为准。每例的PoC条件只用于决定开展正式验证时，不要求课堂练习必然转项目。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "A2定时草稿稳定前不进入A3通知",
+          "new": "定时草稿稳定且通知范围、接收人和发送授权明确后，才启用自动通知",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "reference_resolution"
+        },
+        {
+          "old": "前10次保留人工验收",
+          "new": "以“前10次保留人工验收”为起始参考，按风险与失败分布调整；10次通过不证明长期可靠",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "原稿的工作域、行业条件表、流程清单及候选产业库是覆盖和追问参考，不能据此认定客户存在相同问题。低频高影响工作可有价值；信息少先保留多解释，信息明确后只展开相关部分，不全量填表。",
+          "new": "工作域、行业条件表、流程清单及候选产业库用于覆盖和追问，不能据此认定客户存在同样问题。低频高影响工作也可有价值；信息少保留多解释，信息明确后只展开相关部分，无须全量填表。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "办公组织研究讨论交接减少、专业边界变化、技能包、组织责任和持续治理；其中年度产品格局、市场数据、政策与未来时间预测均维持原文日期和来源身份，不作为本轮已核实现状。可借其机制提出本企业需要验证的问题，不能直接宣布组织应裁员或改成固定小队模式。",
+          "new": "办公组织研究可用于追问交接、专业边界、技能、责任与治理。市场、产品和政策信息需按来源、日期与适用范围核实；机制或未来预测不能直接变成裁员依据，也不要求组织改成固定小队。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原手册的岗位与行业详细表、样例任务、检查模板和参考路径继续完整保留，作为工作条件参考而非本轮重做的场景卡。选定实际业务任务后，再分批承接其中具体做法。",
+          "new": "下面保留岗位与行业的详细条件、任务、检查模板和参考路径。选择实际任务后直接取用相应做法，未涉及的行业或职能不必全量展开。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 行业、组织和产业条件的完整展开\n",
+          "new": "### 老板兼任多职时先交付什么\n\n**合成情境。** 一家12人设备服务企业没有专职IT，只要每周把获准的聊天摘录和售后表整理成待处理事项。先确认设备型号、资料时点、每件事的接收人和处理状态，交付可编辑表；老板可兼任确认人，但没有复核时间时应缩小处理量或暂停依赖复核的外发。无须先建CRM、实时语音或购买三套Agent。用户若只修改其中一条事项，只更新受影响的引用与结论。\n\n**改变建议的条件。** 如果记录涉及危险拆机，整理资料仍可继续，操作意见须由合格工程师确认；如果库存只是昨天的导出，只能说明昨日快照；若改为今天承诺备件到货，需要更新状态和有权人员确认。企业小不能取消专业责任，信息少也不妨碍完成获准的局部工作。\n\n本篇S/C/W分别表示短期可兑现价值、长期积累能力、待观察方向，不是实施顺序或ROI等级。M0—M4是组织使用与治理状态，不是个人能力或动作授权；各工作域可处于不同状态，可靠岗位辅助可以长期保留。四阶段指理解原理、发现适用工作、使用工具、案例验证与迁移设计，按课程目标选用。工具表中的GPT/Work、Codex、WorkBuddy是角色分配示例，无须同时采购三套；根据获准能力和实际输入输出选最少充分工具，本地界面不等于资料不出设备。\n\n## 行业、组织和产业条件的完整展开\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        },
+        {
+          "old": "**约定试点后的参考安排**：可用30天",
+          "new": "**约定试点后的参考安排**：以30天为参考窗口：",
+          "occurrences": 17,
+          "reason": "Final diff self-review: clarify time-window grammar and avoid treating SME size as a governance diagnosis.",
+          "kind": "content"
+        },
+        {
+          "old": "资源有限、追求快速回报、治理能力弱",
+          "new": "核实资源、回报窗口与治理条件，不由规模预断能力",
+          "occurrences": 1,
+          "reason": "Final diff self-review: clarify time-window grammar and avoid treating SME size as a governance diagnosis.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "fcf1347823b72419eda3eed6914fe6534311ce3160b9ce0d6f5d635bdfe692df",
+      "after_lines": 4033,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    }
+  ],
+  "limitations": "Owner self-review, not independent Review. Original archives, pending A/B/C choices, customer records and external accounts untouched.",
+  "owner_self_review": {
+    "full_originals_read": 2,
+    "final_substantive_diffs_read": 2,
+    "post_edit_corrections": 4,
+    "method": "All unique business paragraphs read; exact repeated paragraphs traced by hashes to their first complete read, including prior reviewed documents. All unique edit pairs and contextual diff sections reviewed; document2 differences beyond the common edits read separately.",
+    "coverage_files": [
+      ".runtime/content_batch40_reading_coverage.json",
+      ".runtime/content_batch40_internal_reuse.json"
+    ],
+    "limitations": [
+      "Not independent Review.",
+      "Recovered full mother consulted for case names and ranges only, not represented as full-read.",
+      "HF01/HF02 definitions still missing; opaque references replaced with complete administrative scenarios in this article.",
+      "Builder stopped twice on repeated heading/label guard before any content write; fixed traversal with unique matching strings, then prepared and wrote once.",
+      "Read outputs that exceeded limits were re-requested by smaller ranges or exact unique paragraphs; numerical/code references were checked from the mother.",
+      "Official structure CSV unsupported; NBS directory restricted and classification-page open timed out. No full code-level mapping claim."
+    ]
+  },
+  "checks": {
+    "command": "python3 .runtime/check_content_batch40.py",
+    "result": "PASS",
+    "documents": [
+      {
+        "path": "knowledge-source/current/培训与专业详解/行业、组织、产业链与课包适配.md",
+        "sha256": "3f4ff63c1cfa887497025e19f788c587e250097151a5ad1aa7a0ba2afa1471b0",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 97,
+        "edit_records": 110
+      },
+      {
+        "path": "knowledge-source/current/框架正文/中小微企业、工作入口与行业条件适配.md",
+        "sha256": "fcf1347823b72419eda3eed6914fe6534311ce3160b9ce0d6f5d635bdfe692df",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 97,
+        "edit_records": 113
+      }
+    ],
+    "calculations": {
+      "行业、组织、产业链与课包适配.md": {
+        "cluster_counts": [
+          16,
+          14,
+          12,
+          15,
+          12,
+          12,
+          12,
+          16,
+          11,
+          8,
+          12,
+          16,
+          9,
+          10
+        ],
+        "candidate_total": 175,
+        "lists": {
+          "产业链叠加流：27条": 27,
+          "十六类补充组织叠加": 16,
+          "十八类商业模式叠加": 18,
+          "行业/业态叠加：52类": 52,
+          "特殊企业类型叠加：38类": 38
+        },
+        "ISIC_section_letters": 22,
+        "industry_and_organization_business_rows_unchanged": true,
+        "limitation": "Counts and row preservation, not exhaustive economic classification or official code mapping."
+      },
+      "中小微企业、工作入口与行业条件适配.md": {
+        "cluster_counts": [
+          16,
+          14,
+          12,
+          15,
+          12,
+          12,
+          12,
+          16,
+          11,
+          8,
+          12,
+          16,
+          9,
+          10
+        ],
+        "candidate_total": 175,
+        "lists": {
+          "产业链叠加流：27条": 27,
+          "十六类补充组织叠加": 16,
+          "十八类商业模式叠加": 18,
+          "行业/业态叠加：52类": 52,
+          "特殊企业类型叠加：38类": 38
+        },
+        "ISIC_section_letters": 22,
+        "industry_and_organization_business_rows_unchanged": true,
+        "limitation": "Counts and row preservation, not exhaustive economic classification or official code mapping."
+      }
+    },
+    "limitations": "Source preservation, structure, Owner semantic self-review; not independent Review, actual customer results or retrieval-quality evidence."
+  }
+}

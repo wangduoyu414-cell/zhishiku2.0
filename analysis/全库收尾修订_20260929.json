@@ -1,0 +1,1466 @@
+{
+  "status": "APPLIED_AND_CHECKED_PENDING_NATIVE_SYNC",
+  "scope": "Pure editorial-history removal and restoration of three source business principles; original inputs unchanged, no new rules or client facts.",
+  "files": [
+    {
+      "path": "knowledge-source/current/场景正文/AI辅助环节接入原业务与上线交接.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/AI辅助环节接入原业务与上线交接.md",
+      "before_sha256": "4ee40ce1f360234cf101b99a2e8a6c3dc924a4240323634f14d52ac3e2f0ee6e",
+      "after_sha256": "f854fb3b80972023d713341deb4b5027500fabed07888dcfe984aacccdce9c55",
+      "edits": [
+        {
+          "old": "### 业务审阅补充：双方动作与完整实例方法\n",
+          "new": "### 补充方法：双方动作与完整实例方法\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/root-content-batch-01.json",
+      "before_lines": 196,
+      "after_lines": 196,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/AI辅助环节接入原业务与上线交接.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/业务文档与多受众材料起草.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/业务文档与多受众材料起草.md",
+      "before_sha256": "634def8954bb7f11c248f595ebdf0b583f5abe5df6924cc7cdb4d27381027482",
+      "after_sha256": "c7574134b347788b2aa0b92f1e3617a706f463f31055ec20cc47e592950f87fc",
+      "edits": [
+        {
+          "old": "### 业务审阅完整合成样例：摘要、能力转译、双方动作与退回修订\n",
+          "new": "### 完整合成样例：摘要、能力转译、双方动作与退回修订\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-03.md",
+      "before_lines": 300,
+      "after_lines": 300,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/业务文档与多受众材料起草.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/事故复盘、控制再验证与停用决定准备.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/事故复盘、控制再验证与停用决定准备.md",
+      "before_sha256": "f6e7dcf03919dd616380337363bbed77dc70fb0a9a4ed3ce4243471f06d50c5d",
+      "after_sha256": "05ce3b835f54e5c7b54b7a4fad51181ce8ca26bebdac667977a5c593fe08b298",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/root-content-batch-01.json",
+      "before_lines": 116,
+      "after_lines": 116,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/事故复盘、控制再验证与停用决定准备.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/交付验收、跨部门接收与项目收尾.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/交付验收、跨部门接收与项目收尾.md",
+      "before_sha256": "80d2c006390353c47230a5fc8289e586f6ab9cd496762e04a30ef65b02bcb73d",
+      "after_sha256": "a9d3fa0ba79f3925d299bb394b43582ef3f077eace5f947ea5b0a5c1bedabadd",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 本轮补充的场景与核验 |",
+          "new": "| 补充场景与核验 |",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-01.md",
+      "before_lines": 222,
+      "after_lines": 222,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/交付验收、跨部门接收与项目收尾.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/会议决定、行动与落实跟进.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/会议决定、行动与落实跟进.md",
+      "before_sha256": "3469fabc9fa47b511f2b16eebabfa102d79d6563acaf03a25a8a261dec4bd58d",
+      "after_sha256": "5dd9a9a5fe6a2f391e8ad7430fab991719f1d2c33a62171083e3462e6fd3ebfd",
+      "edits": [
+        {
+          "old": "输入沿双视角稿A3：",
+          "new": "合成练习输入：",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/root-content-batch-01.json",
+      "before_lines": 220,
+      "after_lines": 220,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/会议决定、行动与落实跟进.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/公开分享、交流活动与企业后续衔接.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/公开分享、交流活动与企业后续衔接.md",
+      "before_sha256": "67265231bd997a431e332e29c795c50f585512442be8f61743e442401b73f591",
+      "after_sha256": "b0bfe6f8a27a65c04fda63d1f0e6c57165c460545bb5063ef5919490bb1e8616",
+      "edits": [
+        {
+          "old": "#### 原指引：合作机制与活动设计\n",
+          "new": "#### 指引：合作机制与活动设计\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 原工具说明\n",
+          "new": "#### 工具说明\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 原工具：一页方案及活动前、中、后检查\n",
+          "new": "#### 工具：一页方案及活动前、中、后检查\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-03.md",
+      "before_lines": 268,
+      "after_lines": 268,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/公开分享、交流活动与企业后续衔接.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/员工体验、组织调查与群体问题分析.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/员工体验、组织调查与群体问题分析.md",
+      "before_sha256": "5fa0b487ec31576fdceea73cf7ddedd21e29b7aea4cfab43d71c2a1dd50d36fc",
+      "after_sha256": "aa6e6630bd9d81d46e8dd04a3b914bd3d3d481940d9e56fc43fbed512f857fbd",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-05.md",
+      "before_lines": 114,
+      "after_lines": 114,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/员工体验、组织调查与群体问题分析.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/备份范围、保留与可恢复准备核查.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/备份范围、保留与可恢复准备核查.md",
+      "before_sha256": "154bf3cfd2d9f33f09fe471eaf9382f4ae3457a8358e0d458fe5119962461925",
+      "after_sha256": "38562a717b00029c0ca8468ddabaad66eac4aff476fec3dc1ea3b49b0e49eff1",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/root-content-batch-01.json",
+      "before_lines": 123,
+      "after_lines": 123,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/备份范围、保留与可恢复准备核查.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/客户初次沟通与改造机会澄清.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/客户初次沟通与改造机会澄清.md",
+      "before_sha256": "2f87cc2f926a8bcef17fd1fcddc7256b3daf5fbf21c1692d883435a04cf50c18",
+      "after_sha256": "2700605fbd1ca0bb02dfde79638cbefdee8c2bc376203f53e0fa56c065377e0c",
+      "edits": [
+        {
+          "old": "### 业务审阅补充：双方动作与完整实例方法\n",
+          "new": "### 补充方法：双方动作与完整实例方法\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-08.md",
+      "before_lines": 393,
+      "after_lines": 393,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/客户初次沟通与改造机会澄清.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/客户方案、服务范围与报价准备.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/客户方案、服务范围与报价准备.md",
+      "before_sha256": "9ff7db374435d5c40fc91b53ac4112e8a269f68e2f1c3fca76c8677e6f8a8702",
+      "after_sha256": "afc481ff416153dc200d5ed7d82273d16b2195b513e696a70f554fd3b89a7418",
+      "edits": [
+        {
+          "old": "### 业务审阅补充：双方动作与完整实例方法\n",
+          "new": "### 补充方法：双方动作与完整实例方法\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 业务审阅完整合成样例：摘要、能力转译、双方动作与退回修订\n",
+          "new": "### 完整合成样例：摘要、能力转译、双方动作与退回修订\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/root-content-batch-01.json",
+      "before_lines": 912,
+      "after_lines": 912,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/客户方案、服务范围与报价准备.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/客户需求适配与销售方案准备.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/客户需求适配与销售方案准备.md",
+      "before_sha256": "7675a2a844102687be1c12a3dbc44a57d20bcc489bb2f2627848ab9ca656a40e",
+      "after_sha256": "7d65cfbfe7f67f2f844d78f36a6643e29d8edae315f5b5581f0489f035c0b01a",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/root-content-batch-01.json",
+      "before_lines": 158,
+      "after_lines": 158,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/客户需求适配与销售方案准备.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/恢复演练与恢复结果验证.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/恢复演练与恢复结果验证.md",
+      "before_sha256": "eb854ee03563e4841839169a2827788b584d1d52618df98f9e1d15fb6c9043ef",
+      "after_sha256": "cadd361c56955b421b62fa9b1e65dad0708076fe3656bf8c9a8053b8e4e92fc3",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/root-content-batch-01.json",
+      "before_lines": 117,
+      "after_lines": 117,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/恢复演练与恢复结果验证.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/招生、教务与学习服务行政支持.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/招生、教务与学习服务行政支持.md",
+      "before_sha256": "046e3ade02992500e6074ae0a17c3feb7952fcffcf0c7bf26569883415c4739a",
+      "after_sha256": "359d1e8b3ef61afaab616b07910cdd955543e946c492a32948821e0b21406339",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-05.md",
+      "before_lines": 114,
+      "after_lines": 114,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/招生、教务与学习服务行政支持.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/持续顾问、有限维护与服务范围复审.md",
+      "before_sha256": "e6c82ef70bf4de8cf3db4c9d36f1dacd77f995d68b0a92d1d4dc855dadedec38",
+      "after_sha256": "ead9dd35112d523d8b95b8278594ad0a1fbe29df9c1fe2a314842d43171a7621",
+      "edits": [
+        {
+          "old": "#### 原指引：运营节奏与指标管理\n",
+          "new": "#### 指引：运营节奏与指标管理\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 原指引：风险识别、停止与纠偏\n",
+          "new": "#### 指引：风险识别、停止与纠偏\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 原指引：成长路线与角色升级\n",
+          "new": "#### 指引：成长路线与角色升级\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 原工具：季度复盘议程\n",
+          "new": "#### 工具：季度复盘议程\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 原工具：团队月度自检与二十四条提醒\n",
+          "new": "#### 工具：团队月度自检与二十四条提醒\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 原指引：结语与适用说明\n",
+          "new": "#### 指引：结语与适用说明\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 业务审阅补充：证据节点与最小业务信号\n",
+          "new": "#### 补充方法：证据节点与最小业务信号\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "不把原稿待登记表填成已具备",
+          "new": "不把待登记表填成已具备",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "短期改善看相应成果和问题处理，长期积累看方法与客户能力在变化中保持（原稿此处记为C），待观察条件看新依赖和责任是否成立（原稿此处记为W）。本句按其已有业务描述展开，不据此定义整个S/C/W分类体系。活跃度、月会次数和资料更新量不自动代表客户价值；收入与尚须承担的支持成本分别核。",
+          "new": "短期改善看相应成果和问题处理，长期积累看方法与客户能力能否在变化中保持，待观察条件看新依赖和责任是否成立。活跃度、月会次数和资料更新量不自动代表客户价值；收入与尚须承担的支持成本分别核。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/真实业务试用与经营规则待裁决_20260929.md",
+      "before_lines": 513,
+      "after_lines": 513,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/持续顾问、有限维护与服务范围复审.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/数据目录、业务口径与责任定位.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/数据目录、业务口径与责任定位.md",
+      "before_sha256": "2f4a8e648351355fb438ad0eb5faac00778f7ba1152b283fa1bd21beec82abec",
+      "after_sha256": "ba143b9496146a5083a4b461ed61a9c6f9bf4a5f25c17658146d4edad1b94999",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/root-content-batch-01.json",
+      "before_lines": 217,
+      "after_lines": 217,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/数据目录、业务口径与责任定位.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/旧系统与连接器的最小接入、权限和状态核对.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/旧系统与连接器的最小接入、权限和状态核对.md",
+      "before_sha256": "56b231850c864934537209bdf3e174af914d1dc669235870f858eddea8891c04",
+      "after_sha256": "996840aae7af7598fcb4f96b45c21eece81b29d566c35392a1726ce87214e0ea",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/root-content-batch-01.json",
+      "before_lines": 219,
+      "after_lines": 219,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/旧系统与连接器的最小接入、权限和状态核对.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/服务承诺前的能力、投入与排期核对.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/服务承诺前的能力、投入与排期核对.md",
+      "before_sha256": "f96cd95034bb42ca149c0da4af189e8ab2706a0ef7d1c13386d9fa7ffa2a72b1",
+      "after_sha256": "386c2bf2ba6d925ec130b2ab11f959ea7ce6187cf26baf8c05a49049b28ac3f5",
+      "edits": [
+        {
+          "old": "### 原指引：免费和轻收费投入策略\n",
+          "new": "### 指引：免费和轻收费投入策略\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 业务审阅补充：客户价值、服务成本、商业与现金分开\n",
+          "new": "### 补充方法：客户价值、服务成本、商业与现金分开\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 业务审阅完整方法与算例：两侧经济性、复核容量和有限投资\n",
+          "new": "### 完整方法与算例：两侧经济性、复核容量和有限投资\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 业务审阅补充：价值、续购与知识回流问题\n",
+          "new": "### 补充方法：价值、续购与知识回流问题\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/真实业务试用与经营规则待裁决_20260929.md",
+      "before_lines": 383,
+      "after_lines": 383,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/服务承诺前的能力、投入与排期核对.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "before_sha256": "294f60e74d02a0fefb2fd1c792bde062d2bb15c7684c0f96949f70a9680bae13",
+      "after_sha256": "84ae254b03a4513550292afcec5ae30e384dce5d8ad41352ec20179aa9a000db",
+      "edits": [
+        {
+          "old": "### 原指引：自愿需求、授权与商业深化\n",
+          "new": "### 指引：自愿需求、授权与商业深化\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 原指引：数据、品牌与合作边界\n",
+          "new": "### 指引：数据、品牌与合作边界\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/真实业务试用与经营规则待裁决_20260929.md",
+      "before_lines": 387,
+      "after_lines": 387,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/服务终止、客户接管与剩余责任移交.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/期间关账协调.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/期间关账协调.md",
+      "before_sha256": "580785279b3acd2a18ed17f37b1f8b9aef784dafbe3975cc5a95c03a381c164f",
+      "after_sha256": "5fec2000f14af39479bd6cc485ac505bc1109a0753f5c0b404e864c772808986",
+      "edits": [
+        {
+          "old": "### 本轮补充：",
+          "new": "### ",
+          "occurrences": 2,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-01.md",
+      "before_lines": 137,
+      "after_lines": 137,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/期间关账协调.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/知识回答质量定位与有针对性的修复.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/知识回答质量定位与有针对性的修复.md",
+      "before_sha256": "e40c94eabc49e011236627f905b85af50e6ebc64dce6a5c692a69c57471e2318",
+      "after_sha256": "3a97b6346a2f5ad1f3e65b0ecd399baf1323d7c16ce92f034874be1d1aff797c",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "来源范围：随包说明保留了本项历史场景补充全文尚未恢复的缺口。本篇可提供已取得的方法和明示合成情境，本轮补充不表示该历史原文已经找回。\n\n",
+          "new": "",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-01.md",
+      "before_lines": 201,
+      "after_lines": 199,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/知识回答质量定位与有针对性的修复.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/知识材料整理、发布范围与可读性检查.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/知识材料整理、发布范围与可读性检查.md",
+      "before_sha256": "73de5bdcc4fd88fdf3216e6887dfc113ea6e5a1e08f34ff22d46d2b3268f25af",
+      "after_sha256": "51ddfe5dc3991f80370ba9fe2c91bd94bd8ec594b57924822e7efaaf9db231d7",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 本轮补充的场景与核验 |",
+          "new": "| 补充场景与核验 |",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/root-content-batch-01.json",
+      "before_lines": 168,
+      "after_lines": 168,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/知识材料整理、发布范围与可读性检查.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "before_sha256": "def4a468f27bce238815f4f4f8bf8543aaaf229910e2dd43f344a499533545f0",
+      "after_sha256": "e544c546aa1e6ca9e13e7d7478b4793a3428f2222556aa7b82d5b69c0d350002",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-07.md",
+      "before_lines": 151,
+      "after_lines": 151,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/知识源同步、漏事件发现与补偿核对.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "before_sha256": "325bea6a77235c207a2e6f6f3f8cc1fd26afbd0514f6384f4c177a7cde0ead39",
+      "after_sha256": "30609003d6fa67554d4131f68e05f2cf8a6a730dbe8df254c6d03f09660dcb1f",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 本轮补充的场景与核验 |",
+          "new": "| 补充场景与核验 |",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-07.md",
+      "before_lines": 203,
+      "after_lines": 203,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/知识访问变更、撤权删除与派生传播核验.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/知识过期、冲突与业务影响更新.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/知识过期、冲突与业务影响更新.md",
+      "before_sha256": "8f42c75f2e10a3ef7a6de636155fb347ae0f8c392df0fd0720040e43e49cb106",
+      "after_sha256": "e1a74b797073f39cb15bcbb33fd767e7b86de60712063d52fda283b366eeec61",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 本轮补充的场景与核验 |",
+          "new": "| 补充场景与核验 |",
+          "occurrences": 2,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/root-content-batch-01.json",
+      "before_lines": 206,
+      "after_lines": 206,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/知识过期、冲突与业务影响更新.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/计费事件、账单与开票材料核对.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/计费事件、账单与开票材料核对.md",
+      "before_sha256": "b56bdb7360f70614bf4b9df0a646a74bcdc84a986cc063846f3285fc6ac90bde",
+      "after_sha256": "87ef71f59cba737984d19fdbf006f175fcb55ed56519986bdc8925f6e4496d5a",
+      "edits": [
+        {
+          "old": "沿用双视角稿的合成规则：",
+          "new": "合成规则：",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-04.md",
+      "before_lines": 114,
+      "after_lines": 114,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/计费事件、账单与开票材料核对.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/订单变更、取消与履约异常协同.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/订单变更、取消与履约异常协同.md",
+      "before_sha256": "f6e8ead89d3282718d5f9a9750995f0e43fbf3b126bc01ded264ab1de16f56ba",
+      "after_sha256": "6fc28fb57bb3f5a90b6be3d3e6c798e3e70c7c1aa9d9b65c57803889db8b5427",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 本轮补充的场景与核验 |",
+          "new": "| 补充场景与核验 |",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-01.md",
+      "before_lines": 210,
+      "after_lines": 210,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/订单变更、取消与履约异常协同.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/记录核对与差异调查.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/记录核对与差异调查.md",
+      "before_sha256": "75a41909f5d79403c4d139c3244c5fb51e49844c7a67db1c09e12c76e345bdb4",
+      "after_sha256": "ddad444833db7156e4ebcff0e218db5154d9dba9f1a2c2a3c26ecd38e1cc55f1",
+      "edits": [
+        {
+          "old": "### 本轮补充：",
+          "new": "### ",
+          "occurrences": 2,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-01.md",
+      "before_lines": 329,
+      "after_lines": 329,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/记录核对与差异调查.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/证书、域名与关键端点续期核验.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/证书、域名与关键端点续期核验.md",
+      "before_sha256": "a658d6ccd6f61d850ae4e9cecef3981c1694d84cb3197b2fc7335e1eda638d3a",
+      "after_sha256": "e2e775cae513cf95d4d7265ac098b2e0496d3d70a4991338218d9421e235d942",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/root-content-batch-01.json",
+      "before_lines": 96,
+      "after_lines": 96,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/证书、域名与关键端点续期核验.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/软件需求澄清、代码辅助与测试修订.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/软件需求澄清、代码辅助与测试修订.md",
+      "before_sha256": "18a15397cc00f935875e0be634886765ce403fe328ba123a1092c0933f664a21",
+      "after_sha256": "1b864daae053cd086e5eb5efea07735e66570ad1c37030fcba8acf116f020439",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/root-content-batch-01.json",
+      "before_lines": 103,
+      "after_lines": 103,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/软件需求澄清、代码辅助与测试修订.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "before_sha256": "777e731666ac045b47d5c9374cdd141e53d7092185ba172e1ce25a29394311e9",
+      "after_sha256": "56422ec1abfa6e81aaa4d52c4485d4d90fa219945aefe3542b6fa0c203b6d7f5",
+      "edits": [
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 本轮补充的场景与核验 |",
+          "new": "| 补充场景与核验 |",
+          "occurrences": 2,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-07.md",
+      "before_lines": 189,
+      "after_lines": 189,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/场景正文/重复与定时任务的受控运行、异常和恢复.md"
+    },
+    {
+      "path": "knowledge-source/current/培训与专业详解/教案、示范、练习与现场交付.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/培训与专业详解/教案、示范、练习与现场交付.md",
+      "before_sha256": "c9ff7bb7b23428ba7204f2f1a0d8fc2edd5c87db556c3bc3d10e2c5b6a89bba9",
+      "after_sha256": "3d64a7b30141a962947bb754f6f3aa9a279ae58059e346852ea516baa169de17",
+      "edits": [
+        {
+          "old": "**编排提示（不是对原文的改写）：**这是课堂引导顺序，不是所有客户对话的强制问卷。已有充分信息时可直接交付；需深度分析时再展开关键理由与参考，不要求披露隐藏推理。",
+          "new": "这是课堂引导顺序，不是所有客户对话的强制问卷。已有充分信息时可直接交付；需深度分析时再展开关键理由与参考，不要求披露隐藏推理。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "**编排提示（不是对原文的改写）：**这五道门针对原完整训战迁移项目。必要安全责任不削弱，但“能力与工作迁移都有证据”不能由一场公开课的满意度或课堂练习替代。",
+          "new": "这五道门针对完整训战迁移项目。必要安全责任不削弱，但“能力与工作迁移都有证据”不能由一场公开课的满意度或课堂练习替代。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-02.md",
+      "before_lines": 1805,
+      "after_lines": 1805,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/培训与专业详解/教案、示范、练习与现场交付.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/交付模块、培训归属与完成程度.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/框架正文/交付模块、培训归属与完成程度.md",
+      "before_sha256": "a07d6d3d4ad07f1c484eb903457836188167dcf36bf9f8c0cde9314817cc8c8c",
+      "after_sha256": "a32d0167429a88defac4dcc7e7c47463c84d6a1bd336d15be0faf50703dfb1ef",
+      "edits": [
+        {
+          "old": "## 业务审阅补充：八类工作完成标准\n",
+          "new": "## 补充方法：八类工作完成标准\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-31.json",
+      "before_lines": 333,
+      "after_lines": 333,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/框架正文/交付模块、培训归属与完成程度.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/框架正文/企业自愿联系、资料授权与合作边界.md",
+      "before_sha256": "89b608080ad57b1e0e6a997fac36cbb792e14d838b8f0ec2aa21ea13e0f3d357",
+      "after_sha256": "28b14ac672f8b0dc84dab204a6e5c83688223eec8002acdb910d0feb0efb5264",
+      "edits": [
+        {
+          "old": "## 原指引：自愿需求、授权与商业深化\n",
+          "new": "## 指引：自愿需求、授权与商业深化\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 原指引：数据、品牌与合作边界\n",
+          "new": "## 指引：数据、品牌与合作边界\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 原工具：企业诊断进入标准\n",
+          "new": "## 工具：企业诊断进入标准\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 原工具：合作备忘录最小条款\n",
+          "new": "## 工具：合作备忘录最小条款\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 业务审阅补充：六类接触与购买问题\n",
+          "new": "## 补充方法：六类接触与购买问题\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "5. 提出小步方案：问题或条件不清时优先提供诊断或概念验证；范围已清且证据与接受条件具备时可直接约定相称交付，不无依据出售大而全项目。",
+          "new": "5. 提出小步方案：优先提供诊断或概念验证，不直接出售大而全项目。",
+          "occurrences": 1,
+          "kind": "restore_source_policy"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-09.md",
+      "before_lines": 229,
+      "after_lines": 229,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/框架正文/企业自愿联系、资料授权与合作边界.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/框架正文/免费投入、客户价值与服务经济性.md",
+      "before_sha256": "39f27d943d0ec03a57c3234776fd14d1b82d23f3e20e2df0ea950f994413c9bf",
+      "after_sha256": "3b6e61ecd402cd928a9344cc538e9f444d6ac5aee5e87d8163777cbc18a415f8",
+      "edits": [
+        {
+          "old": "## 原指引：免费和轻收费投入策略\n",
+          "new": "## 指引：免费和轻收费投入策略\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 原工具：组织合作机会评分表\n",
+          "new": "## 工具：组织合作机会评分表\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 业务审阅补充：客户价值、服务成本、商业与现金分开\n",
+          "new": "## 补充方法：客户价值、服务成本、商业与现金分开\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 业务审阅完整方法与算例：两侧经济性、复核容量和有限投资\n",
+          "new": "## 完整方法与算例：两侧经济性、复核容量和有限投资\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 业务审阅补充：价值、续购与知识回流问题\n",
+          "new": "## 补充方法：价值、续购与知识回流问题\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 客户价值与服务方经济性：分别核算，再判断能否持续",
+          "new": "### 客户价值与服务方经济性：必须同时成立，但不能混算",
+          "occurrences": 1,
+          "kind": "restore_source_policy"
+        },
+        {
+          "old": "持续商业服务需要可持续的投入与回报；单次公益、获客或学习投入可在目的、资源上限和停止条件明确时暂不覆盖成本。这是有边界的投资选择，不证明项目盈利，也不取消客户价值和现有责任的核验。",
+          "new": "两侧分别核算，不能用客户节省抵销服务方亏损，也不能用服务方收费证明客户获益。符合本篇免费投入条件的合作按投入上限和阶段目标管理，不写成已盈利项目；公益、研究等其他目的另按其范围评价。",
+          "occurrences": 1,
+          "kind": "restore_source_policy"
+        },
+        {
+          "old": "| 组织关系价值     | 在明确周期内分别观察可归属项目贡献、实际转介绍、获准案例与可复用能力资产；财务部分扣尚未计入贡献的关系维护投入，非财务结果分别记录，不与金额相加，也不把未来项目当已实现收益。 |",
+          "new": "| 组织关系价值 | 在明确周期内观察由该组织带来的项目毛利，并列出关系维护与服务投入；毛利口径和成本范围按实际管理规则记录，已计入项目的成本不再扣一次。案例、实际转介绍与能力资产分别观察，不与金额直接相加，也不把未来项目当已实现收益。 |",
+          "occurrences": 1,
+          "kind": "restore_source_policy"
+        }
+      ],
+      "prior_review_evidence": "analysis/真实业务试用与经营规则待裁决_20260929.md",
+      "before_lines": 206,
+      "after_lines": 206,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/框架正文/免费投入、客户价值与服务经济性.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/公共活动设计与完整执行工具.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/框架正文/公共活动设计与完整执行工具.md",
+      "before_sha256": "72e0f118aece59b72afc25593ec7fd953fd48a2691d1d318a929a5da212c2975",
+      "after_sha256": "badcced584f0b8ddcc1e520bc9af11f77c36f56969725ff79fda17ad1514e6d6",
+      "edits": [
+        {
+          "old": "## 原指引：合作机制与活动设计\n",
+          "new": "## 指引：合作机制与活动设计\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 原工具说明\n",
+          "new": "## 工具说明\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 原工具：一页方案及活动前、中、后检查\n",
+          "new": "## 工具：一页方案及活动前、中、后检查\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/真实业务试用与经营规则待裁决_20260929.md",
+      "before_lines": 150,
+      "after_lines": 150,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/框架正文/公共活动设计与完整执行工具.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/合作定位与组织关系经营.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/框架正文/合作定位与组织关系经营.md",
+      "before_sha256": "b8c2424288085c853dcf32e49b128bc7c5a84d59a81483707187289bb0f787b3",
+      "after_sha256": "d1efcada113462d5c2ff4e1684e440216ac42076d71e5e2bc71263d0ebbcde3d",
+      "edits": [
+        {
+          "old": "## 原指引：文档对象与适用说明\n",
+          "new": "## 指引：文档对象与适用说明\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 原指引：总览、战略定位与核心模型\n",
+          "new": "## 指引：总览、战略定位与核心模型\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 原指引：长期原则与关键取舍\n",
+          "new": "## 指引：长期原则与关键取舍\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 原指引：组织关系经营\n",
+          "new": "## 指引：组织关系经营\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 业务审阅补充：购买结果与当前事实边界\n",
+          "new": "## 补充方法：购买结果与当前事实边界\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 业务审阅补充：工作主线、服务对象与分工\n",
+          "new": "## 补充方法：工作主线、服务对象与分工\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/真实业务试用与经营规则待裁决_20260929.md",
+      "before_lines": 414,
+      "after_lines": 414,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/框架正文/合作定位与组织关系经营.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/框架正文/团队能力、证据与可承诺范围.md",
+      "before_sha256": "3827a1ce9cea1a9cb793a280720efae9aff764bd29d50a5c1b0c15520aff8ab6",
+      "after_sha256": "d9f429742a2e92c8f0228a4b417583dda1ecf1843ecd590d17def09a0d3f81b2",
+      "edits": [
+        {
+          "old": "## 原指引：团队能力与资产体系\n",
+          "new": "## 指引：团队能力与资产体系\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/真实业务试用与经营规则待裁决_20260929.md",
+      "before_lines": 331,
+      "after_lines": 331,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/框架正文/团队能力、证据与可承诺范围.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/客户材料：从诊断证据到方案、案例与工作卡.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/框架正文/客户材料：从诊断证据到方案、案例与工作卡.md",
+      "before_sha256": "7780326be30601067ae2d18d1e90d1d745b11fbb91144aea52416ca23d832fa5",
+      "after_sha256": "b3e33e0fdc56b860bc78f690168c03142d3719ee56cf6536c84549e9b1ed0e29",
+      "edits": [
+        {
+          "old": "### 业务审阅完整合成样例：摘要、能力转译、双方动作与退回修订\n",
+          "new": "### 完整合成样例：摘要、能力转译、双方动作与退回修订\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-32.json",
+      "before_lines": 528,
+      "after_lines": 528,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/框架正文/客户材料：从诊断证据到方案、案例与工作卡.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "before_sha256": "6067f0a7f81ca6a10459e4d4c1bd5c2157cff78ee66858a9d4f2ee2a9ecc22ec",
+      "after_sha256": "bee77fa1782c70af487a96b4736cbe0e6fd9652684380fb81b8b76c61b14cd58",
+      "edits": [
+        {
+          "old": "## 业务审阅补充：双方动作与完整实例方法\n",
+          "new": "## 补充方法：双方动作与完整实例方法\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 业务审阅完整合成样例：摘要、能力转译、双方动作与退回修订\n",
+          "new": "## 完整合成样例：摘要、能力转译、双方动作与退回修订\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 业务审阅补充：方案、签约与共同交付问题\n",
+          "new": "## 补充方法：方案、签约与共同交付问题\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/真实业务试用与经营规则待裁决_20260929.md",
+      "before_lines": 608,
+      "after_lines": 608,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/框架正文/客户讨论稿、双方动作与完整填写例.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/客户问题澄清与条件化参考.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/框架正文/客户问题澄清与条件化参考.md",
+      "before_sha256": "911e37375f059b89f4808729fa73eeedc7c5baedd609031a279c2283412f6282",
+      "after_sha256": "4d1f88d994f9df2f8951bd95c8bec59335d14bc8277c06c1b6145f667e641672",
+      "edits": [
+        {
+          "old": "## 业务审阅补充：证据性质的六种区别\n",
+          "new": "## 补充方法：证据性质的六种区别\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 业务审阅补充：诊断、数据与路线问题\n",
+          "new": "## 补充方法：诊断、数据与路线问题\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/root-content-batch-01.json",
+      "before_lines": 311,
+      "after_lines": 311,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/框架正文/客户问题澄清与条件化参考.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/服务验证、生产边界与例外.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/框架正文/服务验证、生产边界与例外.md",
+      "before_sha256": "ad5539d48e0d627fa0774bc799761762a6acb35d51f88a61c4b39a340905187e",
+      "after_sha256": "6902fdf77af9bac45514710a1b283e366097e7f7964de9486f2c3755f574bfe4",
+      "edits": [
+        {
+          "old": "## 业务审阅补充：质量、动作与运行问题\n",
+          "new": "## 补充方法：质量、动作与运行问题\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 业务审阅补充：硬门、验证强度、样本与完成程度\n",
+          "new": "## 补充方法：硬门、验证强度、样本与完成程度\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/真实业务试用与经营规则待裁决_20260929.md",
+      "before_lines": 360,
+      "after_lines": 360,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/框架正文/服务验证、生产边界与例外.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/框架正文/知识权威、适用冲突与版本更正.md",
+      "before_sha256": "fce34809b97e855884ca09441b716e96dc06087ae3b1ae85020214553dfa6ab3",
+      "after_sha256": "7919ce8de843fceedbef3d9cf9c2d55c313dd34ce20ba722dd930497c6868bef",
+      "edits": [
+        {
+          "old": "**编排提示（不是对原文的改写）：**原九维表中的“托管或停止”是该行的阶段处置简写，不意味着所有服务只有两个合法去向。有限维护、顾问支持、采用观察及独立结束仍按既有服务范围判断；无监控／接管能力不能销售托管。",
+          "new": "九维表中的“托管或停止”是该行的阶段处置简写，不意味着所有服务只有两个合法去向。有限维护、顾问支持、采用观察及独立结束仍按既有服务范围判断；无监控／接管能力不能销售托管。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-07.md",
+      "before_lines": 735,
+      "after_lines": 735,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/框架正文/知识权威、适用冲突与版本更正.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/知识系统的检索、证据组织与查询路由.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/框架正文/知识系统的检索、证据组织与查询路由.md",
+      "before_sha256": "6e5ef241d17225c4d2dac697ff248bedb935f7cb411c1c22be1d10313ab20fe1",
+      "after_sha256": "7a6e11a5fad3d4616d8a364e42878b03fe7a9061cc6f8b0c85008477b313d869",
+      "edits": [
+        {
+          "old": "**编排提示（不是对原文的改写）：**原九维表中的“托管或停止”是该行的阶段处置简写，不意味着所有服务只有两个合法去向。有限维护、顾问支持、采用观察及独立结束仍按既有服务范围判断；无监控／接管能力不能销售托管。",
+          "new": "九维表中的“托管或停止”是该行的阶段处置简写，不意味着所有服务只有两个合法去向。有限维护、顾问支持、采用观察及独立结束仍按既有服务范围判断；无监控／接管能力不能销售托管。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/root-content-batch-01.json",
+      "before_lines": 785,
+      "after_lines": 785,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/框架正文/知识系统的检索、证据组织与查询路由.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/经营问题辨认、行业差异与跨部门协作.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/框架正文/经营问题辨认、行业差异与跨部门协作.md",
+      "before_sha256": "3ac98bca1c7554312b2c9ccb093c551d740910bb49f63fce4bacea0ce5139527",
+      "after_sha256": "39bfd93f343c525747319efd46684863cc097c7a34cc3e810ffb5aa90804bfb1",
+      "edits": [
+        {
+          "old": "| 本轮补充的场景与核验 |",
+          "new": "| 补充场景与核验 |",
+          "occurrences": 69,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 原表述与并入线索 | 本轮首次形成 |\n",
+          "new": "",
+          "occurrences": 55,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "| 原表述与并入线索 |",
+          "new": "| 其他常见表述 |",
+          "occurrences": 347,
+          "kind": "editorial_history"
+        },
+        {
+          "old": "条目中的“本轮首次形成”“本轮补充的场景与核验”等沿用原资料的整理语境，指原资料形成时的分析与补充，不表示本次迁移新增、当前已验证或规则已生效。风险分组沿用来源分类；当前企业的优先级仍须按本篇的实际核验记录另行判断。",
+          "new": "风险分组用于分析，当前企业的优先级按实际情况核验；不能把分类或推演当作已验证事实或已生效规则。",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/long-framework-review.md",
+      "before_lines": 27521,
+      "after_lines": 27466,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/框架正文/经营问题辨认、行业差异与跨部门协作.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/训战单元、教学形式与教案工具.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/框架正文/训战单元、教学形式与教案工具.md",
+      "before_sha256": "42cc2cf6d192cd76bd7a67b7aee53db857335dbe38051fd3308be5177588ce78",
+      "after_sha256": "6663bef339d9499e3acc8d54118c6b5729760976c65aec45552d8489571c4e9b",
+      "edits": [
+        {
+          "old": "### 业务审阅完整合成样例：摘要、能力转译、双方动作与退回修订\n",
+          "new": "### 完整合成样例：摘要、能力转译、双方动作与退回修订\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-34.json",
+      "before_lines": 436,
+      "after_lines": 436,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/框架正文/训战单元、教学形式与教案工具.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/运营复盘、成长与退出.md",
+      "before_snapshot": "evaluation/corpora/final-content-corrections-20260929/before/框架正文/运营复盘、成长与退出.md",
+      "before_sha256": "bea46fb6dfc346723f168dd1a323b79e63942a925a2c228cf315dd80cd2d07a1",
+      "after_sha256": "9c32806700659992d04046dda83f83825ed01d0015a29d9d26c7d27e1d7e7e7c",
+      "edits": [
+        {
+          "old": "## 业务审阅补充：证据节点与最小业务信号\n",
+          "new": "## 补充方法：证据节点与最小业务信号\n",
+          "occurrences": 1,
+          "kind": "editorial_history"
+        }
+      ],
+      "prior_review_evidence": "analysis/content-batch-33.json",
+      "before_lines": 281,
+      "after_lines": 281,
+      "candidate_path": "evaluation/corpora/final-content-corrections-20260929/candidate/框架正文/运营复盘、成长与退出.md"
+    }
+  ],
+  "limitations": [
+    "This is a targeted cross-corpus correction, not a new full read of all 246 articles. Prior complete reviews remain the base evidence.",
+    "The historical scene supplement mentioned by the source remains unlocated; removing migration prose from the body does not recover it.",
+    "Policy alternatives are not adopted; original defaults restored."
+  ],
+  "validation": {
+    "documents": 46,
+    "edit_records": 95,
+    "removed_pure_history_table_rows": 55,
+    "business_number_changes": 0,
+    "source_code_removed": "双视角稿A3",
+    "owner_review": "All distinct old/new edits reviewed in context; targeted self-review, not independent review.",
+    "register_before_snapshot": "evaluation/corpora/final-content-corrections-20260929/review-register.before.json",
+    "checks": [
+      {
+        "path": "knowledge-source/current/场景正文/AI辅助环节接入原业务与上线交接.md",
+        "sha256": "f854fb3b80972023d713341deb4b5027500fabed07888dcfe984aacccdce9c55",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/业务文档与多受众材料起草.md",
+        "sha256": "c7574134b347788b2aa0b92f1e3617a706f463f31055ec20cc47e592950f87fc",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/事故复盘、控制再验证与停用决定准备.md",
+        "sha256": "05ce3b835f54e5c7b54b7a4fad51181ce8ca26bebdac667977a5c593fe08b298",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/交付验收、跨部门接收与项目收尾.md",
+        "sha256": "a9d3fa0ba79f3925d299bb394b43582ef3f077eace5f947ea5b0a5c1bedabadd",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/会议决定、行动与落实跟进.md",
+        "sha256": "5dd9a9a5fe6a2f391e8ad7430fab991719f1d2c33a62171083e3462e6fd3ebfd",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/公开分享、交流活动与企业后续衔接.md",
+        "sha256": "b0bfe6f8a27a65c04fda63d1f0e6c57165c460545bb5063ef5919490bb1e8616",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/员工体验、组织调查与群体问题分析.md",
+        "sha256": "aa6e6630bd9d81d46e8dd04a3b914bd3d3d481940d9e56fc43fbed512f857fbd",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/备份范围、保留与可恢复准备核查.md",
+        "sha256": "38562a717b00029c0ca8468ddabaad66eac4aff476fec3dc1ea3b49b0e49eff1",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/客户初次沟通与改造机会澄清.md",
+        "sha256": "2700605fbd1ca0bb02dfde79638cbefdee8c2bc376203f53e0fa56c065377e0c",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/客户方案、服务范围与报价准备.md",
+        "sha256": "afc481ff416153dc200d5ed7d82273d16b2195b513e696a70f554fd3b89a7418",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/客户需求适配与销售方案准备.md",
+        "sha256": "7d65cfbfe7f67f2f844d78f36a6643e29d8edae315f5b5581f0489f035c0b01a",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/恢复演练与恢复结果验证.md",
+        "sha256": "cadd361c56955b421b62fa9b1e65dad0708076fe3656bf8c9a8053b8e4e92fc3",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/招生、教务与学习服务行政支持.md",
+        "sha256": "359d1e8b3ef61afaab616b07910cdd955543e946c492a32948821e0b21406339",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md",
+        "sha256": "ead9dd35112d523d8b95b8278594ad0a1fbe29df9c1fe2a314842d43171a7621",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/数据目录、业务口径与责任定位.md",
+        "sha256": "ba143b9496146a5083a4b461ed61a9c6f9bf4a5f25c17658146d4edad1b94999",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/旧系统与连接器的最小接入、权限和状态核对.md",
+        "sha256": "996840aae7af7598fcb4f96b45c21eece81b29d566c35392a1726ce87214e0ea",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/服务承诺前的能力、投入与排期核对.md",
+        "sha256": "386c2bf2ba6d925ec130b2ab11f959ea7ce6187cf26baf8c05a49049b28ac3f5",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+        "sha256": "84ae254b03a4513550292afcec5ae30e384dce5d8ad41352ec20179aa9a000db",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/期间关账协调.md",
+        "sha256": "5fec2000f14af39479bd6cc485ac505bc1109a0753f5c0b404e864c772808986",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/知识回答质量定位与有针对性的修复.md",
+        "sha256": "3a97b6346a2f5ad1f3e65b0ecd399baf1323d7c16ce92f034874be1d1aff797c",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/知识材料整理、发布范围与可读性检查.md",
+        "sha256": "51ddfe5dc3991f80370ba9fe2c91bd94bd8ec594b57924822e7efaaf9db231d7",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/知识源同步、漏事件发现与补偿核对.md",
+        "sha256": "e544c546aa1e6ca9e13e7d7478b4793a3428f2222556aa7b82d5b69c0d350002",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+        "sha256": "30609003d6fa67554d4131f68e05f2cf8a6a730dbe8df254c6d03f09660dcb1f",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/知识过期、冲突与业务影响更新.md",
+        "sha256": "e1a74b797073f39cb15bcbb33fd767e7b86de60712063d52fda283b366eeec61",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/计费事件、账单与开票材料核对.md",
+        "sha256": "87ef71f59cba737984d19fdbf006f175fcb55ed56519986bdc8925f6e4496d5a",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/订单变更、取消与履约异常协同.md",
+        "sha256": "6fc28fb57bb3f5a90b6be3d3e6c798e3e70c7c1aa9d9b65c57803889db8b5427",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/记录核对与差异调查.md",
+        "sha256": "ddad444833db7156e4ebcff0e218db5154d9dba9f1a2c2a3c26ecd38e1cc55f1",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/证书、域名与关键端点续期核验.md",
+        "sha256": "e2e775cae513cf95d4d7265ac098b2e0496d3d70a4991338218d9421e235d942",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/软件需求澄清、代码辅助与测试修订.md",
+        "sha256": "1b864daae053cd086e5eb5efea07735e66570ad1c37030fcba8acf116f020439",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+        "sha256": "56422ec1abfa6e81aaa4d52c4485d4d90fa219945aefe3542b6fa0c203b6d7f5",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/培训与专业详解/教案、示范、练习与现场交付.md",
+        "sha256": "3d64a7b30141a962947bb754f6f3aa9a279ae58059e346852ea516baa169de17",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/框架正文/交付模块、培训归属与完成程度.md",
+        "sha256": "a32d0167429a88defac4dcc7e7c47463c84d6a1bd336d15be0faf50703dfb1ef",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+        "sha256": "28b14ac672f8b0dc84dab204a6e5c83688223eec8002acdb910d0feb0efb5264",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md",
+        "sha256": "3b6e61ecd402cd928a9344cc538e9f444d6ac5aee5e87d8163777cbc18a415f8",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/框架正文/公共活动设计与完整执行工具.md",
+        "sha256": "badcced584f0b8ddcc1e520bc9af11f77c36f56969725ff79fda17ad1514e6d6",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/框架正文/合作定位与组织关系经营.md",
+        "sha256": "d1efcada113462d5c2ff4e1684e440216ac42076d71e5e2bc71263d0ebbcde3d",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md",
+        "sha256": "d9f429742a2e92c8f0228a4b417583dda1ecf1843ecd590d17def09a0d3f81b2",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/框架正文/客户材料：从诊断证据到方案、案例与工作卡.md",
+        "sha256": "b3e33e0fdc56b860bc78f690168c03142d3719ee56cf6536c84549e9b1ed0e29",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+        "sha256": "bee77fa1782c70af487a96b4736cbe0e6fd9652684380fb81b8b76c61b14cd58",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/框架正文/客户问题澄清与条件化参考.md",
+        "sha256": "4d1f88d994f9df2f8951bd95c8bec59335d14bc8277c06c1b6145f667e641672",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/框架正文/服务验证、生产边界与例外.md",
+        "sha256": "6902fdf77af9bac45514710a1b283e366097e7f7964de9486f2c3755f574bfe4",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md",
+        "sha256": "7919ce8de843fceedbef3d9cf9c2d55c313dd34ce20ba722dd930497c6868bef",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/框架正文/知识系统的检索、证据组织与查询路由.md",
+        "sha256": "7a6e11a5fad3d4616d8a364e42878b03fe7a9061cc6f8b0c85008477b313d869",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/框架正文/经营问题辨认、行业差异与跨部门协作.md",
+        "sha256": "39bfd93f343c525747319efd46684863cc097c7a34cc3e810ffb5aa90804bfb1",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/框架正文/训战单元、教学形式与教案工具.md",
+        "sha256": "6663bef339d9499e3acc8d54118c6b5729760976c65aec45552d8489571c4e9b",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      },
+      {
+        "path": "knowledge-source/current/框架正文/运营复盘、成长与退出.md",
+        "sha256": "9c32806700659992d04046dda83f83825ed01d0015a29d9d26c7d27e1d7e7e7c",
+        "exact_replay": true,
+        "business_numbers_preserved": true,
+        "image_references_preserved": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "kind": "independent advisory review; Owner integrates; not deployment/release gate",
+  "source": "agent messages in current thread, summarized by Owner",
+  "reviews": [
+    {
+      "reviewer": "/root/next_batch_inventory",
+      "initial_full_read": {
+        "knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md": "1-305",
+        "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md": "1-198"
+      },
+      "final_scope": "All four diffs and first-four edit record; economics 1-206, partner 1-224; customer 1-80,180-345,363-393; team prior full read plus all changes. Hash continuity checked.",
+      "candidates": [
+        {
+          "path": "knowledge-source/current/场景正文/客户初次沟通与改造机会澄清.md",
+          "after_sha256": "2f87cc2f926a8bcef17fd1fcddc7256b3daf5fbf21c1692d883435a04cf50c18"
+        },
+        {
+          "path": "knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md",
+          "after_sha256": "340c85adcf6bd67bb476d132d37a89f0f30cbae8fccee83698a94be255ff7543"
+        },
+        {
+          "path": "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md",
+          "after_sha256": "694e3fe377686d7628d3a4837e4f25207699066bc3f4cafbb144db129aaa0f10"
+        },
+        {
+          "path": "knowledge-source/current/场景正文/伙伴能力核实与联合交付安排.md",
+          "after_sha256": "6d12860375ccafb6c63aede5522bb9469c8814bc16e3c6553795c37cb3e45cf3"
+        }
+      ],
+      "result": "No actionable defects in reviewed scope.",
+      "executed_checks_reported": "Python exit 0: hashes/copies/diffs; original numbers and intended table rows retained; exact 37-line source recovery; 8 arithmetic checks."
+    },
+    {
+      "reviewer": "/root/consumption_records_boundary",
+      "initial_full_read": {
+        "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md": "1-505",
+        "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md": "1-381"
+      },
+      "final_scope": "Both full diffs, candidate and rationale; maintenance 127-290,453-517; exit 17-56,210-326,375-389; unchanged parts reuse hash-bound prior full read.",
+      "candidates": [
+        {
+          "path": "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md",
+          "after_sha256": "ea420fbbdb9bfc9e22d5dfbf0b51cd107ae16a275760cd3d77df2dd49f73cf63"
+        },
+        {
+          "path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+          "after_sha256": "897983af7ab1d5b631fa982a9d4b2ddaa853864bdcbf62008b909065565800c7"
+        }
+      ],
+      "finding": {
+        "file": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+        "line": 266,
+        "prior_candidate_sha256": "cc8633e292909334697bf14cafcb61ff77f0f1c419ed95576e9f7205d2766bc4",
+        "issue": "Action-time-shortage branch unconditionally entered nurturing despite conditional contact and normal closure in later text.",
+        "resolution": "Owner added permission/need, pause or end, and conditional low-frequency follow-up.",
+        "recheck": "Python exit 0; reversing precisely the single cell recovers prior reviewed hash; 389 lines; adjacent lines 280/288 aligned; resolved."
+      },
+      "result": "Limited pass for both final candidates after one issue resolved.",
+      "executed_checks_reported": "Candidate/before/archive hashes; unchanged heading sequence; 20/13 tables,145/94 table lines, consistent widths; one-cell followup hash proof."
+    }
+  ],
+  "limits": [
+    "No runtime review by these agents",
+    "No current external facts or rule adoption verified",
+    "Owner full-read integration plus bounded peer review; no claim every final file was independently re-read from scratch"
+  ]
+}

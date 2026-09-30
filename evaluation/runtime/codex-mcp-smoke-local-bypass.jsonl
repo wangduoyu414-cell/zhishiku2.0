@@ -1,0 +1,7 @@
+{"type":"thread.started","thread_id":"01a0c7ca-39d2-7790-8526-11a7b13f16aa"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"I’ll discover the tool if needed, call it once, and report the returned names and whether `structuredContent` is visible."}}
+{"type":"item.started","item":{"id":"item_1","type":"mcp_tool_call","server":"weknora_pilot","tool":"list_knowledge_bases","arguments":{},"result":null,"error":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_1","type":"mcp_tool_call","server":"weknora_pilot","tool":"list_knowledge_bases","arguments":{},"result":null,"error":{"message":"MCP tool call requires approval, but approval policy is never"},"status":"failed"}}
+{"type":"item.completed","item":{"id":"item_2","type":"agent_message","text":"Called `weknora_pilot.list_knowledge_bases` exactly once. It returned:\n\n> MCP tool call requires approval, but approval policy is never\n\nNo knowledge base names were returned. `structuredContent` was not visible. Semantic retrieval was not tested."}}
+{"type":"turn.completed","usage":{"input_tokens":55988,"cached_input_tokens":18176,"cache_write_input_tokens":0,"output_tokens":402,"reasoning_output_tokens":158}}

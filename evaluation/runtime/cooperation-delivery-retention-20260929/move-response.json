@@ -1,0 +1,10 @@
+{
+  "data": {
+    "task_id": "kg_move_1_1790670277256_54ade71e_1fac771ef5c",
+    "source_kb_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+    "target_kb_id": "c051c9ea-14ff-4ab6-875a-fcc71bf0de65",
+    "knowledge_count": 1,
+    "message": "Knowledge move task started"
+  },
+  "success": true
+}

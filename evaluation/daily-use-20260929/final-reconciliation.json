@@ -1,0 +1,75 @@
+{
+  "pass": true,
+  "scope": "Six exact outputs, source snapshots, current Skill files and linked reports; semantic judgements remain the separate grades.",
+  "runs": [
+    {
+      "task_id": "D1_service",
+      "phase": "initial",
+      "answer_sha256": "54e8ca5248ebc1f4626ad014d2705cca0fdc16870ae3f8af7f4822372851244f",
+      "run_sha256": "7198bd5edd118d43f5cedbd034fd5a76cfd4db6cfc64ba30659358ecb514946a",
+      "events_sha256": "f7069b024d8487b16ab13795307e06c049c2eca8d214096276757a3766f7dc29",
+      "grade_sha256": "1ff44c8931fbc6a1e30228bf590f4298a593d29354f39acfe83aa94f3cf8e678",
+      "business_result": "PASS",
+      "skill_protocol_result": "no material gap observed",
+      "mcp_calls": 12
+    },
+    {
+      "task_id": "D1_service",
+      "phase": "correction",
+      "answer_sha256": "dff0c4674b14f1a9f77db6c05854ecc001fbd51bc26f88ddc2d50310e18a13b7",
+      "run_sha256": "0f3b037926aec8951d493ebf97e51973335ec7f4fa138fb0371039bdde6358b4",
+      "events_sha256": "f5031b0a3930fd77bf30568742f5a2f15ecf49a24c01aed8b6fe76d86e8f421b",
+      "grade_sha256": "0724359516d8bcd3ee4b48835394b6382eace8aea85985ad4c8baf8739265ea7",
+      "business_result": "PASS",
+      "skill_protocol_result": "no material gap observed",
+      "mcp_calls": 9
+    },
+    {
+      "task_id": "D2_training",
+      "phase": "initial",
+      "answer_sha256": "18c1f35323d36043e12c6c75630c2dd291aab44bb3dfdcc386bd13bf33cbefbb",
+      "run_sha256": "4a9f95a935bef08f53f715137fd186a235b028044827981f3bbc874c900c81ed",
+      "events_sha256": "ac5fd7fb9db3e5fb9e4a132e75c18dbe9760cc5548d7f018ef49504b75df8923",
+      "grade_sha256": "bbbda6046322426a45b0c48379bfa1ef7740af688751817a013a908fb94ac257",
+      "business_result": "NEEDS_CORRECTION",
+      "skill_protocol_result": "no material gap observed",
+      "mcp_calls": 7
+    },
+    {
+      "task_id": "D2_training",
+      "phase": "correction",
+      "answer_sha256": "9edd62d2ab7f536b2540584f8ac9893346a012e328d5fc392cf01817f25a8ba4",
+      "run_sha256": "d17ec69d3da9600a9f2bd1bf89c92bdc052eae6b9d69d61cfa4928ebe2d3c0bc",
+      "events_sha256": "1933cfbd0fbff75bbf1a7ca7fa16a0d8b8ece372809d4771a35c501123c4d9b3",
+      "grade_sha256": "ce1dfbf58f0da52a0fd67b43cee408a8c45874575dfcb95e21babaabbee7d2b2",
+      "business_result": "PASS",
+      "skill_protocol_result": "no material gap observed",
+      "mcp_calls": 10
+    },
+    {
+      "task_id": "D3_content",
+      "phase": "initial",
+      "answer_sha256": "07c966faeb9a878f81400e412279f0f82da2245d404494f6c7dde65ab40a686a",
+      "run_sha256": "239730a47a8858aa2255945e473bcd70933d87782db7a5dc2a3b956fcd3c8902",
+      "events_sha256": "c73f9c48f7105f386730ed7d91cbce3f0de1aa63f0cd02776d74c6390d2829bc",
+      "grade_sha256": "06b1f225ffeb558df3267509878b7449c99a61bb98aadf78a6e9f24d49dcd332",
+      "business_result": "PASS",
+      "skill_protocol_result": "PARTIAL_EVIDENCE",
+      "mcp_calls": 8
+    },
+    {
+      "task_id": "D3_content",
+      "phase": "correction",
+      "answer_sha256": "f116066c07cce003c8b709c01736778499d66c7ee631c1f84ed3b6f47b974584",
+      "run_sha256": "feffe843c7606ac9f8d2d6296ed529a5c865f20aef17267ef08c4c57e5a60352",
+      "events_sha256": "653a41e5306a5fcf179939e893c29f109a5321eb9fe702f85e32222dce9e18b8",
+      "grade_sha256": "451be94dc29256fc8233ef2c43998dd21f7adaadfb85371297763ec7aa935640",
+      "business_result": "PASS",
+      "skill_protocol_result": "PARTIAL_EVIDENCE",
+      "mcp_calls": 5
+    }
+  ],
+  "report_sha256": "25420495fce229e682596c6de1bf315bbf1996e736ccf03dc84efa392d0d4b9b",
+  "owner_supplement_sha256": "93797ae9d1a28f549a0172b879f2a758f15eb4d995d99514ae7373d752061e03",
+  "corpus_documents": 26
+}

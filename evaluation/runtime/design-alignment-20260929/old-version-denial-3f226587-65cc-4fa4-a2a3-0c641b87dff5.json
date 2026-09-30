@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "document \"3f226587-65cc-4fa4-a2a3-0c641b87dff5\" is outside this endpoint's scope"
+    }
+  ],
+  "isError": true
+}

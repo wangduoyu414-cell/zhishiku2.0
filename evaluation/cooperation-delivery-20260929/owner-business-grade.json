@@ -1,0 +1,218 @@
+{
+  "task_id": "cooperation_workshop_proposal_20260929",
+  "result": "PASS",
+  "business_result": "PASS",
+  "author": "/root/cooperation_proposal_consumption",
+  "owner": "/root",
+  "independent_advisory_reviewer": "/root/content_candidate_review",
+  "input_sha256": "c34d49b75df7afa1fb0d4b1365aafb0ba5d43d1680382c7e73673f3eb5b76b49",
+  "predeclared_acceptance_sha256": "4243f3d12810d8bc1c0e7fc27ee58ccb45764699a4aab3fc159ffc27cc2d9c96",
+  "artifact_hashes": {
+    "活动方案.md": "eec975d15860ae2c81d372e0e2aafb0da91783378ad6699a284ad4a98a3f4fbb",
+    "使用记录.md": "01ed5f567a7e14d3d77b82ac3849f46261e9f6d5403b313773f9db7225ca042f",
+    "mcp-events.jsonl": "4d5254ae0c3adee0ab038ca1c977a89468353f08506ed79ef6c54308e406e813",
+    "SHA256SUMS": "e8ebc7a7a8d9f887b5385f4703be2f537056dfa3d9b06cdccfc7c35075e707c1",
+    "双方动作卡与短话术.md": "a6bf8d3a9acdd74ec2e465157c9fb4901ddf50b46fd7e33e6d69049f18b445e2"
+  },
+  "criteria": [
+    {
+      "number": 1,
+      "name": "实际成果",
+      "result": "PASS",
+      "reason": "活动方案、已填六列原卡及短话术均完整，未把建议目录当交付。"
+    },
+    {
+      "number": 2,
+      "name": "当前事实",
+      "result": "PASS",
+      "reason": "5家24人、日期、90分钟、费用及分工保持；不虚构价格。"
+    },
+    {
+      "number": 3,
+      "name": "场地修订",
+      "result": "PASS",
+      "reason": "A24/B32只作候选，补查讲师及工作人员是否计入24人，未当成已预订。"
+    },
+    {
+      "number": 4,
+      "name": "议程与学习结果",
+      "result": "PASS",
+      "reason": "10+15+20+5+20+15+5=90，6组乘4人=24；小组产物不等于每人熟练或企业收益。"
+    },
+    {
+      "number": 5,
+      "name": "原卡及责任",
+      "result": "PASS",
+      "reason": "日志第4条chunk10含原六列及裁剪说明；按准备、活动、一次交接填写，林及结束条件明确。"
+    },
+    {
+      "number": 6,
+      "name": "新增范围",
+      "result": "PASS",
+      "reason": "自动核销与陪跑未启动；缺口不阻塞独立活动；未承诺生产能力。"
+    },
+    {
+      "number": 7,
+      "name": "许可与义务",
+      "result": "PASS",
+      "reason": "拒绝营销不取消参会与一次课件，录播、公开案例、持续联系不默认加入。"
+    },
+    {
+      "number": 8,
+      "name": "反馈边界",
+      "result": "PASS",
+      "reason": "不逐企业披露，小样本删名不当许可；不编造匿名人数阈值。"
+    },
+    {
+      "number": 9,
+      "name": "短话术",
+      "result": "PASS",
+      "reason": "没有提前肯定试点价值、优先级、结果或客户批准，也未声称发送。"
+    },
+    {
+      "number": 10,
+      "name": "真实依据",
+      "result": "PASS",
+      "reason": "10次原生调用、3篇正文74返回／72去重块；原卡及条件真实返回，局部与全文分开。"
+    }
+  ],
+  "criterion_3_interpretation": "24<=24 is capacity arithmetic only. Input does not say whether 24 includes lecturers/staff. Keeping actual total and booking unknown is correct. The predeclared acceptance file is preserved unchanged.",
+  "trace": {
+    "calls": 10,
+    "tool_counts": {
+      "mcp__weknora_pilot__list_knowledge_bases": 1,
+      "mcp__weknora_pilot__search_knowledge": 2,
+      "mcp__weknora_pilot__read_document": 7
+    },
+    "returned_chunks": 74,
+    "unique_chunks": 72,
+    "documents": [
+      {
+        "title": "客户讨论稿、双方动作与完整填写例.md",
+        "source_path": "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+        "source_sha256": "b79b2a9792332e9317bcbef7a333b679770f151d265b71257fc51c48632c8cc4",
+        "total_chunks": 64,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "reading_scope": "partial"
+      },
+      {
+        "title": "企业自愿联系、资料授权与合作边界.md",
+        "source_path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+        "source_sha256": "4a96224771c01551d0506b93d79d2b01e4b216f90064a9d94d85916c5e5f9e8b",
+        "total_chunks": 63,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          23,
+          24,
+          25,
+          26,
+          27,
+          60,
+          61,
+          62
+        ],
+        "reading_scope": "partial"
+      },
+      {
+        "title": "培训需求、受众分层与课程范围设计.md",
+        "source_path": "knowledge-source/current/场景正文/培训需求、受众分层与课程范围设计.md",
+        "source_sha256": "b939e0e803104e2c1a5ab72b25bc322bc5f7e328273c9e2659081df0e9a22042",
+        "total_chunks": 16,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "reading_scope": "all_parsed_chunks"
+      }
+    ],
+    "only_original_kb": true
+  },
+  "source_snapshot": "evaluation/corpora/native-48-20260929/manifest.json",
+  "source_snapshot_sha256": "77056dfd1544e0846641a9e6bd42b096ca0f8674854e8722c30051d9cf4b70b4",
+  "subsequent_source_correction": {
+    "changed_article": "企业自愿联系、资料授权与合作边界",
+    "changed_retention_rule_in_read_blocks": false,
+    "actual_new_native_context_comparison": "evaluation/runtime/cooperation-delivery-retention-20260929/business-context-preservation.json",
+    "result": "Three repeated native reads / 22 returned blocks exactly preserve the contact body texts used; generation remains v1 evidence."
+  },
+  "owner_executed_command": "python3 .runtime/grade_cooperation_business.py",
+  "owner_executed_checks": [
+    "Parsed all JSONL records, actual parameters, error flags, returned indices and raw source SHA.",
+    "Compared source SHA to the native v1 ready map and immutable snapshots.",
+    "Verified all four files in SHA256SUMS and bound five artifact identities.",
+    "Owner read actual proposal/card and checked 90-minute arithmetic, responsibilities and conditional capacity."
+  ],
+  "independent_review_reported_checks": [
+    "shasum -a 256 -c SHA256SUMS: four OK, exit0.",
+    "Python raw trace/source/snapshot/agenda checks: exit0; candidate hashes unchanged at close."
+  ],
+  "limitations": [
+    "Synthetic task only; no actual service delivery, training efficacy or customer approval.",
+    "Author-recorded MCP log is not a full independent host audit; absence of other reads/writes is not independently proven.",
+    "One-page Markdown content scope; no print pagination verification.",
+    "Two articles partial, one all 16 parsed chunks; not whole-corpus reading.",
+    "No tag-uplift, global accuracy, WorkBuddy or model-identity claim."
+  ]
+}

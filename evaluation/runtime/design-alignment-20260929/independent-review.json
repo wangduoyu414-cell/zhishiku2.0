@@ -1,0 +1,20 @@
+{
+  "reviewer": "/root/lite_progress_review",
+  "review_type": "independent semantic review",
+  "candidate_patch_sha256": "9f9b0f01554e4b4470e57344719b700aef30532c1eee157ca7ed21bd12260475",
+  "base_commit": "33c0333ec9474a6d090bab346e1d631a842bafaf",
+  "result": "no blocking finding for bounded single-process local migration",
+  "verified": [
+    "candidate file hashes and reconstructed patch equal recorded candidate",
+    "late pending does not override worker status",
+    "JSON snapshots avoid caller aliasing",
+    "CompareAndDelete does not remove a concurrently replaced entry",
+    "Redis branches unchanged",
+    "tenant check in progress handler remains"
+  ],
+  "limitations": [
+    "Lazy expiry only: unqueried completed entries remain until process exit",
+    "Progress is process-local and lost on restart; document/index state must be reconciled",
+    "Reviewer executed no tests and did not prove full build tree equality"
+  ]
+}

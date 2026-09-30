@@ -1,0 +1,87 @@
+{
+  "tool": "read_document",
+  "arguments": {
+    "knowledge_id": "a1558ad5-febe-4fb4-a0d8-747118d660ee",
+    "query": "当前按任务使用",
+    "offset": 0,
+    "limit": 20
+  },
+  "started_epoch": 1790669462.473185,
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 15,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "<document knowledge_id=\"a1558ad5-febe-4fb4-a0d8-747118d660ee\" title=\"服务验证、生产边界与例外.md\" total_chunks=\"49\" fetched=\"3\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/框架正文/服务验证、生产边界与例外.md; source_sha256: ca0730465357c4fa9a193b665337a7566dff6a387025ac7868cb85589a29cc96</metadata>\n<query>当前按任务使用</query>\n<chunk chunk_id=\"7e86f9e3-4af7-483c-989c-76fc519ab83e\" chunk_index=\"34\" type=\"text\" role=\"context_before\">\n<content>表体存在不等于记录已填、测试已运行、客户已接受或后续实施已批准。\n\n普通验证设计使用本篇应用补充及当前相容的客户澄清方法，不自动加载正式方法讨论的全部依赖；涉及场景专业规则或实际工作簿时，仍由相应任务取得其必要完整方法。这不缩减正式PoC或生产要求，也不使普通验证成为正式操作的替代入口。\n\n**历史依赖说明（原文保留）：**\n\n> 正式方法讨论沿原完整依赖取得服务来源语境、证据性质与当前客户事实边界、PoC资产要求、《最低充分路线与工作包裁剪》的原商业／落地边界，以及独立《生产建设准入与安全替代路线》的完整七项、同段风险提示与替代路线。涉及自有能力主张时，仍沿原能力证据要求核对，不以来源案例证明本人已具备交付能力。原方法依赖不被本篇概述、资产名称清单或普通验证操作取代。</content>\n</chunk>\n<match_snippet>... 涉及自有能力主张时，仍沿原能力证据要求核对，不以来源案例证明本人已具备交付能力。原方法依赖不被本篇概述、资产名称清单或普通验证操作取代。 **当前按任务使用：**方法解释、验证设计、正式PoC与生产判断是不同工作。先使用本篇已完整提供且与任务相容的正文，再补本次判断仍缺的来源语境、专业规则或执行方法；不因讨论方法而机械加载所有旧依赖，也不把来源名称当已读取。正式PoC仍须逐项核实六道硬门和相应资产、测试、反馈；生产仍须核完整七项、同段风险及替代路线，并取得当前事实与必要专业判断。涉及自有能力主张时另核自己的证据，不能借来源案例完成证明。 生产判断仍 ...</match_snippet>\n<chunk chunk_id=\"b7441b39-fc8c-4d74-8f1d-e90258535d94\" chunk_index=\"35\" type=\"text\" role=\"match\">\n<content>涉及自有能力主张时，仍沿原能力证据要求核对，不以来源案例证明本人已具备交付能力。原方法依赖不被本篇概述、资产名称清单或普通验证操作取代。\n\n**当前按任务使用：**方法解释、验证设计、正式PoC与生产判断是不同工作。先使用本篇已完整提供且与任务相容的正文，再补本次判断仍缺的来源语境、专业规则或执行方法；不因讨论方法而机械加载所有旧依赖，也不把来源名称当已读取。正式PoC仍须逐项核实六道硬门和相应资产、测试、反馈；生产仍须核完整七项、同段风险及替代路线，并取得当前事实与必要专业判断。涉及自有能力主张时另核自己的证据，不能借来源案例完成证明。\n\n生产判断仍需其专门操作与当前事实；不得因完成PoC、得到AI草稿、计算通过或阅读本篇而获得系统修改、写回、上线、签署、发布或专业批准权限。必要依赖未取得时，明确缺口，不能借普通验证操作宣称已完成正式PoC或生产判断。</content>\n</chunk>\n<chunk chunk_id=\"f402df24-7f2d-4e03-af27-2b8a438bdc4e\" chunk_index=\"36\" type=\"text\" role=\"context_after\">\n<content>必要依赖未取得时，明确缺口，不能借普通验证操作宣称已完成正式PoC或生产判断。\n\n来源自述不是本轮独立验证，原稿的资产要求不是现成资产或已执行结果。客户沟通表达是建议草稿，不等于已发送、对方同意或合同变更。</content>\n</chunk>\n</document>"
+        }
+      ],
+      "structuredContent": {
+        "chunks": [
+          {
+            "chunk_id": "7e86f9e3-4af7-483c-989c-76fc519ab83e",
+            "chunk_index": 34,
+            "chunk_type": "text",
+            "content": "表体存在不等于记录已填、测试已运行、客户已接受或后续实施已批准。\n\n普通验证设计使用本篇应用补充及当前相容的客户澄清方法，不自动加载正式方法讨论的全部依赖；涉及场景专业规则或实际工作簿时，仍由相应任务取得其必要完整方法。这不缩减正式PoC或生产要求，也不使普通验证成为正式操作的替代入口。\n\n**历史依赖说明（原文保留）：**\n\n> 正式方法讨论沿原完整依赖取得服务来源语境、证据性质与当前客户事实边界、PoC资产要求、《最低充分路线与工作包裁剪》的原商业／落地边界，以及独立《生产建设准入与安全替代路线》的完整七项、同段风险提示与替代路线。涉及自有能力主张时，仍沿原能力证据要求核对，不以来源案例证明本人已具备交付能力。原方法依赖不被本篇概述、资产名称清单或普通验证操作取代。\n\n",
+            "end_at": 7764,
+            "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+            "knowledge_id": "a1558ad5-febe-4fb4-a0d8-747118d660ee",
+            "parent_chunk_id": "190ef97f-34d0-4c7f-869c-37fed51c3d6b",
+            "role": "context_before",
+            "seq": 1,
+            "start_at": 7423
+          },
+          {
+            "chunk_id": "b7441b39-fc8c-4d74-8f1d-e90258535d94",
+            "chunk_index": 35,
+            "chunk_type": "text",
+            "content": "涉及自有能力主张时，仍沿原能力证据要求核对，不以来源案例证明本人已具备交付能力。原方法依赖不被本篇概述、资产名称清单或普通验证操作取代。\n\n**当前按任务使用：**方法解释、验证设计、正式PoC与生产判断是不同工作。先使用本篇已完整提供且与任务相容的正文，再补本次判断仍缺的来源语境、专业规则或执行方法；不因讨论方法而机械加载所有旧依赖，也不把来源名称当已读取。正式PoC仍须逐项核实六道硬门和相应资产、测试、反馈；生产仍须核完整七项、同段风险及替代路线，并取得当前事实与必要专业判断。涉及自有能力主张时另核自己的证据，不能借来源案例完成证明。\n\n生产判断仍需其专门操作与当前事实；不得因完成PoC、得到AI草稿、计算通过或阅读本篇而获得系统修改、写回、上线、签署、发布或专业批准权限。必要依赖未取得时，明确缺口，不能借普通验证操作宣称已完成正式PoC或生产判断。\n\n",
+            "end_at": 8078,
+            "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+            "knowledge_id": "a1558ad5-febe-4fb4-a0d8-747118d660ee",
+            "match_snippet": "... 涉及自有能力主张时，仍沿原能力证据要求核对，不以来源案例证明本人已具备交付能力。原方法依赖不被本篇概述、资产名称清单或普通验证操作取代。 **当前按任务使用：**方法解释、验证设计、正式PoC与生产判断是不同工作。先使用本篇已完整提供且与任务相容的正文，再补本次判断仍缺的来源语境、专业规则或执行方法；不因讨论方法而机械加载所有旧依赖，也不把来源名称当已读取。正式PoC仍须逐项核实六道硬门和相应资产、测试、反馈；生产仍须核完整七项、同段风险及替代路线，并取得当前事实与必要专业判断。涉及自有能力主张时另核自己的证据，不能借来源案例完成证明。 生产判断仍 ...",
+            "parent_chunk_id": "190ef97f-34d0-4c7f-869c-37fed51c3d6b",
+            "role": "match",
+            "seq": 2,
+            "start_at": 7694
+          },
+          {
+            "chunk_id": "f402df24-7f2d-4e03-af27-2b8a438bdc4e",
+            "chunk_index": 36,
+            "chunk_type": "text",
+            "content": "必要依赖未取得时，明确缺口，不能借普通验证操作宣称已完成正式PoC或生产判断。\n\n来源自述不是本轮独立验证，原稿的资产要求不是现成资产或已执行结果。客户沟通表达是建议草稿，不等于已发送、对方同意或合同变更。\n\n",
+            "end_at": 8142,
+            "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+            "knowledge_id": "a1558ad5-febe-4fb4-a0d8-747118d660ee",
+            "parent_chunk_id": "190ef97f-34d0-4c7f-869c-37fed51c3d6b",
+            "role": "context_after",
+            "seq": 3,
+            "start_at": 8037
+          }
+        ],
+        "display_type": "knowledge_chunks_list",
+        "document": {
+          "id": "a1558ad5-febe-4fb4-a0d8-747118d660ee",
+          "title": "服务验证、生产边界与例外.md",
+          "file_name": "服务验证、生产边界与例外.md",
+          "file_type": "md",
+          "parse_status": "completed",
+          "created_at": "2026-09-29T04:09:40-04:00",
+          "updated_at": "2026-09-29T04:10:11-04:00"
+        },
+        "fetched_chunks": 3,
+        "knowledge_base": {
+          "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "name": "zhishiku-native-pilot-v1"
+        },
+        "knowledge_id": "a1558ad5-febe-4fb4-a0d8-747118d660ee",
+        "knowledge_title": "服务验证、生产边界与例外.md",
+        "match_count": 1,
+        "query": "当前按任务使用",
+        "total_chunks": 49,
+        "truncated": false
+      }
+    }
+  }
+}

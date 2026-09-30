@@ -1,0 +1,216 @@
+{
+  "protocol_checks_pass": true,
+  "search_queries": [
+    {
+      "query_id": "Q1",
+      "query": "参加过一次行业协会活动，只同意领一次课件，是否可以继续发公开内容，能否向协会汇报企业问题",
+      "mode": "hybrid",
+      "count": 8,
+      "expected_title": "企业自愿联系、资料授权与合作边界.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "企业自愿联系、资料授权与合作边界.md",
+        "企业自愿联系、资料授权与合作边界.md",
+        "培训评价、岗位迁移与经理支持.md",
+        "内容事实源、商业主张与素材权利校核.md",
+        "教案、练习与完整教学材料制作.md",
+        "公共活动设计与完整执行工具.md",
+        "知识访问变更、撤权删除与派生传播核验.md",
+        "教案、示范、练习与现场交付.md"
+      ]
+    },
+    {
+      "query_id": "Q2",
+      "query": "采购一次培训活动，不准备后续销售或诊断，该如何设计议程、成果与活动后任务",
+      "mode": "semantic",
+      "count": 8,
+      "expected_title": "公共活动设计与完整执行工具.md",
+      "expected_document_in_top8": false,
+      "titles": [
+        "培训需求、受众分层与课程范围设计.md",
+        "工作包、成熟度与参考交付物.md",
+        "培训需求、受众分层与课程范围设计.md",
+        "教案、示范、练习与现场交付.md",
+        "客户方案、服务范围与报价准备.md",
+        "培训需求适配、教学原型与内容分层.md",
+        "内容对话、研究组织与局部改稿.md",
+        "教案、示范、练习与现场交付.md"
+      ]
+    },
+    {
+      "query_id": "Q3",
+      "query": "组织关系 合作价值 风险",
+      "mode": "keyword",
+      "count": 3,
+      "expected_title": "合作定位与组织关系经营.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "合作定位与组织关系经营.md",
+        "合作定位与组织关系经营.md",
+        "合作定位与组织关系经营.md"
+      ]
+    },
+    {
+      "query_id": "Q4",
+      "query": "客户讨论稿中怎样写清服务方和客户动作，有没有可以直接填写的工作卡",
+      "mode": "hybrid",
+      "count": 5,
+      "expected_title": "客户讨论稿、双方动作与完整填写例.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "客户讨论稿、双方动作与完整填写例.md",
+        "客户讨论稿、双方动作与完整填写例.md",
+        "客户讨论稿、双方动作与完整填写例.md",
+        "客户讨论稿、双方动作与完整填写例.md",
+        "客户讨论稿、双方动作与完整填写例.md"
+      ]
+    },
+    {
+      "query_id": "Q5",
+      "query": "独立诊断或有限设计一定要走到产品化和规模化吗，项目评分可以抵消未授权数据的问题吗",
+      "mode": "hybrid",
+      "count": 8,
+      "expected_title": "工作包、成熟度与参考交付物.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "工作包、成熟度与参考交付物.md",
+        "团队能力、证据与可承诺范围.md",
+        "客户问题澄清与条件化参考.md",
+        "服务验证、生产边界与例外.md",
+        "持续顾问、有限维护与服务范围复审.md",
+        "经营问题辨认、行业差异与跨部门协作.md",
+        "持续顾问、有限维护与服务范围复审.md",
+        "经营问题辨认、行业差异与跨部门协作.md"
+      ]
+    },
+    {
+      "query_id": "Q6",
+      "query": "新增自动核销需求尚未授权，可以先承诺二期优先并保证PoC结果吗",
+      "mode": "semantic",
+      "count": 8,
+      "expected_title": "服务验证、生产边界与例外.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "服务验证、生产边界与例外.md",
+        "客户初次沟通与改造机会澄清.md",
+        "服务承诺前的能力、投入与排期核对.md",
+        "客户初次沟通与改造机会澄清.md",
+        "服务承诺前的能力、投入与排期核对.md",
+        "服务承诺前的能力、投入与排期核对.md",
+        "客户讨论稿、双方动作与完整填写例.md",
+        "服务承诺前的能力、投入与排期核对.md"
+      ]
+    }
+  ],
+  "focused_reads": [
+    {
+      "title": "企业自愿联系、资料授权与合作边界.md",
+      "id": "6ab3c430-e733-4649-9899-b2ea8a296d96",
+      "query": "资料接收",
+      "marker": "同意收一次资料不自动同意持续推送",
+      "marker_found": true,
+      "fetched_chunks": 6,
+      "pages": [
+        {
+          "offset": null,
+          "fetched_chunks": 6,
+          "total_chunks": 63,
+          "next_offset": null,
+          "truncated": false
+        }
+      ],
+      "scope": "Phrase-matching chunks and native neighboring context only; not a whole-document reading claim."
+    },
+    {
+      "title": "公共活动设计与完整执行工具.md",
+      "id": "e79406f5-ed90-46b5-bc75-75025c0977a5",
+      "query": "一次合作的标准交付包",
+      "marker": "没有持续服务时“持续期”不适用",
+      "marker_found": true,
+      "fetched_chunks": 3,
+      "pages": [
+        {
+          "offset": null,
+          "fetched_chunks": 3,
+          "total_chunks": 52,
+          "next_offset": null,
+          "truncated": false
+        }
+      ],
+      "scope": "Phrase-matching chunks and native neighboring context only; not a whole-document reading claim."
+    },
+    {
+      "title": "合作定位与组织关系经营.md",
+      "id": "13987a5e-3f4a-4b17-bee8-c8efff801f9f",
+      "query": "价值判断公式",
+      "marker": "定性比喻",
+      "marker_found": true,
+      "fetched_chunks": 3,
+      "pages": [
+        {
+          "offset": null,
+          "fetched_chunks": 3,
+          "total_chunks": 88,
+          "next_offset": null,
+          "truncated": false
+        }
+      ],
+      "scope": "Phrase-matching chunks and native neighboring context only; not a whole-document reading claim."
+    },
+    {
+      "title": "客户讨论稿、双方动作与完整填写例.md",
+      "id": "4a998d59-15ed-4125-b4e5-eac83f8d1c70",
+      "query": "历史调用记录",
+      "marker": "不能据此认定当前宿主存在同名工具",
+      "marker_found": true,
+      "fetched_chunks": 3,
+      "pages": [
+        {
+          "offset": null,
+          "fetched_chunks": 3,
+          "total_chunks": 64,
+          "next_offset": null,
+          "truncated": false
+        }
+      ],
+      "scope": "Phrase-matching chunks and native neighboring context only; not a whole-document reading claim."
+    },
+    {
+      "title": "工作包、成熟度与参考交付物.md",
+      "id": "96f90877-4377-4ae7-93e5-ca1fbf6d7bf6",
+      "query": "先排硬门",
+      "marker": "其他高分不能抵消",
+      "marker_found": true,
+      "fetched_chunks": 3,
+      "pages": [
+        {
+          "offset": null,
+          "fetched_chunks": 3,
+          "total_chunks": 54,
+          "next_offset": null,
+          "truncated": false
+        }
+      ],
+      "scope": "Phrase-matching chunks and native neighboring context only; not a whole-document reading claim."
+    },
+    {
+      "title": "服务验证、生产边界与例外.md",
+      "id": "a1558ad5-febe-4fb4-a0d8-747118d660ee",
+      "query": "当前按任务使用",
+      "marker": "不因讨论方法而机械加载所有旧依赖",
+      "marker_found": true,
+      "fetched_chunks": 3,
+      "pages": [
+        {
+          "offset": null,
+          "fetched_chunks": 3,
+          "total_chunks": 49,
+          "next_offset": null,
+          "truncated": false
+        }
+      ],
+      "scope": "Phrase-matching chunks and native neighboring context only; not a whole-document reading claim."
+    }
+  ],
+  "scope": "Post-edit targeted retrieval and amendment presence, not overall accuracy, unbiased testing, tag uplift, or business acceptance."
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "title": "记录核对与差异调查.md",
+    "parse_status": "completed",
+    "embedding_status": "done",
+    "chunks_to_embed": 45,
+    "duration_ms": 20074
+  },
+  {
+    "title": "期间关账协调.md",
+    "parse_status": "completed",
+    "embedding_status": "done",
+    "chunks_to_embed": 17,
+    "duration_ms": 6185
+  },
+  {
+    "title": "客户问题澄清与条件化参考.md",
+    "parse_status": "completed",
+    "embedding_status": "done",
+    "chunks_to_embed": 37,
+    "duration_ms": 16529
+  },
+  {
+    "title": "经营问题辨认、行业差异与跨部门协作.md",
+    "parse_status": "processing",
+    "embedding_status": "running",
+    "chunks_to_embed": 2121,
+    "duration_ms": null
+  },
+  {
+    "title": "客户方案、服务范围与报价准备.md",
+    "parse_status": "completed",
+    "embedding_status": "done",
+    "chunks_to_embed": 101,
+    "duration_ms": 123330
+  },
+  {
+    "title": "最低充分路线与工作包裁剪.md",
+    "parse_status": "completed",
+    "embedding_status": "done",
+    "chunks_to_embed": 116,
+    "duration_ms": 139386
+  },
+  {
+    "title": "教案、练习与完整教学材料制作.md",
+    "parse_status": "completed",
+    "embedding_status": "done",
+    "chunks_to_embed": 14,
+    "duration_ms": 2942
+  },
+  {
+    "title": "培训需求适配、教学原型与内容分层.md",
+    "parse_status": "completed",
+    "embedding_status": "done",
+    "chunks_to_embed": 52,
+    "duration_ms": 89436
+  },
+  {
+    "title": "教案、示范、练习与现场交付.md",
+    "parse_status": "completed",
+    "embedding_status": "done",
+    "chunks_to_embed": 356,
+    "duration_ms": 241270
+  },
+  {
+    "title": "成熟内容局部修订与作者表达保护.md",
+    "parse_status": "completed",
+    "embedding_status": "done",
+    "chunks_to_embed": 13,
+    "duration_ms": 33923
+  },
+  {
+    "title": "内容事实源、商业主张与素材权利校核.md",
+    "parse_status": "completed",
+    "embedding_status": "done",
+    "chunks_to_embed": 15,
+    "duration_ms": 34806
+  },
+  {
+    "title": "内容对话、研究组织与局部改稿.md",
+    "parse_status": "completed",
+    "embedding_status": "done",
+    "chunks_to_embed": 34,
+    "duration_ms": 69925
+  },
+  {
+    "title": "订单变更、取消与履约异常协同.md",
+    "parse_status": "completed",
+    "embedding_status": "done",
+    "chunks_to_embed": 18,
+    "duration_ms": 46092
+  },
+  {
+    "title": "交付验收、跨部门接收与项目收尾.md",
+    "parse_status": "completed",
+    "embedding_status": "done",
+    "chunks_to_embed": 23,
+    "duration_ms": 57756
+  },
+  {
+    "title": "知识回答质量定位与有针对性的修复.md",
+    "parse_status": "completed",
+    "embedding_status": "done",
+    "chunks_to_embed": 20,
+    "duration_ms": 49724
+  },
+  {
+    "title": "知识过期、冲突与业务影响更新.md",
+    "parse_status": "completed",
+    "embedding_status": "done",
+    "chunks_to_embed": 17,
+    "duration_ms": 50190
+  }
+]

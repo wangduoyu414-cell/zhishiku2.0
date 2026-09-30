@@ -1,0 +1,86 @@
+{
+  "pass": true,
+  "scope": "First parsed chunk only for each added document; not full semantic/extraction validation.",
+  "documents": [
+    {
+      "knowledge_id": "0a5e2a05-0f13-499a-bac0-b3634a8b9fdd",
+      "title": "客户需求适配与销售方案准备.md",
+      "fetched_chunks": 1,
+      "total_chunks": 13,
+      "next_offset": 1,
+      "first_chunk_id": "3e33293e-6f33-4842-b271-ffe9f5ff33b8"
+    },
+    {
+      "knowledge_id": "c27b765a-d730-41f4-b74e-db993981e5b7",
+      "title": "AI辅助环节接入原业务与上线交接.md",
+      "fetched_chunks": 1,
+      "total_chunks": 31,
+      "next_offset": 1,
+      "first_chunk_id": "5a776662-98ad-45be-ac3b-c6e068884d2d"
+    },
+    {
+      "knowledge_id": "0cf30fde-88f7-4bcf-9adc-471ced50f1aa",
+      "title": "培训需求、受众分层与课程范围设计.md",
+      "fetched_chunks": 1,
+      "total_chunks": 16,
+      "next_offset": 1,
+      "first_chunk_id": "c0853348-80a2-4f98-b8e3-cad213d12fbc"
+    },
+    {
+      "knowledge_id": "c53ded64-1a82-4cc4-8b16-f8896850c2ee",
+      "title": "培训环境准备、现场实施与故障应对.md",
+      "fetched_chunks": 1,
+      "total_chunks": 12,
+      "next_offset": 1,
+      "first_chunk_id": "b4d8cae9-3edd-4e4a-b926-868201f84a5b"
+    },
+    {
+      "knowledge_id": "b0733c0e-2458-496a-a2ee-e4a1bca4d0c1",
+      "title": "岗位任务陪练、变式训练与反馈.md",
+      "fetched_chunks": 1,
+      "total_chunks": 12,
+      "next_offset": 1,
+      "first_chunk_id": "675f768c-1b02-4dcd-959b-4a4ef564514f"
+    },
+    {
+      "knowledge_id": "d4a65172-38ff-461a-955c-d9a6e5a78d22",
+      "title": "独立任务能力评价与复训决定.md",
+      "fetched_chunks": 1,
+      "total_chunks": 14,
+      "next_offset": 1,
+      "first_chunk_id": "499af2fc-cf0f-474d-840e-3aa796ff6eed"
+    },
+    {
+      "knowledge_id": "882b726d-a6ca-41d3-a3f8-59330c75a090",
+      "title": "选题、受众问题与研究范围确定.md",
+      "fetched_chunks": 1,
+      "total_chunks": 14,
+      "next_offset": 1,
+      "first_chunk_id": "f964a47b-3c7b-412f-b274-92fddbc8f544"
+    },
+    {
+      "knowledge_id": "be1206e5-538a-428c-b60d-bfc030f10af9",
+      "title": "条件化观点、机制与跨案例判断形成.md",
+      "fetched_chunks": 1,
+      "total_chunks": 12,
+      "next_offset": 1,
+      "first_chunk_id": "b1812cb1-f545-4cc3-9b6c-ea5ce4c46b25"
+    },
+    {
+      "knowledge_id": "1f6b9f0b-0633-47d5-a864-75ea8b1a96c3",
+      "title": "创意方向、脚本与多模态制作准备.md",
+      "fetched_chunks": 1,
+      "total_chunks": 11,
+      "next_offset": 1,
+      "first_chunk_id": "b9e2dd31-8cf9-4119-8de1-4d8c91852082"
+    },
+    {
+      "knowledge_id": "1de8894f-e853-43d8-a4f4-68954af2df40",
+      "title": "内容反馈、实验结果与观点复核.md",
+      "fetched_chunks": 1,
+      "total_chunks": 12,
+      "next_offset": 1,
+      "first_chunk_id": "386af4be-3b37-4a49-8587-3bfa1efbc3aa"
+    }
+  ]
+}

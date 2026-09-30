@@ -1,0 +1,772 @@
+{
+  "scope": "本轮合成算例和明确保护项；不是客户数据运算或业务实测",
+  "count": 85,
+  "checks": [
+    {
+      "card": 145,
+      "check": "使用者90分钟",
+      "expression": "20+20+35+15",
+      "expected": 90,
+      "actual": "90",
+      "body_anchor": "20分钟完整工作",
+      "status": "pass"
+    },
+    {
+      "card": 145,
+      "check": "管理者90分钟",
+      "expression": "20+25+25+20",
+      "expected": 90,
+      "actual": "90",
+      "body_anchor": "经营问题20分钟",
+      "status": "pass"
+    },
+    {
+      "card": 145,
+      "check": "岗位班净教学",
+      "expression": "30+45+60+60+45+45+30",
+      "expected": 315,
+      "actual": "315",
+      "body_anchor": "共315分钟",
+      "status": "pass"
+    },
+    {
+      "card": 145,
+      "check": "混合班120",
+      "expression": "20+15+45+25+15",
+      "expected": 120,
+      "actual": "120",
+      "body_anchor": "批准120分钟",
+      "status": "pass"
+    },
+    {
+      "card": 146,
+      "check": "全A",
+      "expression": "6*8000+8000",
+      "expected": 56000,
+      "actual": "56000",
+      "body_anchor": "56,000元",
+      "status": "pass"
+    },
+    {
+      "card": 146,
+      "check": "混搭一B",
+      "expression": "5*8000+11000+8000",
+      "expected": 59000,
+      "actual": "59000",
+      "body_anchor": "59,000元",
+      "status": "pass"
+    },
+    {
+      "card": 146,
+      "check": "混搭二B",
+      "expression": "4*8000+2*11000+8000",
+      "expected": 62000,
+      "actual": "62000",
+      "body_anchor": "62,000元",
+      "status": "pass"
+    },
+    {
+      "card": 146,
+      "check": "全B",
+      "expression": "6*11000+8000",
+      "expected": 74000,
+      "actual": "74000",
+      "body_anchor": "74,000元",
+      "status": "pass"
+    },
+    {
+      "card": 146,
+      "check": "净60分钟",
+      "expression": "8+8+14+12+10+8",
+      "expected": 60,
+      "actual": "60",
+      "body_anchor": "52—60",
+      "status": "pass"
+    },
+    {
+      "card": 146,
+      "check": "会议新题20分钟",
+      "expression": "3+7+5+3+2",
+      "expected": 20,
+      "actual": "20",
+      "body_anchor": "只剩20分钟",
+      "status": "pass"
+    },
+    {
+      "card": 147,
+      "check": "现场时长",
+      "expression": "15+20+30+25+20+10",
+      "expected": 120,
+      "actual": "120",
+      "body_anchor": "原计划120分钟",
+      "status": "pass"
+    },
+    {
+      "card": 147,
+      "check": "参与分组",
+      "expression": "16+8",
+      "expected": 24,
+      "actual": "24",
+      "body_anchor": "24人参加",
+      "status": "pass"
+    },
+    {
+      "card": 148,
+      "check": "货品",
+      "expression": "50*120",
+      "expected": 6000,
+      "actual": "6000",
+      "body_anchor": "6,000只是",
+      "status": "pass"
+    },
+    {
+      "card": 148,
+      "check": "含运费",
+      "expression": "6000+500",
+      "expected": 6500,
+      "actual": "6500",
+      "body_anchor": "6,500元",
+      "status": "pass"
+    },
+    {
+      "card": 148,
+      "check": "超限",
+      "expression": "6500-6300",
+      "expected": 200,
+      "actual": "200",
+      "body_anchor": "超200元",
+      "status": "pass"
+    },
+    {
+      "card": 149,
+      "check": "量表上限",
+      "expression": "8*3",
+      "expected": 24,
+      "actual": "24",
+      "body_anchor": "最高24分",
+      "status": "pass"
+    },
+    {
+      "card": 149,
+      "check": "全A",
+      "expression": "6*8000+8000",
+      "expected": 56000,
+      "actual": "56000",
+      "body_anchor": "56,000元",
+      "status": "pass"
+    },
+    {
+      "card": 149,
+      "check": "全B",
+      "expression": "6*11000+8000",
+      "expected": 74000,
+      "actual": "74000",
+      "body_anchor": "74,000元",
+      "status": "pass"
+    },
+    {
+      "card": 150,
+      "check": "复核需求",
+      "expression": "100*2+10*10",
+      "expected": 300,
+      "actual": "300",
+      "body_anchor": "300分钟",
+      "status": "pass"
+    },
+    {
+      "card": 150,
+      "check": "容量缺口",
+      "expression": "300-180",
+      "expected": 120,
+      "actual": "120",
+      "body_anchor": "120分钟",
+      "status": "pass"
+    },
+    {
+      "card": 150,
+      "check": "口径变化不重复",
+      "expression": "100*2",
+      "expected": 200,
+      "actual": "200",
+      "body_anchor": "200分钟",
+      "status": "pass"
+    },
+    {
+      "card": 150,
+      "check": "更正后缺口",
+      "expression": "200-180",
+      "expected": 20,
+      "actual": "20",
+      "body_anchor": "20分钟",
+      "status": "pass"
+    },
+    {
+      "card": 150,
+      "check": "全员尝试比",
+      "expression": "D(7)/D(12)*100",
+      "expected": "58.33333333333333333333333333",
+      "actual": "58.33333333333333333333333333",
+      "body_anchor": "7/12",
+      "status": "pass"
+    },
+    {
+      "card": 150,
+      "check": "有机会尝试比",
+      "expression": "D(7)/D(8)*100",
+      "expected": "87.5",
+      "actual": "87.500",
+      "body_anchor": "7/8",
+      "status": "pass"
+    },
+    {
+      "card": 150,
+      "check": "尝试中合格比",
+      "expression": "D(6)/D(7)*100",
+      "expected": "85.71428571428571428571428571",
+      "actual": "85.71428571428571428571428571",
+      "body_anchor": "6/7",
+      "status": "pass"
+    },
+    {
+      "card": 151,
+      "check": "原答疑",
+      "expression": "8*12",
+      "expected": 96,
+      "actual": "96",
+      "body_anchor": "96分钟",
+      "status": "pass"
+    },
+    {
+      "card": 151,
+      "check": "新负担",
+      "expression": "4*5+4*12+10",
+      "expected": 78,
+      "actual": "78",
+      "body_anchor": "78分钟",
+      "status": "pass"
+    },
+    {
+      "card": 151,
+      "check": "剩余缺口",
+      "expression": "78-60",
+      "expected": 18,
+      "actual": "18",
+      "body_anchor": "超18分钟",
+      "status": "pass"
+    },
+    {
+      "card": 152,
+      "check": "原教练需求",
+      "expression": "2*12*2*10",
+      "expected": 480,
+      "actual": "480",
+      "body_anchor": "480分钟",
+      "status": "pass"
+    },
+    {
+      "card": 152,
+      "check": "原缺口",
+      "expression": "480-180",
+      "expected": 300,
+      "actual": "300",
+      "body_anchor": "缺口300分钟",
+      "status": "pass"
+    },
+    {
+      "card": 152,
+      "check": "新需求",
+      "expression": "2*6*15+60+30",
+      "expected": 270,
+      "actual": "270",
+      "body_anchor": "共270分钟",
+      "status": "pass"
+    },
+    {
+      "card": 152,
+      "check": "新缺口",
+      "expression": "270-180",
+      "expected": 90,
+      "actual": "90",
+      "body_anchor": "仍超90分钟",
+      "status": "pass"
+    },
+    {
+      "card": 152,
+      "check": "全A复用",
+      "expression": "6*8000+8000",
+      "expected": 56000,
+      "actual": "56000",
+      "body_anchor": "56,000元",
+      "status": "pass"
+    },
+    {
+      "card": 152,
+      "check": "混搭复用",
+      "expression": "5*8000+11000+8000",
+      "expected": 59000,
+      "actual": "59000",
+      "body_anchor": "59,000元",
+      "status": "pass"
+    },
+    {
+      "card": 152,
+      "check": "全B复用",
+      "expression": "6*11000+8000",
+      "expected": 74000,
+      "actual": "74000",
+      "body_anchor": "74,000元",
+      "status": "pass"
+    },
+    {
+      "card": 153,
+      "check": "更新单元时长",
+      "expression": "5+5+6+4",
+      "expected": 20,
+      "actual": "20",
+      "body_anchor": "20分钟单元示例",
+      "status": "pass"
+    },
+    {
+      "card": 155,
+      "check": "排除与缺失",
+      "expression": "120-96",
+      "expected": 24,
+      "actual": "24",
+      "body_anchor": "排除及缺失24",
+      "status": "pass"
+    },
+    {
+      "card": 155,
+      "check": "中位时间差",
+      "expression": "50-40",
+      "expected": 10,
+      "actual": "10",
+      "body_anchor": "减少10分钟",
+      "status": "pass"
+    },
+    {
+      "card": 155,
+      "check": "同统计量减少比",
+      "expression": "D(10)/D(50)*100",
+      "expected": 20,
+      "actual": "20.0",
+      "body_anchor": "减少20%",
+      "status": "pass"
+    },
+    {
+      "card": 155,
+      "check": "配对测量比例",
+      "expression": "D(96)/D(120)*100",
+      "expected": 80,
+      "actual": "80.0",
+      "body_anchor": "96÷120＝80%",
+      "status": "pass"
+    },
+    {
+      "card": 156,
+      "check": "甲新工作",
+      "expression": "5+10+10",
+      "expected": 25,
+      "actual": "25",
+      "body_anchor": "＝25",
+      "status": "pass"
+    },
+    {
+      "card": 156,
+      "check": "甲变化",
+      "expression": "40-25",
+      "expected": 15,
+      "actual": "15",
+      "body_anchor": "少15分钟",
+      "status": "pass"
+    },
+    {
+      "card": 156,
+      "check": "乙新工作",
+      "expression": "5+10+30+10",
+      "expected": 55,
+      "actual": "55",
+      "body_anchor": "＝55",
+      "status": "pass"
+    },
+    {
+      "card": 156,
+      "check": "乙增加",
+      "expression": "55-40",
+      "expected": 15,
+      "actual": "15",
+      "body_anchor": "多15分钟",
+      "status": "pass"
+    },
+    {
+      "card": 156,
+      "check": "丙原周期",
+      "expression": "40+120",
+      "expected": 160,
+      "actual": "160",
+      "body_anchor": "160到145",
+      "status": "pass"
+    },
+    {
+      "card": 156,
+      "check": "丙新周期",
+      "expression": "25+120",
+      "expected": 145,
+      "actual": "145",
+      "body_anchor": "160到145",
+      "status": "pass"
+    },
+    {
+      "card": 156,
+      "check": "甲比例",
+      "expression": "D(15)/D(40)*100",
+      "expected": "37.5",
+      "actual": "37.500",
+      "body_anchor": "37.5%",
+      "status": "pass"
+    },
+    {
+      "card": 156,
+      "check": "乙变化后",
+      "expression": "5+10+10+10",
+      "expected": 35,
+      "actual": "35",
+      "body_anchor": "新总时长35",
+      "status": "pass"
+    },
+    {
+      "card": 156,
+      "check": "乙净变化",
+      "expression": "40-35",
+      "expected": 5,
+      "actual": "5",
+      "body_anchor": "少5分钟",
+      "status": "pass"
+    },
+    {
+      "card": 156,
+      "check": "两组周期变化",
+      "expression": "10-7",
+      "expected": 3,
+      "actual": "3",
+      "body_anchor": "少3天",
+      "status": "pass"
+    },
+    {
+      "card": 157,
+      "check": "原人工",
+      "expression": "100*2",
+      "expected": 200,
+      "actual": "200",
+      "body_anchor": "原200小时",
+      "status": "pass"
+    },
+    {
+      "card": 157,
+      "check": "新人工",
+      "expression": "100*(D(\"0.5\")+D(\"0.25\"))+5",
+      "expected": 80,
+      "actual": "80.00",
+      "body_anchor": "新100×",
+      "status": "pass"
+    },
+    {
+      "card": 157,
+      "check": "原释放",
+      "expression": "200-80",
+      "expected": 120,
+      "actual": "120",
+      "body_anchor": "净释放120小时",
+      "status": "pass"
+    },
+    {
+      "card": 157,
+      "check": "维护变化",
+      "expression": "100*(D(\"0.5\")+D(\"0.25\"))+25",
+      "expected": 100,
+      "actual": "100.00",
+      "body_anchor": "新总负担为100小时",
+      "status": "pass"
+    },
+    {
+      "card": 157,
+      "check": "新释放",
+      "expression": "200-100",
+      "expected": 100,
+      "actual": "100",
+      "body_anchor": "净释放100小时",
+      "status": "pass"
+    },
+    {
+      "card": 158,
+      "check": "全A",
+      "expression": "6*8000+8000",
+      "expected": 56000,
+      "actual": "56000",
+      "body_anchor": "56,000元",
+      "status": "pass"
+    },
+    {
+      "card": 158,
+      "check": "一B",
+      "expression": "5*8000+11000+8000",
+      "expected": 59000,
+      "actual": "59000",
+      "body_anchor": "59,000元",
+      "status": "pass"
+    },
+    {
+      "card": 158,
+      "check": "二B",
+      "expression": "4*8000+2*11000+8000",
+      "expected": 62000,
+      "actual": "62000",
+      "body_anchor": "62,000元",
+      "status": "pass"
+    },
+    {
+      "card": 158,
+      "check": "全B",
+      "expression": "6*11000+8000",
+      "expected": 74000,
+      "actual": "74000",
+      "body_anchor": "74,000元",
+      "status": "pass"
+    },
+    {
+      "card": 159,
+      "check": "甲分镜时长",
+      "expression": "10+12+15+13+10",
+      "expected": 60,
+      "actual": "60",
+      "body_anchor": "50—60",
+      "status": "pass"
+    },
+    {
+      "card": 159,
+      "check": "乙分镜时长",
+      "expression": "6+9+8+7",
+      "expected": 30,
+      "actual": "30",
+      "body_anchor": "23—30",
+      "status": "pass"
+    },
+    {
+      "card": 159,
+      "check": "甲内部估计",
+      "expression": "(6+2)*200+300",
+      "expected": 1900,
+      "actual": "1900",
+      "body_anchor": "1,900元",
+      "status": "pass"
+    },
+    {
+      "card": 159,
+      "check": "乙内部估计",
+      "expression": "(3+1)*200+100",
+      "expected": 900,
+      "actual": "900",
+      "body_anchor": "乙900元",
+      "status": "pass"
+    },
+    {
+      "card": 161,
+      "check": "活动分钟",
+      "expression": "(15*60+30)-14*60",
+      "expected": 90,
+      "actual": "90",
+      "body_anchor": "14:00—15:30",
+      "status": "pass"
+    },
+    {
+      "card": 161,
+      "check": "UTC换算",
+      "expression": "14-8",
+      "expected": 6,
+      "actual": "6",
+      "body_anchor": "UTC06:00",
+      "status": "pass"
+    },
+    {
+      "card": 162,
+      "check": "成片片段",
+      "expression": "6+8+9+7",
+      "expected": 30,
+      "actual": "30",
+      "body_anchor": "四段共30秒",
+      "status": "pass"
+    },
+    {
+      "card": 162,
+      "check": "首版全过程",
+      "expression": "2+3+1+2+D(\"0.5\")",
+      "expected": "8.5",
+      "actual": "8.5",
+      "body_anchor": "共8.5小时",
+      "status": "pass"
+    },
+    {
+      "card": 162,
+      "check": "新版完整成本",
+      "expression": "1+3+1+(2+3)+D(\"0.5\")",
+      "expected": "10.5",
+      "actual": "10.5",
+      "body_anchor": "总计10.5小时",
+      "status": "pass"
+    },
+    {
+      "card": 163,
+      "check": "提交者合格",
+      "expression": "D(48)/D(60)*100",
+      "expected": 80,
+      "actual": "80.0",
+      "body_anchor": "48/60＝80%",
+      "status": "pass"
+    },
+    {
+      "card": 163,
+      "check": "参加者有证据",
+      "expression": "D(48)/D(80)*100",
+      "expected": 60,
+      "actual": "60.0",
+      "body_anchor": "48/80＝60%",
+      "status": "pass"
+    },
+    {
+      "card": 163,
+      "check": "报名者有证据",
+      "expression": "D(48)/D(100)*100",
+      "expected": 48,
+      "actual": "48.00",
+      "body_anchor": "48/100＝48%",
+      "status": "pass"
+    },
+    {
+      "card": 163,
+      "check": "UTC排期",
+      "expression": "9-8",
+      "expected": 1,
+      "actual": "1",
+      "body_anchor": "UTC01:00",
+      "status": "pass"
+    },
+    {
+      "card": 164,
+      "check": "去重后的对象",
+      "expression": "1+10",
+      "expected": 11,
+      "actual": "11",
+      "body_anchor": "为11个",
+      "status": "pass"
+    },
+    {
+      "card": 165,
+      "check": "派生成果数量",
+      "expression": "2+2+1",
+      "expected": 5,
+      "actual": "5",
+      "body_anchor": "共5份",
+      "status": "pass"
+    },
+    {
+      "card": 166,
+      "check": "触达差",
+      "expression": "3000-1000",
+      "expected": 2000,
+      "actual": "2000",
+      "body_anchor": "增加2,000次",
+      "status": "pass"
+    },
+    {
+      "card": 166,
+      "check": "甲便利样本",
+      "expression": "D(16)/D(20)*100",
+      "expected": 80,
+      "actual": "80.0",
+      "body_anchor": "16/20＝80%",
+      "status": "pass"
+    },
+    {
+      "card": 166,
+      "check": "乙便利样本",
+      "expression": "D(8)/D(20)*100",
+      "expected": 40,
+      "actual": "40.0",
+      "body_anchor": "8/20＝40%",
+      "status": "pass"
+    },
+    {
+      "card": 166,
+      "check": "原任务人工",
+      "expression": "100*2",
+      "expected": 200,
+      "actual": "200",
+      "body_anchor": "每项原用2小时",
+      "status": "pass"
+    },
+    {
+      "card": 166,
+      "check": "漏维护新用时",
+      "expression": "100*(D(\"0.5\")+D(\"0.25\"))",
+      "expected": 75,
+      "actual": "75.00",
+      "body_anchor": "新做法每项准备",
+      "status": "pass"
+    },
+    {
+      "card": 166,
+      "check": "旧错误释放",
+      "expression": "200-75",
+      "expected": 125,
+      "actual": "125",
+      "body_anchor": "125小时",
+      "status": "pass"
+    },
+    {
+      "card": 166,
+      "check": "加维护用时",
+      "expression": "75+20",
+      "expected": 95,
+      "actual": "95",
+      "body_anchor": "为95小时",
+      "status": "pass"
+    },
+    {
+      "card": 166,
+      "check": "更正释放",
+      "expression": "200-95",
+      "expected": 105,
+      "actual": "105",
+      "body_anchor": "为105小时",
+      "status": "pass"
+    },
+    {
+      "card": 166,
+      "check": "反馈用途",
+      "expression": "3+2+3",
+      "expected": 8,
+      "actual": "8",
+      "body_anchor": "已有8份反馈",
+      "status": "pass"
+    },
+    {
+      "card": 158,
+      "check": "局改第三句逐字保护",
+      "original": "培训后的30天辅导不包含在本次课程中。",
+      "revised": "培训后的30天辅导不包含在本次课程中。",
+      "status": "pass"
+    },
+    {
+      "card": 157,
+      "check": "双受众稿事实与限制对照",
+      "status": "pass",
+      "fields": [
+        "200小时",
+        "80小时",
+        "120小时",
+        "检查与维护",
+        "未证明现金"
+      ]
+    }
+  ]
+}

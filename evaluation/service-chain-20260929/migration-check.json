@@ -1,0 +1,14 @@
+{
+  "file_integrity_check": "PASS",
+  "archived_files": 276,
+  "current_documents": 246,
+  "local_image_references": 14,
+  "review_states": {
+    "full_text_reviewed_with_changes": 60,
+    "full_text_reviewed_no_change": 16,
+    "pending_full_text_review": 165,
+    "full_text_reviewed_unchanged": 5
+  },
+  "limitations": "Integrity and review-reference consistency only; does not prove semantic completeness, professional approval or retrieval effectiveness.",
+  "errors": []
+}

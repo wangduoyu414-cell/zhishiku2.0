@@ -1,0 +1,220 @@
+{
+  "run": "evaluation/results/native_hybrid/T2",
+  "actual_route": "native_hybrid_reviewed_with_existing_cues",
+  "exit_code": 0,
+  "answer_sha256": "5338b8d6551c9677ab7cd43a3275703aa649fd0c64c25e2cc128047932b12dd3",
+  "wall_seconds": 366.75008570800003,
+  "commands_for_review": [
+    {
+      "command": "/bin/zsh -lc 'cat .agents/skills/enterprise-ai-service-advisor/SKILL.md .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md .agents/skills/enterprise-ai-service-advisor/references/diagnosis-and-route.md .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md'",
+      "exit_code": 0
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '/关键建议连接/,\"'$p'\"' .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md\ncat .agents/skills/enterprise-ai-service-advisor/references/diagnosis-and-route.md\"",
+      "exit_code": 0
+    }
+  ],
+  "mcp_calls": [
+    {
+      "server": "weknora_pilot",
+      "tool": "list_knowledge_bases",
+      "arguments": {},
+      "status": "completed",
+      "error": null,
+      "structured": {},
+      "returned_chunk_ids": [],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "search_knowledge",
+      "arguments": {
+        "query": "账已经核完，就等业务确认，月底还是关不了",
+        "mode": "hybrid",
+        "limit": 10,
+        "knowledge_base_ids": [
+          "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+        ]
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "requested_mode": "hybrid",
+        "mode": "hybrid",
+        "count": 10
+      },
+      "returned_chunk_ids": [],
+      "search_source_titles": [
+        "期间关账协调.md",
+        "记录核对与差异调查.md",
+        "经营问题辨认、行业差异与跨部门协作.md",
+        "客户问题澄清与条件化参考.md"
+      ]
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "19d577d0-6843-4771-9157-10a7a93aec3e",
+        "offset": 0,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "19d577d0-6843-4771-9157-10a7a93aec3e",
+        "knowledge_title": "期间关账协调.md",
+        "offset": 0,
+        "fetched_chunks": 17,
+        "total_chunks": 17
+      },
+      "returned_chunk_ids": [
+        "89f79f5d-8623-435a-b6c6-f81ff26a12d8",
+        "fa2d5fd6-550d-4e0d-a9cb-eb28d188216b",
+        "a455d6b8-ca4d-474e-aab2-c1980339be0c",
+        "8aa11bb0-41dc-4297-afd3-9061f6cfd7be",
+        "aebd7867-8d2f-4dcc-87c7-078064fa272c",
+        "7cf24e86-204c-476b-bed2-0c93ad08425d",
+        "7c266182-42f8-451e-bd79-7ec44cd5522c",
+        "682ac020-21f2-4b23-8a94-1cc1a44fbd30",
+        "dbc7d425-cede-4aa8-a59f-d7aaac217063",
+        "03d6dab1-c939-4bfb-8369-808b4dec98c9",
+        "fee9fc57-73c9-4317-88aa-b0145ba6dc91",
+        "43b07518-de83-46e0-8158-cea84f6dfe58",
+        "8d9f1e98-7b50-4e84-aed3-3bcfeb8ff6a6",
+        "5d8a0f90-c20f-40fc-b0c8-8bff5590b687",
+        "e1c3a62d-6d50-43cb-a551-647e316a97e3",
+        "81d7cd20-b091-41c1-86c5-84b298ac6abc",
+        "6e997513-1f4d-4745-afda-9b074dbe54f2"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+        "offset": 0,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+        "knowledge_title": "记录核对与差异调查.md",
+        "offset": 0,
+        "next_offset": 20,
+        "fetched_chunks": 20,
+        "total_chunks": 45
+      },
+      "returned_chunk_ids": [
+        "8c494084-ab43-41b4-b999-40db1ef3a915",
+        "eb8202dd-1dea-4a6d-bb48-be23010d7487",
+        "95d5a918-b8c7-4035-b063-8a9f7a1c70fb",
+        "00633d53-e08d-4b9c-93ec-70c648b93643",
+        "3a3ac1a6-ff7f-4bfa-a989-c1cc7b953af7",
+        "7cb6c20d-6105-4582-bd41-3e8836de1dcf",
+        "4d315405-bc2c-403c-809a-06f83af0ad59",
+        "77f985ef-2435-4ad5-a9fc-0a425e3d9fdc",
+        "f888e1e7-459d-4908-b6e9-dc6d72bb4b38",
+        "062897e4-8626-4a87-8a7b-8b15a01ff907",
+        "b6b2a880-fc02-4bbc-b10a-92a5c5c3ae26",
+        "f18dab73-d593-4947-b48c-d7a3b816014f",
+        "5f62ec96-b27c-4feb-8fce-2245e070fad6",
+        "924939d5-84c8-404f-ae57-36799833b5b4",
+        "977081f8-8b95-4575-8be4-6ca6803faaae",
+        "b53ee41d-7260-4c8f-8fc1-5e910f08f043",
+        "b69f7d97-7614-418c-b1d8-aad01f00fbdf",
+        "47454287-190c-4ffd-9d9a-d498a357f1c1",
+        "18507139-3deb-4344-b762-32b8673cf857",
+        "3e00353c-178c-4b0a-9e5e-725c3c90d2c3"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+        "offset": 20,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+        "knowledge_title": "记录核对与差异调查.md",
+        "offset": 20,
+        "next_offset": 40,
+        "fetched_chunks": 20,
+        "total_chunks": 45
+      },
+      "returned_chunk_ids": [
+        "bcb40ee6-2a0e-459e-898c-93987b7cd6b9",
+        "015717b0-37d8-4051-87d3-5fb71674e2c5",
+        "0544c2a9-a1d1-4b8e-8709-3c87d1f3f750",
+        "ca3c6795-063e-44d6-a83f-6a7fe2f50e81",
+        "618ec145-2bb6-4b38-9d12-f4ac6c0b70ef",
+        "5ae6db6e-6a05-4155-b0b0-dad4e1b7170a",
+        "c25e7eb9-438f-456f-a736-a8d79b5e13fd",
+        "621c6497-5142-4ff3-b2f0-bebb485bff91",
+        "8a44df0d-582d-47ee-88dc-cac6747e8f37",
+        "c7142f78-412f-4f3e-81a4-e3365035f0dd",
+        "20b5ede2-7b41-4331-b6ba-ef65528e447d",
+        "c2a847dd-340c-4eed-89ea-0c96e6bf3d52",
+        "ac9d74b2-5d9b-4ec3-86a3-1177a3050555",
+        "3aad5ef1-b78a-4f52-8fe8-c14480077785",
+        "27bd77ee-5ea9-40d8-911e-71bd3e69b303",
+        "35e7d527-8822-414c-97c8-34a378adc06d",
+        "53e707b0-7849-43ed-9d95-f18be550e1c1",
+        "04f9c0a0-d3b8-431b-9ccb-64e690a97b91",
+        "bb14e824-2bf1-4d1a-874e-2192d6857e53",
+        "f86e0a6c-7d8c-4b5c-ae76-a57fedca698f"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+        "offset": 40,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+        "knowledge_title": "记录核对与差异调查.md",
+        "offset": 40,
+        "fetched_chunks": 5,
+        "total_chunks": 45
+      },
+      "returned_chunk_ids": [
+        "f6663b4b-2f92-4e45-bef6-dbb72d289b70",
+        "6c8efba6-6ba4-4bbb-9cbd-3ea0104d671a",
+        "0b92d1fb-a4d1-4fce-8335-a9abc45c7fab",
+        "f7fe8976-685f-46db-93ad-fd416cbe75db",
+        "b0ab5d30-1f22-4f7b-a60d-903e548c3b39"
+      ],
+      "search_source_titles": []
+    }
+  ],
+  "usage": {
+    "input_tokens": 336019,
+    "cached_input_tokens": 263808,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 7858,
+    "reasoning_output_tokens": 4446
+  },
+  "event_errors": [],
+  "mechanical_checks": {
+    "only_scoped_native_mcp": true,
+    "tools_within_experiment": true,
+    "search_mode_and_limit": true,
+    "mode_returned_without_fallback": true,
+    "call_budget": true,
+    "mcp_completed_without_error": true
+  },
+  "limitation": "Local read permissions were constrained by prompt and assessed from command trace, not a separate OS filesystem sandbox. Backend model identity not attested. Business quality requires rubric review."
+}

@@ -1,0 +1,46 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "<document knowledge_id=\"bb6ad48c-b45f-4bec-8f51-cf2657eafab2\" title=\"知识访问变更、撤权删除与派生传播核验.md\" total_chunks=\"21\" fetched=\"1\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md; source_sha256: 325bea6a77235c207a2e6f6f3f8cc1fd26afbd0514f6384f4c177a7cde0ead39</metadata>\n<chunk chunk_id=\"a9dfbb1b-74fc-47ed-9cdf-1c8be931fc79\" chunk_index=\"0\" type=\"text\">\n<content># 知识访问变更、撤权删除与派生传播核验\n\n分类：技术与运行保障 / 知识整理与质量维护\n\n工作定位：授权或保留条件改变，需要确认原文、索引、摘要及缓存同步受限。\n\n## 一、这项工作是什么\n\n从访问变更、授权到期或删除请求确定受影响对象与合法保留范围，再处理正文、索引、摘要、缓存、导出和共享副本，验证实际身份下的结果。隐藏一个页面不等于撤权或删除完成。\n\n### 结果与工作边界\n\n实际受影响范围、执行与验证记录、剩余残留和处理责任。\n\n不认为删除文件即所有副本消失；不以目录标签代替真实权限。</content>\n</chunk>\n</document>"
+    }
+  ],
+  "structuredContent": {
+    "chunks": [
+      {
+        "chunk_id": "a9dfbb1b-74fc-47ed-9cdf-1c8be931fc79",
+        "chunk_index": 0,
+        "chunk_type": "text",
+        "content": "# 知识访问变更、撤权删除与派生传播核验\n\n分类：技术与运行保障 / 知识整理与质量维护\n\n工作定位：授权或保留条件改变，需要确认原文、索引、摘要及缓存同步受限。\n\n## 一、这项工作是什么\n\n从访问变更、授权到期或删除请求确定受影响对象与合法保留范围，再处理正文、索引、摘要、缓存、导出和共享副本，验证实际身份下的结果。隐藏一个页面不等于撤权或删除完成。\n\n### 结果与工作边界\n\n实际受影响范围、执行与验证记录、剩余残留和处理责任。\n\n不认为删除文件即所有副本消失；不以目录标签代替真实权限。\n\n",
+        "end_at": 251,
+        "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "knowledge_id": "bb6ad48c-b45f-4bec-8f51-cf2657eafab2",
+        "parent_chunk_id": "78116b39-91b2-4bb7-97a8-e4f49141445f",
+        "seq": 1,
+        "start_at": 0
+      }
+    ],
+    "display_type": "knowledge_chunks_list",
+    "document": {
+      "id": "bb6ad48c-b45f-4bec-8f51-cf2657eafab2",
+      "title": "知识访问变更、撤权删除与派生传播核验.md",
+      "file_name": "知识访问变更、撤权删除与派生传播核验.md",
+      "file_type": "md",
+      "parse_status": "completed",
+      "created_at": "2026-09-29T01:22:40-04:00",
+      "updated_at": "2026-09-29T01:23:07-04:00"
+    },
+    "fetched_chunks": 1,
+    "knowledge_base": {
+      "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "name": "zhishiku-native-pilot-v1"
+    },
+    "knowledge_id": "bb6ad48c-b45f-4bec-8f51-cf2657eafab2",
+    "knowledge_title": "知识访问变更、撤权删除与派生传播核验.md",
+    "next_offset": 1,
+    "offset": 0,
+    "page": 1,
+    "page_size": 1,
+    "total_chunks": 21
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "args": {
+    "knowledge_id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+    "query": "历史执行设想",
+    "offset": 0,
+    "limit": 20
+  },
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "<document knowledge_id=\"d7713ce4-0b5f-44fd-8983-4657a7014094\" title=\"知识权威、适用冲突与版本更正.md\" total_chunks=\"88\" fetched=\"3\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md; source_sha256: fce34809b97e855884ca09441b716e96dc06087ae3b1ae85020214553dfa6ab3</metadata>\n<query>历史执行设想</query>\n<chunk chunk_id=\"0f0b2b0f-2fb6-47c5-acf9-7cd875939f2c\" chunk_index=\"84\" type=\"text\" role=\"context_before\">\n<content>客户项目中再保存：\n\n```yaml\nclient_scenario_instance:\n  generic_scenario_id: 通用场景ID\n  confirmed_facts: [事实]\n  assumptions: [假设]\n  evidence_gaps: [缺口]\n  actual_owner: 客户确认\n  systems_and_data: 客户确认\n  baseline_and_testset: 客户确认\n  action_level: L0-L4\n  acceptance: 客户确认\n  value_realization_stage: 发现/验证/业务执行/财务实现/持续保持\n  decision: 做/调整/暂停/停止\n```</content>\n</chunk>\n<match_snippet>... ##### 持续补充的优先顺序 **历史执行设想：**下列16类、20流程、100卡、52行业、38企业叠加、436卡和317个候选属于更早母稿的自述，不是本次迁移范围或已完成数量。本轮两包正文的实际范围须另以输入清单核对；以下动作不能直接作为当前待办执行。正式案例与合成演练分别保存身份，不因未取得真实客户结果就删除教学推演。 1. 先将本文件的16类、20流程、100卡和52行业/38企业叠加拆成Proposal（候选提案），不直接写入Wi ...</match_snippet>\n<chunk chunk_id=\"6553c06d-7d74-46b0-9265-ca937c00d22c\" chunk_index=\"85\" type=\"text\" role=\"match\">\n<content>##### 持续补充的优先顺序\n\n**历史执行设想：**下列16类、20流程、100卡、52行业、38企业叠加、436卡和317个候选属于更早母稿的自述，不是本次迁移范围或已完成数量。本轮两包正文的实际范围须另以输入清单核对；以下动作不能直接作为当前待办执行。正式案例与合成演练分别保存身份，不因未取得真实客户结果就删除教学推演。\n\n1. 先将本文件的16类、20流程、100卡和52行业/38企业叠加拆成Proposal（候选提案），不直接写入Wiki（已接受知识层）。\n2. 用现有436卡做语义映射：`已有覆盖 / 需要补边界 / 真正新增`</content>\n</chunk>\n<chunk chunk_id=\"0af59c38-017f-4917-a238-b0728435605b\" chunk_index=\"86\" type=\"text\" role=\"context_after\">\n<content>2. 用现有436卡做语义映射：`已有覆盖 / 需要补边界 / 真正新增`。\n3. 对317个专业/高风险候选优先补人工边界、严重错误和升级条件。\n4. 对每条端到端流程选择2–3个真实客户实例，先收集“失败/暂停/不做”，避免只积累成功叙事。\n5. 公共案例按证据等级入账；企业自报指标与独立实证分表保存。\n6. 每季度做“新增信号饱和检查”，重复机制只更新证据，不扩张分类。\n7. 只有经过真实观察运行、验收和价值复盘的结果，才写为正式Case。</content>\n</chunk>\n</document>"
+      }
+    ],
+    "structuredContent": {
+      "chunks": [
+        {
+          "chunk_id": "0f0b2b0f-2fb6-47c5-acf9-7cd875939f2c",
+          "chunk_index": 84,
+          "chunk_type": "text",
+          "content": "客户项目中再保存：\n\n```yaml\nclient_scenario_instance:\n  generic_scenario_id: 通用场景ID\n  confirmed_facts: [事实]\n  assumptions: [假设]\n  evidence_gaps: [缺口]\n  actual_owner: 客户确认\n  systems_and_data: 客户确认\n  baseline_and_testset: 客户确认\n  action_level: L0-L4\n  acceptance: 客户确认\n  value_realization_stage: 发现/验证/业务执行/财务实现/持续保持\n  decision: 做/调整/暂停/停止\n```\n\n",
+          "end_at": 17820,
+          "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+          "parent_chunk_id": "574bad77-caf6-4e68-b0f0-e43a59f97ef0",
+          "role": "context_before",
+          "seq": 1,
+          "start_at": 17487
+        },
+        {
+          "chunk_id": "6553c06d-7d74-46b0-9265-ca937c00d22c",
+          "chunk_index": 85,
+          "chunk_type": "text",
+          "content": "##### 持续补充的优先顺序\n\n**历史执行设想：**下列16类、20流程、100卡、52行业、38企业叠加、436卡和317个候选属于更早母稿的自述，不是本次迁移范围或已完成数量。本轮两包正文的实际范围须另以输入清单核对；以下动作不能直接作为当前待办执行。正式案例与合成演练分别保存身份，不因未取得真实客户结果就删除教学推演。\n\n1. 先将本文件的16类、20流程、100卡和52行业/38企业叠加拆成Proposal（候选提案），不直接写入Wiki（已接受知识层）。\n2. 用现有436卡做语义映射：`已有覆盖 / 需要补边界 / 真正新增`",
+          "end_at": 18094,
+          "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+          "match_snippet": "... ##### 持续补充的优先顺序 **历史执行设想：**下列16类、20流程、100卡、52行业、38企业叠加、436卡和317个候选属于更早母稿的自述，不是本次迁移范围或已完成数量。本轮两包正文的实际范围须另以输入清单核对；以下动作不能直接作为当前待办执行。正式案例与合成演练分别保存身份，不因未取得真实客户结果就删除教学推演。 1. 先将本文件的16类、20流程、100卡和52行业/38企业叠加拆成Proposal（候选提案），不直接写入Wi ...",
+          "parent_chunk_id": "574bad77-caf6-4e68-b0f0-e43a59f97ef0",
+          "role": "match",
+          "seq": 2,
+          "start_at": 17820
+        },
+        {
+          "chunk_id": "0af59c38-017f-4917-a238-b0728435605b",
+          "chunk_index": 86,
+          "chunk_type": "text",
+          "content": "2. 用现有436卡做语义映射：`已有覆盖 / 需要补边界 / 真正新增`。\n3. 对317个专业/高风险候选优先补人工边界、严重错误和升级条件。\n4. 对每条端到端流程选择2–3个真实客户实例，先收集“失败/暂停/不做”，避免只积累成功叙事。\n5. 公共案例按证据等级入账；企业自报指标与独立实证分表保存。\n6. 每季度做“新增信号饱和检查”，重复机制只更新证据，不扩张分类。\n7. 只有经过真实观察运行、验收和价值复盘的结果，才写为正式Case。\n\n",
+          "end_at": 18284,
+          "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+          "parent_chunk_id": "574bad77-caf6-4e68-b0f0-e43a59f97ef0",
+          "role": "context_after",
+          "seq": 3,
+          "start_at": 18057
+        }
+      ],
+      "display_type": "knowledge_chunks_list",
+      "document": {
+        "id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+        "title": "知识权威、适用冲突与版本更正.md",
+        "file_name": "知识权威、适用冲突与版本更正.md",
+        "file_type": "md",
+        "parse_status": "completed",
+        "created_at": "2026-09-29T01:22:40-04:00",
+        "updated_at": "2026-09-29T01:23:19-04:00"
+      },
+      "fetched_chunks": 3,
+      "knowledge_base": {
+        "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "name": "zhishiku-native-pilot-v1"
+      },
+      "knowledge_id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+      "knowledge_title": "知识权威、适用冲突与版本更正.md",
+      "match_count": 1,
+      "query": "历史执行设想",
+      "total_chunks": 88,
+      "truncated": false
+    }
+  }
+}

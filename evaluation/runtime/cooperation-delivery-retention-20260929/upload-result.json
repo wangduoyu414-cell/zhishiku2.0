@@ -1,0 +1,57 @@
+{
+  "source_path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+  "review_status": "full_text_reviewed_with_changes",
+  "use_status": "qualified_with_unresolved_source_or_rule",
+  "existing_discovery_lines": [],
+  "snapshot_path": "evaluation/corpora/native-48-20260929-retention-fix/candidate-1/框架正文/企业自愿联系、资料授权与合作边界.md",
+  "sha256": "89b608080ad57b1e0e6a997fac36cbb792e14d838b8f0ec2aa21ea13e0f3d357",
+  "bytes": 18890,
+  "upload_http_status": 200,
+  "upload_response": {
+    "data": {
+      "id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+      "tenant_id": 1,
+      "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "tags": null,
+      "type": "file",
+      "title": "企业自愿联系、资料授权与合作边界.md",
+      "description": "",
+      "source": "",
+      "channel": "api",
+      "parse_status": "pending",
+      "pending_subtasks_count": 0,
+      "summary_status": "none",
+      "enable_status": "disabled",
+      "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+      "file_name": "企业自愿联系、资料授权与合作边界.md",
+      "folder_path": "",
+      "file_type": "md",
+      "file_size": 18890,
+      "file_hash": "4c9683c8b36cdbed6c54d58fc4fb21e0",
+      "file_path": "resource://iYj8QCHRfP9DuPGsvsz_Ig",
+      "storage_size": 0,
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+        "source_sha256": "89b608080ad57b1e0e6a997fac36cbb792e14d838b8f0ec2aa21ea13e0f3d357"
+      },
+      "custom_metadata": {},
+      "last_faq_import_result": null,
+      "created_at": "2026-09-29T04:24:37.377065-04:00",
+      "updated_at": "2026-09-29T04:24:37.377065-04:00",
+      "processed_at": null,
+      "error_message": "",
+      "deleted_at": null,
+      "knowledge_base_name": ""
+    },
+    "success": true
+  }
+}

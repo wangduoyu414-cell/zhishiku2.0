@@ -1,0 +1,92 @@
+{
+  "files": [
+    {
+      "path": ".agents/skills/.DS_Store",
+      "sha256": "13ba62d55a9443befaec1e53f18927204608eb938351968249827c34f422c72f"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-content-dialogue/SKILL.md",
+      "sha256": "1d4447a34042c7f9d2398725cbe15210c69990298acb1eec350433e5c6169944"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-content-dialogue/agents/openai.yaml",
+      "sha256": "52032b8f402a9c2be78e18f55b85aec55b6eec443963c44dd5191bd561fba852"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-content-dialogue/references/personal-voice-profile.md",
+      "sha256": "b6b1569150c114491e1b04fa4f3374695c8a228294d798ffd8fbf4c56590ee8b"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-content-dialogue/references/publication-and-feedback.md",
+      "sha256": "a22f31b4ba9f7c29662f2d67fd319a7679b25a2efdfe6642d1338b78e0967061"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-content-dialogue/references/research-and-evidence.md",
+      "sha256": "0fa2e186de141638e2fe431afa573203dc58ecc2a2f647e21a8aeec3e82f95e1"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-knowledge-access.md",
+      "sha256": "9b24a772602e6506ca58416ce71ef870caa331b30446e1d48f3bcd74689d37c2"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-live-dialogue.md",
+      "sha256": "e02d33f22e794d634eca6ada6722218bbf6d3be321f837b8b6d6c7c01c8452b8"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-work-contract.md",
+      "sha256": "9c7190d4719e83d95ed344672f0da7c8ccd5112f911e78d2a044aec163895a6a"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-work-records.md",
+      "sha256": "f6e9a3e68d4f900bba02dde5a61b226240d0dd4b3e8f6d02132cadf5f6d2cdda"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-content-dialogue/references/writing-and-revision.md",
+      "sha256": "735e985a9c598421a9cd20038217f8a34988c0358d9ac5f6721eb6dfb11e66b4"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-service-advisor/SKILL.md",
+      "sha256": "9aaa191407054c97714576c5c24cd58b784b5356b1a4e78144e659b352a083a4"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-service-advisor/agents/openai.yaml",
+      "sha256": "6cfcceb026f2f1c77f388026f0b79d06356db463005caf0ab3588bfbeba5e5f0"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-service-advisor/references/capability-and-partners.md",
+      "sha256": "cdc9d86f205d10fda2da715bd0aa11deaec7293028394f1202fa7633e33c4168"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-service-advisor/references/delivery-and-operations.md",
+      "sha256": "2f22cfeb57931dd06605fdce02e1a387f27ce4684657c6ed1bf981f02a214d39"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-service-advisor/references/diagnosis-and-route.md",
+      "sha256": "728746f83b57be02bd77c11b13927583f7ea6878db53ecc06e924b5615e67c33"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-service-advisor/references/proposal-and-commercial.md",
+      "sha256": "c7b58f3277dc12a1b28241fb896af8c20bc26bc8da86ebcc1c417bb6a19133bf"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md",
+      "sha256": "9b24a772602e6506ca58416ce71ef870caa331b30446e1d48f3bcd74689d37c2"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-live-dialogue.md",
+      "sha256": "e02d33f22e794d634eca6ada6722218bbf6d3be321f837b8b6d6c7c01c8452b8"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md",
+      "sha256": "9c7190d4719e83d95ed344672f0da7c8ccd5112f911e78d2a044aec163895a6a"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-records.md",
+      "sha256": "f6e9a3e68d4f900bba02dde5a61b226240d0dd4b3e8f6d02132cadf5f6d2cdda"
+    },
+    {
+      "path": ".agents/skills/enterprise-ai-service-advisor/references/training-and-adoption.md",
+      "sha256": "1dca1d00cfacb1d4a196d69805c0fb017f3b2fa432f94f7395ae23cc9cdcdb6c"
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "task_id": "D2_training",
+  "phase": "initial",
+  "context_mode": "fresh",
+  "exit_code": 0,
+  "answer_sha256": "18c1f35323d36043e12c6c75630c2dd291aab44bb3dfdcc386bd13bf33cbefbb",
+  "answer_matches_run": true,
+  "skills_read_from_trace": [
+    "enterprise-ai-service-advisor"
+  ],
+  "commands_for_review": [
+    {
+      "command": "/bin/zsh -lc 'cat .agents/skills/enterprise-ai-service-advisor/SKILL.md'",
+      "exit_code": 0
+    },
+    {
+      "command": "/bin/zsh -lc 'cat .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md .agents/skills/enterprise-ai-service-advisor/references/training-and-adoption.md .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md'",
+      "exit_code": 0
+    }
+  ],
+  "mcp_calls": [
+    {
+      "server": "weknora_pilot",
+      "tool": "list_knowledge_bases",
+      "arguments": {},
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {},
+      "chunk_ids": [],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "search_knowledge",
+      "arguments": {
+        "knowledge_base_ids": [
+          "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+        ],
+        "query": "企业内训 销售主管 销售 分层练习 合格产物 独立考核 无AI账号 纸面演练 单次培训",
+        "mode": "hybrid",
+        "limit": 6
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "requested_mode": "hybrid",
+        "mode": "hybrid",
+        "count": 6
+      },
+      "chunk_ids": [],
+      "search_titles": [
+        "教案、示范、练习与现场交付.md",
+        "培训需求适配、教学原型与内容分层.md"
+      ]
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "search_knowledge",
+      "arguments": {
+        "knowledge_base_ids": [
+          "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+        ],
+        "query": "杂乱客户咨询 需求整理 方案草稿 事实依据 价格 交期 人工确认 销售",
+        "mode": "hybrid",
+        "limit": 6
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "requested_mode": "hybrid",
+        "mode": "hybrid",
+        "count": 6
+      },
+      "chunk_ids": [],
+      "search_titles": [
+        "客户方案、服务范围与报价准备.md",
+        "客户需求适配与销售方案准备.md"
+      ]
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+        "offset": 0,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+        "knowledge_title": "培训需求适配、教学原型与内容分层.md",
+        "offset": 0,
+        "next_offset": 20,
+        "fetched_chunks": 20,
+        "total_chunks": 52
+      },
+      "chunk_ids": [
+        "b0f316da-02dd-41ed-9b4a-fa1127d5215c",
+        "aa078e54-6912-4526-9875-fe1094db7285",
+        "7a3ad718-d2e1-4c40-b2ad-c809fc64f5e4",
+        "4caff0dc-ab1f-40f6-bda3-3586e533e293",
+        "6f21cd37-c55e-485e-9a5c-29957ec5ffda",
+        "c72c99f3-d40b-401a-8df5-84095a50caeb",
+        "179da364-0839-4dd6-b33f-bab36cab5526",
+        "e6a66d77-f800-41c2-986e-e3ebac6906d8",
+        "d5d98687-d0b3-4a2d-b313-109e6ad474c2",
+        "c2995484-6d76-4564-a0fa-af8807c26327",
+        "031c900c-3c91-4b6b-80b6-9dc767a57f1b",
+        "a20aa666-f3b4-4178-8c6d-aed84a1b1a4f",
+        "efc5cfe1-750e-4c5e-a764-870ca1e9e0ad",
+        "8f73cd27-f973-4672-b038-cddc21f50e5b",
+        "ecbd2dfe-244f-42e1-ac9d-15863f8dfb8f",
+        "0471e7d5-16d2-47a3-8b1a-c258e9a0b3b8",
+        "a346c481-6790-40d5-a4c5-018aa09fc4ea",
+        "edb7f8ea-a098-4c3c-91eb-1dfe9aa10098",
+        "419ec642-9dd2-4540-9e06-8de77ce4551c",
+        "ecde031f-4741-4dd6-8454-079a3d73eb49"
+      ],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+        "query": "独立"
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+        "knowledge_title": "教案、示范、练习与现场交付.md",
+        "fetched_chunks": 49,
+        "total_chunks": 356,
+        "truncated": true
+      },
+      "chunk_ids": [
+        "68fb4612-b83a-45af-be70-c694f006a96c",
+        "3e910323-a844-456c-bd28-108039ec88bd",
+        "c12c0883-b014-4ce3-9f66-c1d9b89012d9",
+        "96fafa5a-dab4-49da-8cce-22568e5efa16",
+        "c1917795-578f-4594-b3f2-c9d159b3fcea",
+        "6b29073a-d0db-4c72-a9f3-3cf1f0ca1700",
+        "a81778b1-976d-474c-818d-d14be6fe64ad",
+        "2e16d2ae-4760-4f69-8e38-ea6c7b2c2482",
+        "9f11c134-a8af-4199-b0ac-c032377d9074",
+        "b9d673bb-651c-4334-8e22-73b6ece5a715",
+        "0d05d055-6879-4a1c-9f43-f35af05a7286",
+        "2e5f27b5-e2d4-45d2-b67d-94da703cf851",
+        "20fdaeed-a490-4a0c-bdba-4283a4b62859",
+        "e97a0d56-8bc1-484f-b7ad-8b9cb4908afd",
+        "01339147-47d4-4c7e-9678-1821cae5839e",
+        "b5a163a8-3dc6-4a00-8f1d-10a49780f171",
+        "84607327-ba0e-4975-8645-2a23d0f2926f",
+        "a7f7a2dc-d076-4cf4-8d76-1be61a746c31",
+        "90bfbb9f-301b-46b8-b4ac-194a31c7e578",
+        "10c428c5-540b-4392-a2c0-8669a0c5a2c1",
+        "cde5082a-e091-45ab-b60d-5fe73ec7b4b7",
+        "3117ddb2-a54a-43c4-971b-4d4257242a45",
+        "cbfceb5f-2ad2-4b43-9d82-938c5a0f525b",
+        "09739813-debf-4bf2-b3db-b1da2a1bbea2",
+        "be95204a-7929-4746-9cfc-63f83f545e2e",
+        "51bae087-8263-4530-ba1a-c1eee26286a7",
+        "2655dbf9-d4ec-440e-86ac-3e8d71fe7b2d",
+        "63529e11-5050-4712-8a48-c00e974fdf58",
+        "6b3f516a-5d88-4294-bbb3-b0169d98721c",
+        "4f2e9187-1d15-42da-bacf-ec677d1ad490",
+        "e42056b0-33af-4fda-a989-fc5fb9919a7a",
+        "8f8dda4e-60d7-49e8-a0fb-042d4eeec321",
+        "eb7213ae-99a6-49a0-bba7-4eed79cd2d91",
+        "5ae96896-9073-40b5-afb4-974a685ad939",
+        "ce67720d-2cbe-4897-b8e8-4e653ef78104",
+        "23651f09-21cb-4b8d-90d0-ea0febc28ef1",
+        "92c4344c-a26c-4836-b412-8288b438cac8",
+        "612dc26b-4bd7-4fb5-98a9-48cb57280b39",
+        "43409338-574a-4aad-ab3c-77a262392c95",
+        "03e9c7ad-431e-4f46-90e5-9bd3ffe3ff9b",
+        "28ecb8c7-c4b4-4932-9d20-ec127aeaf4e3",
+        "379391d9-38df-4aa0-8e28-0a23b4934c58",
+        "31e2a9da-c747-4fbc-9a2c-e6fcd3d799b2",
+        "78e899b0-e3d9-4191-ba21-4e1cfa4fedbf",
+        "3b43f059-d921-4cda-83a7-f8c2f00a6a82",
+        "a5443926-0f68-4cc1-b82e-3b8fa6024231",
+        "52e42e1c-af59-4eaa-a2ee-2eae0de6e6d6",
+        "54cccf35-0446-4cd4-a0b4-545890b228af",
+        "63b3d3e8-2d7e-433d-b1a8-f82d1cd11dc6"
+      ],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "0a5e2a05-0f13-499a-bac0-b3634a8b9fdd",
+        "offset": 0,
+        "limit": 30
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "0a5e2a05-0f13-499a-bac0-b3634a8b9fdd",
+        "knowledge_title": "客户需求适配与销售方案准备.md",
+        "offset": 0,
+        "fetched_chunks": 13,
+        "total_chunks": 13
+      },
+      "chunk_ids": [
+        "3e33293e-6f33-4842-b271-ffe9f5ff33b8",
+        "afedd1e6-a74e-41f8-8999-09787ba50600",
+        "7fa59eef-f8cd-46a7-bca5-b8128420f768",
+        "ae959b84-d736-41b9-80ed-692c2d1b1e9d",
+        "e90ac6e6-5432-477f-8c79-7a9e16fe81ac",
+        "4add8d52-500d-46ea-9aa1-1d89492390c1",
+        "c4911d1f-af8e-43ff-baae-d1f2df40eaa4",
+        "414950aa-ab67-424f-af58-ea1eaebeb7c8",
+        "15818617-c27b-473f-9c00-811a437ff713",
+        "2dc07e50-7137-4a13-9a23-2ff0cc16f96c",
+        "dcc7566a-6f0e-47f1-94b7-16f863a40afd",
+        "52d997eb-0af1-43db-97f1-ed8bc2d9563c",
+        "79dcca8d-6e60-47e9-868c-411c345258b1"
+      ],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+        "offset": 20,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+        "knowledge_title": "培训需求适配、教学原型与内容分层.md",
+        "offset": 20,
+        "next_offset": 40,
+        "fetched_chunks": 20,
+        "total_chunks": 52
+      },
+      "chunk_ids": [
+        "ceef2b23-6960-44ab-ac4b-9488e15e468d",
+        "8634c4b9-5fba-4c40-a5e2-99569af19ed8",
+        "11f10b3c-3c6b-4b6c-b861-9919075f8802",
+        "21939c37-df7e-4ea6-a89c-b5f0b990c202",
+        "09e260c4-d39a-42fd-9a25-8c736b427819",
+        "703748dc-92af-4569-b8e9-ddd0b7f68dec",
+        "9dcf5c4d-9802-4ea3-8a8e-bf3193cd4540",
+        "32a1c145-cc4e-4362-9706-3312c3be5859",
+        "27878075-2a05-4678-bcf1-106b1fd9b44e",
+        "28e3c209-3284-4f23-83a3-7c856396493b",
+        "beaa478e-93ca-4188-87d8-960b9b5bc3fa",
+        "b0d716e8-1987-4b6e-aca2-76b2ed907a80",
+        "598c2198-da3c-436f-8185-affdd4de618d",
+        "aea70f29-2a2e-4b15-af8f-752ed7a9a296",
+        "4e673445-2a85-44ea-8deb-13266a64944c",
+        "fa0266f8-3a58-4777-bfd2-7fcb8bb6f3fb",
+        "d19b0a78-0168-4bd7-b69b-6ff245bf8a6a",
+        "7e56a6c6-92e6-4819-9014-aa786c71665b",
+        "3c9dbad9-c513-4bd5-8ff2-5d64ae0da802",
+        "59ea1012-f080-47cc-804b-e065c12c2100"
+      ],
+      "search_titles": []
+    }
+  ],
+  "errors": [],
+  "usage": {
+    "input_tokens": 386995,
+    "cached_input_tokens": 315520,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 18028,
+    "reasoning_output_tokens": 11145
+  },
+  "wall_seconds": 598.534119709,
+  "scope": "Mechanical evidence only. Business quality and source coverage need semantic review. The actual invocation path is CLI; current App tool access was checked separately."
+}

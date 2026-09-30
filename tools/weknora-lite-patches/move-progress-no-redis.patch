@@ -1,0 +1,129 @@
+--- a/internal/application/service/knowledge.go
++++ b/internal/application/service/knowledge.go
+@@ -71,10 +71,11 @@
+ 	taskPendingRepo interfaces.TaskPendingOpsRepository
+ 
+ 	// In-memory fallbacks for Lite mode (no Redis)
+-	memFAQProgress      sync.Map // taskID -> *types.FAQImportProgress
+-	memFAQRunningImport sync.Map // kbID -> *runningFAQImportInfo
+-	wikiRepo            interfaces.WikiPageRepository
+-	wikiService         interfaces.WikiPageService
++	memFAQProgress           sync.Map // taskID -> *types.FAQImportProgress
++	memFAQRunningImport      sync.Map // kbID -> *runningFAQImportInfo
++	memKnowledgeMoveProgress sync.Map // taskID -> *knowledgeMoveMemoryProgress (Lite only)
++	wikiRepo                 interfaces.WikiPageRepository
++	wikiService              interfaces.WikiPageService
+ 
+ 	// spanTracker records the per-attempt span tree for the parsing
+ 	// pipeline. Best-effort: a nil tracker (test harness) is safely
+--- a/internal/application/service/knowledge_clone_move.go
++++ b/internal/application/service/knowledge_clone_move.go
+@@ -1017,12 +1017,23 @@
+ 	return knowledgeMoveProgressKeyPrefix + taskID
+ }
+ 
++// Lite executes move tasks without Redis. Keep progress process-local, like
++// FAQ import progress; document and index state remain in their native stores.
++type knowledgeMoveMemoryProgress struct {
++	data      []byte
++	expiresAt time.Time
++}
++
+ func (s *knowledgeService) saveKnowledgeMoveProgress(ctx context.Context, progress *types.KnowledgeMoveProgress) error {
+ 	key := getKnowledgeMoveProgressKey(progress.TaskID)
+ 	data, err := json.Marshal(progress)
+ 	if err != nil {
+ 		return fmt.Errorf("failed to marshal move progress: %w", err)
+ 	}
++	if s.redisClient == nil {
++		s.memKnowledgeMoveProgress.Store(progress.TaskID, &knowledgeMoveMemoryProgress{data, time.Now().Add(knowledgeMoveProgressTTL)})
++		return nil
++	}
+ 	return s.redisClient.Set(ctx, key, data, knowledgeMoveProgressTTL).Err()
+ }
+ 
+@@ -1032,11 +1043,32 @@
+ 	if err != nil {
+ 		return err
+ 	}
++	if s.redisClient == nil {
++		// The worker may have already completed before the handler saves pending.
++		s.memKnowledgeMoveProgress.LoadOrStore(progress.TaskID, &knowledgeMoveMemoryProgress{data, time.Now().Add(knowledgeMoveProgressTTL)})
++		return nil
++	}
+ 	return s.redisClient.SetNX(ctx, getKnowledgeMoveProgressKey(progress.TaskID), data, knowledgeMoveProgressTTL).Err()
+ }
+ 
+ // GetKnowledgeMoveProgress retrieves the progress of a knowledge move task
+ func (s *knowledgeService) GetKnowledgeMoveProgress(ctx context.Context, taskID string) (*types.KnowledgeMoveProgress, error) {
++	if s.redisClient == nil {
++		v, ok := s.memKnowledgeMoveProgress.Load(taskID)
++		if !ok {
++			return nil, werrors.NewNotFoundError("Knowledge move task not found")
++		}
++		entry := v.(*knowledgeMoveMemoryProgress)
++		if !time.Now().Before(entry.expiresAt) {
++			s.memKnowledgeMoveProgress.CompareAndDelete(taskID, entry)
++			return nil, werrors.NewNotFoundError("Knowledge move task not found")
++		}
++		var progress types.KnowledgeMoveProgress
++		if err := json.Unmarshal(entry.data, &progress); err != nil {
++			return nil, fmt.Errorf("failed to unmarshal move progress: %w", err)
++		}
++		return &progress, nil
++	}
+ 	key := getKnowledgeMoveProgressKey(taskID)
+ 	data, err := s.redisClient.Get(ctx, key).Bytes()
+ 	if err != nil {
+--- /dev/null
++++ b/internal/application/service/knowledge_move_lite_progress_test.go
+@@ -0,0 +1,49 @@
++package service
++
++import (
++	"context"
++	"testing"
++	"time"
++
++	"github.com/Tencent/WeKnora/internal/types"
++	"github.com/stretchr/testify/require"
++)
++
++func TestKnowledgeMoveProgressLite(t *testing.T) {
++	ctx := context.Background()
++	s := &knowledgeService{}
++	_, err := s.GetKnowledgeMoveProgress(ctx, "missing")
++	require.Error(t, err)
++
++	p := &types.KnowledgeMoveProgress{TaskID: "task", SourceKBID: "source", TargetKBID: "target", Status: types.KBCloneStatusCompleted, Progress: 100}
++	require.NoError(t, s.saveKnowledgeMoveProgress(ctx, p))
++	// Neither caller mutation nor a late initial status can overwrite completion.
++	p.Progress = 0
++	require.NoError(t, s.SaveKnowledgeMoveProgress(ctx, &types.KnowledgeMoveProgress{TaskID: "task", Status: types.KBCloneStatusPending}))
++	got, err := s.GetKnowledgeMoveProgress(ctx, "task")
++	require.NoError(t, err)
++	require.Equal(t, types.KBCloneStatusCompleted, got.Status)
++	require.Equal(t, 100, got.Progress)
++	require.Equal(t, "source", got.SourceKBID)
++	require.Equal(t, "target", got.TargetKBID)
++	got.Progress = -1
++	again, err := s.GetKnowledgeMoveProgress(ctx, "task")
++	require.NoError(t, err)
++	require.Equal(t, 100, again.Progress)
++
++	require.NoError(t, s.SaveKnowledgeMoveProgress(ctx, &types.KnowledgeMoveProgress{TaskID: "other", Status: types.KBCloneStatusPending}))
++	require.NoError(t, s.saveKnowledgeMoveProgress(ctx, &types.KnowledgeMoveProgress{TaskID: "other", Status: types.KBCloneStatusFailed, Error: "failed"}))
++	other, err := s.GetKnowledgeMoveProgress(ctx, "other")
++	require.NoError(t, err)
++	require.Equal(t, types.KBCloneStatusFailed, other.Status)
++	require.Equal(t, "failed", other.Error)
++
++	s.memKnowledgeMoveProgress.Store("expired", &knowledgeMoveMemoryProgress{[]byte(`{}`), time.Now().Add(-time.Second)})
++	_, err = s.GetKnowledgeMoveProgress(ctx, "expired")
++	require.Error(t, err)
++	_, present := s.memKnowledgeMoveProgress.Load("expired")
++	require.False(t, present)
++	// Progress is intentionally not recovery evidence after process restart.
++	_, err = (&knowledgeService{}).GetKnowledgeMoveProgress(ctx, "task")
++	require.Error(t, err)
++}

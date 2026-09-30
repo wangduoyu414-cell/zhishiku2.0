@@ -1,0 +1,57 @@
+{
+  "source_path": "knowledge-source/current/场景正文/客户初次沟通与改造机会澄清.md",
+  "snapshot_path": "evaluation/corpora/native-42-20260929/candidate-6/场景正文/客户初次沟通与改造机会澄清.md",
+  "sha256": "2f87cc2f926a8bcef17fd1fcddc7256b3daf5fbf21c1692d883435a04cf50c18",
+  "bytes": 31089,
+  "review_status": "full_text_reviewed_with_changes",
+  "use_status": "qualified_with_unresolved_source_or_rule",
+  "existing_discovery_lines": [],
+  "upload_http_status": 200,
+  "upload_response": {
+    "data": {
+      "id": "7530d14f-1cfe-42c7-8c60-4d5782e29184",
+      "tenant_id": 1,
+      "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "tags": null,
+      "type": "file",
+      "title": "客户初次沟通与改造机会澄清.md",
+      "description": "",
+      "source": "",
+      "channel": "api",
+      "parse_status": "pending",
+      "pending_subtasks_count": 0,
+      "summary_status": "none",
+      "enable_status": "disabled",
+      "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+      "file_name": "客户初次沟通与改造机会澄清.md",
+      "folder_path": "",
+      "file_type": "md",
+      "file_size": 31089,
+      "file_hash": "9330a6b02cbb4a17087379d1803cdd6e",
+      "file_path": "resource://-dSrKjQk6R9DmqpfheV4yg",
+      "storage_size": 0,
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/客户初次沟通与改造机会澄清.md",
+        "source_sha256": "2f87cc2f926a8bcef17fd1fcddc7256b3daf5fbf21c1692d883435a04cf50c18"
+      },
+      "custom_metadata": {},
+      "last_faq_import_result": null,
+      "created_at": "2026-09-29T02:30:06.298555-04:00",
+      "updated_at": "2026-09-29T02:30:06.298555-04:00",
+      "processed_at": null,
+      "error_message": "",
+      "deleted_at": null,
+      "knowledge_base_name": ""
+    },
+    "success": true
+  }
+}

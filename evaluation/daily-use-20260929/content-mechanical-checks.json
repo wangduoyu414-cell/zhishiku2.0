@@ -1,0 +1,13 @@
+{
+  "pass": true,
+  "han_chars": 650,
+  "sentences": 23,
+  "only_body_change": "8→7",
+  "protected_sentence_count": 1,
+  "reduction_minutes": 2,
+  "reduction_percent_rounded": 28.6,
+  "initial_answer_sha256": "07c966faeb9a878f81400e412279f0f82da2245d404494f6c7dde65ab40a686a",
+  "corrected_answer_sha256": "f116066c07cce003c8b709c01736778499d66c7ee631c1f84ed3b6f47b974584",
+  "owner_supplement_sha256": "93797ae9d1a28f549a0172b879f2a758f15eb4d995d99514ae7373d752061e03",
+  "supplement_review": "independent advisory found coverage adequate; Owner corrected human-review attribution to Agent supplementary review."
+}

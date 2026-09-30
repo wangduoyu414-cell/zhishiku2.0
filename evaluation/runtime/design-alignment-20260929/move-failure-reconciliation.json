@@ -1,0 +1,170 @@
+{
+  "kb_id": {
+    "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+    "total": 25,
+    "documents": [
+      {
+        "id": "1de8894f-e853-43d8-a4f4-68954af2df40",
+        "title": "内容反馈、实验结果与观点复核.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "1f6b9f0b-0633-47d5-a864-75ea8b1a96c3",
+        "title": "创意方向、脚本与多模态制作准备.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "be1206e5-538a-428c-b60d-bfc030f10af9",
+        "title": "条件化观点、机制与跨案例判断形成.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "882b726d-a6ca-41d3-a3f8-59330c75a090",
+        "title": "选题、受众问题与研究范围确定.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "d4a65172-38ff-461a-955c-d9a6e5a78d22",
+        "title": "独立任务能力评价与复训决定.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "b0733c0e-2458-496a-a2ee-e4a1bca4d0c1",
+        "title": "岗位任务陪练、变式训练与反馈.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "c53ded64-1a82-4cc4-8b16-f8896850c2ee",
+        "title": "培训环境准备、现场实施与故障应对.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "0cf30fde-88f7-4bcf-9adc-471ced50f1aa",
+        "title": "培训需求、受众分层与课程范围设计.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "c27b765a-d730-41f4-b74e-db993981e5b7",
+        "title": "AI辅助环节接入原业务与上线交接.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "0a5e2a05-0f13-499a-bac0-b3634a8b9fdd",
+        "title": "客户需求适配与销售方案准备.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "4676514a-c101-40cc-9cfe-ea31920d7c8f",
+        "title": "知识过期、冲突与业务影响更新.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "d214e8dc-8141-42a7-9808-cd0c4a1c583d",
+        "title": "知识回答质量定位与有针对性的修复.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "3aef1524-09e3-4089-bf90-5550997543bb",
+        "title": "交付验收、跨部门接收与项目收尾.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "fc6c4697-f315-4bd8-8f28-654bdac9d9e2",
+        "title": "订单变更、取消与履约异常协同.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "369cbf15-280f-4600-acbc-b524864a5cc8",
+        "title": "内容对话、研究组织与局部改稿.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "a9920c90-d524-4596-b5f2-e9e741e6f717",
+        "title": "内容事实源、商业主张与素材权利校核.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "f61d9a06-c496-4b89-9ebf-888b39b941d7",
+        "title": "成熟内容局部修订与作者表达保护.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+        "title": "教案、示范、练习与现场交付.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+        "title": "培训需求适配、教学原型与内容分层.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "f6eb352a-d929-4362-b20d-e2a7fd796acd",
+        "title": "最低充分路线与工作包裁剪.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "dd73d42b-6205-413a-95e7-b25cfb17aa26",
+        "title": "客户方案、服务范围与报价准备.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+        "title": "经营问题辨认、行业差异与跨部门协作.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "fbe577d5-6f62-4be3-b01b-feff2e7c867c",
+        "title": "客户问题澄清与条件化参考.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "19d577d0-6843-4771-9157-10a7a93aec3e",
+        "title": "期间关账协调.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      },
+      {
+        "id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+        "title": "记录核对与差异调查.md",
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "parse_status": "completed"
+      }
+    ]
+  },
+  "archive_id": {
+    "id": "c051c9ea-14ff-4ab6-875a-fcc71bf0de65",
+    "total": 1,
+    "documents": [
+      {
+        "id": "3f226587-65cc-4fa4-a2a3-0c641b87dff5",
+        "title": "教案、练习与完整教学材料制作.md",
+        "knowledge_base_id": "c051c9ea-14ff-4ab6-875a-fcc71bf0de65",
+        "parse_status": "completed"
+      }
+    ]
+  }
+}

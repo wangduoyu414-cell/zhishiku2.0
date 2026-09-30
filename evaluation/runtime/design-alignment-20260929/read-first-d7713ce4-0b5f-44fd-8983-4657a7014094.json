@@ -1,0 +1,46 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "<document knowledge_id=\"d7713ce4-0b5f-44fd-8983-4657a7014094\" title=\"知识权威、适用冲突与版本更正.md\" total_chunks=\"88\" fetched=\"1\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md; source_sha256: fce34809b97e855884ca09441b716e96dc06087ae3b1ae85020214553dfa6ab3</metadata>\n<chunk chunk_id=\"8bbdbb18-0821-4b66-a3db-7ab6a0c37f28\" chunk_index=\"0\" type=\"text\">\n<content># 知识权威、适用冲突与版本更正\n\n> 阅读身份：本文保留原资料中不同层次的治理建议、历史方案和设计数字，不代表这些制度已经在当前项目启用。通用方法可以按任务采用；历史内部门槛、更早来源、产品和法规快照仍需分别核实。全文审校不等于对所有来源作现行有效性背书。\n\n## 权威、真实性与授权是不同问题\n\n本篇承接原稿中来源、业务语义、版本和证据纪律。资料来源真实，不等于它适用当前任务；日期较新，不等于发布者有权决定该事项；客户事实影响方案适配，不意味着客户意愿高于适用法律、合同和组织权限。不同维度分别核对，不能压成一个通用来源高低排序。\n\n业务事实来自相应权威记录和有权确认人；方法来自相应知识正文；当前能力来自真实证据与登记；本轮动作来自当前授权。检索结果、模型建议和文件命名“最终版”都不自动取得这些权利。</content>\n</chunk>\n</document>"
+    }
+  ],
+  "structuredContent": {
+    "chunks": [
+      {
+        "chunk_id": "8bbdbb18-0821-4b66-a3db-7ab6a0c37f28",
+        "chunk_index": 0,
+        "chunk_type": "text",
+        "content": "# 知识权威、适用冲突与版本更正\n\n> 阅读身份：本文保留原资料中不同层次的治理建议、历史方案和设计数字，不代表这些制度已经在当前项目启用。通用方法可以按任务采用；历史内部门槛、更早来源、产品和法规快照仍需分别核实。全文审校不等于对所有来源作现行有效性背书。\n\n## 权威、真实性与授权是不同问题\n\n本篇承接原稿中来源、业务语义、版本和证据纪律。资料来源真实，不等于它适用当前任务；日期较新，不等于发布者有权决定该事项；客户事实影响方案适配，不意味着客户意愿高于适用法律、合同和组织权限。不同维度分别核对，不能压成一个通用来源高低排序。\n\n业务事实来自相应权威记录和有权确认人；方法来自相应知识正文；当前能力来自真实证据与登记；本轮动作来自当前授权。检索结果、模型建议和文件命名“最终版”都不自动取得这些权利。\n\n",
+        "end_at": 357,
+        "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "knowledge_id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+        "parent_chunk_id": "14f84a73-45a5-49fd-ba78-4794f8457467",
+        "seq": 1,
+        "start_at": 0
+      }
+    ],
+    "display_type": "knowledge_chunks_list",
+    "document": {
+      "id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+      "title": "知识权威、适用冲突与版本更正.md",
+      "file_name": "知识权威、适用冲突与版本更正.md",
+      "file_type": "md",
+      "parse_status": "completed",
+      "created_at": "2026-09-29T01:22:40-04:00",
+      "updated_at": "2026-09-29T01:23:19-04:00"
+    },
+    "fetched_chunks": 1,
+    "knowledge_base": {
+      "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "name": "zhishiku-native-pilot-v1"
+    },
+    "knowledge_id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+    "knowledge_title": "知识权威、适用冲突与版本更正.md",
+    "next_offset": 1,
+    "offset": 0,
+    "page": 1,
+    "page_size": 1,
+    "total_chunks": 88
+  }
+}

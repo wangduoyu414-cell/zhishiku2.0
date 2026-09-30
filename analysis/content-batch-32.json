@@ -1,0 +1,406 @@
+{
+  "batch": 32,
+  "status": "CONTENT_REVIEWED_REGISTER_UPDATED",
+  "scope": "Four file-quality, operations and recovery, Web delivery and customer-material articles.",
+  "files": [
+    {
+      "path": "knowledge-source/current/培训与专业详解/文件成果、计算、核对与受控修改.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/文件成果、计算、核对与受控修改.md",
+      "before_sha256": "7b452e58b1eeece059fe2c0adb384c93c20e73cbc9df7e54e25796f8de17d9a1",
+      "before_lines": 288,
+      "edits": [
+        {
+          "old": "# 文件成果、计算、核对与受控修改\n",
+          "new": "# 文件成果、计算、核对与受控修改\n\n常见任务或说法：表格公式缓存算不算重算；导出CSV为什么不能继续用公式；只改一页怎样保护其他内容；待确认不是编造。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "阶段三新增：文件成果的十二项质量门",
+          "new": "文件成果的十二项质量门",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 补充情境与适用差异\n",
+          "new": "### 缓存、复算与目标文件要分别验证\n\nExcel的公式、显示值和实际重算不是同一证据。应在适当计算环境用代表性输入检查依赖结果；只读到旧缓存时如实说明，不能以缓存存在声称完成重算。CSV可以传递表格数据，但不保留工作簿的多表关系、样式和计算链；交付格式应按接收者的真实用途选择。\n\n**合成核对。** 数量10、单价12，结果应为120；数量改为8后应为96，差额24。若界面仍显示120，应查公式依赖与刷新，不能改一格展示值掩盖未重算。总额正确也不证明币种、税、计价范围或客户对象正确。\n\n没有“待补”占位，指清除遗留模板文字；确实未知的事实仍要说明缺什么及影响，不能为过版而编造。正式交付包按本次范围交付必要来源和说明，不因此复制无权外发的原材料；检查记录、业务接收与发布授权分别保留。\n\n## 补充情境与适用差异\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "854bbe3a3f12f9c1d861d824d2357cf7294173c02c360c33eb3b839aafc2eabd",
+      "after_lines": 298,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/培训与专业详解/持续运行、事故、接管与退出.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/持续运行、事故、接管与退出.md",
+      "before_sha256": "7d12b048c1b86b6d0f36e343e55c14d94094a5c4ef743cf36271d38921437270",
+      "before_lines": 337,
+      "edits": [
+        {
+          "old": "# 持续运行、事故、接管与退出\n",
+          "new": "# 持续运行、事故、接管与退出\n\n常见任务或说法：一百个任务部分超时要全部重跑吗；已发送是否等于业务处理；重大和严重事故怎样定级；退出后队列还在跑。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "阶段三新增：无人值守和定时任务的九项运行台账",
+          "new": "无人值守和定时任务的九项运行台账",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "阶段四新增：规模化前的反向压力测试",
+          "new": "规模化前的反向压力测试",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "Idempotency（幂等性）要求同一输入重复执行不产生重复副作用。课程可用以下问题测试：",
+          "new": "Idempotency（幂等性）要求同一业务操作重复执行不产生重复副作用。识别键应包含业务对象、期间、动作及必要版本，不能只按文字内容去重；不同日期确需再次发生的业务不能被误删。课程可用以下问题测试：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "具体定级和通知义务必须由客户当前制度和专业人员确认。",
+          "new": "S0—S4建议和四类事件示例不是按名称直接换算的同一等级：例如“重大”“严重”在两张表中的顺序不同。具体定级、处置顺序和通知义务由当前制度与有权专业人员按实际影响确认，不能靠通用名称决定上报等级。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "### 反模式优先级",
+          "new": "### 反模式优先级\n\n以下是相应阶段的处理优先级。已发生的泄露、越权或持续错误应立即控制，不能因为其他条目标注“首月”或“规模化前”就延后已触发的风险；缺实施条件不妨碍解释问题、提供获准的离线参考或正常结束服务。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 补充情境与适用差异\n",
+          "new": "### 部分成功时先核真实状态，再决定补跑\n\n**合成演练。** 100个任务中70个确认成功、20个确认失败、10个写入超时且状态未知。先保留三组，不整批重复100个。通过业务标识和目标系统核明未知组后，若确认其中4个已成功、6个未执行，则当前成功74个、待处理26个；只有具备重试条件的失败操作才补跑。若未知仍未查清，不能把它们直接算作失败重试或成功交付。\n\n检查“已发送”应区分发送尝试、目标系统接受、送达与业务接收。停用也核队列、下游触发和重试；需要保全证据或履行保留要求的记录不能因退役一律删除。恢复、补偿和通知由实际权限与影响决定，不照搬七步序号拖延必要的并行动作。\n\n## 补充情境与适用差异\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        },
+        {
+          "old": "识别键应包含业务对象、期间、动作及必要版本，不能只按文字内容去重；不同日期确需再次发生的业务不能被误删。",
+          "new": "识别键应包含业务对象、期间、动作及必要的业务版本，同一操作重试应沿用同一标识，不能只按文字内容去重，也不能因新运行编号而制造重复操作；不同日期确需再次发生的业务不能被误删。",
+          "occurrences": 1,
+          "reason": "Distinguish stable business operation identity from a new run or retry ID; preserve legitimate recurring events.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "6a8d4a7ddcd1fc436ef7d43b35205eb7595b358141dfa881bf882abc3213b682",
+      "after_lines": 347,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/框架正文/企业Web应用与专业交付材料.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/企业Web应用与专业交付材料.md",
+      "before_sha256": "ee567e6d2aa8d8b9ee2384d541a5fcfecded1d1dbd483cee372b6d3707dce6aa",
+      "before_lines": 442,
+      "edits": [
+        {
+          "old": "# 企业Web应用与专业交付材料\n",
+          "new": "# 企业Web应用与专业交付材料\n\n常见任务或说法：页面成功接口失败怎样验收；演示通过是否说明客户已接受；开发机可用客户打不开；云上部署等于托管吗。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "阶段三新增：无人值守和定时任务的九项运行台账",
+          "new": "无人值守和定时任务的九项运行台账",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "阶段四新增：规模化前的反向压力测试",
+          "new": "规模化前的反向压力测试",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "Idempotency（幂等性）要求同一输入重复执行不产生重复副作用。课程可用以下问题测试：",
+          "new": "Idempotency（幂等性）要求同一业务操作重复执行不产生重复副作用。识别键应包含业务对象、期间、动作及必要版本，不能只按文字内容去重；不同日期确需再次发生的业务不能被误删。课程可用以下问题测试：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "具体定级和通知义务必须由客户当前制度和专业人员确认。",
+          "new": "S0—S4建议和四类事件示例不是按名称直接换算的同一等级：例如“重大”“严重”在两张表中的顺序不同。具体定级、处置顺序和通知义务由当前制度与有权专业人员按实际影响确认，不能靠通用名称决定上报等级。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "##### 反模式优先级",
+          "new": "##### 反模式优先级\n\n以下是相应阶段的处理优先级。已发生的泄露、越权或持续错误应立即控制，不能因为其他条目标注“首月”或“规模化前”就延后已触发的风险；缺实施条件不妨碍解释问题、提供获准的离线参考或正常结束服务。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "本篇承接腾讯云企业Web交付任务书，分别处理：",
+          "new": "企业Web交付分别处理：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "已有项目优先保留可用架构、框架、命名和部署约定。原稿列举的个人本地路径、项目名称与曾核验状态只是其来源环境，不是本轮工作区事实。源中的终端命令、环境变量、脚本和配置均是实施参考，本次整理不执行它们。",
+          "new": "已有项目优先保留可用架构、框架、命名和部署约定。环境路径、配置、脚本与已验证状态必须对应目标项目，不能把其他环境的记录当作当前部署事实。实施命令须结合当前代码、运行条件和权限使用。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "备案、许可、数据与行业要求按适用事实另核，原稿的日期化说法不构成本次法律意见。",
+          "new": "备案、许可、数据与行业要求按适用业务、地域和当前规则另核，不凭既往项目结论认定本次合规。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原任务书的完整配置、脚本、Nginx示例、API结构、部署清单及验收条款保留为专业实施参考。它们不是本篇自动生效的生产命令，也不替代目标项目的代码审查和实测。",
+          "new": "实际实施还需要与目标项目一致的配置、脚本、Nginx等入口配置、API结构、部署清单与验收条款。本篇说明交付方法，不提供可直接运行的目标环境命令；具体配置必须经过对应代码审查和实测。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "、三、四",
+          "new": "、“AI增强型工作流改造”、“原生AI系统与专用能力建设”",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 上线条件、客户责任与生产范围\n",
+          "new": "### 三类交付要能指向同一批真实证据\n\n**合成验收。** 页面显示“订单成功”而接口返回失败，不能宣称下单完成；接口成功但页面展示旧版本，也不能判体验验收通过；演示运行通过仍不证明客户方案已获接受。把样本对象、代码与配置版本、前后状态、正常和异常检查、未执行项及接收结论对应到同一交付范围。\n\n本篇Web方法主要用于普通企业工具、管理后台、HTTPS API、企业官网和轻量B2B门户；APP、小程序、面向公众的生成式AI服务及特殊行业不能直接套用。每项具体适用条件与当前产品能力仍按实际目标核。\n\n部分成功后先核目标系统再补跑；事故分级采用当前制度，S0—S4与四类示例不得只按“重大”“严重”的字面位置换算。接管时核接收者能否查版本、处理异常、停止和恢复，资料齐全并不等于接管演练通过。\n\n## 上线条件、客户责任与生产范围\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        },
+        {
+          "old": "识别键应包含业务对象、期间、动作及必要版本，不能只按文字内容去重；不同日期确需再次发生的业务不能被误删。",
+          "new": "识别键应包含业务对象、期间、动作及必要的业务版本，同一操作重试应沿用同一标识，不能只按文字内容去重，也不能因新运行编号而制造重复操作；不同日期确需再次发生的业务不能被误删。",
+          "occurrences": 1,
+          "reason": "Distinguish stable business operation identity from a new run or retry ID; preserve legitimate recurring events.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "c25d3e99aefe2831464f234ba18b9ff55394aeb20d316e458733ab0c59f25e22",
+      "after_lines": 454,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/框架正文/客户材料：从诊断证据到方案、案例与工作卡.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/客户材料：从诊断证据到方案、案例与工作卡.md",
+      "before_sha256": "2c1e421449b4f1bb686fc82d6ec28e1b4dfaaaa6c386bb1cc9fa442486388b80",
+      "before_lines": 520,
+      "edits": [
+        {
+          "old": "# 客户材料：从诊断证据到方案、案例与工作卡\n",
+          "new": "# 客户材料：从诊断证据到方案、案例与工作卡\n\n常见任务或说法：客户方案只改人数要改哪些地方；分数高但关键事实错误能发吗；空白模板不是已交付；一页摘要怎样保留证据。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "本篇承接《企业AI案例方案展示与长期服务表达方法论》。后台应完成",
+          "new": "后台应完成",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原稿中的示例数值保持示例身份。",
+          "new": "示例数值保持示例身份。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原稿的篇幅、评分和85分建议只在其编辑情境下参考",
+          "new": "篇幅、评分和85分建议只在相应编辑情境下参考",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "> 新版阅读提示：原定义、类型、S/C/W、指标、人工边界与来源继续保留。新增问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "new": "> 使用范围：材料服务于当前读者与决定。初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "适用说明：保留一页摘要、3—5页简报、12—18页方案结构及视觉语言规则；数字是原推荐形式，不能为凑格补客户事实。方案能力转译表与双方实施服务表在原稿中已有真实空白表体，本模块可读取；尚未为具体客户填写或验证，不是已完成服务资产。",
+          "new": "使用范围：一页摘要、3—5页简报、12—18页方案是推荐形式，不能为凑格补客户事实。方案能力转译表与双方实施服务表在本篇完整提供；空白模板不是为具体客户完成的方案或服务资产。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "来源语境：中国中小微企业AI办公提效与业务流程增强参考手册为《中国中小微企业AI办公提效与业务流程增强》2026版，标注政策实践更新至2026-08-31、文档版本2026.08；企业AI案例方案展示与长期服务表达方法论为《企业AI案例方案展示与长期服务表达方法论》1.1精炼重构版，原元数据日期2026-09-03。各段只代表对应原稿的方法、例子或来源记录，不代替具体合同、正式验收、法律判断或当前产品事实。",
+          "new": "材料模板用于组织方法、示例与证据，不代替具体合同、正式验收、专业判断或当前产品事实。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "跨稿口径提示：中国中小微企业AI办公提效与业务流程增强参考手册场景章要求重新验证财务兑现路径，V2/标准架构强调系统回流或写回；企业智能经营架构原稿第10.1节保留非财务知识服务的消费、质量、风险和持续性评价，企业AI案例方案展示与长期服务表达方法论第9.1节推荐内部只读一期。各原文均保留，不能删掉适用场景后合并为通用硬门；遇到具体规范性冲突须明确采用范围并保留未决项。",
+          "new": "适用范围分别判断：宣称财务价值时要重新验证兑现路径；需要系统回流或写回的方案核具体状态与授权；非财务知识服务可以按消费、质量、风险和持续性评价；内部只读一期也可作为合适选择。不能把这些条件去掉后合并成通用门槛，具体规范性冲突须明确采用范围并保留未决项。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "plain_read可读原材料结构和两张工作卡；knowledge_service_office_proposal_draft仅用于知识辅助、客服辅助或办公改造的内部讨论稿，完整读三场景范围适配及其方案比较/澄清/价值依赖。",
+          "new": "知识辅助、客服辅助或办公改造的内部讨论稿，应结合相应任务的范围、方案比较、澄清与价值条件使用工作卡。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "这是完整售前材料的原示范指令",
+          "new": "这是完整售前材料的示范指令",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "以下保留原方案表达方法的100分量表",
+          "new": "以下提供完整方案表达的100分量表",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 正式客户方案的完整审阅方法\n",
+          "new": "### 小改动保护已经有效的判断\n\n**沿用本篇合成练习。** 人数从12改为15后，容量14的Y不再满足人数，差1人；不能只换标题仍写可安排。应同步摘要、方案图、资源候选、相关时点与待确认项，保留其他未受影响的事实和有效证据。人数修改本身不产生预约或通知权限。\n\n评分用于审阅表达，85分以上仍须没有适用阻断项。评分高但客户事实错误、关键范围未获支持或自动动作无权，不能作为正式方案发送；可在明确限制下继续内部修改。当前事实足够的局部改稿可直接完成，不为填满18页要求客户重做全套诊断。\n\n## 正式客户方案的完整审阅方法\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "7780326be30601067ae2d18d1e90d1d745b11fbb91144aea52416ca23d832fa5",
+      "after_lines": 528,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    }
+  ],
+  "limitations": "Owner self-review, not independent Review. Original archives, pending A/B/C choices, customer records and external accounts untouched.",
+  "owner_self_review": {
+    "full_originals_read": 4,
+    "final_substantive_diffs_read": 4,
+    "post_edit_corrections": 2,
+    "limitations": "Owner review only; operation identity clarification verified before checks, no independent Review or real deployment."
+  },
+  "source_verification": [
+    {
+      "purpose": "Restore ordinary-Web application scope and exclusions from the preserved D12 source introduction; not claim historical configurations are current or executed.",
+      "path": "/Users/code/zhishiku1.0/business_knowledge/enterprise_ai_work/review_snapshots/b3o-0.1.0/知识体系/50_动态参考/Web交付来源/腾讯云Web交付手册原稿范围与证据日期.md",
+      "sha256": "ecb2bbb61663c23648ef516f361952ee2e9dedc7f1633bd6262520aad64f34d4",
+      "read": "Full scope-reference file, not full 1342-line engineering handbook."
+    }
+  ],
+  "source_limitations": [
+    "The two current input packs do not include the full historical Nginx/configuration/scripts referenced by the Web introduction. Exact former text and pointers retained here; local zhishiku1.0 preserves historical source fragments, but no whole historical handbook recovery or current technical/legal validation is claimed."
+  ],
+  "checks": {
+    "command": "python3 .runtime/check_content_batch32.py",
+    "result": "PASS",
+    "documents": [
+      {
+        "path": "knowledge-source/current/培训与专业详解/文件成果、计算、核对与受控修改.md",
+        "sha256": "854bbe3a3f12f9c1d861d824d2357cf7294173c02c360c33eb3b839aafc2eabd",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 4,
+        "edit_records": 3
+      },
+      {
+        "path": "knowledge-source/current/培训与专业详解/持续运行、事故、接管与退出.md",
+        "sha256": "6a8d4a7ddcd1fc436ef7d43b35205eb7595b358141dfa881bf882abc3213b682",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 6,
+        "edit_records": 8
+      },
+      {
+        "path": "knowledge-source/current/框架正文/企业Web应用与专业交付材料.md",
+        "sha256": "c25d3e99aefe2831464f234ba18b9ff55394aeb20d316e458733ab0c59f25e22",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 9,
+        "edit_records": 13
+      },
+      {
+        "path": "knowledge-source/current/框架正文/客户材料：从诊断证据到方案、案例与工作卡.md",
+        "sha256": "7780326be30601067ae2d18d1e90d1d745b11fbb91144aea52416ca23d832fa5",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 17,
+        "edit_records": 12
+      }
+    ],
+    "calculations": {
+      "原数量应有总额": {
+        "computed": 120,
+        "stated_in_text": 120
+      },
+      "变化后应有总额": {
+        "computed": 96,
+        "stated_in_text": 96
+      },
+      "两次输入差额": {
+        "computed": 24,
+        "stated_in_text": 24
+      },
+      "运行状态无遗漏": {
+        "computed": 100,
+        "stated_in_text": 100
+      },
+      "未知组核明后完整": {
+        "computed": 10,
+        "stated_in_text": 10
+      },
+      "核明后成功": {
+        "computed": 74,
+        "stated_in_text": 74
+      },
+      "核明后待处理": {
+        "computed": 26,
+        "stated_in_text": 26
+      },
+      "合成房间人数缺口": {
+        "computed": 1,
+        "stated_in_text": 1
+      },
+      "完整方案审阅量表总分": {
+        "computed": 100,
+        "stated_in_text": 100
+      }
+    },
+    "limitations": "Source preservation, structure, Owner semantic self-review; not independent Review, actual customer results or retrieval-quality evidence."
+  }
+}

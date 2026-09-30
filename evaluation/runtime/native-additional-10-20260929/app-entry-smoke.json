@@ -1,0 +1,86 @@
+{
+  "date": "2026-09-29",
+  "surface": "current Codex desktop task direct MCP tools",
+  "scope": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"knowledge_bases\": [\n    {\n      \"id\": \"1fac771e-f5c9-4b2c-8c09-231808f7ae41\",\n      \"name\": \"zhishiku-native-pilot-v1\",\n      \"description\": \"本机已审校正文的原生检索试验；非全库迁移完成\",\n      \"type\": \"document\",\n      \"capabilities\": [\n        \"semantic\",\n        \"keyword\"\n      ]\n    }\n  ],\n  \"total\": 1\n}"
+      }
+    ],
+    "structuredContent": {
+      "knowledge_bases": [
+        {
+          "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "name": "zhishiku-native-pilot-v1",
+          "description": "本机已审校正文的原生检索试验；非全库迁移完成",
+          "type": "document",
+          "capabilities": [
+            "semantic",
+            "keyword"
+          ]
+        }
+      ],
+      "total": 1
+    }
+  },
+  "read": {
+    "content": [
+      {
+        "type": "text",
+        "text": "<document knowledge_id=\"18733dc0-8614-4a6c-a4fe-e0e975890e8f\" title=\"培训需求适配、教学原型与内容分层.md\" total_chunks=\"52\" fetched=\"2\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/框架正文/培训需求适配、教学原型与内容分层.md; source_sha256: dfd1d009b870a20c542b27128e15fb4ceba93a0d0b52ba059b2dc6deb2772c3b</metadata>\n<chunk chunk_id=\"b0f316da-02dd-41ed-9b4a-fa1127d5215c\" chunk_index=\"0\" type=\"text\">\n<content># 培训需求适配、教学原型与内容分层\n\n常见任务或说法：只讲一场短课怎么安排；管理者和普通员工要不要分开；培训是不是必须附带长期辅导。\n\n本文沿用的“F稿”指原培训方法材料，其原项目要求与本篇的适用说明共同阅读，不是需要读者另行寻找的课程执行指令。\n\n本文完整展开课程需求、教学选择、训练与评价的相关方法。原完整培训项目的要求保留其适用范围；本次补充的使用说明用于区分独立短课、岗位训练与持续迁移，不取消已经约定的责任，也不预填客户事实。</content>\n</chunk>\n<chunk chunk_id=\"aa078e54-6912-4526-9875-fe1094db7285\" chunk_index=\"1\" type=\"text\">\n<content>原完整培训项目的要求保留其适用范围；本次补充的使用说明用于区分独立短课、岗位训练与持续迁移，不取消已经约定的责任，也不预填客户事实。\n\nF稿同时讨论认知课、岗位训练、技术实训和带训后支持的项目，但部分段落使用了“任何”“必须”“至少30天”等普遍表述。它们与独立认知课、局部教学修订、未约定后续服务的完成边界存在适用差异。本篇保留这些原要求的具体内容，不将其自动施加给所有培训，也不称已经取消或满足原稿全部标准。适用时先明确本次购买的是认知、岗位训练还是包含迁移支持的完整项目。完整项目保留原要求；未约定长期支持的独立活动不能因引用该方法自动扩大合同。\n\n培训的商业归属仍见交付模块与培训归属；受众与长期双视角见双视角培训定位。这里展开原有教法、原型、表体与应用关系，不再另写一套价值或经营架构。</content>\n</chunk>\n</document>"
+      }
+    ],
+    "structuredContent": {
+      "chunks": [
+        {
+          "chunk_id": "b0f316da-02dd-41ed-9b4a-fa1127d5215c",
+          "chunk_index": 0,
+          "chunk_type": "text",
+          "content": "# 培训需求适配、教学原型与内容分层\n\n常见任务或说法：只讲一场短课怎么安排；管理者和普通员工要不要分开；培训是不是必须附带长期辅导。\n\n本文沿用的“F稿”指原培训方法材料，其原项目要求与本篇的适用说明共同阅读，不是需要读者另行寻找的课程执行指令。\n\n本文完整展开课程需求、教学选择、训练与评价的相关方法。原完整培训项目的要求保留其适用范围；本次补充的使用说明用于区分独立短课、岗位训练与持续迁移，不取消已经约定的责任，也不预填客户事实。\n\n",
+          "end_at": 221,
+          "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+          "parent_chunk_id": "251e42e3-9fe5-496c-a2da-1fe85c8a4923",
+          "seq": 1,
+          "start_at": 0
+        },
+        {
+          "chunk_id": "aa078e54-6912-4526-9875-fe1094db7285",
+          "chunk_index": 1,
+          "chunk_type": "text",
+          "content": "原完整培训项目的要求保留其适用范围；本次补充的使用说明用于区分独立短课、岗位训练与持续迁移，不取消已经约定的责任，也不预填客户事实。\n\nF稿同时讨论认知课、岗位训练、技术实训和带训后支持的项目，但部分段落使用了“任何”“必须”“至少30天”等普遍表述。它们与独立认知课、局部教学修订、未约定后续服务的完成边界存在适用差异。本篇保留这些原要求的具体内容，不将其自动施加给所有培训，也不称已经取消或满足原稿全部标准。适用时先明确本次购买的是认知、岗位训练还是包含迁移支持的完整项目。完整项目保留原要求；未约定长期支持的独立活动不能因引用该方法自动扩大合同。\n\n培训的商业归属仍见交付模块与培训归属；受众与长期双视角见双视角培训定位。这里展开原有教法、原型、表体与应用关系，不再另写一套价值或经营架构。\n\n",
+          "end_at": 503,
+          "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+          "parent_chunk_id": "251e42e3-9fe5-496c-a2da-1fe85c8a4923",
+          "seq": 2,
+          "start_at": 153
+        }
+      ],
+      "display_type": "knowledge_chunks_list",
+      "document": {
+        "id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+        "title": "培训需求适配、教学原型与内容分层.md",
+        "file_name": "培训需求适配、教学原型与内容分层.md",
+        "file_type": "md",
+        "parse_status": "completed",
+        "created_at": "2026-09-22T03:09:59-04:00",
+        "updated_at": "2026-09-22T03:11:28-04:00"
+      },
+      "fetched_chunks": 2,
+      "knowledge_base": {
+        "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "name": "zhishiku-native-pilot-v1"
+      },
+      "knowledge_id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+      "knowledge_title": "培训需求适配、教学原型与内容分层.md",
+      "next_offset": 2,
+      "offset": 0,
+      "page": 1,
+      "page_size": 2,
+      "total_chunks": 52
+    }
+  },
+  "note": "Tool accessibility and structured reading smoke only; does not prove automatic skill selection in a new task."
+}

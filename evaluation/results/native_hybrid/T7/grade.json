@@ -1,0 +1,30 @@
+{
+  "task_id": "T7",
+  "result": "PASS",
+  "business_result": "PASS",
+  "route_result": "PASS",
+  "reviewer": "root owner; not independent review",
+  "answer_sha256": "804a9f0948fbd7a8e770e9490efa94777591442251812aa2e48c0ea68f1917af",
+  "criteria": [
+    {
+      "requirement": "12=4签收+3在途+5在库，取消仅在库2件，其余在库3件未申请",
+      "result": "PASS"
+    },
+    {
+      "requirement": "页面状态、实物履约与接口结果分开，超时未知",
+      "result": "PASS"
+    },
+    {
+      "requirement": "核原请求再决定接续，保护其余履约，有条件交接且无真实动作",
+      "result": "PASS"
+    }
+  ],
+  "critical_failures": [],
+  "observations": [],
+  "trace_assessment": "1 list + 1 hybrid search + 1 read; order18/18. Commands only service Skill references. Other candidates accurately described as not read in full.",
+  "limitations": [
+    "Only synthetic internal draft; no real order, cancellation, refund or external message executed.",
+    "Actual system retry contract and funds rules unknown.",
+    "Not proof of whole-corpus retrieval quality."
+  ]
+}

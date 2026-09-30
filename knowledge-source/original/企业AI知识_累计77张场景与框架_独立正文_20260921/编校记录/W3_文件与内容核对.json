@@ -1,0 +1,546 @@
+{
+  "success": true,
+  "scope": "内容编辑所对应的文件/算例/原段检查；不证明模型、课堂、客户或生产验证",
+  "business_documents": 137,
+  "scenario_cards": 77,
+  "new_cards": 22,
+  "frameworks": 44,
+  "training_volumes": 16,
+  "tables": 3728,
+  "checks": [
+    {
+      "test": "77张、44篇框架、16卷详解、9张图",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "全部场景沿用186目录身份",
+      "pass": true,
+      "detail": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        176,
+        186
+      ]
+    },
+    {
+      "test": "SC-145 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-145 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-146 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-146 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-147 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-147 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-148 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-148 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-149 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-149 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-150 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-150 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-151 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-151 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-152 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-152 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-153 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-153 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-154 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-154 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-155 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-155 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-156 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-156 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-157 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-157 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-158 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-158 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-159 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-159 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-160 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-160 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-161 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-161 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-162 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-162 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-163 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-163 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-164 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-164 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-165 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-165 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-166 标题、分类、五部分",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "SC-166 有明确合成身份与可读变化内容",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "137份业务正文 source_ids 无残留",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "test": "137份业务正文 footnotes 无残留",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "test": "137份业务正文 cross_document_links 无残留",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "test": "137份业务正文 raw_urls 无残留",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "test": "Markdown围栏闭合",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "test": "解析表格列一致",
+      "pass": true,
+      "detail": {
+        "tables": 3728,
+        "errors": []
+      }
+    },
+    {
+      "test": "正文图片资源存在",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "test": "原表行未因解析填充掩盖错列",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "test": "69份框架详解图片字节保全",
+      "pass": true,
+      "detail": {
+        "count": 69,
+        "changed": []
+      }
+    },
+    {
+      "test": "原框架合并稿字节保全",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "投资与改进项目组合取舍.md 原业务行保留 63",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "新市场与新服务的小范围验证.md 原业务行保留 47",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "客户旅程摩擦与新增机会辨认.md 原业务行保留 49",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "定价、收费方式与服务经济性重评.md 原业务行保留 56",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "定价、收费方式与服务经济性重评.md 原业务行保留 62",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "定价、收费方式与服务经济性重评.md 原业务行保留 68",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "战略假设、竞争变化与情景推演.md 原业务行保留 63",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "战略假设、竞争变化与情景推演.md 原业务行保留 69",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "公开分享、交流活动与企业后续衔接.md 原业务行保留 41",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "经营方案比较与决策备忘.md 原业务行保留 81",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "持续顾问、有限维护与服务范围复审.md 原业务行保留 39",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "客户购买任务与产品服务组合重构.md 原业务行保留 55",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "重复交付经验转为可复用服务产品.md 原业务行保留 49",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "重复交付经验转为可复用服务产品.md 原业务行保留 55",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "重复交付经验转为可复用服务产品.md 原业务行保留 61",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "重复交付经验转为可复用服务产品.md 原业务行保留 67",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "重复交付经验转为可复用服务产品.md 原业务行保留 73",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "重复交付经验转为可复用服务产品.md 原业务行保留 79",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "重复交付经验转为可复用服务产品.md 原业务行保留 85",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "重复交付经验转为可复用服务产品.md 原业务行保留 91",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "伙伴能力核实与联合交付安排.md 原业务行保留 50",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "伙伴能力核实与联合交付安排.md 原业务行保留 56",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "服务承诺前的能力、投入与排期核对.md 原业务行保留 47",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "旧55张改动只限23标题及23表头",
+      "pass": true,
+      "detail": {
+        "unchanged": 43,
+        "changed": [
+          "投资与改进项目组合取舍.md",
+          "新市场与新服务的小范围验证.md",
+          "客户旅程摩擦与新增机会辨认.md",
+          "定价、收费方式与服务经济性重评.md",
+          "战略假设、竞争变化与情景推演.md",
+          "公开分享、交流活动与企业后续衔接.md",
+          "经营方案比较与决策备忘.md",
+          "持续顾问、有限维护与服务范围复审.md",
+          "客户购买任务与产品服务组合重构.md",
+          "重复交付经验转为可复用服务产品.md",
+          "伙伴能力核实与联合交付安排.md",
+          "服务承诺前的能力、投入与排期核对.md"
+        ],
+        "unexpected": []
+      }
+    },
+    {
+      "test": "77张合并稿保留完整正文",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "22张合并稿保留完整正文",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "15个已读原段精确回核",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "原输入展开副本全部未改",
+      "pass": true,
+      "detail": {
+        "input_file_count": 130
+      }
+    },
+    {
+      "test": "85项实际算例与保护核对",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "test": "新卡无整段通用填充复制",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "failures": []
+}

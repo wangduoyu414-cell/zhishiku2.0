@@ -1,0 +1,562 @@
+{
+  "batch": 31,
+  "status": "CONTENT_REVIEWED_REGISTER_UPDATED",
+  "scope": "Six decision, technical boundary, risk review, dual-track training, service-scope and joint training delivery articles.",
+  "files": [
+    {
+      "path": "knowledge-source/current/框架正文/决策、政策与条件化决策产品.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/决策、政策与条件化决策产品.md",
+      "before_sha256": "d2a5ed329493a61b883dd9e5cc0e5f96635dce0755ba96bcc98261e86b157a19",
+      "before_lines": 140,
+      "edits": [
+        {
+          "old": "# 决策、政策与条件化决策产品\n",
+          "new": "# 决策、政策与条件化决策产品\n\n常见任务或说法：AI审批后执行就能付款吗；A2和L2是不是同一等级；一次翻译需要决策产品吗。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "这是原文重整阅读本，不是新场景卡、当前客户事实或已启用的系统规则。下文来源正文保留原词、数字、规范强度及适用限制；本次新增说明与来源正文分开。原章节号用于对读，末尾给出当前文件入口。\n\n",
+          "new": "",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原文明确：一次性研究",
+          "new": "一次性研究",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "> 适用差异：决策权A0—A3不是本项目动作工具的授权。原文提及另一责任域的L0—L4，其完整定义不在本篇；仅凭代号不能决定当前动作。",
+          "new": "> 使用边界：决策权A0—A3不直接产生工具授权；L0—L4分别是查询、建议、预填、写入、高风险动作。查询仍需权限；预填由用户确认后提交；写入需相应审批、日志和回退；付款、签约、改价、录用等高风险动作需专项评估，不能因AI能够提出建议就自动执行。两个分级须结合对象、范围和实际动作判断。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 与上述适用条件一起使用的完整表体\n",
+          "new": "### 不同编号不能代替具体动作判断\n\n**合成情境。** AI生成付款建议属于建议工作，即使流程定义了A2审批后执行，也不能仅凭这个编号发起付款。应分别核建议、审批和付款动作的对象、金额、当前依据与执行权限；决定不付款同样是有效结果。普通翻译或单次资料摘要可直接交付，无须先建决策产品卡。\n\n## 与上述适用条件一起使用的完整表体\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "310d5b17b83c1e133c3ac7907a1dac811384bc5b31621c5fb904e8c245cfb8be",
+      "after_lines": 144,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/框架正文/技术机制与Agent运行边界.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/技术机制与Agent运行边界.md",
+      "before_sha256": "621502e0f26908f69d8bb2ae6b244f7862516a12e112496eb3c30fafbfe0fc81",
+      "before_lines": 123,
+      "edits": [
+        {
+          "old": "# 技术机制与Agent运行边界\n",
+          "new": "# 技术机制与Agent运行边界\n\n常见任务或说法：检索知识Skill和Agent各做什么；一个报价核对是否要建平台；规则藏在提示词里行不行。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "这是原文重整阅读本，不是新场景卡、当前客户事实或已启用的系统规则。下文来源正文保留原词、数字、规范强度及适用限制；本次新增说明与来源正文分开。原章节号用于对读，末尾给出当前文件入口。\n\n",
+          "new": "",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "这里是业务设计参考，不代表当前WeKnora功能已经连接。",
+          "new": "工具是否可用、实际权限与部署状态要在目标环境核实，方法表不证明功能已经接通。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "> 适用差异：本篇在帮助设计客户的业务能力，并不意味着本知识服务要自建决策平台、控制面或第二套Agent系统。这里列出的控制也不证明实际部署已通过。",
+          "new": "> 使用边界：先解决客户当前的业务问题。可由现有系统满足的控制不要求另建决策平台、控制面或Agent系统；列出控制项不证明实际部署已通过。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 仅在采用Agent时使用的完整填写模板\n",
+          "new": "### 检索、工作方法与执行怎样分工\n\n知识保存可引用的判断依据、条件、例外与完整示例；Skill组织当前任务的方法、所需证据和检查方式；Agent结合当前材料完成工作，并在实际许可内使用工具。一次检索未命中不能推断规则不存在，多条命中也不代表更多独立证据；有疑义时读取必要上下文，再说明证据支持到哪里。\n\n**合成情境。** 核对报价只缺一个已有效的计价规则时，优先取得该规则及适用对象、复算差异并交付结果；无需因此采购平台、再造工作流或扩大数据连接。\n\n## 仅在采用Agent时使用的完整填写模板\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "d6209118a57c78456239a425a0534327a5730d42c67293212fe6fa9e2ce03854",
+      "after_lines": 129,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/框架正文/风险分级、生产就绪与架构评审.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/风险分级、生产就绪与架构评审.md",
+      "before_sha256": "23a8c3251c4135dbb4feb17d6c9ef3efed814e140fe409f84260f469297972b8",
+      "before_lines": 193,
+      "edits": [
+        {
+          "old": "# 风险分级、生产就绪与架构评审\n",
+          "new": "# 风险分级、生产就绪与架构评审\n\n常见任务或说法：只做离线研究是否也要过生产门槛；生产八项七项和PoC六项怎么用；试验通过能直接写客户系统吗。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "这是原文重整阅读本，不是新场景卡、当前客户事实或已启用的系统规则。下文来源正文保留原词、数字、规范强度及适用限制；本次新增说明与来源正文分开。原章节号用于对读，末尾给出当前文件入口。\n\n",
+          "new": "",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "> 适用说明：把风险、生产就绪、运行控制与原架构评审放在一起。八项生产就绪检查与首批七项生产准入来自不同知识结构，不能因数量相近就互相替代。原评审含面向较完整经营改造的提问，需与原稿允许研究、非财务服务及低风险局部工作的段落对读。",
+          "new": "> 适用说明：风险、生产就绪、运行控制与架构评审按当前工作的用途选用。八项生产就绪检查、生产七项准入、PoC六道硬门和S/C/W价值判断各自解决不同问题，不因数量相近就互相替代；研究、非财务服务及低风险局部工作不必完成全企业改造。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "> 适用差异：原八项生产就绪应按其生产用途阅读。首批七项准入、其他来源的PoC条件和S/C/W的G0—G8分别保留，不合计成“统一必过项数”。",
+          "new": "> 使用边界：八项检查用于生产就绪，七项准入否决条件和PoC六道硬门与本篇相应替代路线一起使用。S/C/W的G0—G8分别核最低充分方案、经营机制、责任与决策权、数据真值与权利、工作入口与采用、基线测试与验收、风险可逆与人工边界、价值捕获、运营接管与退出，不合计成“统一必过项数”。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "编制说明：本文件基于用户提供的既有讨论材料进行结构化重构，用于企业AI转型的通用分析与设计参考；不构成特定行业、法律、财务或技术实施意见。",
+          "new": "使用范围：这些方法用于企业AI分析与设计，具体行业、专业判断与实施仍需相应证据和责任。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "> 适用差异：原13.1与快速检查中的决策、财务、共享能力等提问较宽。原6.3、10.1、11章及14.6又明确了研究、非财务、局部工作和未用Agent时的条件。使用时不得删掉这些限制，把本清单升级成任何咨询都须完成的门槛。",
+          "new": "> 使用边界：架构与快速检查的完整清单面向相应的经营改造。一次性研究可验收证据与选项；非财务服务可验收使用、质量与风险；局部工作围绕本次结果；未使用Agent不要求Agent专属材料。不得把决策产品、财务收益或共享平台变成任何咨询的门槛。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 快速检查清单\n",
+          "new": "### 评审深度跟随所作承诺\n\n价值五道门依次区分发现价值、验证价值、执行动作、财务实现与持续保持，适用于所声明的价值类型；知识服务未承诺财务收益时，仍核使用、质量、风险与持续性。八类结构性价值差分别为目标差、观测与语义差、经济机制差、决策与时点差、资源配置差、协同与边界差、执行与控制差、学习与创新差，辨认与当前问题有关的差距即可，不要求每次证明八项俱全。\n\n**合成情境。** 用获准的合成材料比较两份研究提纲，可以检查依据、逻辑、限制与可用结果，不需要生产负责人、真实系统回滚演练或财务ROI；若下一步要自动改客户状态，则另核真实数据、权限、测试、回退与接管，不能沿用提纲试验的通过记录。\n\n## 快速检查清单\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "abfcb054e1436be309f3c68b5d6b8460f070ab2df3ade47e694ba7f7b334758e",
+      "after_lines": 199,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/框架正文/双视角培训定位、学习目标与课程裁剪.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/双视角培训定位、学习目标与课程裁剪.md",
+      "before_sha256": "9527d014c22cbf5cff4e637b787b6f0626354c3e978538613c1b7b481b3b3c72",
+      "before_lines": 144,
+      "edits": [
+        {
+          "old": "# 双视角培训定位、学习目标与课程裁剪\n",
+          "new": "# 双视角培训定位、学习目标与课程裁剪\n\n常见任务或说法：九十分钟公开课能否独立结束；老板亲自做材料上哪类课；十六小时和十二小时必须一起买吗。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "本篇从《AI双视角培训大纲：专业认知与前沿案例融合版》（2026年9月18日）提取长期课程设计方法。它补充已有培训与采用知识，不替代旧培训母稿及其完整参考，不把本稿所有选课和时长变成其他培训的统一硬门。本篇直接列出学习目标、课程裁剪与评价安排；练习的合成身份和完整课程的服务范围分别说明。",
+          "new": "本篇说明双视角课程的学习目标、课程裁剪与评价安排。课程选项和时长按当前目标采用，不自动成为其他培训的统一门槛；完整教案还需相应材料、示范、练习、变式与评价。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "依据：阅读说明、使用者方案、管理者方案、C4。\n\n",
+          "new": "",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "依据：B2专业概念深度。\n\n",
+          "new": "",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "依据：C1、C3—C4。\n\n",
+          "new": "",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原课程采用",
+          "new": "课程采用",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "本表是对原教学动作的编辑组织，不新增所有课程必填字段。",
+          "new": "这些环节按目标选用，不是所有课程必填字段。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "使用者原路线是",
+          "new": "使用者路线是",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "管理者原路线是",
+          "new": "管理者路线是",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原版共有37个主单元、25个概念型单元和12个案例型单元。这个数是该版课程结构，不是本项目必须生产37篇框架或37张卡的数量，也不是12份独立效果研究。完整编号在原参考中保留，后续选课允许按目标裁剪。",
+          "new": "完整课程结构为37个主单元，其中25个概念型单元、12个案例型单元。37是课程组织数量，不是37篇知识框架或37张场景卡的生产目标，12个案例也不是12份独立效果研究。选课允许按目标裁剪。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原稿将专业内容分成四种深度",
+          "new": "专业内容分成四种深度",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原课程使用者完整训练建议",
+          "new": "使用者完整训练建议",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原90分钟公开课",
+          "new": "90分钟公开课",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "下面保留原排课含义",
+          "new": "示例安排如下",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "混合班可沿原稿以使用者主线为主",
+          "new": "混合班可以使用者主线为主",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "这是该稿的混合班建议",
+          "new": "这是混合班建议",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原稿“每主单元只选概念或真实案例之一”的要求，是这版课程控制解释负担的设计选择。",
+          "new": "“每主单元只选概念或真实案例之一”是控制课程解释负担的一种设计选择。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "本篇衔接使用者框架、管理者框架及证据、评价与长期更新。完整旧培训母稿的教学原型、任务规格、提示词、行业课包和案例仍需并入对照，不因本稿更新而删除。",
+          "new": "教学原型、任务规格、提示词、行业课包、案例与评价按实际目标选用；双视角课程不能替代其中所需的完整材料与适用条件。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "固定访谈、案例组合与30天安排是其原设计条件",
+          "new": "固定访谈、案例组合与30天安排是相应完整训练项目的设计条件",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "它只是本稿选取的代表节点",
+          "new": "它只是选取的代表节点",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 相关教法与适用差异\n",
+          "new": "### 排课数量与培训结果分别核\n\n25个概念单元加12个案例单元为37个主单元。使用者公开版20＋20＋35＋15＝90分钟，管理者公开版20＋25＋25＋20＝90分钟；完整班16小时和12小时合计28小时，只在同一人实际选择两套完整课程时才形成其学习投入，不能默认打包。\n\n**合成安排。** 一场90分钟协会公开课，可以交一个可用判断或尝试及自助迁移说明并正常结束；不能以未购买30天支持认定未交付，也不能把参加活动当成后续联系授权。若双方已经约定支持，则按约完成相应责任。\n\n## 相关教法与适用差异\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "1c668912fd87d20f5009bc5b9772ac469cc595abe91cb2d3b7cadd87a324d505",
+      "after_lines": 146,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/框架正文/交付模块、培训归属与完成程度.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/交付模块、培训归属与完成程度.md",
+      "before_sha256": "a35c010da85a873a62b0517173482e1f2d27e8b2da0df30ddf634fcdc449fc70",
+      "before_lines": 329,
+      "edits": [
+        {
+          "old": "# 交付模块、培训归属与完成程度\n",
+          "new": "# 交付模块、培训归属与完成程度\n\n常见任务或说法：上线培训已经包含还要另收费吗；岗位培训与系统交接怎么区分；模块名称不同是否同一范围。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "**表名提示：** 本篇原“方案能力转译表”是“模块组合与重复计费检查”；方案材料中的方案能力转译表是“方案能力转译卡”。后续引用须同时写完整标题，不只写编号。",
+          "new": "**表格用途：** “模块组合与重复计费检查”核服务范围和费用是否重复；“方案能力转译卡”核业务需求与拟提供能力的对应。两者不能只凭简称混用。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "> 新版阅读提示：原定义、类型、S/C/W、指标、人工边界与来源继续保留。新增问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "new": "> 使用范围：服务判断区分定义、适用条件、证据和责任。初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "occurrences": 3,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "本节由模块目录的 `call_instruction` 派生，不单独编辑；必要边界随正文一起读取。\n\n",
+          "new": "",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "、三、四",
+          "new": "、“AI增强型工作流改造”、“原生AI系统与专用能力建设”",
+          "occurrences": 3,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "、四",
+          "new": "、“原生AI系统与专用能力建设”",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "和四",
+          "new": "和“原生AI系统与专用能力建设”",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "或四",
+          "new": "或“原生AI系统与专用能力建设”",
+          "occurrences": 3,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 业务审阅补充：八类工作完成标准\n",
+          "new": "### 模块别名与实际范围要一起读\n\n“路线评估与策略咨询”对应企业AI价值评估与改造规划；“岗位工具融入与能力转移”对应工具部署、岗位培训与应用增效；“AI增强型工作流改造”对应现有体系工作流改造；“原生AI系统与专用能力建设”对应垂直业务深度定制；“持续升级与运营维护”对应持续价值运营。名称方便表达，具体购买结果、客户投入、排除项和支持窗口以本篇完整范围卡判断，不能凭名称扩大承诺。\n\n**合成组合。** 一个工作流项目已包含指定用户的上线培训，不能再把同一培训作为岗位课程收费。客户新增另一部门的独立岗位能力训练时，单独列受众、任务和验收，检查共用准备是否重复，并明确原项目仍负责的上线交接；新增培训不会自动变成全年托管。\n\n## 业务审阅补充：八类工作完成标准\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "a07d6d3d4ad07f1c484eb903457836188167dcf36bf9f8c0cde9314817cc8c8c",
+      "after_lines": 333,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/培训与专业详解/培训产品、商业范围与联合交付.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/培训产品、商业范围与联合交付.md",
+      "before_sha256": "592d8c15a0e20ebf5d9c8acbe5784fc74b60f63bcada577eeb40bc39d0f52834",
+      "before_lines": 315,
+      "edits": [
+        {
+          "old": "# 培训产品、商业范围与联合交付\n",
+          "new": "# 培训产品、商业范围与联合交付\n\n常见任务或说法：培训后要求自动发消息算答疑吗；联合交付谁最终批准；认知课需不需要承诺三十天效果。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "**编排提示（不是对原文的改写）：**这里是原反模式诊断表；其中“三个入口”的简化不替代既有五类交付与培训归属，也不取消独立内容研究。",
+          "new": "使用范围：反模式表中的“轻诊断、培训工作坊、标准PoC”是简化客户下一步的服务入口；后文三类培训产品是课程入口。两组都不替代五类交付的范围和培训归属，也不取消独立内容研究。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "**编排提示（不是对原文的改写）：**原成果链用于支持后续选择，培训、PoC、生产不是必经升级路线。未进入PoC可以是有效结果；后续实施和资料接入须另有范围与许可。",
+          "new": "使用范围：成果链支持后续选择，培训、PoC、生产不是必经升级路线。未进入PoC可以是有效结果；后续实施和资料接入须另有范围与许可。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "统一产品链路：",
+          "new": "完整训练与采用支持项目的产品链路：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "企业客户购买的不是一组AI知识点，而是一次降低不确定性的组织动作。培训产品至少要交付四类结果：共同语言、真实任务能力、场景候选与边界、下一步试点决定。只有课件、签到和满意度，没有岗位成果、责任人和下一动作，不构成完整企业培训交付。",
+          "new": "企业培训应按所购买的结果组织。完整训练与采用支持产品至少交付四类结果：共同语言、真实任务能力、场景候选与边界、下一步试点决定；该决定可以是不进入试点。只有课件、签到和满意度，没有岗位成果、责任人和下一动作，不构成这一完整训练交付。独立认知课则按其约定学习目标验收，不能为凑四类结果凭空承诺岗位迁移或实施。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "### 工作坊的交付对象不是“听懂”，而是可推进的客户资产\n",
+          "new": "### 联合交付把同一行里的不同决定拆开\n\n责任矩阵中的多个A/R不能被理解为所有人对同一决定都有最终批准权。需求与范围中，服务方负责其可提供的范围和交付承诺，客户负责内部需求与采购确认；专业内容与客户采用、成果准备与客户验收也分别落实到有权者。对实际重叠的决定，明确最终负责人及冲突升级方式后再承诺，不依赖“大家共同负责”。\n\n**合成变化。** 培训结束后客户要求把练习直接接入系统并自动发送，须另核范围、当前产品能力、材料用途、动作权限与支持责任。可以保留已经验收的培训成果，同时将新增系统工作列为待评估，不能把新工程藏入30天答疑，也不能用新增需求取消已约定的答疑。\n\n### 工作坊的交付对象不是“听懂”，而是可推进的客户资产\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "ef7c18019e34aa49cfbd0600f05b4d11b3bf2037f2a6b39128ff2356740b12ff",
+      "after_lines": 323,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    }
+  ],
+  "limitations": "Owner self-review, not independent Review. Original archives, pending A/B/C choices, customer records and external accounts untouched.",
+  "owner_self_review": {
+    "full_originals_read": 6,
+    "final_substantive_diffs_read": 6,
+    "post_edit_corrections": 0,
+    "limitations": "Owner semantic review, not independent Review or actual customer adoption."
+  },
+  "source_verification": [
+    {
+      "path": "knowledge-source/current/培训与专业详解/权限、风险、人工确认与动作控制.md",
+      "sha256": "a092c873e20ce92aa998d9dca2f3de5696566b14b47c08ce0ecbc3418284eb3f",
+      "section_read": "L0—L4定义 1–32"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/价值机制、价值验证与收益归属.md",
+      "sha256": "12d2d509d6b0743b25b942400f7188df452c82727d76f16ee127534ffd19d96e",
+      "section_read": "价值实现五道门 63–73"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/结构性价值差与问题识别.md",
+      "sha256": "5da11e8644dab4e4fb122abec6fc8f6c80ef544d009374c52e9bb677149e10a7",
+      "section_read": "八类差定义 1–60"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/短期价值、长期积累与待观察.md",
+      "sha256": "f45788fe5447199fc6358d2c5b3c18cf2a99ed8ee5c5a984acfb6000c535c6b1",
+      "section_read": "G0—G8定义 27–41"
+    }
+  ],
+  "business_scope_basis": {
+    "training_product_clarification": "Same article allows contractual acceptance of first two or three layers; independent cognition product explicitly excludes system access and business-value promises; reviewed dual-track course separately permits independent public classes. Full training deliverables, chain, durations and support obligations retained.",
+    "joint_delivery": "Original RACI matrix retained; separates providers delivery promise from customer internal approval, without assigning actual people or new rights."
+  },
+  "checks": {
+    "command": "python3 .runtime/check_content_batch31.py",
+    "result": "PASS",
+    "documents": [
+      {
+        "path": "knowledge-source/current/框架正文/决策、政策与条件化决策产品.md",
+        "sha256": "310d5b17b83c1e133c3ac7907a1dac811384bc5b31621c5fb904e8c245cfb8be",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 6,
+        "edit_records": 5
+      },
+      {
+        "path": "knowledge-source/current/框架正文/技术机制与Agent运行边界.md",
+        "sha256": "d6209118a57c78456239a425a0534327a5730d42c67293212fe6fa9e2ce03854",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 7,
+        "edit_records": 5
+      },
+      {
+        "path": "knowledge-source/current/框架正文/风险分级、生产就绪与架构评审.md",
+        "sha256": "abfcb054e1436be309f3c68b5d6b8460f070ab2df3ade47e694ba7f7b334758e",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 6,
+        "edit_records": 7
+      },
+      {
+        "path": "knowledge-source/current/框架正文/双视角培训定位、学习目标与课程裁剪.md",
+        "sha256": "1c668912fd87d20f5009bc5b9772ac469cc595abe91cb2d3b7cadd87a324d505",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 8,
+        "edit_records": 21
+      },
+      {
+        "path": "knowledge-source/current/框架正文/交付模块、培训归属与完成程度.md",
+        "sha256": "a07d6d3d4ad07f1c484eb903457836188167dcf36bf9f8c0cde9314817cc8c8c",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 11,
+        "edit_records": 9
+      },
+      {
+        "path": "knowledge-source/current/培训与专业详解/培训产品、商业范围与联合交付.md",
+        "sha256": "ef7c18019e34aa49cfbd0600f05b4d11b3bf2037f2a6b39128ff2356740b12ff",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 9,
+        "edit_records": 6
+      }
+    ],
+    "calculations": {
+      "课程主单元分解": {
+        "computed": 37,
+        "stated_in_text": 37
+      },
+      "使用者公开课分钟合计": {
+        "computed": 90,
+        "stated_in_text": 90
+      },
+      "管理者公开课分钟合计": {
+        "computed": 90,
+        "stated_in_text": 90
+      },
+      "两套完整班自选合计": {
+        "computed": 28,
+        "stated_in_text": 28
+      }
+    },
+    "limitations": "Source preservation, structure, Owner semantic self-review; not independent Review, actual customer results or retrieval-quality evidence."
+  }
+}

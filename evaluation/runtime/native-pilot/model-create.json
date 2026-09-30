@@ -1,0 +1,37 @@
+{
+  "data": {
+    "id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+    "tenant_id": 1,
+    "name": "bge-m3:latest",
+    "display_name": "本机 BGE-M3",
+    "type": "Embedding",
+    "source": "local",
+    "description": "",
+    "parameters": {
+      "base_url": "",
+      "interface_type": "",
+      "embedding_parameters": {
+        "dimension": 1024,
+        "truncate_prompt_tokens": 8192,
+        "supports_dimension_override": false
+      },
+      "parameter_size": "",
+      "provider": "",
+      "supports_vision": false
+    },
+    "is_default": false,
+    "is_builtin": false,
+    "status": "downloading",
+    "created_at": "2026-09-22T07:07:41.102321Z",
+    "updated_at": "2026-09-22T07:07:41.102321Z",
+    "credentials": {
+      "api_key": {
+        "configured": false
+      },
+      "app_secret": {
+        "configured": false
+      }
+    }
+  },
+  "success": true
+}

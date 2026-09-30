@@ -1,0 +1,27 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"knowledge_bases\": [\n    {\n      \"id\": \"1fac771e-f5c9-4b2c-8c09-231808f7ae41\",\n      \"name\": \"zhishiku-native-pilot-v1\",\n      \"description\": \"本机已审校正文的原生检索试验；非全库迁移完成\",\n      \"type\": \"document\",\n      \"capabilities\": [\n        \"semantic\",\n        \"keyword\"\n      ]\n    }\n  ],\n  \"total\": 1\n}"
+      }
+    ],
+    "structuredContent": {
+      "knowledge_bases": [
+        {
+          "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "name": "zhishiku-native-pilot-v1",
+          "description": "本机已审校正文的原生检索试验；非全库迁移完成",
+          "type": "document",
+          "capabilities": [
+            "semantic",
+            "keyword"
+          ]
+        }
+      ],
+      "total": 1
+    }
+  }
+}

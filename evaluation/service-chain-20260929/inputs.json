@@ -1,0 +1,65 @@
+{
+  "scope": "Six pending service-chain documents; archive remains immutable.",
+  "files": [
+    {
+      "path": "knowledge-source/current/场景正文/客户初次沟通与改造机会澄清.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/客户初次沟通与改造机会澄清.md",
+      "before_path": "evaluation/service-chain-20260929/before/knowledge-source/current/场景正文/客户初次沟通与改造机会澄清.md",
+      "before_sha256": "3ff925eeb537de24ddcc1899b145b322b871b90d1b8e94b873d365464e52e2e4",
+      "original_sha256": "3ff925eeb537de24ddcc1899b145b322b871b90d1b8e94b873d365464e52e2e4",
+      "bytes": 27787,
+      "lines": 352,
+      "current_equals_original": true
+    },
+    {
+      "path": "knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/团队能力、证据与可承诺范围.md",
+      "before_path": "evaluation/service-chain-20260929/before/knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md",
+      "before_sha256": "72a2609f563f6feee3827b1b717019b16064c1941eaefe730e5e59620196c8b0",
+      "original_sha256": "72a2609f563f6feee3827b1b717019b16064c1941eaefe730e5e59620196c8b0",
+      "bytes": 17329,
+      "lines": 305,
+      "current_equals_original": true
+    },
+    {
+      "path": "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/免费投入、客户价值与服务经济性.md",
+      "before_path": "evaluation/service-chain-20260929/before/knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md",
+      "before_sha256": "dd4ded7480f4379620118be74b8586cf3f65018cb6e142bdaa5b59fab579261a",
+      "original_sha256": "dd4ded7480f4379620118be74b8586cf3f65018cb6e142bdaa5b59fab579261a",
+      "bytes": 13901,
+      "lines": 198,
+      "current_equals_original": true
+    },
+    {
+      "path": "knowledge-source/current/场景正文/伙伴能力核实与联合交付安排.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/伙伴能力核实与联合交付安排.md",
+      "before_path": "evaluation/service-chain-20260929/before/knowledge-source/current/场景正文/伙伴能力核实与联合交付安排.md",
+      "before_sha256": "7daad655b2d0ef6e94364c81e349db6115d3747c0f1de656ae7e4faea7b54909",
+      "original_sha256": "7daad655b2d0ef6e94364c81e349db6115d3747c0f1de656ae7e4faea7b54909",
+      "bytes": 15643,
+      "lines": 220,
+      "current_equals_original": true
+    },
+    {
+      "path": "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/持续顾问、有限维护与服务范围复审.md",
+      "before_path": "evaluation/service-chain-20260929/before/knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md",
+      "before_sha256": "aa4995b6e643b84f807dd50d4531f4caa14f8b23884a7b5184cd1987b9da3186",
+      "original_sha256": "aa4995b6e643b84f807dd50d4531f4caa14f8b23884a7b5184cd1987b9da3186",
+      "bytes": 38686,
+      "lines": 505,
+      "current_equals_original": true
+    },
+    {
+      "path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "before_path": "evaluation/service-chain-20260929/before/knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "before_sha256": "c5bf4209831d229a4dfe13fe557607115018c62a9981523bd9924d3c96a8d278",
+      "original_sha256": "c5bf4209831d229a4dfe13fe557607115018c62a9981523bd9924d3c96a8d278",
+      "bytes": 26279,
+      "lines": 381,
+      "current_equals_original": true
+    }
+  ]
+}

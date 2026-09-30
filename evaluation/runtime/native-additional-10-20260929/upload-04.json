@@ -1,0 +1,57 @@
+{
+  "source_path": "knowledge-source/current/场景正文/培训环境准备、现场实施与故障应对.md",
+  "snapshot_path": "evaluation/corpora/native-additional-10-20260929/场景正文/培训环境准备、现场实施与故障应对.md",
+  "sha256": "563116bb3c37abda6803323a36d3c21349fb09807f1610b42918439de57347ae",
+  "bytes": 8577,
+  "review_status": "full_text_reviewed_unchanged",
+  "use_status": "reviewed_for_current_reference",
+  "existing_discovery_lines": [],
+  "upload_http_status": 200,
+  "upload_response": {
+    "data": {
+      "id": "c53ded64-1a82-4cc4-8b16-f8896850c2ee",
+      "tenant_id": 1,
+      "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "tags": null,
+      "type": "file",
+      "title": "培训环境准备、现场实施与故障应对.md",
+      "description": "",
+      "source": "",
+      "channel": "api",
+      "parse_status": "pending",
+      "pending_subtasks_count": 0,
+      "summary_status": "none",
+      "enable_status": "disabled",
+      "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+      "file_name": "培训环境准备、现场实施与故障应对.md",
+      "folder_path": "",
+      "file_type": "md",
+      "file_size": 8577,
+      "file_hash": "fa7072a4f9ceb9b411f98986f829fdfd",
+      "file_path": "resource://5zXx6XUw7T5WXSfBuVgqsw",
+      "storage_size": 0,
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/培训环境准备、现场实施与故障应对.md",
+        "source_sha256": "563116bb3c37abda6803323a36d3c21349fb09807f1610b42918439de57347ae"
+      },
+      "custom_metadata": {},
+      "last_faq_import_result": null,
+      "created_at": "2026-09-29T00:20:28.651224-04:00",
+      "updated_at": "2026-09-29T00:20:28.651224-04:00",
+      "processed_at": null,
+      "error_message": "",
+      "deleted_at": null,
+      "knowledge_base_name": ""
+    },
+    "success": true
+  }
+}

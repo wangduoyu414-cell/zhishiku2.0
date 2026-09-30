@@ -1,0 +1,25 @@
+{
+  "attempts": [
+    {
+      "check": "candidate replay and original preservation",
+      "result": "failed",
+      "exit_code": 1,
+      "reason": "Checker used original_path; actual inputs schema uses archive_path. No candidate or source mutation from failed checker.",
+      "followup": "Read inputs schema and use archive_path; preserve first failure."
+    },
+    {
+      "check": "Owner business grade capture",
+      "result": "failed_before_execution",
+      "exit_code": 1,
+      "reason": "Inline Python stdin source failed UTF-8 decoding at line25; root cause not established. No grade or index write occurred.",
+      "followup": "Stored UTF-8 script via apply_patch; decode and compile source bytes before executing."
+    },
+    {
+      "check": "Final reconciliation document links",
+      "result": "failed",
+      "exit_code": 1,
+      "reason": "Checker required every local link to be a file; unchanged original plan has a valid directory link. Explicit stat confirmed existing directory. No knowledge/runtime mutation.",
+      "followup": "Accept existing file or directory targets; numbered line links still require a real file and valid line."
+    }
+  ]
+}

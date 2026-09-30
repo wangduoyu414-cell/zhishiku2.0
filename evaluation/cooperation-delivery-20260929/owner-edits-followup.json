@@ -1,0 +1,14 @@
+{
+  "reason": "Owner raised a new G1 concern after first native check; original retention options were too broadly summarized. Independent bounded recheck agreed both options need explicit restoration.",
+  "edits": [
+    {
+      "path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+      "reason": "Explicitly restore conditional anonymization and future-purpose permission options; retain stop, isolation and no retroactive authorization conditions.",
+      "occurrences": 1,
+      "old": "6. 期限明确：按当前适用的目的、约定及实际保留义务确定范围和期限；到期停止相应用途，删除或采取相称处理。有必要保留的部分隔离限用并说明依据，不自定通用法律期限，也不以事后同意追认既往越权。",
+      "new": "6. 期限明确：按当前适用的目的、约定及实际保留义务确定范围和期限；到期停止相应用途，删除或采取相称处理。有必要保留的部分隔离限用并说明依据，不自定通用法律期限，也不以事后同意追认既往越权。相称处理可包括符合适用条件的匿名化；原许可已到期或不覆盖拟用目的时，可在重新取得覆盖未来用途及期限的有效许可并核实其他适用条件后，再开展该项使用。"
+    }
+  ],
+  "review_agent": "/root/next_batch_inventory",
+  "review_scope": "Original lines99–117 and candidate lines105–123 only; no repeat whole-document review."
+}

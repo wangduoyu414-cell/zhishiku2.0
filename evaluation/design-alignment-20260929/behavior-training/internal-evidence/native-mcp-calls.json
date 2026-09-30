@@ -1,0 +1,24 @@
+{
+  "native_call_count": 0,
+  "calls": [],
+  "document_ids_read": [],
+  "read_scope": "未调用任何原生知识库工具；未读取知识库文档正文。",
+  "metadata_only_discovery": {
+    "method": "筛选 functions.exec 的 ALL_TOOLS 工具元数据",
+    "tool_names": [
+      "mcp__weknora_pilot__list_documents",
+      "mcp__weknora_pilot__list_knowledge_bases",
+      "mcp__weknora_pilot__read_document",
+      "mcp__weknora_pilot__search_knowledge"
+    ],
+    "is_native_mcp_call": false
+  },
+  "not_applicable_fields_without_calls": [
+    "tool_name",
+    "arguments",
+    "returned_document_ids",
+    "offset",
+    "next_offset",
+    "truncated"
+  ]
+}

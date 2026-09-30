@@ -1,0 +1,20 @@
+{
+  "config_file": ".runtime/weknora-build/config/config.yaml",
+  "config_sha256": "a748d14035c31464f1861f2cfc110f4a057832a1ef0159352d8b155dbb1f9fd5",
+  "conversation_config": {
+    "keyword_threshold": 0.3,
+    "embedding_top_k": 30,
+    "vector_threshold": 0.2,
+    "rerank_top_k": 30
+  },
+  "mcp_no_model_reranker": true,
+  "batch_embed_size": 5,
+  "batch_embed_basis": "No process BATCH_EMBED_SIZE override; fixed source batch.go default=5.",
+  "native_query_rewrite_expansion": "MCP passes query directly; conversation chat flags do not mean MCP uses chat rewrite.",
+  "embedding_model_digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+  "storage_backend": {
+    "id": "d98ea120-c162-41ac-90b4-1f7def4ba403",
+    "name": "System LOCAL",
+    "provider": "local"
+  }
+}

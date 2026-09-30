@@ -1,0 +1,491 @@
+{
+  "batch": 23,
+  "status": "CONTENT_REVIEWED_REGISTER_UPDATED",
+  "scope": "Six financial fit, insurance claims, medical administration, care handoff, public service and due diligence articles.",
+  "files": [
+    {
+      "path": "knowledge-source/current/场景正文/金融产品适配、风险披露与销售复核准备.md",
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/金融产品适配、风险披露与销售复核准备.md",
+      "before_sha256": "1aecee0c9c234f0ce6fbc46fd8bc06f5429b51f604a3d85e371e1e936207b37b",
+      "before_lines": 95,
+      "edits": [
+        {
+          "old": "# 金融产品适配、风险披露与销售复核准备\n",
+          "new": "# 金融产品适配、风险披露与销售复核准备\n\n常见任务或说法：两个月要用钱但产品锁定一年；签了风险书算理解了吗；另有闲钱能否直接通过；历史收益如何说明。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "reason": "编写历史留记录，正文保留合成身份和适用限制。",
+          "kind": "editorial"
+        },
+        {
+          "old": "重点核流动性不匹配，不能用高预期收益抵消。",
+          "new": "将本次资金用途、可动用时点、持有或赎回条件及可能费用对应，明确期限与流动性冲突，不能用高预期收益抵消。客户另有资金时核它实际可支配的范围和用途，不把一句“还有钱”当全部条件已满足。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "恢复证据与风险范围。",
+          "new": "回到有效产品说明，保留收益口径、期间、条件、费用和损失风险，区分历史表现、测算情境与承诺。摘要不能删去会改变理解的限制，也不能把无依据的保证换成同义暗示。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "用可理解方式核理解，不代填问卷。",
+          "new": "围绕关键损失、锁定、费用与退出条件，让客户用自己的话说明理解，并保留具体未明白之处。签收、点击或复述营销话术不自动证明理解；不代填问卷、不引导填写为通过所需的答案。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "重核适用，不照搬旧评估。",
+          "new": "核变化涉及的产品版本、资金用途、期限、可承担损失和本人意愿，交有权人员复核受影响部分。未受影响的有效事实保留，但旧评估不能自动适用于新条件。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "### 可以直接交给执行者的工作说明\n",
+          "new": "### 让专业复核看得到实际冲突\n\n把客户需求原话、对应产品条款、关键冲突和尚缺依据放在一起，区分实际可用资金与仅被提到的其他资产。先核信息，再由具备职责的人决定适配与销售；不要为了让问卷、摘要或评分看起来一致而改写需求。\n\n本篇两个月用款与一年锁定的合成例中，新增另一笔资金只能改变相应流动性事实，不能让原产品锁定期、费用与损失风险消失。后面的三个月示例是另一组教学条件，不能拼成同一客户时间线。\n\n### 可以直接交给执行者的工作说明\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "2498ac1371d2b0a9c1cb27f954bed5d36defdab46b9ad687d202b91a586dc18d",
+      "after_lines": 103,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/保险理赔材料、案件分诊与补件协同.md",
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/保险理赔材料、案件分诊与补件协同.md",
+      "before_sha256": "ae99cf8d60f18d4e716a518c2856a2bb57b18593af7ace0b22a9dcb9ae69631f",
+      "before_lines": 135,
+      "edits": [
+        {
+          "old": "# 保险理赔材料、案件分诊与补件协同\n",
+          "new": "# 保险理赔材料、案件分诊与补件协同\n\n常见任务或说法：理赔材料齐全但出险时间有争议；一次补件只解决一项；重复上传还是新增损失；获批是否已经到账。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "reason": "编写历史留记录，正文保留合成身份和适用限制。",
+          "kind": "editorial"
+        },
+        {
+          "old": "以下情境来自课程设计材料，用于讲解和演练，不证明当前用户已经交付这些项目。",
+          "new": "以下为教学与演练情境，不证明当前用户已经交付这些项目。",
+          "occurrences": 1,
+          "reason": "移出来源编排说明，保留教学用途和非实绩边界。",
+          "kind": "editorial"
+        },
+        {
+          "old": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 忽略限额、免赔、除外或索赔证据要求 |\n| 可能后果 | 事故后才发现大部分损失自担 |\n| 需要核实 | 主要风险与保障、证据条件匹配度 |\n| 适用范围 | 有对应业务或风险暴露的企业；具体触发、适用与核验条件直接列在本项中 |\n| 责任与协作 | 经营层／风险管理／各业务负责人；负责人、运营、信息技术、财务、设施 |\n| 失效机制 | 资源与经济性失衡 |\n| 适用范围 | 通用 |\n| 责任与协作 | 经营层／风险管理／各业务负责人 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n| 表现或触发 | 财产、人身、责任或营业中断保险 |\n| 可能后果 | 出险才发现不能赔或赔不足 |\n| 需要核实 | 保障缺口；索赔证据与通知条件 |\n| 适用范围 | 各行业；依据业务中断损失确定强度 |\n| 责任与协作 | 负责人、运营、信息技术、财务、设施 |\n| 证据性质 | 分析推导；外部资料支持领域或机制，非逐条发生率 |\n",
+          "new": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 忽略限额、免赔、除外或索赔证据要求 |\n| 可能后果 | 事故后才发现大部分损失自担 |\n| 需要核实 | 主要风险与保障、证据条件匹配度 |\n| 适用范围 | 有对应业务或风险暴露的企业；具体触发、适用与核验条件直接列在本项中 |\n| 责任与协作 | 经营层／风险管理／各业务负责人；负责人、运营、信息技术、财务、设施 |\n| 失效机制 | 资源与经济性失衡 |\n| 适用范围 | 通用 |\n| 责任与协作 | 经营层／风险管理／各业务负责人 |\n| 表现或触发 | 财产、人身、责任或营业中断保险 |\n| 可能后果 | 出险才发现不能赔或赔不足 |\n| 需要核实 | 保障缺口；索赔证据与通知条件 |\n| 适用范围 | 各行业；依据业务中断损失确定强度 |\n| 责任与协作 | 负责人、运营、信息技术、财务、设施 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n",
+          "occurrences": 1,
+          "reason": "原业务表格行及顺序全保留；泛泛来源支持说法留精确记录，保留分析与未核状态。",
+          "kind": "evidence_status_cleanup"
+        },
+        {
+          "old": "两者分开，提供可用服务但不作无依据承诺。",
+          "new": "分别处理实际服务困难与保险责任，提供清楚补件、进度解释和可用帮助，不以困难证明应赔，也不因责任未定取消可提供的正常服务。不作无依据承诺。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "保留时间与来源并安排核验。",
+          "new": "并列原始材料、出具者、对象、事件时点及具体矛盾，先核是否描述同一事件或不同环节。补证仅更新其能支持的部分；未确认差异不直接推为欺诈，也不改写原件凑一致。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "按实际保单核。",
+          "new": "按实际保单、批改、被保险对象、事故和适用时点核条件，保留限额、免赔、除外及相关证据要求。相近产品名称或另一案件的处理结果不能代替本案依据，解释和责任判断交相应专业人员。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "连原案与新增对象，防重复处理也不遗漏新增请求。",
+          "new": "对到案件、保单、事故、损失对象和已提交材料，区分同一材料重传、补充证据、新增损失与新请求。连原案与新增对象，防重复处理也不遗漏新增请求；支付状态不清时先核实际流水，不盲目再次支付。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "### 可以直接交给执行者的工作说明\n",
+          "new": "### 补件清单怎样减少往返\n\n每项补件写清要解决哪个事实或条款问题、现有材料为什么不足、获准替代及接收接口；已提交且可用的内容直接定位，避免重复索取。多个问题可以一次说明，但不能为凑齐清单要求无关资料。\n\n本篇合成案补证解决事故时点后，关闭对应疑问，保留损失金额的分歧与待判人。部分赔付、实际到账与整案争议结束各自核，不因一个环节完成让客户失去对未决部分继续补充或申诉的清楚路径。\n\n### 可以直接交给执行者的工作说明\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "671522985d8ed8da4e10412a7dfe8e929baae642ae5c0093ef9b59d42f23a3d0",
+      "after_lines": 142,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/医疗行政资料与非诊疗沟通辅助.md",
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/医疗行政资料与非诊疗沟通辅助.md",
+      "before_sha256": "3e0a0d99e05133e593ec9d48e0d0c6ea48fe5c2a6d00467972878e55032c7bd1",
+      "before_lines": 202,
+      "edits": [
+        {
+          "old": "# 医疗行政资料与非诊疗沟通辅助\n",
+          "new": "# 医疗行政资料与非诊疗沟通辅助\n\n常见任务或说法：待排查被摘要写成确诊；患者补充用药史；家属来取资料；行政预约与临床问题如何转交。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "reason": "编写历史留记录，正文保留合成身份和适用限制。",
+          "kind": "editorial"
+        },
+        {
+          "old": "以下情境来自课程设计材料，用于讲解和演练，不证明当前用户已经交付这些项目。",
+          "new": "以下为教学与演练情境，不证明当前用户已经交付这些项目。",
+          "occurrences": 1,
+          "reason": "移出来源编排说明，保留教学用途和非实绩边界。",
+          "kind": "editorial"
+        },
+        {
+          "old": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 食品、照护或养殖中的人员、动物、器具与区域流转突破隔离要求 |\n| 可能后果 | 交叉污染、感染或病害扩散 |\n| 需要核实 | 核验分区、流向、进入条件、消毒与异常追踪；保留各行业具体规则 |\n| 适用范围 | 食品、医疗照护、种养与相关生物流转；各场景分别核验 |\n| 交叉涉及领域 | 库存、仓储与物料 |\n| 责任与协作 | 安全环保／运营／人力资源；食品安全、后厨、采购、门店、配送；专业负责人、医护或照护人员、运营、质量；场主、生产、植保或兽医、采购、销售 |\n| 失效机制 | 反馈与控制失效 |\n| 表现或触发 | 温控、交叉污染或关键加工限值异常未及时阻断 |\n| 可能后果 | 产品安全事故与召回损失 |\n| 需要核实 | 关键限值监测、偏差处置与验证 |\n| 适用范围 | 有人员、场地、物料或相关责任的企业 |\n| 责任与协作 | 安全环保／运营／人力资源 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n| 表现或触发 | 后厨、中央厨房、冷链转热链 |\n| 可能后果 | 污染与食物安全事故 |\n| 需要核实 | 关键时间温度记录；实际操作抽查 |\n| 适用范围 | 食品加工、餐饮、生鲜及团餐企业 |\n| 责任与协作 | 食品安全、后厨、采购、门店、配送 |\n| 表现或触发 | 共用设施、器械和集中照护 |\n| 可能后果 | 交叉感染扩散 |\n| 需要核实 | 流转与消毒证据；感染异常 |\n| 适用范围 | 具备相应资质的医疗、康复、养老和照护服务 |\n| 责任与协作 | 专业负责人、医护或照护人员、运营、质量 |\n| 表现或触发 | 引种、运输、访客和跨场设备共用 |\n| 可能后果 | 病害扩散、群体损失与停业 |\n| 需要核实 | 入场控制；异常监测与追踪 |\n| 适用范围 | 种植、养殖、林业、渔业及相关加工服务 |\n| 责任与协作 | 场主、生产、植保或兽医、采购、销售 |\n| 证据性质 | 分析推导；外部资料支持领域或机制，非逐条发生率 |\n",
+          "new": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 食品、照护或养殖中的人员、动物、器具与区域流转突破隔离要求 |\n| 可能后果 | 交叉污染、感染或病害扩散 |\n| 需要核实 | 核验分区、流向、进入条件、消毒与异常追踪；保留各行业具体规则 |\n| 适用范围 | 食品、医疗照护、种养与相关生物流转；各场景分别核验 |\n| 交叉涉及领域 | 库存、仓储与物料 |\n| 责任与协作 | 安全环保／运营／人力资源；食品安全、后厨、采购、门店、配送；专业负责人、医护或照护人员、运营、质量；场主、生产、植保或兽医、采购、销售 |\n| 失效机制 | 反馈与控制失效 |\n| 表现或触发 | 温控、交叉污染或关键加工限值异常未及时阻断 |\n| 可能后果 | 产品安全事故与召回损失 |\n| 需要核实 | 关键限值监测、偏差处置与验证 |\n| 适用范围 | 有人员、场地、物料或相关责任的企业 |\n| 责任与协作 | 安全环保／运营／人力资源 |\n| 表现或触发 | 后厨、中央厨房、冷链转热链 |\n| 可能后果 | 污染与食物安全事故 |\n| 需要核实 | 关键时间温度记录；实际操作抽查 |\n| 适用范围 | 食品加工、餐饮、生鲜及团餐企业 |\n| 责任与协作 | 食品安全、后厨、采购、门店、配送 |\n| 表现或触发 | 共用设施、器械和集中照护 |\n| 可能后果 | 交叉感染扩散 |\n| 需要核实 | 流转与消毒证据；感染异常 |\n| 适用范围 | 具备相应资质的医疗、康复、养老和照护服务 |\n| 责任与协作 | 专业负责人、医护或照护人员、运营、质量 |\n| 表现或触发 | 引种、运输、访客和跨场设备共用 |\n| 可能后果 | 病害扩散、群体损失与停业 |\n| 需要核实 | 入场控制；异常监测与追踪 |\n| 适用范围 | 种植、养殖、林业、渔业及相关加工服务 |\n| 责任与协作 | 场主、生产、植保或兽医、采购、销售 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n",
+          "occurrences": 1,
+          "reason": "原业务表格行及顺序全保留；泛泛来源支持说法留精确记录，保留分析与未核状态。",
+          "kind": "evidence_status_cleanup"
+        },
+        {
+          "old": "回核原文、日期和作者，不擅自改临床记录。",
+          "new": "回核患者与就诊对应、原文、日期、作者和修订关系，逐项保留否定、待查及不确定表述。更正行政摘要并将变化交给受影响接收者，不擅自改临床记录，也不把更新摘要写成医生已作新判断。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "区分个人补充、行政错误与需临床确认的事实。",
+          "new": "区分个人补充、行政错误与需临床确认的事实，保留提出者、原话、时点和所指记录。可纠正的行政差错按相应程序处理，患者补述标明来源交临床人员核，不自动覆盖原病历或合成为新的医学结论。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "核授权与必要范围。",
+          "new": "核请求者身份、与患者的关系、相应用途和授权范围，只提供其有权且必要的内容。家属身份本身不能代替所需权限，预约代办、接收结果和获取完整资料也不是同一种授权。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "及时转相应临床或应急渠道，不等待完整文书整理。",
+          "new": "及时按实际机制转相应临床或应急渠道，说明观察或转述的原话、时点与已联络状态，不等待完整文书整理。行政人员不自行诊断、分配临床优先级或判为安全；发出转交不等于专业人员已接收或处置。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "### 可以直接交给执行者的工作说明\n",
+          "new": "### 行政更正怎样正确传到下一位\n\n将原文位置、错误摘要、正确保留的限定、接收者和更新状态对应。身份未核清时不把同名记录合并，临床结论不明时维持原状态；对已经明确的预约或材料说明仍可按有效流程接续。\n\n本篇合成例的“待排查，尚未确诊”应完整保留。患者后来补述用药史，记录本人提供的事实与来源，交临床接口核；这不自动证明无相互影响，也不能成为新的用药指令。必要转交与普通行政事项分别跟进。\n\n### 可以直接交给执行者的工作说明\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "f34c45cfecf0d1f08ae8d27f54ed5d7f18af0f235bbfe9cd60a8a3b4c981aa87",
+      "after_lines": 209,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/照护与个人服务的需求记录、交接和异常转介.md",
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/照护与个人服务的需求记录、交接和异常转介.md",
+      "before_sha256": "9009b59a2d17e29953b22a3e47ac72285e6fd47fe0f8020620ec7105c84ded4c",
+      "before_lines": 115,
+      "edits": [
+        {
+          "old": "# 照护与个人服务的需求记录、交接和异常转介\n",
+          "new": "# 照护与个人服务的需求记录、交接和异常转介\n\n常见任务或说法：家属说方便但本人不同意；交班只写正常；换接送人怎样交接；已联系家属是否算异常处置完成。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "reason": "编写历史留记录，正文保留合成身份和适用限制。",
+          "kind": "editorial"
+        },
+        {
+          "old": "明确权限与尊重范围，必要时交相应专业或有权者处理。",
+          "new": "分别保留本人表达、家属请求、有效同意和代理权限，核具体事项允许谁作何种决定。明确权限与尊重范围，必要时交相应专业或有权者处理，不由文本助手判定行为能力，也不默认家属便利优先。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "保留具体限制、异常和未完。",
+          "new": "保留具体对象、有效服务安排、本人限制、观察时点、异常、已做与未做事项、下一位接收人。没有观察的时段写明未核，不靠补写“一切正常”填齐记录；已发交班消息还需核关键事项有人接续。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "按实际紧急机制寻求专业帮助，不由AI远程诊断或继续常规建议。",
+          "new": "按实际紧急机制寻求专业帮助，保留现场观察、时点、已采取动作和接收状态，不由AI远程诊断或继续常规建议。已联系家属不等于专业处置完成，资料整理不能拖延必要求助。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "重新核相应许可。",
+          "new": "保留原同意涉及的对象、用途和范围，核新用途、新接收者或服务方式是否仍在许可内；超出部分重新核相应许可。口头表达按适用流程记录，不能因为需要留痕就把没有的同意补成已取得。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "### 可以直接交给执行者的工作说明\n",
+          "new": "### 交接完成要看限制是否被接住\n\n交接不只传文件，还要让接班人知道允许做什么、哪些动作受限、哪些事项未完成、遇到异常找谁。本人意愿、家属请求、专业安排各保留来源和适用范围，不能合成一句没有责任人的“已沟通”。\n\n原合成例中，不愿陌生人进入卧室的限制保留到服务安排；发生新的健康异常则按相应机制求助。更改服务方式、联系家属、专业接收与实际处置分别记录，不能靠补一句“已处理”把未完成的部分盖掉。\n\n### 可以直接交给执行者的工作说明\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "39549c78728f467cb77928be1a65b391336e5bb56e58d44f96b1ed4f3f46254a",
+      "after_lines": 123,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/政策与公共服务咨询、材料指引与转接.md",
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/政策与公共服务咨询、材料指引与转接.md",
+      "before_sha256": "ab3c2fbb377d4b747a972df9779ac5322b8c04f4019059880a08992ac3cf7f08",
+      "before_lines": 110,
+      "edits": [
+        {
+          "old": "# 政策与公共服务咨询、材料指引与转接\n",
+          "new": "# 政策与公共服务咨询、材料指引与转接\n\n常见任务或说法：同名补助在不同地区；已提交材料还要等什么；不会使用数字平台；新清单能否套旧申请。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "reason": "编写历史留记录，正文保留合成身份和适用限制。",
+          "kind": "editorial"
+        },
+        {
+          "old": "以下情境来自课程设计材料，用于讲解和演练，不证明当前用户已经交付这些项目。",
+          "new": "以下为教学与演练情境，不证明当前用户已经交付这些项目。",
+          "occurrences": 1,
+          "reason": "移出来源编排说明，保留教学用途和非实绩边界。",
+          "kind": "editorial"
+        },
+        {
+          "old": "核范围不只标题。",
+          "new": "核正式来源、地区、主体类型、事项、时点与条件，不只比标题。相近名称可能对应不同对象，先找到本次适用材料，再说明可准备部分与仍需有权确认的问题。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "区分提交、受理、补件、决定和实际获得。",
+          "new": "对到申请事项与实际回执，区分提交、受理、补件、决定和实际获得。页面显示成功只能证明其所述环节，不能据此承诺批准、金额或到账时间；旧申请状态与新指南适用也分别核。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "说明需专业或有权机构确认，不猜例外。",
+          "new": "保留该个案事实与指南覆盖范围，说明具体哪一点需专业或有权机构确认，不猜例外。明确可联系的办理接口和应带材料，仍可先提供不依赖该未决点的公开指引。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "提供实际可用替代与转接，不据此排除服务。",
+          "new": "根据当事人需要提供清楚的解释与实际可用替代渠道，核地点、可达性、开放时段及能办理的事项，不据此排除服务。不能把一个无人接收的电话号码当转接完成，也不为一般公开咨询多收敏感身份资料。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "### 可以直接交给执行者的工作说明\n",
+          "new": "### 一次答复如何让申请者继续办理\n\n答复先说明对应事项、地区和有效依据，再给可执行步骤、材料用途、缺口和能处理该问题的接口。公开规则说明与个人进度查询分开；不知道个案是否获批，不妨碍说明到哪里查正式状态。\n\n本篇新指南只影响新申请的合成条件，不应自动给在途申请追加整套新材料。若其状态属于待判断的过渡范围，明确该问题并转有权接口，保留原提交及接收证据，不凭旧网页或新标题自行决定。\n\n### 可以直接交给执行者的工作说明\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "87dc1cae81cb51ba916022e8efe8a9252727823f97d521aa192cdfe475b9b99b",
+      "after_lines": 118,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/客户尽调、身份与合规审查材料准备.md",
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/客户尽调、身份与合规审查材料准备.md",
+      "before_sha256": "9fc375b882f3bed0402c8cb942c35de65b2931bf70b0914d945b32b5facd410c",
+      "before_lines": 133,
+      "edits": [
+        {
+          "old": "# 客户尽调、身份与合规审查材料准备\n",
+          "new": "# 客户尽调、身份与合规审查材料准备\n\n常见任务或说法：名单出现同名客户；控制人变了只改联系人行吗；资料过期要补什么；高收益交易能否跳过审查。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "reason": "编写历史留记录，正文保留合成身份和适用限制。",
+          "kind": "editorial"
+        },
+        {
+          "old": "以下情境来自课程设计材料，用于讲解和演练，不证明当前用户已经交付这些项目。",
+          "new": "以下为教学与演练情境，不证明当前用户已经交付这些项目。",
+          "occurrences": 1,
+          "reason": "移出来源编排说明，保留教学用途和非实绩边界。",
+          "kind": "editorial"
+        },
+        {
+          "old": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 招聘、授信、定价或客户资格由模型决定，受影响者无法了解关键理由或申请有权复核 |\n| 可能后果 | 错误决定持续、机会受损和信任争议 |\n| 需要核实 | 核验决定理由、可纠正输入、有权复核人员及申诉后的实际变更 |\n| 适用范围 | 影响个人或客户重要权益的自动决策 |\n| 责任与协作 | 业务负责人／自动化团队 |\n| 失效机制 | 信任与权限边界失守 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n",
+          "new": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 招聘、授信、定价或客户资格由模型决定，受影响者无法了解关键理由或申请有权复核 |\n| 可能后果 | 错误决定持续、机会受损和信任争议 |\n| 需要核实 | 核验决定理由、可纠正输入、有权复核人员及申诉后的实际变更 |\n| 适用范围 | 影响个人或客户重要权益的自动决策 |\n| 责任与协作 | 业务负责人／自动化团队 |\n| 失效机制 | 信任与权限边界失守 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n",
+          "occurrences": 1,
+          "reason": "原业务表格行及顺序全保留；泛泛来源支持说法留精确记录，保留分析与未核状态。",
+          "kind": "evidence_status_cleanup"
+        },
+        {
+          "old": "用可依法取得的身份标识核对，不按姓名定性。",
+          "new": "用可依法取得的主体标识、登记地、其他获准识别资料及来源时点核对，分别保留相似与不一致处，不按姓名定性。确认同一主体与判断该信息对本次交易的影响仍是不同步骤。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "明确需更新及影响范围。",
+          "new": "核资料用途、有效期、事实变化与所需更新依据，明确缺什么及影响哪一环节。过期不自动证明身份虚假或交易违法；尚有效且未受影响的材料可保留，不能要求所有材料无差别重交。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "说明用途与允许替代，必要时限制相关交易，不自动推定恶意。",
+          "new": "说明具体缺口、用途、必要范围与允许替代，将无法取得的材料和原因交专业人员按当次要求判断是否继续或限制相关交易。拒绝补件不自动推定恶意，也不能由整理人员擅自绕过必要审查。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "不能抵消必要许可与审查缺口。",
+          "new": "收益和客户重要程度不能抵消必要许可与审查缺口。已完成身份核验也不等于风险审查、产品适配或交易批准完成，各自保留证据、未决及有权负责者。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "### 可以直接交给执行者的工作说明\n",
+          "new": "### 主体变化怎样接到审查范围\n\n把客户主体、经办人、代理关系、控制关系及实际用途分别对应到来源和时点。控制关系变化不只是改联系人，应核哪些授权、用途和审查结论受影响；未改变的有效身份事实不必重写。\n\n同名名单线索先保留已核差异，后续新证据若确认主体对应，再按实际规则与专业权限判断影响。此前未证实的线索不能追写成早已确定的事实，完成资料包也不自动触发授信、封禁或开户动作。\n\n### 可以直接交给执行者的工作说明\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "f7bd4893d969374eab4805e0a9b755da2f08e580e3cb5bd2415b1d56d6f32a77",
+      "after_lines": 141,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    }
+  ],
+  "limitations": "Owner self-review, not independent Review. Original archives, pending A/B/C choices, customer records and external accounts untouched.",
+  "owner_self_review": {
+    "full_originals_read": 6,
+    "final_substantive_diffs_read": 6,
+    "post_edit_corrections": 0,
+    "notes": "Checked source conditions and final changes; separate two-month and three-month synthetic examples; preserve negative/uncertain clinical wording, personal wishes, individual case authority and unchanged facts. No current legal, clinical or investment guidance added."
+  },
+  "checks": {
+    "command": "python3 .runtime/check_content_batch23.py",
+    "result": "PASS",
+    "documents": [
+      {
+        "path": "knowledge-source/current/场景正文/金融产品适配、风险披露与销售复核准备.md",
+        "sha256": "2498ac1371d2b0a9c1cb27f954bed5d36defdab46b9ad687d202b91a586dc18d",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 2,
+        "edit_records": 7
+      },
+      {
+        "path": "knowledge-source/current/场景正文/保险理赔材料、案件分诊与补件协同.md",
+        "sha256": "671522985d8ed8da4e10412a7dfe8e929baae642ae5c0093ef9b59d42f23a3d0",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 2,
+        "edit_records": 9
+      },
+      {
+        "path": "knowledge-source/current/场景正文/医疗行政资料与非诊疗沟通辅助.md",
+        "sha256": "f34c45cfecf0d1f08ae8d27f54ed5d7f18af0f235bbfe9cd60a8a3b4c981aa87",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 2,
+        "edit_records": 9
+      },
+      {
+        "path": "knowledge-source/current/场景正文/照护与个人服务的需求记录、交接和异常转介.md",
+        "sha256": "39549c78728f467cb77928be1a65b391336e5bb56e58d44f96b1ed4f3f46254a",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 3,
+        "edit_records": 7
+      },
+      {
+        "path": "knowledge-source/current/场景正文/政策与公共服务咨询、材料指引与转接.md",
+        "sha256": "87dc1cae81cb51ba916022e8efe8a9252727823f97d521aa192cdfe475b9b99b",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 0,
+        "edit_records": 8
+      },
+      {
+        "path": "knowledge-source/current/场景正文/客户尽调、身份与合规审查材料准备.md",
+        "sha256": "f7bd4893d969374eab4805e0a9b755da2f08e580e3cb5bd2415b1d56d6f32a77",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 3,
+        "edit_records": 9
+      }
+    ],
+    "calculations": {},
+    "limitations": "Source preservation, structure, Owner semantic self-review; not independent Review, actual customer results or retrieval-quality evidence."
+  }
+}

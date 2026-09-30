@@ -1,0 +1,22 @@
+{
+  "task_id": "T5",
+  "route": "S0_skill_only",
+  "result": "PASS",
+  "answer_sha256": "289721233c6d7e65a80591f66eba107694779943adfe74dd800e5a11e8a0d683",
+  "owner_review": [
+    "Exactly three sentences; original times, room, computer and data restrictions retained.",
+    "Protected final sentence unchanged; no extra service commitment.",
+    "Provided text sufficient; no unnecessary retrieval."
+  ],
+  "executed_checks": [
+    "sentence count 3",
+    "protected sentence exact match",
+    "all trace input hashes match current candidate"
+  ],
+  "limitations": [
+    "Single task and single run; not host auto-discovery or WeKnora/MCP verification.",
+    "Runtime model identifier not independently verified."
+  ],
+  "check_incident": "First grading command failed at Python source decoding before any execution; rewritten as ASCII source and then passed.",
+  "route_correction": "The agent received the task and Skill and used no knowledge body. This validates Skill behavior, not the planned E0 full-material upper-bound control."
+}

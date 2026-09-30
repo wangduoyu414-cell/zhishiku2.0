@@ -1,0 +1,28 @@
+{
+  "add_document": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "tool \"add_document\" is not enabled on this endpoint"
+        }
+      ],
+      "isError": true
+    }
+  },
+  "read_document": {
+    "jsonrpc": "2.0",
+    "id": 4,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "document \"510cbfc4-22b9-4735-9f76-d5ec7547a9dd\" is outside this endpoint's scope"
+        }
+      ],
+      "isError": true
+    }
+  }
+}
