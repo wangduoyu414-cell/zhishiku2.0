@@ -6,7 +6,7 @@
 
 - [日常使用说明](analysis/WeKnora日常使用说明.md)：怎样把当前工作交给 Agent，怎样查阅和使用知识。
 - [当前正文](knowledge-source/current)：186 篇场景、44 篇框架、16 卷培训与专业详解。
-- [原始材料](knowledge-source/original)：276 个输入文件及原图；重建不覆盖原件。
+- [原始材料](knowledge-source/original)：275 个资料文件及原图；输入清单另记录1个仅留本机的 macOS `.DS_Store`，共276项。重建不覆盖资料原件。
 - [服务 Skill](.agents/skills/enterprise-ai-service-advisor/SKILL.md)与[内容 Skill](.agents/skills/enterprise-ai-content-dialogue/SKILL.md)：两条业务工作入口。
 - [执行进度](analysis/实施进度.md)、[全量验收](analysis/知识库全量重建与入库验收_20260929.md)与[最近续查](analysis/日常使用续查_20260929.json)：当前版本、完成范围及验证限制。
 
@@ -29,7 +29,7 @@
 python3 tools/check_knowledge_migration.py
 ```
 
-该检查验证文件、登记和图片引用的一致性，不代替语义审校或真实使用评价。
+该检查验证275个必需原始资料文件、246篇正文/登记和图片引用的一致性。清单中明确标记的1个Finder系统元数据不要求随Git分发；真正的正文或图片不得使用该例外。检查不代替语义审校或真实使用评价。
 
 ## 本机运行边界
 

@@ -20,9 +20,21 @@ def main():
     register = json.loads((BASE / 'review-register.json').read_text())
     errors = []
     image_refs = 0
+    local_metadata = 0
     expected_docs = set()
     for row in manifest['files']:
         archive = ROOT / row['archive_path']
+        policy = row.get('archive_policy', 'required')
+        if policy == 'local_metadata_only':
+            # A Finder directory view is inventoried locally but is not a source
+            # document. Only this explicit, unmapped metadata type may be absent.
+            if (row['source_relative_path'] == '.DS_Store'
+                    and archive.name == '.DS_Store' and row['current_path'] is None):
+                local_metadata += 1
+                continue
+            errors.append('Invalid local metadata exclusion: ' + row['archive_path'])
+        elif policy != 'required':
+            errors.append('Unknown archive policy: ' + row['archive_path'])
         if not archive.is_file() or digest(archive) != row['sha256']:
             errors.append('Archive mismatch: ' + row['archive_path'])
         current = row['current_path']
@@ -58,7 +70,9 @@ def main():
             errors.append('Missing review evidence: ' + row['path'])
     print(json.dumps({
         'file_integrity_check': 'PASS' if not errors else 'FAIL',
-        'archived_files': len(manifest['files']),
+        'manifest_files': len(manifest['files']),
+        'archived_files': len(manifest['files']) - local_metadata,
+        'excluded_local_metadata_files': local_metadata,
         'current_documents': len(actual_docs),
         'local_image_references': image_refs,
         'review_states': dict(Counter(r['review_status'] for r in rows)),

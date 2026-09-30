@@ -11,7 +11,9 @@
       "sha256": "e4e6c5b823f4079fce7d18cefbb9ed1900c5c0c31b3de5623a1f39839c638b19",
       "bytes": 6148,
       "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/.DS_Store",
-      "current_path": null
+      "current_path": null,
+      "archive_policy": "local_metadata_only",
+      "archive_note": "Finder目录显示元数据，不是知识原文；保留原始清单身份和本机文件，不纳入Git资料完整性要求。"
     },
     {
       "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
