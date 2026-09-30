@@ -293,14 +293,15 @@
       "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
       "original_sha256": "e5d05c0ee909e4d730e3e40dd7d5548bb5d104c784be79bc38daa4d2a0f7f6f6",
       "review_status": "full_text_reviewed_with_changes",
-      "reviewed_sha256": "6586c465015ad3654275b11969ccc55e8248099a31183ee084123174b26b90e6",
+      "reviewed_sha256": "1bd4682df70594da8733f1331be560bff55d36fc27b53ab70534c3f9c9453704",
       "use_status": "reviewed_for_current_reference",
-      "review_evidence": "analysis/通用阅读提示收尾_20260929.json",
+      "review_evidence": "analysis/日常使用续查_20260929.json",
       "prior_review_evidence": [
         "analysis/root-content-batch-01.json",
         "analysis/全库收尾修订_20260929.json",
         "analysis/消费检查发现的正文修订_20260929.json",
-        "analysis/正文历史说明收尾_20260929.json"
+        "analysis/正文历史说明收尾_20260929.json",
+        "analysis/通用阅读提示收尾_20260929.json"
       ]
     },
     {
