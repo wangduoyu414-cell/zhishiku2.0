@@ -1,0 +1,55 @@
+{
+  "files": [
+    {
+      "path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+      "before_sha256": "f411c9c4adcfa5172a5545c77ecc20e8c3259df7bd724d383cd8cf750019289b",
+      "after_sha256": "89b608080ad57b1e0e6a997fac36cbb792e14d838b8f0ec2aa21ea13e0f3d357",
+      "bytes": 18890,
+      "lines": 229,
+      "before_path": "evaluation/cooperation-delivery-20260929/before/knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/公共活动设计与完整执行工具.md",
+      "before_sha256": "1c799c78030ae38c16ecb5e39b776f3d31f9c4e843eeaaef65b5d8336110ef22",
+      "after_sha256": "00ea3eb81ea24f82df48c632e291b8e335cc76cda4b218af7336f0d817786a7b",
+      "bytes": 11959,
+      "lines": 150,
+      "before_path": "evaluation/cooperation-delivery-20260929/before/knowledge-source/current/框架正文/公共活动设计与完整执行工具.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/合作定位与组织关系经营.md",
+      "before_sha256": "9f85ece94543173f04ed1b04c53644381cc003651c471a7af614e5ff3f594a2a",
+      "after_sha256": "8a0d4ba0485ac4c1256c2ef3274ebab9d46abba8c3a7bd73efc46590447cf8d1",
+      "bytes": 31715,
+      "lines": 414,
+      "before_path": "evaluation/cooperation-delivery-20260929/before/knowledge-source/current/框架正文/合作定位与组织关系经营.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "before_sha256": "98e64af07de0185909b71d1bd873c727e991d43a589a52e894c1562d8e8a8ca1",
+      "after_sha256": "b79b2a9792332e9317bcbef7a333b679770f151d265b71257fc51c48632c8cc4",
+      "bytes": 37204,
+      "lines": 610,
+      "before_path": "evaluation/cooperation-delivery-20260929/before/knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+      "before_sha256": "2b5dfa84e23631ce6fc04c402bb6cd321fd3ce6fb4d3beefb76fea10e1b5972f",
+      "after_sha256": "1a14faa7a4816c5a92fe16aa6d1a612b63b2e518111ae6bd1d54c3544a01b179",
+      "bytes": 34689,
+      "lines": 372,
+      "before_path": "evaluation/cooperation-delivery-20260929/before/knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/服务验证、生产边界与例外.md",
+      "before_sha256": "e96e9bb3fd7e9458c554122723051c667750a044c90309c3204ef90740d2f9b5",
+      "after_sha256": "ca0730465357c4fa9a193b665337a7566dff6a387025ac7868cb85589a29cc96",
+      "bytes": 30227,
+      "lines": 362,
+      "before_path": "evaluation/cooperation-delivery-20260929/before/knowledge-source/current/框架正文/服务验证、生产边界与例外.md"
+    }
+  ],
+  "recorded_replacements": 64,
+  "status": "content_reviewed_with_source_and_rule_qualifications",
+  "limitations": "Exact replay proves recorded transformation and original preservation, not semantic completeness."
+}

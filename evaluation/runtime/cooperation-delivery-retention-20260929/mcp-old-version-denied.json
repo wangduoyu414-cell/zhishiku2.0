@@ -1,0 +1,21 @@
+{
+  "tool": "read_document",
+  "arguments": {
+    "knowledge_id": "6ab3c430-e733-4649-9899-b2ea8a296d96",
+    "offset": 0,
+    "limit": 1
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 5,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "document \"6ab3c430-e733-4649-9899-b2ea8a296d96\" is outside this endpoint's scope"
+        }
+      ],
+      "isError": true
+    }
+  }
+}

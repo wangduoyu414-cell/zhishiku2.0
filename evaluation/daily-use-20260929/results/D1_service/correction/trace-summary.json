@@ -1,0 +1,248 @@
+{
+  "task_id": "D1_service",
+  "phase": "correction",
+  "context_mode": "explicit_prior_input_and_answer_replay_in_fresh_process",
+  "exit_code": 0,
+  "answer_sha256": "dff0c4674b14f1a9f77db6c05854ecc001fbd51bc26f88ddc2d50310e18a13b7",
+  "answer_matches_run": true,
+  "skills_read_from_trace": [
+    "enterprise-ai-service-advisor"
+  ],
+  "commands_for_review": [
+    {
+      "command": "/bin/zsh -lc 'cat .agents/skills/enterprise-ai-service-advisor/SKILL.md'",
+      "exit_code": 0
+    },
+    {
+      "command": "/bin/zsh -lc 'cat .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md .agents/skills/enterprise-ai-service-advisor/references/proposal-and-commercial.md .agents/skills/enterprise-ai-service-advisor/references/training-and-adoption.md .agents/skills/enterprise-ai-service-advisor/references/delivery-and-operations.md'",
+      "exit_code": 0
+    },
+    {
+      "command": "/bin/zsh -lc 'cat .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md'",
+      "exit_code": 0
+    }
+  ],
+  "mcp_calls": [
+    {
+      "server": "weknora_pilot",
+      "tool": "list_knowledge_bases",
+      "arguments": {},
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {},
+      "chunk_ids": [],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "list_documents",
+      "arguments": {
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "keyword": "教案",
+        "page_size": 20
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {},
+      "chunk_ids": [],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "list_documents",
+      "arguments": {
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "keyword": "交付验收",
+        "page_size": 20
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {},
+      "chunk_ids": [],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "list_documents",
+      "arguments": {
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "keyword": "客户需求适配",
+        "page_size": 20
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {},
+      "chunk_ids": [],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+        "offset": 0,
+        "limit": 6
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+        "knowledge_title": "交付验收、跨部门接收与项目收尾.md",
+        "offset": 0,
+        "next_offset": 6,
+        "fetched_chunks": 6,
+        "total_chunks": 23
+      },
+      "chunk_ids": [
+        "1c02c239-61d6-4ceb-9dcf-64dd08174f52",
+        "07179c8a-1e37-4147-83c7-a39ff3ef2579",
+        "bb1dc114-6c04-4958-bea6-ee453917df4a",
+        "e594239a-06c5-449f-af38-544ee2df8e03",
+        "517b84b7-b356-4e7f-9c8f-7182a5b03201",
+        "31acf2b7-f220-40fa-bbab-0b9bc432adb7"
+      ],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+        "offset": 0,
+        "limit": 6
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+        "knowledge_title": "教案、示范、练习与现场交付.md",
+        "offset": 0,
+        "next_offset": 6,
+        "fetched_chunks": 6,
+        "total_chunks": 356
+      },
+      "chunk_ids": [
+        "68fb4612-b83a-45af-be70-c694f006a96c",
+        "3e910323-a844-456c-bd28-108039ec88bd",
+        "c12c0883-b014-4ce3-9f66-c1d9b89012d9",
+        "96fafa5a-dab4-49da-8cce-22568e5efa16",
+        "c1917795-578f-4594-b3f2-c9d159b3fcea",
+        "6b29073a-d0db-4c72-a9f3-3cf1f0ca1700"
+      ],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "0a5e2a05-0f13-499a-bac0-b3634a8b9fdd",
+        "offset": 0,
+        "limit": 6
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "0a5e2a05-0f13-499a-bac0-b3634a8b9fdd",
+        "knowledge_title": "客户需求适配与销售方案准备.md",
+        "offset": 0,
+        "next_offset": 6,
+        "fetched_chunks": 6,
+        "total_chunks": 13
+      },
+      "chunk_ids": [
+        "3e33293e-6f33-4842-b271-ffe9f5ff33b8",
+        "afedd1e6-a74e-41f8-8999-09787ba50600",
+        "7fa59eef-f8cd-46a7-bca5-b8128420f768",
+        "ae959b84-d736-41b9-80ed-692c2d1b1e9d",
+        "e90ac6e6-5432-477f-8c79-7a9e16fe81ac",
+        "4add8d52-500d-46ea-9aa1-1d89492390c1"
+      ],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "0a5e2a05-0f13-499a-bac0-b3634a8b9fdd",
+        "offset": 6,
+        "limit": 7
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "0a5e2a05-0f13-499a-bac0-b3634a8b9fdd",
+        "knowledge_title": "客户需求适配与销售方案准备.md",
+        "offset": 6,
+        "fetched_chunks": 7,
+        "total_chunks": 13
+      },
+      "chunk_ids": [
+        "c4911d1f-af8e-43ff-baae-d1f2df40eaa4",
+        "414950aa-ab67-424f-af58-ea1eaebeb7c8",
+        "15818617-c27b-473f-9c00-811a437ff713",
+        "2dc07e50-7137-4a13-9a23-2ff0cc16f96c",
+        "dcc7566a-6f0e-47f1-94b7-16f863a40afd",
+        "52d997eb-0af1-43db-97f1-ed8bc2d9563c",
+        "79dcca8d-6e60-47e9-868c-411c345258b1"
+      ],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+        "offset": 6,
+        "limit": 17
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+        "knowledge_title": "交付验收、跨部门接收与项目收尾.md",
+        "offset": 6,
+        "fetched_chunks": 17,
+        "total_chunks": 23
+      },
+      "chunk_ids": [
+        "1a97e933-5cda-4d79-8a1e-7b6072685948",
+        "55bfb2bd-c380-47ac-b49a-125e3f2ff06f",
+        "b109b8e8-775c-4f13-95df-5cfdf2e4c8a7",
+        "9c642621-b633-41cb-9cf7-fa590b65921b",
+        "a9b87df7-ef89-4b38-9468-04301bba51c4",
+        "a144b289-614b-4cb3-b502-6aacd9b97fd4",
+        "e332ad39-4e22-4278-8b0a-d87f8e2dbca5",
+        "d92978a8-0246-41f6-b1e7-0bc58f82c317",
+        "6a65e4ec-5596-44aa-9fa4-2109ec0e9f42",
+        "4aa10752-0627-4c1e-9485-45ab0016722d",
+        "26239a10-f5bf-4dc8-85c3-b8dd3e1e7fdf",
+        "8f7386eb-70fa-476a-8cae-b2d7588f9491",
+        "6c9a1fa9-6778-415b-a7d8-e65b4b7e24da",
+        "4e4f4261-719b-4532-a365-c6a4300c8e6b",
+        "c892f9ad-2c6e-4d4c-bb0d-21af87e76aa7",
+        "098bbcb4-1938-4a3a-8621-69a0b044fdc1",
+        "6943d9a6-aaa5-4d59-b835-479b6023be61"
+      ],
+      "search_titles": []
+    }
+  ],
+  "errors": [],
+  "usage": {
+    "input_tokens": 226209,
+    "cached_input_tokens": 170752,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 9358,
+    "reasoning_output_tokens": 5082
+  },
+  "wall_seconds": 335.533700667,
+  "scope": "Mechanical evidence only. Business quality and source coverage need semantic review. The actual invocation path is CLI; current App tool access was checked separately."
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "T4",
+  "route": "S0_skill_only",
+  "result": "PASS",
+  "answer_sha256": "f47956999a58806f72c80a700532c9d347536e3189bd6c5e1068b0684e2e4feb",
+  "owner_review": [
+    "Complete 30-minute teaching sequence, printable synthetic inputs, blank worksheets, teacher references, independent changed scenario and scoring rubric.",
+    "Decision, suggestion, unknown and action draft retain authority, evidence and version changes.",
+    "No forced system build or fabricated workplace outcome.",
+    "Independent score and assisted correction kept separate; ten-point rubric has five two-point dimensions."
+  ],
+  "executed_checks": [
+    "eight contiguous schedule segments total 30",
+    "source hashes unchanged",
+    "answer hash matches trace"
+  ],
+  "check_incident": "Initial automated check incorrectly expected nine schedule rows and failed before writing. Reading actual eight segments resolved the check error; time and output acceptance were unchanged.",
+  "limitations": [
+    "Paper artifact inspected; no classroom or learner-effectiveness evidence.",
+    "No knowledge body consumed; not full-material E0 or retrieval test.",
+    "Actual model identity unverified."
+  ]
+}

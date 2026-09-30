@@ -1,0 +1,5 @@
+Called `weknora_pilot.list_knowledge_bases` exactly once.
+
+- Returned name: `zhishiku-pilot-20260922`
+- `structuredContent`: visible
+- Semantic retrieval: not tested

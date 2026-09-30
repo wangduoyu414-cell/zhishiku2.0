@@ -1,0 +1,660 @@
+{
+  "status": "APPLIED_AND_CHECKED_PENDING_NATIVE_SYNC",
+  "scope": "Remove generation/execution history and turn old completed-check claims into reusable verification methods, preserving business conditions and original source identity.",
+  "files": [
+    {
+      "path": "knowledge-source/current/场景正文/业务连续性、共同依赖与应急接续设计.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/业务连续性、共同依赖与应急接续设计.md",
+      "before_sha256": "f80c6a49860be11305ff9ca126b188d52943a422dd97275c789f7cdd3a47b4e4",
+      "after_sha256": "f3ca1fb88d0d4bb27f531c429c2748db830f43d29b1413ae822f4dd66f4a478f",
+      "edits": [
+        {
+          "old": "可独立查阅的来源为 NIST 的[连续性计划主题页](https://csrc.nist.gov/Topics/Security-and-Privacy/security-programs-and-operations/contingency-planning)，本轮于 2026-09-22 核对。上文 E4 保留为原稿的历史核对编号；新增链接使这一具体观点可追溯，但不代表已恢复原 E4 记录或完整验证客户连续性方案。",
+          "new": "来源：NIST 的[连续性计划主题页](https://csrc.nist.gov/Topics/Security-and-Privacy/security-programs-and-operations/contingency-planning)，查阅日期2026-09-22。该资料支持替代方式的机制说明，不代表客户连续性方案已完整验证或满足认证要求。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "，见本轮一手资料核对E4。",
+          "new": "；来源见下文。",
+          "occurrences": 1,
+          "kind": "old_source_identifier"
+        }
+      ],
+      "removed_metadata_numbers": {
+        "4": 3
+      },
+      "prior_review_evidence": "analysis/root-content-batch-01.json"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/交付验收、跨部门接收与项目收尾.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/交付验收、跨部门接收与项目收尾.md",
+      "before_sha256": "a9d3fa0ba79f3925d299bb394b43582ef3f077eace5f947ea5b0a5c1bedabadd",
+      "after_sha256": "f44d366642959d13217476cfde977601082f802d9ac5971847c104a8147e33bf",
+      "edits": [
+        {
+          "old": "原材料所指技术专项尚未对应到明确原件；以下承接目前已取得的方法，不证明该历史专项已经全部恢复。具体项目所需的专项检查仍按合同、系统和专业要求确认。",
+          "new": "本篇提供通用交接方法；具体项目所需的技术专项材料、检查和接受条件，仍按合同、系统及专业要求确认，通用方法不替代专项验证。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/全库收尾修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/伙伴能力核实与联合交付安排.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/伙伴能力核实与联合交付安排.md",
+      "before_sha256": "31271b91bc1d789f597c29644c84bdf31937059c50d79f94e271999e0095b754",
+      "after_sha256": "1fcb9fb66e3137137f069b2f5838784cb80e913677a22f2d98fa6f5fa52dcf8b",
+      "edits": [
+        {
+          "old": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时读取。必须向实际工作记录找当前环境、证据、范围、日期和责任；没有记录就保持未知或条件式，不把原稿待登记表填成已具备。这里的规则不产生客户授权。 业务解释与原始证据的性质分别保留；材料和验证步骤按目标、载体及许可选取，不强制初访补齐；不将历史审计或其他项目的成绩当作当前新验证。",
+          "new": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时读取。必须向实际工作记录找当前环境、证据、范围、日期和责任；没有记录就保持未知或条件式，不把待登记表填成已具备。这里的规则不产生客户授权。 业务解释与原始证据的性质分别保留；材料和验证步骤按目标、载体及许可选取，不强制初访补齐；不将历史审计或其他项目的成绩当作当前新验证。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/消费检查发现的正文修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/会议必要性、会前材料与候选排期.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/会议必要性、会前材料与候选排期.md",
+      "before_sha256": "5e8605fc8bc6ab88edaee180548b5523a6085489ba171250bfe6a73598b9f9dd",
+      "after_sha256": "f3a51ae2aa989651e907ce70cb47cc173a6b0cb4b28f5216a133f1541e109ace",
+      "edits": [
+        {
+          "old": "验收看参与者能否在有限时间内讨论目标问题、材料是否可访问、关键权限是否到位，而非文件页数。短期改善（原稿记为 S）是少开无目的会议与减少重开；长期积累是稳定的会前事实与决策记录；待观察条件是自动取消、邀请或替缺席者承诺。",
+          "new": "验收看参与者能否在有限时间内讨论目标问题、材料是否可访问、关键权限是否到位，而非文件页数。短期改善是少开无目的会议与减少重开；长期积累是稳定的会前事实与决策记录；待观察条件是自动取消、邀请或替缺席者承诺。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/root-content-batch-01.json"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/多版本文档比对与改动影响检查.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/多版本文档比对与改动影响检查.md",
+      "before_sha256": "f2bf2f147b419dd7ab72e444b2f85d9b2f9707bbb9052dcc85004ea2dd8f3d4d",
+      "after_sha256": "9bd2b98e1b1f352b295dbd9f5156382f5f523029b318fc34b48042e92183a3d9",
+      "edits": [
+        {
+          "old": "本篇承接原稿中来源、业务语义、版本和证据纪律。资料来源真实，不等于它适用当前任务；日期较新，不等于发布者有权决定该事项；客户事实影响方案适配，不意味着客户意愿高于适用法律、合同和组织权限。不同维度分别核对，不能压成一个通用来源高低排序。",
+          "new": "资料来源、业务语义、版本和证据性质分别判断。资料来源真实，不等于它适用当前任务；日期较新，不等于发布者有权决定该事项；客户事实影响方案适配，不意味着客户意愿高于适用法律、合同和组织权限。不同维度分别核对，不能压成一个通用来源高低排序。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/content-batch-03.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/客户支付异常、退款拒付与渠道结算核验.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/客户支付异常、退款拒付与渠道结算核验.md",
+      "before_sha256": "2d0d55232f22b3464fa754ef44515e54ab43732c648322a7cab89245c5769412",
+      "after_sha256": "134d79b06e00b9cb80f58275a1552728ff19d0f99a95b6b48665bb4a363e5c02",
+      "edits": [
+        {
+          "old": "### 原稿引用的退款处理反例（当前渠道规则另核）",
+          "new": "### 退款处理反例（当前渠道规则另核）",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/content-batch-04.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/客户方案、服务范围与报价准备.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/客户方案、服务范围与报价准备.md",
+      "before_sha256": "8cffec0edba89dc186632a7a2dfdee34721e23aab90edc95b87b302ad98b5630",
+      "after_sha256": "1503bf912fbda38f33218cae550848bf14e06a4567e7446111f6af6f5edf7a45",
+      "edits": [
+        {
+          "old": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时读取。必须向实际工作记录找当前环境、证据、范围、日期和责任；没有记录就保持未知或条件式，不把原稿待登记表填成已具备。这里的规则不产生客户授权。 业务解释与原始证据的性质分别保留；材料和验证步骤按目标、载体及许可选取，不强制初访补齐；不将历史审计或其他项目的成绩当作当前新验证。",
+          "new": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时读取。必须向实际工作记录找当前环境、证据、范围、日期和责任；没有记录就保持未知或条件式，不把待登记表填成已具备。这里的规则不产生客户授权。 业务解释与原始证据的性质分别保留；材料和验证步骤按目标、载体及许可选取，不强制初访补齐；不将历史审计或其他项目的成绩当作当前新验证。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/消费检查发现的正文修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/工作簿公式、关联与受控修改验证.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/工作簿公式、关联与受控修改验证.md",
+      "before_sha256": "1a94903f0f76fee7107073045ca7d68015b43d04fc5f3f74b4d029d39774a2aa",
+      "after_sha256": "b7f88d61880d7910119202d6db615509e3059bc2a0772c44517c02313923c706",
+      "edits": [
+        {
+          "old": "以下承接固定源版本中同名方法的业务正文；只将其旧平台调用段留在程序参考，不将它视为本次工具已连接。该方法用于实际受托的计算检查或修改，本次对471条问题工作簿只做只读提取，没有执行其重算或写入步骤。",
+          "new": "该方法用于受托的工作簿计算检查或受控修改；工具是否可用、文件是否已处理、是否已重算及写入，分别按实际许可与执行结果核对。",
+          "occurrences": 1,
+          "kind": "old_execution_record"
+        },
+        {
+          "old": "上述“本次”和“471条问题工作簿”保留原稿的历史整理语境，不是当前任务的文件清单或执行记录。当前使用者按实际委托确认操作范围，不能把这段历史说明当成已经提取、重算或禁止获准修改的指令。",
+          "new": "操作范围由实际委托确定；只读分析、重新计算、修改副本与覆盖原件分别核对许可及执行证据。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {
+        "471": 2
+      },
+      "prior_review_evidence": "analysis/root-content-batch-01.json"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/改进价值、总负担与收益归属核验.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/改进价值、总负担与收益归属核验.md",
+      "before_sha256": "97db9d1a72caf0278f79d6a3b1ce75fa743768b053cb77934d80addd1922fea9",
+      "after_sha256": "d9f4c080ead316fe3b91a043f6b6a533c31a8bdd3518d1a72afe5662371c9c37",
+      "edits": [
+        {
+          "old": "短期改善看当前可接受结果；原稿以 C 提示复用和组织学习是否实际降低后续负担，以 W 提示归因、持续、价值分配与变动。这些字母的完整上游分类在本篇未展开，不作为新等级或额外验收条件。源例数字只是解释，不是用户已实现效果。",
+          "new": "短期改善看当前可接受结果；长期积累看复用和组织学习是否降低后续负担；待观察条件包括归因、持续、价值分配与变化。三者不是新的等级或额外验收条件，合成算例也不是用户已实现效果。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/content-batch-07.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/文章、口播与专业表达初稿制作.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/文章、口播与专业表达初稿制作.md",
+      "before_sha256": "907ac7ab06d2243f0a2a59f6bde542f1808ce2ee45031128b9099ff85b2addde",
+      "after_sha256": "84a09eb8aef4c58578341d68cd8a6f4911536f264772754a5eb11bf03abd4cd6",
+      "edits": [
+        {
+          "old": "原稿将自然、克制列为其项目已约定的作者风格：专业感来自能讲清为什么保留或排除一种选择，不靠“战略级、领先、颠覆”。用于其他作者或新任务时，应以当前明确偏好为准，不代表所有作者必须使用相同语气。",
+          "new": "本篇以自然、克制作为适用的作者风格：专业感来自能讲清为什么保留或排除一种选择，不靠“战略级、领先、颠覆”。用于其他作者或新任务时，应以当前明确偏好为准，不代表所有作者必须使用相同语气。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/content-batch-06.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/服务承诺前的能力、投入与排期核对.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/服务承诺前的能力、投入与排期核对.md",
+      "before_sha256": "bee940ba0d05e2f35ac26e91bc0b7979db299be31abf3b8ba60e1bc122f725d9",
+      "after_sha256": "30feebcfc1944bfe0a7949fd0b0847018cf12d6c038f36e2ff231e26378bbde7",
+      "edits": [
+        {
+          "old": "**独立压力情景（原稿编制时新增的合成情景，不改写上述原98小时记录）。** 若同一24,000元收入、3,000元直接投入的项目，最终实际总工时为126小时，贡献为24,000－126×180－3,000＝－1,680元。即使客户确认其获得价值，也不能把本方亏损说成盈利。应查估算、原缺陷、范围和复用办法，已有义务继续按约定处理；不能为了转正数字删掉实际售前工时。",
+          "new": "**独立压力情景（合成情景，与上述98小时情景分别计算）。** 若同一24,000元收入、3,000元直接投入的项目，最终实际总工时为126小时，贡献为24,000－126×180－3,000＝－1,680元。即使客户确认其获得价值，也不能把本方亏损说成盈利。应查估算、原缺陷、范围和复用办法，已有义务继续按约定处理；不能为了转正数字删掉实际售前工时。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时读取。必须向实际工作记录找当前环境、证据、范围、日期和责任；没有记录就保持未知或条件式，不把原稿待登记表填成已具备。这里的规则不产生客户授权。 业务解释与原始证据的性质分别保留；材料和验证步骤按目标、载体及许可选取，不强制初访补齐；不将历史审计或其他项目的成绩当作当前新验证。",
+          "new": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时读取。必须向实际工作记录找当前环境、证据、范围、日期和责任；没有记录就保持未知或条件式，不把待登记表填成已具备。这里的规则不产生客户授权。 业务解释与原始证据的性质分别保留；材料和验证步骤按目标、载体及许可选取，不强制初访补齐；不将历史审计或其他项目的成绩当作当前新验证。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "> 历史来源提示：原稿在此注明“原定义、类型、S/C/W、指标、人工边界与来源继续保留”。S/C/W在本篇未定义，其含义与更早来源未核实，不据此增加执行条件。本篇承接原稿所载成熟度、承诺状态与人工边界；以下问法和分支用于内部分析，初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "new": "> 本篇区分成熟度、承诺状态与人工责任。以下问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实，也不按固定问题数量判断完整性。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "适用说明：本卡沿用原稿所载企业业务流程改造原指引和企业AI案例方案展示与长期服务表达方法论的成熟度内容，不按各自编号互相换算。更早来源的版本与定位未在本卡列明，完整性尚未经独立核实。这些内容共同要求区分“验证到了什么”与“现在能承诺什么”；实际能力值属于工作记录，不存入通用方法。",
+          "new": "适用说明：本卡列出的成熟度体系各有用途，不按编号互相换算。始终区分“验证到了什么”与“现在能承诺什么”；实际能力值及其证据属于工作记录，不存入通用方法。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "原稿所载免费合作规则要求明确回报和后续机制，并要求设定投入上限。保留其原适用范围，不把它套成所有商业项目统一返报数量标准，也不由本卡静默改变原内部规则；当前有效性仍须按前述限制核实。",
+          "new": "免费合作规则要求明确回报和后续机制，并设定投入上限。用于其组织合作与获客投入范围，不自动成为所有商业项目的统一返报数量标准。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "下表中的“当前”“已有”“未确认”反映原稿审阅时点，不代表当前知识库或当前项目已经核验；其中业务判断仍须按实际材料与任务条件使用。",
+          "new": "下表用于辨认方法覆盖与证据缺口。“当前”“已有”“未确认”等状态须结合实际事项核对，不能据表中示例认定某个知识库或客户项目已经通过验证。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "以下保留原稿另一组能力与证据呈现；原稿未标明本表与前述各体系的逐项对应，不作编号换算或统一等级。",
+          "new": "下表是另一组能力与证据的呈现方式；未建立逐项对应时，不与前述体系换算编号或统一等级。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/消费检查发现的正文修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "before_sha256": "84ae254b03a4513550292afcec5ae30e384dce5d8ad41352ec20179aa9a000db",
+      "after_sha256": "8532bcffeff3a73c5825fcaed000865e8739cae8757bab87e379ecd541118451",
+      "edits": [
+        {
+          "old": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时读取。必须向实际工作记录找当前环境、证据、范围、日期和责任；没有记录就保持未知或条件式，不把原稿待登记表填成已具备。这里的规则不产生客户授权。 业务解释与原始证据的性质分别保留；材料和验证步骤按目标、载体及许可选取，不强制初访补齐；不将历史审计或其他项目的成绩当作当前新验证。",
+          "new": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时读取。必须向实际工作记录找当前环境、证据、范围、日期和责任；没有记录就保持未知或条件式，不把待登记表填成已具备。这里的规则不产生客户授权。 业务解释与原始证据的性质分别保留；材料和验证步骤按目标、载体及许可选取，不强制初访补齐；不将历史审计或其他项目的成绩当作当前新验证。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/全库收尾修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "before_sha256": "e544c546aa1e6ca9e13e7d7478b4793a3428f2222556aa7b82d5b69c0d350002",
+      "after_sha256": "0e8b90b4c62676e0aed9322925219d4880e67db11d835eccfa2e19a5c0de9fd9",
+      "edits": [
+        {
+          "old": "各表保留原整理稿叠加的表现、适用范围和责任候选；重复字段对应多个观察角度，不应取最后一行覆盖前文。具体业务未留下记录、记录已产生但传输漏失、记录已到达但索引仍旧，是三种不同缺口，应先辨认再补偿。下列“公开资料支持”是原稿的来源概述，本篇未给出逐项直接出处，不代表各情境已获外部实证。",
+          "new": "各表中的表现、适用范围和责任候选对应多个观察角度，不应取最后一行覆盖前文。业务未留下记录、记录已产生但传输漏失、记录已到达但索引仍旧，是三种不同缺口，应先辨认再补偿。未附逐项直接出处的“公开资料支持”只作分析线索，不代表各情境已获外部实证。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/全库收尾修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "before_sha256": "34522afbeb4410289a2b91f2d0700ab3ebfa83583353566e0783124868c0b3fd",
+      "after_sha256": "f99ff7507abab741d126cacc0ef141b4567e7b668938866175653721be48050f",
+      "edits": [
+        {
+          "old": "本篇承接原稿中来源、业务语义、版本和证据纪律。资料来源真实，不等于它适用当前任务；日期较新，不等于发布者有权决定该事项；客户事实影响方案适配，不意味着客户意愿高于适用法律、合同和组织权限。不同维度分别核对，不能压成一个通用来源高低排序。",
+          "new": "资料来源、业务语义、版本和证据性质分别判断。资料来源真实，不等于它适用当前任务；日期较新，不等于发布者有权决定该事项；客户事实影响方案适配，不意味着客户意愿高于适用法律、合同和组织权限。不同维度分别核对，不能压成一个通用来源高低排序。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "表内重复字段保留了原稿的多个情境、适用条件及责任候选，不是同一客户已发生的连续事件；不能用最后一个“适用范围”覆盖其他分支，也不能把候选责任人当作已经任命。原稿对“公开资料支持”的概述未附逐项直接出处，以下作为待核分析线索使用。",
+          "new": "表内多个情境、适用条件与责任候选分别保留，不能用最后一个“适用范围”覆盖其他分支，也不能把候选责任人当作已经任命。“公开资料支持”未附逐项直接出处时，只作为待核分析线索。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/消费检查发现的正文修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/证书、域名与关键端点续期核验.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/证书、域名与关键端点续期核验.md",
+      "before_sha256": "e2e775cae513cf95d4d7265ac098b2e0496d3d70a4991338218d9421e235d942",
+      "after_sha256": "bfa5acbff696d400aa61d42c0aa3bf9d4f7d75093c837144ddc4bc69e2a6c679",
+      "edits": [
+        {
+          "old": "第三方资源、字体、网络、构建依赖和目标地域环境应按实际交付条件验证，不默认开发机可访问就代表客户环境可访问。备案、许可、数据与行业要求按适用事实另核，原稿的日期化说法不构成本次法律意见。",
+          "new": "第三方资源、字体、网络、构建依赖和目标地域环境应按实际交付条件验证，不默认开发机可访问就代表客户环境可访问。备案、许可、数据与行业要求按适用事实另核，特定日期的来源说明不构成当前项目的专业意见。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/全库收尾修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/跨境收付汇、汇率与退税材料协同.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/跨境收付汇、汇率与退税材料协同.md",
+      "before_sha256": "9fb385154d323b6baeabce96033b72039d0f2b5c3a3ec566da0f1c47493003b1",
+      "after_sha256": "90f5cd417f97d8d3c3626b009a773e9d6c6447280e0052bf17099ddf68e4960e",
+      "edits": [
+        {
+          "old": "下面为原稿编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/content-batch-04.md"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/软件需求澄清、代码辅助与测试修订.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/软件需求澄清、代码辅助与测试修订.md",
+      "before_sha256": "1b864daae053cd086e5eb5efea07735e66570ad1c37030fcba8acf116f020439",
+      "after_sha256": "ac9c5e363b81799578f953741b92371a0f7d7ab4d046b382375bf93cafeaf509",
+      "edits": [
+        {
+          "old": "第三方资源、字体、网络、构建依赖和目标地域环境应按实际交付条件验证，不默认开发机可访问就代表客户环境可访问。备案、许可、数据与行业要求按适用事实另核，原稿的日期化说法不构成本次法律意见。",
+          "new": "第三方资源、字体、网络、构建依赖和目标地域环境应按实际交付条件验证，不默认开发机可访问就代表客户环境可访问。备案、许可、数据与行业要求按适用事实另核，特定日期的来源说明不构成当前项目的专业意见。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "“本轮不构建”是原稿编写时的范围记录。知识被用于后续开发委托时，是否实现、验证或发布仍以当次用户的有效授权为准，不把这句历史说明继承为新的停工指令。",
+          "new": "是否实施、验证或发布，按当次用户的有效授权和任务范围分别处理；专业任务知识不自动产生执行授权。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "是专业任务知识，不把普通员工培训改成编程课；本轮不构建。",
+          "new": "本篇用于专业开发任务，不把普通员工培训自动改成编程课。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/全库收尾修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "before_sha256": "470e36cc41d349106085d9af8fe41e7d330851d70be30175073b19afa4ac21ef",
+      "after_sha256": "4e48280cf9571c44d59083b0d5d894943314e2a67fd9da42e4377a3d4146c56e",
+      "edits": [
+        {
+          "old": "表内重复的表现、责任和适用字段承接原稿多个观察角度，不互相覆盖，也不构成当前客户事实。下列“公开资料支持”未附逐项直接出处，不能把机制线索当作发生率或已验证故障。",
+          "new": "表内重复的表现、责任和适用字段对应多个观察角度，不互相覆盖，也不构成当前客户事实。下列“公开资料支持”未附逐项直接出处，不能把机制线索当作发生率或已验证故障。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/消费检查发现的正文修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/培训与专业详解/教案、示范、练习与现场交付.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/培训与专业详解/教案、示范、练习与现场交付.md",
+      "before_sha256": "3d64a7b30141a962947bb754f6f3aa9a279ae58059e346852ea516baa169de17",
+      "after_sha256": "36fdaabf30972cfb5f71a8bdc38bdc342d3442477c5bb23fafbfbe1b1d98f130",
+      "edits": [
+        {
+          "old": "### 原手册发布门记录\n\n历史自述：下列勾选状态按原文保留，适用于原稿当时声称完成的范围。它们不代表本次已取得原QA JSON、复核了全部60个案例、核验当前产品与规则，或通过当前知识库的发布验收；未随本篇提供的证明仍待恢复。\n\n- [x] 原文保全检查通过（以QA JSON为机器记录）；\n- [x] 四阶段主线和原章节顺序保留；\n- [x] 原24个案例与新增36个案例合计60个；\n- [x] 12类行业与15类职能配置均覆盖四阶段；\n- [x] 工具动态能力有当前官方来源和复核提示；\n- [x] 研究、厂商案例、规则、框架和合成材料分层；\n- [x] 所有新增案例有人工闸门、测试、指标和第一期边界；\n- [x] 中国合规章节含适用性和专业复核声明；\n- [x] 培训后30/60/90/180天路线与停止/退出完整；\n- [x] 无内部工具调用标记、临时占位或未替换统计令牌；\n- [x] 生成独立QA记录和文件哈希。",
+          "new": "### 教学材料发布前核对\n\n以下清单用于具体课程，按实际证据记录完成与缺口，不能预先勾选：\n\n- 原始输入、必要方法、条件与例外能对应到可用正文；保留检查记录。\n- 课程主线、案例、行业和职能范围与所购课程一致；完整四阶段项目不得漏掉必要阶段。\n- 动态工具能力有相应官方资料与实际环境核对。\n- 研究、厂商案例、规则、框架和合成材料分别标明性质。\n- 适用案例包含人工确认、测试、指标和第一期边界。\n- 合规内容写明适用范围与所需专业核验。\n- 选用30/60/90/180天等持续支持安排时，核责任、观察窗口和停止／退出；独立短课不自动附带。\n- 去除内部工具调用标记、临时占位和未替换统计令牌。\n- 保存实际检查记录与对应版本；文件哈希不代替语义检查。",
+          "occurrences": 1,
+          "kind": "old_release_claim_to_check_method"
+        },
+        {
+          "old": "本版允许同一原则在“概念、场景、工具、案例、行业和模板”中以不同使用目的出现，但避免无作用重复：概念章解释为什么，场景章解释选什么，工具章解释怎样做，案例章解释怎样迁移，治理章解释怎样长期运行。新增36个案例使用统一结构以便比较和独立抽取，因此“课堂拆解步骤”和“进入PoC前置条件”作为有意保留的标准化重复模块；各案例的业务材料、规则、人工边界、指标和行业变体均分别定义。12类行业包中的结课成果清单同样有意重复，以保证单独抽取任一行业章节时不丢失交付要求。",
+          "new": "同一原则可以在概念、场景、工具、案例、行业和模板中服务不同用途：分别解释为什么、选什么、怎样做、怎样迁移和怎样持续运行。案例采用可比较的结构，保留各自的业务材料、规则、人工责任、指标、行业差异和必要前置条件；独立抽取时也应保留完整交付要求，避免没有作用的重复。",
+          "occurrences": 1,
+          "kind": "generation_counts_to_journal"
+        },
+        {
+          "old": "原稿在这里仅给出I02编号和方法论题名；现有两包中的同段及合订本未给出I02的题名、链接和原文，方法论题名也不足以定位支撑“国内渐进式工程课程”的具体证据。上述线索保留待补，不能作为已经核验的案例背书；本节两天议程可作为教学设计参考，真实工具功能和交付可行性仍需在当前环境验证。",
+          "new": "本节两天议程是教学设计参考，没有据此取得已核验的工程课程案例背书。真实工具功能和交付可行性须在当前环境验证。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "> **来源线索（尚未恢复）：**真实问题的动手工作坊、工作会议和重复部署可参考I02；国内渐进式工程课程可参考企业AI案例方案展示与长期服务表达方法论。具体Codex功能必须在交付前按官方文档重新验证。",
+          "new": "> 工程课可以采用真实问题工作坊、工作会议和重复部署练习；具体Codex功能和环境须在交付前核验。课程形式可作为设计选择，不作已验证外部案例引用。",
+          "occurrences": 1,
+          "kind": "unresolved_source_to_journal"
+        }
+      ],
+      "removed_metadata_numbers": {
+        "12": 2,
+        "15": 1,
+        "60": 2,
+        "24": 1,
+        "36": 2,
+        "02": 3
+      },
+      "prior_review_evidence": "analysis/全库收尾修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/交付模块、培训归属与完成程度.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/框架正文/交付模块、培训归属与完成程度.md",
+      "before_sha256": "a32d0167429a88defac4dcc7e7c47463c84d6a1bd336d15be0faf50703dfb1ef",
+      "after_sha256": "19cae3b0aceb3bc82c3e7c52f5bcfcab1286f1cffdca7f635b8b1b229d287c07",
+      "edits": [
+        {
+          "old": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时读取。必须向实际工作记录找当前环境、证据、范围、日期和责任；没有记录就保持未知或条件式，不把原稿待登记表填成已具备。这里的规则不产生客户授权。 业务解释与原始证据的性质分别保留；材料和验证步骤按目标、载体及许可选取，不强制初访补齐；不将历史审计或其他项目的成绩当作当前新验证。",
+          "new": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时读取。必须向实际工作记录找当前环境、证据、范围、日期和责任；没有记录就保持未知或条件式，不把待登记表填成已具备。这里的规则不产生客户授权。 业务解释与原始证据的性质分别保留；材料和验证步骤按目标、载体及许可选取，不强制初访补齐；不将历史审计或其他项目的成绩当作当前新验证。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/全库收尾修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/框架正文/团队能力、证据与可承诺范围.md",
+      "before_sha256": "bb40cd6421ddb08a1dc97ffd95c9e5138bd9dff09925709d514b1e251c681c5b",
+      "after_sha256": "44346644b571a6b0556bac16e841bc9f0b7dc2fb8ad1d7423ab36c59ffb0736c",
+      "edits": [
+        {
+          "old": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时读取。必须向实际工作记录找当前环境、证据、范围、日期和责任；没有记录就保持未知或条件式，不把原稿待登记表填成已具备。这里的规则不产生客户授权。 业务解释与原始证据的性质分别保留；材料和验证步骤按目标、载体及许可选取，不强制初访补齐；不将历史审计或其他项目的成绩当作当前新验证。",
+          "new": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时读取。必须向实际工作记录找当前环境、证据、范围、日期和责任；没有记录就保持未知或条件式，不把待登记表填成已具备。这里的规则不产生客户授权。 业务解释与原始证据的性质分别保留；材料和验证步骤按目标、载体及许可选取，不强制初访补齐；不将历史审计或其他项目的成绩当作当前新验证。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时读取。必须向实际工作记录找当前环境、证据、范围、日期和责任；没有记录就保持未知或条件式，不把原稿待登记表填成已具备。这里的规则不产生客户授权。 材料和验证步骤按目标、载体及许可选取，不强制初访补齐；不将历史审计当作新验证。",
+          "new": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时读取。必须向实际工作记录找当前环境、证据、范围、日期和责任；没有记录就保持未知或条件式，不把待登记表填成已具备。这里的规则不产生客户授权。 材料和验证步骤按目标、载体及许可选取，不强制初访补齐；不将历史审计当作新验证。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/消费检查发现的正文修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/框架正文/培训评价、岗位迁移与经理支持.md",
+      "before_sha256": "14af2e1d41ba83aac7df02aec0ab02f4a12d2a43f5fe50dc299c66e12c08664c",
+      "after_sha256": "a2fcb17c861196b1cb4b3a3bd0ca7e6474d77d7bfd9914837374910715ae4c71",
+      "edits": [
+        {
+          "old": "F稿同时讨论认知课、岗位训练、技术实训和带训后支持的项目，但部分段落使用了“任何”“必须”“至少30天”等普遍表述。它们与独立认知课、局部教学修订、未约定后续服务的完成边界存在适用差异。本篇保留这些原要求的具体内容，不将其自动施加给所有培训，也不称已经取消或满足原稿全部标准。适用时先明确本次购买的是认知、岗位训练还是包含迁移支持的完整项目。完整项目保留原要求；未约定长期支持的独立活动不能因引用该方法自动扩大合同。",
+          "new": "认知课、岗位训练、技术实训和带训后支持的项目，完成边界不同。完整项目中的“必须”“至少30天”等要求在选用该项目时兑现；独立认知课、局部教学修订和未约定后续支持的活动，按其实际购买结果完成，不能自动扩大合同，也不能冒称已满足完整项目标准。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "**编排与使用说明：**一次知识解释、独立变式、真实工作使用、流程效果和规模化是不同结果。是否需要哪一级证据由当前声明和范围决定；未取得的下一层证据保持未取得，不把“未迁移”自动写成“课堂能力不成立”，也不把课堂成功写成已迁移。原稿对完整项目要求能力与迁移两类证据；双视角课程对认知公开课另有较窄目标。二者不能压成同一承诺。",
+          "new": "**评价范围：**知识解释、独立变式、真实工作使用、流程效果和规模化是不同结果。证据要求由当前声明和范围决定；未取得的下一层证据保持未取得，不能把“未迁移”自动写成“课堂能力不成立”，也不能把课堂成功写成已迁移。完整迁移项目需要能力与迁移两类证据；认知公开课按其较窄目标评价，二者不能压成同一承诺。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "本文完整展开课程需求、教学选择、训练与评价的相关方法。原完整培训项目的要求保留其适用范围；本次补充的使用说明用于区分独立短课、岗位训练与持续迁移，不取消已经约定的责任，也不预填客户事实。",
+          "new": "本文展开课程需求、教学选择、训练与评价方法。独立短课、岗位训练和持续迁移按各自约定的目标与范围使用；不取消已经约定的责任，也不预填客户事实。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/content-batch-07.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/培训需求适配、教学原型与内容分层.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/框架正文/培训需求适配、教学原型与内容分层.md",
+      "before_sha256": "b1e8c20bff113db5fcef086c8d4128903b51669445c700e30de8016ed4ec0cff",
+      "after_sha256": "3a40e5e1e32af481eacb731edd8ffda661b1c6d60de633b4b728f809d443b61d",
+      "edits": [
+        {
+          "old": "F稿同时讨论认知课、岗位训练、技术实训和带训后支持的项目，但部分段落使用了“任何”“必须”“至少30天”等普遍表述。它们与独立认知课、局部教学修订、未约定后续服务的完成边界存在适用差异。本篇保留这些原要求的具体内容，不将其自动施加给所有培训，也不称已经取消或满足原稿全部标准。适用时先明确本次购买的是认知、岗位训练还是包含迁移支持的完整项目。完整项目保留原要求；未约定长期支持的独立活动不能因引用该方法自动扩大合同。",
+          "new": "认知课、岗位训练、技术实训和带训后支持的项目，完成边界不同。完整项目中的“必须”“至少30天”等要求在选用该项目时兑现；独立认知课、局部教学修订和未约定后续支持的活动，按其实际购买结果完成，不能自动扩大合同，也不能冒称已满足完整项目标准。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "**编排与使用说明：**上述箭头描述原稿的教学组合，不建立所有工作的固定执行顺序。客服陪练与当次客户答复可以属于不同任务；研究资料可以并行取得。CI只属于所列软件工程示例，不是本阶段知识整理的前置。1+2+1+1保留为F稿的原项目组合，不能变成每次小修改都要再做五项练习。采用不同规模的课程时，说明其实际能证明的学习结果，不称达到F稿全部要求。",
+          "new": "**教学组合的适用范围：**上述箭头不建立所有工作的固定执行顺序。客服陪练与当次客户答复可以属于不同任务，研究资料可以并行取得。CI适用于软件工程示例；1+2+1+1适用于所选完整项目组合，不要求每次小修改都做五项练习。不同规模课程说明各自能证明的学习结果，不冒称达到完整项目全部要求。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "本文完整展开课程需求、教学选择、训练与评价的相关方法。原完整培训项目的要求保留其适用范围；本次补充的使用说明用于区分独立短课、岗位训练与持续迁移，不取消已经约定的责任，也不预填客户事实。",
+          "new": "本文展开课程需求、教学选择、训练与评价方法。独立短课、岗位训练和持续迁移按各自约定的目标与范围使用；不取消已经约定的责任，也不预填客户事实。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/消费检查发现的正文修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/工作簿计算与受控修改验证.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/框架正文/工作簿计算与受控修改验证.md",
+      "before_sha256": "41f476825e364f723276bae7088f68b0e97aaf740508a7498f957e748535f312",
+      "after_sha256": "b729030f4ccd4a849194f923a664a64b8a169531ca014b266d59ef55157dc9df",
+      "edits": [
+        {
+          "old": "以下承接固定源版本中同名方法的业务正文；只将其旧平台调用段留在程序参考，不将它视为本次工具已连接。该方法用于实际受托的计算检查或修改，本次对471条问题工作簿只做只读提取，没有执行其重算或写入步骤。",
+          "new": "该方法用于受托的工作簿计算检查或受控修改；工具是否可用、文件是否已处理、是否已重算及写入，分别按实际许可与执行结果核对。",
+          "occurrences": 1,
+          "kind": "old_execution_record"
+        },
+        {
+          "old": "阅读说明：下段“本次对471条问题工作簿”描述的是原材料形成时的历史工作。本篇迁移没有重新操作该工作簿，也没有核验那次只读提取的执行记录；以下通用方法仍须按当前任务的文件、授权和工具条件使用。",
+          "new": "工作簿方法按当前任务的文件、授权和工具条件使用；已有材料不证明执行已经发生。",
+          "occurrences": 1,
+          "kind": "old_execution_record"
+        }
+      ],
+      "removed_metadata_numbers": {
+        "471": 2
+      },
+      "prior_review_evidence": "analysis/root-content-batch-01.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/最低充分路线与工作包裁剪.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/框架正文/最低充分路线与工作包裁剪.md",
+      "before_sha256": "552afca47f9550fdfb31b56973fc23c43999188905bc07255e9326fcfa768f13",
+      "after_sha256": "4f67ead86209b436f6f147ec9265575bfe5d13c6adf09454c7213652d0bfddb9",
+      "edits": [
+        {
+          "old": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时读取。必须向实际工作记录找当前环境、证据、范围、日期和责任；没有记录就保持未知或条件式，不把原稿待登记表填成已具备。这里的规则不产生客户授权。 本版应用展开与来源原文分层；材料和验证步骤按目标、载体及许可选取，不强制初访补齐；来源性质见本包来源承接记录，不将历史审计当作新验证。",
+          "new": "出现“我们已经能做”“可直接报价”“全天候托管”等主张时，核实际工作记录中的环境、证据、范围、日期和责任。没有记录就保持未知或条件式，不把待登记表填成已具备。材料和验证步骤按目标、载体及许可选取，不强制初访补齐；不同项目的证据不能相互代替，方法本身不产生客户授权。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "来源自述不是本轮独立验证，原稿的资产要求不是现成资产或已执行结果。客户沟通表达是建议草稿，不等于已发送、对方同意或合同变更。",
+          "new": "来源自述、资产要求、实际产物与验证结果分别判断。客户沟通表达是建议草稿，不等于已发送、对方同意或合同变更。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/消费检查发现的正文修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/服务验证、生产边界与例外.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/框架正文/服务验证、生产边界与例外.md",
+      "before_sha256": "bc9167653d02ff0dfdbd6d0454d9a1b45a4a863869e288011e1d6c912b4254e8",
+      "after_sha256": "4ab1ffe0780eb034b2d0b85531fbf79e1895a6ee08084cbf4781d57bd6d3ac5e",
+      "edits": [
+        {
+          "old": "以下承接固定源版本中同名方法的业务正文；只将其旧平台调用段留在程序参考，不将它视为本次工具已连接。该方法用于实际受托的计算检查或修改。原稿自述“本次对471条问题工作簿只做只读提取，没有执行其重算或写入步骤”，这是来源当时的工作记录；本次未据此读取该工作簿，也未验证471条计数、重算或写入。",
+          "new": "该方法用于受托的工作簿计算检查或受控修改；工具是否可用、文件是否已处理、是否已重算及写入，分别按实际许可与执行结果核对。",
+          "occurrences": 1,
+          "kind": "old_execution_record"
+        },
+        {
+          "old": "来源自述不是本轮独立验证，原稿的资产要求不是现成资产或已执行结果。客户沟通表达是建议草稿，不等于已发送、对方同意或合同变更。",
+          "new": "来源自述、资产要求、实际产物与验证结果分别判断。客户沟通表达是建议草稿，不等于已发送、对方同意或合同变更。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {
+        "471": 2
+      },
+      "prior_review_evidence": "analysis/消费检查发现的正文修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/框架正文/知识权威、适用冲突与版本更正.md",
+      "before_sha256": "7a63e7d295d3b399ad3262a3239dc7c7d5c67ba29f8cd9a16687a8e0f94dd82f",
+      "after_sha256": "cce58ac42e7cb1a80146040ab3319cfaa7ef9fcfd3a1d65183e7bdeb9cf6f9e8",
+      "edits": [
+        {
+          "old": "本篇承接原稿中来源、业务语义、版本和证据纪律。资料来源真实，不等于它适用当前任务；日期较新，不等于发布者有权决定该事项；客户事实影响方案适配，不意味着客户意愿高于适用法律、合同和组织权限。不同维度分别核对，不能压成一个通用来源高低排序。",
+          "new": "资料来源、业务语义、版本和证据性质分别判断。资料来源真实，不等于它适用当前任务；日期较新，不等于发布者有权决定该事项；客户事实影响方案适配，不意味着客户意愿高于适用法律、合同和组织权限。不同维度分别核对，不能压成一个通用来源高低排序。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "以下结构是原稿概念示意，E1—E5、L0—L4等编码在本篇没有完整定义，不自动映射到当前评测名或权限配置，也不要求建立这些数据表。当前首先保留事实、假设、证据缺口、允许动作及接受结果的区别；具体分级必须取得定义和适用范围后使用。",
+          "new": "以下结构是概念结构示意，E1—E5、L0—L4等编码在本篇没有完整定义，不自动映射到当前评测名或权限配置，也不要求建立这些数据表。当前首先保留事实、假设、证据缺口、允许动作及接受结果的区别；具体分级必须取得定义和适用范围后使用。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "**历史快照，未作本轮现行核验：**下面的“本版”“当前”指原稿编制时点；日期和版本逐项保留供溯源。它们不证明原时点已准确，也不能直接用于现在的授课、签约或适用判断。实际涉及哪一项，才针对相应官方文本与环境复核。",
+          "new": "**来源与时点：**下列日期和版本对应各项资料的形成时点，不证明当前工具或规则仍相同。用于授课、签约或适用判断前，针对相关官方文本与实际环境复核。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "下表为原稿来源性质分类，字母不能当成通用权威分数或相互覆盖的优先级。是否适用、当前有效性、主张支持强度、独立性和访问许可分别核对；任何一级都不能单凭身份决定当前客户事实。",
+          "new": "下表为来源性质分类，字母不能当成通用权威分数或相互覆盖的优先级。是否适用、当前有效性、主张支持强度、独立性和访问许可分别核对；任何一级都不能单凭身份决定当前客户事实。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        },
+        {
+          "old": "以下是原稿的候选参考清单。本次未重新核验各工具版本、维护状态、费用或具体能力，不将其作为当前选型结论或安装任务。",
+          "new": "以下工具清单仅作候选参考。选用前按所需版本、维护状态、费用和具体能力核实，不把清单当成选型结论或安装指令。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/消费检查发现的正文修订_20260929.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/经营记录、业务语义与分域权威.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/框架正文/经营记录、业务语义与分域权威.md",
+      "before_sha256": "d5c7221ab2515d1a22eabd3bdb2538689975ca8f60e45c6222748f3acb185139",
+      "after_sha256": "e3c857ad9b222a681987059ed6f47975049299bc4c8d1c09dee6e81efe8d5e44",
+      "edits": [
+        {
+          "old": "这是原文重整阅读本，不是新场景卡、当前客户事实或已启用的系统规则。下文来源正文保留原词、数字、规范强度及适用限制；本次新增说明与来源正文分开。原稿后半再次呈现部分方法，保留其历史编排，不将重复段落当作第二份独立依据。",
+          "new": "本篇讲解经营记录、业务语义与权威分工，方法和示例不构成当前客户事实或已启用的系统规则。相同方法在不同用途下出现时，不作为第二份独立证据。",
+          "occurrences": 1,
+          "kind": "editorial_to_business_scope"
+        }
+      ],
+      "removed_metadata_numbers": {},
+      "prior_review_evidence": "analysis/content-batch-07.md"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/经营问题辨认、行业差异与跨部门协作.md",
+      "before_snapshot": "evaluation/corpora/final-editorial-sweep-20260929/before/框架正文/经营问题辨认、行业差异与跨部门协作.md",
+      "before_sha256": "07018bfa5118882691cf92b962f41a9db4d9b3b27da46628d444f8f2db15456a",
+      "after_sha256": "fc8dea54e1b86e433c4dbbc621cd6aeb362ba24b7794cb1b15f82b8f7470b305",
+      "edits": [
+        {
+          "old": "以下承接固定源版本中同名方法的业务正文；只将其旧平台调用段留在程序参考，不将它视为本次工具已连接。该方法用于实际受托的计算检查或修改，本次对471条问题工作簿只做只读提取，没有执行其重算或写入步骤。",
+          "new": "该方法用于受托的工作簿计算检查或受控修改；工具是否可用、文件是否已处理、是否已重算及写入，分别按实际许可与执行结果核对。",
+          "occurrences": 1,
+          "kind": "old_execution_record"
+        },
+        {
+          "old": "本轮所有高价值线索可映射到已有类型；保留扩展核验和不单列理由，结束本轮扩充。",
+          "new": "这些线索在该分析中映射到已有类型；保留扩展核验和不单列理由，实际出现新机制时继续更新。",
+          "occurrences": 1,
+          "kind": "old_execution_conclusion"
+        }
+      ],
+      "removed_metadata_numbers": {
+        "471": 1
+      },
+      "prior_review_evidence": "analysis/消费检查发现的正文修订_20260929.json"
+    }
+  ],
+  "validation": {
+    "exact_replay": true,
+    "business_numbers_unchanged": true,
+    "image_references_unchanged": true,
+    "owner_semantic_self_review": true
+  },
+  "limitations": [
+    "Historical QA JSON, I02 course source, E4 record and other previously recorded source gaps are not recovered by this rewrite.",
+    "Source publication dates and evidence limitations are retained where they affect applicability.",
+    "This is a targeted cross-corpus edit, not a new independent review."
+  ]
+}

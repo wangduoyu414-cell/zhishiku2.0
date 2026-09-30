@@ -1,0 +1,57 @@
+{
+  "source_path": "knowledge-source/current/场景正文/选题、受众问题与研究范围确定.md",
+  "snapshot_path": "evaluation/corpora/native-additional-10-20260929/场景正文/选题、受众问题与研究范围确定.md",
+  "sha256": "2e3bab43fffa3d96641a6d9e77fbacd6ff045168d929e58c976192079ff501aa",
+  "bytes": 9211,
+  "review_status": "full_text_reviewed_no_change",
+  "use_status": "reviewed_for_current_reference",
+  "existing_discovery_lines": [],
+  "upload_http_status": 200,
+  "upload_response": {
+    "data": {
+      "id": "882b726d-a6ca-41d3-a3f8-59330c75a090",
+      "tenant_id": 1,
+      "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "tags": null,
+      "type": "file",
+      "title": "选题、受众问题与研究范围确定.md",
+      "description": "",
+      "source": "",
+      "channel": "api",
+      "parse_status": "pending",
+      "pending_subtasks_count": 0,
+      "summary_status": "none",
+      "enable_status": "disabled",
+      "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+      "file_name": "选题、受众问题与研究范围确定.md",
+      "folder_path": "",
+      "file_type": "md",
+      "file_size": 9211,
+      "file_hash": "63e1892ce02ccbfd7412b911be2bf4d8",
+      "file_path": "resource://4ggJkMO0z9c8xVRfWQjwAQ",
+      "storage_size": 0,
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/选题、受众问题与研究范围确定.md",
+        "source_sha256": "2e3bab43fffa3d96641a6d9e77fbacd6ff045168d929e58c976192079ff501aa"
+      },
+      "custom_metadata": {},
+      "last_faq_import_result": null,
+      "created_at": "2026-09-29T00:20:28.733357-04:00",
+      "updated_at": "2026-09-29T00:20:28.733357-04:00",
+      "processed_at": null,
+      "error_message": "",
+      "deleted_at": null,
+      "knowledge_base_name": ""
+    },
+    "success": true
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "企业 AI 内容对谈"
+  short_description: "处理企业AI选题研究、证据对照、文章口播与保护原意的局部修改"
+  default_prompt: "使用 $enterprise-ai-content-dialogue 完成本次明确指定的内容研究或创作任务。"

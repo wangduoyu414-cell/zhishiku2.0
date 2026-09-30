@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "scope": "16 reviewed Markdown source files only; no evaluation prompts, rubrics or answers. Existing light discovery lines retained, so semantic/hybrid comparison is not an unannotated-vs-tagged comparison. Images are linked source references, not visually ingested or validated.",
+  "files": [
+    {
+      "source_path": "knowledge-source/current/场景正文/记录核对与差异调查.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/场景正文/记录核对与差异调查.md",
+      "sha256": "75a41909f5d79403c4d139c3244c5fb51e49844c7a67db1c09e12c76e345bdb4",
+      "bytes": 30677,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "reviewed_for_current_reference",
+      "existing_discovery_lines": [
+        "**常见任务或说法：**总数对上但逐笔不对；核完了还在等对方确认；平台结算和银行到账不一致。"
+      ]
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/期间关账协调.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/场景正文/期间关账协调.md",
+      "sha256": "580785279b3acd2a18ed17f37b1f8b9aef784dafbe3975cc5a95c03a381c164f",
+      "bytes": 12305,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "reviewed_for_current_reference",
+      "existing_discovery_lines": [
+        "**常见任务或说法：**单项都说做完了，月结还在催；核对已通过为什么还不能关账；资料改了以后哪些确认需要重做。"
+      ]
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/客户问题澄清与条件化参考.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/框架正文/客户问题澄清与条件化参考.md",
+      "sha256": "911e37375f059b89f4808729fa73eeedc7c5baedd609031a279c2283412f6282",
+      "bytes": 22569,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/经营问题辨认、行业差异与跨部门协作.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/框架正文/经营问题辨认、行业差异与跨部门协作.md",
+      "sha256": "3ac98bca1c7554312b2c9ccb093c551d740910bb49f63fce4bacea0ce5139527",
+      "bytes": 1271401,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/客户方案、服务范围与报价准备.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/场景正文/客户方案、服务范围与报价准备.md",
+      "sha256": "9ff7db374435d5c40fc91b53ac4112e8a269f68e2f1c3fca76c8677e6f8a8702",
+      "bytes": 61206,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "reviewed_for_current_reference",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/最低充分路线与工作包裁剪.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/框架正文/最低充分路线与工作包裁剪.md",
+      "sha256": "961cddb8b22ca0daf66f9094cf3ec06508806886c68976d6476e3a9d9ee3b329",
+      "bytes": 76691,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/场景正文/教案、练习与完整教学材料制作.md",
+      "sha256": "827e4cc770a5da29a80c32b6ecfa95be3339741e8e75d1d99e86898ff71960b6",
+      "bytes": 9717,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "reviewed_for_current_reference",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/培训需求适配、教学原型与内容分层.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/框架正文/培训需求适配、教学原型与内容分层.md",
+      "sha256": "dfd1d009b870a20c542b27128e15fb4ceba93a0d0b52ba059b2dc6deb2772c3b",
+      "bytes": 29341,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unverified_dynamic_claims",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/培训与专业详解/教案、示范、练习与现场交付.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/培训与专业详解/教案、示范、练习与现场交付.md",
+      "sha256": "c9ff7bb7b23428ba7204f2f1a0d8fc2edd5c87db556c3bc3d10e2c5b6a89bba9",
+      "bytes": 114593,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/成熟内容局部修订与作者表达保护.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/场景正文/成熟内容局部修订与作者表达保护.md",
+      "sha256": "e0874f797b3e2c06bb12281b6e9e6a1f63da9a1c6a6b1e638cfb043e0583c989",
+      "bytes": 8826,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "reviewed_for_current_reference",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/内容事实源、商业主张与素材权利校核.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/场景正文/内容事实源、商业主张与素材权利校核.md",
+      "sha256": "af8697365e5a18a652589b11ada54ad0e6493412e25ebf882d4312b63afb8dd2",
+      "bytes": 9572,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "reviewed_for_current_reference",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/内容对话、研究组织与局部改稿.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/框架正文/内容对话、研究组织与局部改稿.md",
+      "sha256": "c9ae01e95e7fac0b5b617949b30b38b958c42eab0bf4db8f6e5a930af652af96",
+      "bytes": 23495,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "reviewed_for_current_reference",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/订单变更、取消与履约异常协同.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/场景正文/订单变更、取消与履约异常协同.md",
+      "sha256": "f6e8ead89d3282718d5f9a9750995f0e43fbf3b126bc01ded264ab1de16f56ba",
+      "bytes": 11900,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "reviewed_for_current_reference",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/交付验收、跨部门接收与项目收尾.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/场景正文/交付验收、跨部门接收与项目收尾.md",
+      "sha256": "80d2c006390353c47230a5fc8289e586f6ab9cd496762e04a30ef65b02bcb73d",
+      "bytes": 15209,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_missing_historical_source",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/知识回答质量定位与有针对性的修复.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/场景正文/知识回答质量定位与有针对性的修复.md",
+      "sha256": "e40c94eabc49e011236627f905b85af50e6ebc64dce6a5c692a69c57471e2318",
+      "bytes": 13346,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_missing_historical_source",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/知识过期、冲突与业务影响更新.md",
+      "snapshot_path": "evaluation/corpora/native-16-20260922/场景正文/知识过期、冲突与业务影响更新.md",
+      "sha256": "8f42c75f2e10a3ef7a6de636155fb347ae0f8c392df0fd0720040e43e49cb106",
+      "bytes": 12211,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "reviewed_for_current_reference",
+      "existing_discovery_lines": []
+    }
+  ]
+}

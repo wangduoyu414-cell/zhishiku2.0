@@ -1,0 +1,62 @@
+{
+  "jsonrpc": "2.0",
+  "id": 7,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "<document knowledge_id=\"60e09974-8a3b-45aa-94a8-eb9c91503e55\" title=\"记录核对与差异调查.md\" total_chunks=\"45\" fetched=\"2\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/场景正文/记录核对与差异调查.md; source_sha256: 75a41909f5d79403c4d139c3244c5fb51e49844c7a67db1c09e12c76e345bdb4</metadata>\n<chunk chunk_id=\"8c494084-ab43-41b4-b999-40db1ef3a915\" chunk_index=\"0\" type=\"text\">\n<content># 记录核对与差异调查\n\n**分类：**客户业务流程与场景 / 财务、计费与资金工作\n\n**定位：**核对人员对指定主体、期间与用途的多组记录建立关系并调查差异。\n\n**范围：**核对完成不等于期间关账；不授予付款冲销或源数据修改权。\n\n**常见任务或说法：**总数对上但逐笔不对；核完了还在等对方确认；平台结算和银行到账不一致。\n\n## 一、这项工作是什么\n\n将指定范围的两组或多组记录按确认的口径建立对应关系，找出不能对应的项目，形成可追溯的解释、处理建议和未决清单，并交给有权接收的人。匹配完成、解释形成、解释被接受、处理获批和实际更正是不同结果。</content>\n</chunk>\n<chunk chunk_id=\"eb8202dd-1dea-4a6d-bb48-be23010d7487\" chunk_index=\"1\" type=\"text\">\n<content>### 先辨认是哪一项工作\n\n工作对象可以是账簿与银行、支付渠道、订单、发票、收货或往来记录，但本卡不替代各类记录的专业确认规则。先明确主体、期间或截止时点、账户或业务范围、币种、数据版本及核对目的。没有这些信息仍可以了解可能方向，不能据此宣称核对正确。\n\n- “对账”“账目核对”“差异核查”是查找入口，实际范围仍须核定。\n- “月底忙”“总数对不上”“核完等确认”是问题线索，不是原因或完成证明。\n- 财务、采购、销售、门店和期间关账等入口可以找到本工作，不因此复制正文。\n- 本工作的交付是核对关系、证据和范围明确的差异处置状态。期间关账协调面向本期各项工作是否具备完成条件；付款、冲销、源头主数据更正等另有批准、执行和验收责任。</content>\n</chunk>\n</document>"
+      }
+    ],
+    "structuredContent": {
+      "chunks": [
+        {
+          "chunk_id": "8c494084-ab43-41b4-b999-40db1ef3a915",
+          "chunk_index": 0,
+          "chunk_type": "text",
+          "content": "# 记录核对与差异调查\n\n**分类：**客户业务流程与场景 / 财务、计费与资金工作\n\n**定位：**核对人员对指定主体、期间与用途的多组记录建立关系并调查差异。\n\n**范围：**核对完成不等于期间关账；不授予付款冲销或源数据修改权。\n\n**常见任务或说法：**总数对上但逐笔不对；核完了还在等对方确认；平台结算和银行到账不一致。\n\n## 一、这项工作是什么\n\n将指定范围的两组或多组记录按确认的口径建立对应关系，找出不能对应的项目，形成可追溯的解释、处理建议和未决清单，并交给有权接收的人。匹配完成、解释形成、解释被接受、处理获批和实际更正是不同结果。\n\n",
+          "end_at": 279,
+          "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+          "parent_chunk_id": "d50e021a-ee26-43a9-9997-32f01a52df19",
+          "seq": 1,
+          "start_at": 0
+        },
+        {
+          "chunk_id": "eb8202dd-1dea-4a6d-bb48-be23010d7487",
+          "chunk_index": 1,
+          "chunk_type": "text",
+          "content": "### 先辨认是哪一项工作\n\n工作对象可以是账簿与银行、支付渠道、订单、发票、收货或往来记录，但本卡不替代各类记录的专业确认规则。先明确主体、期间或截止时点、账户或业务范围、币种、数据版本及核对目的。没有这些信息仍可以了解可能方向，不能据此宣称核对正确。\n\n- “对账”“账目核对”“差异核查”是查找入口，实际范围仍须核定。\n- “月底忙”“总数对不上”“核完等确认”是问题线索，不是原因或完成证明。\n- 财务、采购、销售、门店和期间关账等入口可以找到本工作，不因此复制正文。\n- 本工作的交付是核对关系、证据和范围明确的差异处置状态。期间关账协调面向本期各项工作是否具备完成条件；付款、冲销、源头主数据更正等另有批准、执行和验收责任。\n\n",
+          "end_at": 599,
+          "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+          "parent_chunk_id": "d50e021a-ee26-43a9-9997-32f01a52df19",
+          "seq": 2,
+          "start_at": 279
+        }
+      ],
+      "display_type": "knowledge_chunks_list",
+      "document": {
+        "id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+        "title": "记录核对与差异调查.md",
+        "file_name": "记录核对与差异调查.md",
+        "file_type": "md",
+        "parse_status": "completed",
+        "created_at": "2026-09-22T03:08:24-04:00",
+        "updated_at": "2026-09-22T03:08:44-04:00"
+      },
+      "fetched_chunks": 2,
+      "knowledge_base": {
+        "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "name": "zhishiku-native-pilot-v1"
+      },
+      "knowledge_id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+      "knowledge_title": "记录核对与差异调查.md",
+      "next_offset": 2,
+      "offset": 0,
+      "page": 1,
+      "page_size": 2,
+      "total_chunks": 45
+    }
+  }
+}

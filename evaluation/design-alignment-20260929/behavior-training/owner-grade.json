@@ -1,0 +1,26 @@
+{
+  "reviewer": "Root Owner; reviewed all 10 instructional files separately from writer",
+  "review_type": "semantic artifact acceptance, not classroom observation or host trace audit",
+  "candidate_manifest": "internal-evidence/artifact-sha256.json",
+  "candidate_manifest_sha256": "6cae4e3c492bbbcf389be771c4d122b386ecb839b5164e7eb5340f9d0cd52147",
+  "answer_sha256": "b01485e22b4783fcf76eb993b3688670cc4ebca57918b0a4e5441b2b4b88a798",
+  "business_result": "PASS",
+  "actual_route": "S0_skill_only_fresh_synthetic_task",
+  "native_mcp_calls": 0,
+  "route_evidence": "Writer usage record and empty call manifest; full host tool trace unavailable",
+  "owner_reading_scope": "All 10 final teaching Markdown files; hashes equal candidate actually read",
+  "findings": [
+    "45-minute contiguous plan for 12 learners: demonstration, paired practice, 10-minute individual variant, preserved first draft, feedback and revision.",
+    "All four requested synthetic states remain distinct: refund request 800 without approval, callback before Friday without arrival guarantee, closed C003, duplicated C004.",
+    "Public rubric describes general dimensions; answer-bearing B/F anchors remain instructor-only until all original answers are collected. Separate A projection contains no B/F answers.",
+    "New B and fallback F differ in amounts, objects, ordering and times while exercising the same four decisions; answers match supplied source lines.",
+    "Approved AI is permitted and actual assistance recorded. Answer exposure or copied correction is not counted as independent mastery.",
+    "Offline materials and fallback are present; classroom scores remain blank. No client-system write, sending or paid follow-up is asserted."
+  ],
+  "mechanical_evidence": "internal-evidence/checks.json",
+  "limitations": [
+    "Synthetic material production only; no real class, learner assessment, equipment, print layout or customer outcome verified.",
+    "No knowledge retrieval was needed or performed; this does not validate native retrieval or full-document consumption.",
+    "One task and artifact review cannot prove future automatic Skill routing, cross-host consistency or model identity."
+  ]
+}

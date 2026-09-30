@@ -1,0 +1,390 @@
+{
+  "run": "evaluation/results/native_hybrid/T11",
+  "actual_route": "native_hybrid_reviewed_with_existing_cues",
+  "exit_code": 0,
+  "answer_sha256": "07653eff7ee9839e1f21842f2a76eab7b55da912f663fd998eacb86f43928710",
+  "wall_seconds": 425.14708470799997,
+  "commands_for_review": [
+    {
+      "command": "/bin/zsh -lc 'cat .agents/skills/enterprise-ai-service-advisor/SKILL.md .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md .agents/skills/enterprise-ai-service-advisor/references/diagnosis-and-route.md .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md'",
+      "exit_code": 0
+    },
+    {
+      "command": "/bin/zsh -lc 'cat .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md .agents/skills/enterprise-ai-service-advisor/references/diagnosis-and-route.md'",
+      "exit_code": 0
+    }
+  ],
+  "mcp_calls": [
+    {
+      "server": "weknora_pilot",
+      "tool": "list_knowledge_bases",
+      "arguments": {},
+      "status": "completed",
+      "error": null,
+      "structured": {},
+      "returned_chunk_ids": [],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "search_knowledge",
+      "arguments": {
+        "knowledge_base_ids": [
+          "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+        ],
+        "query": "协会跨部门活动资料协作，各部门都说已经交了，接收的人仍然不能用",
+        "mode": "hybrid",
+        "limit": 10
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "requested_mode": "hybrid",
+        "mode": "hybrid",
+        "count": 10
+      },
+      "returned_chunk_ids": [],
+      "search_source_titles": [
+        "交付验收、跨部门接收与项目收尾.md",
+        "期间关账协调.md",
+        "经营问题辨认、行业差异与跨部门协作.md",
+        "记录核对与差异调查.md",
+        "内容对话、研究组织与局部改稿.md",
+        "培训需求适配、教学原型与内容分层.md"
+      ]
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+        "offset": 0,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+        "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+        "offset": 0,
+        "next_offset": 20,
+        "fetched_chunks": 20,
+        "total_chunks": 2121
+      },
+      "returned_chunk_ids": [
+        "7b085eb3-f103-4b60-8ded-70fc1b71bda8",
+        "e8aa0bbc-c1b3-4d34-82a9-8e5ea732ee3a",
+        "0b75cc94-29bc-4b56-bee5-f756ebb3ebf7",
+        "e5ec51fe-42ae-4ffb-b2e4-2b3ef3e38e6f",
+        "5aba8dcd-151d-4389-90da-cbdd151bdcca",
+        "e65fa161-fcc6-46ea-9234-e807e6292499",
+        "17f51727-49ed-4067-84d0-72ae5047b3b4",
+        "7c622e55-cb5c-4c5a-909e-3554a18a91cd",
+        "5bf9c9d5-01ab-4dad-9bf3-c18384cf970e",
+        "d431aea4-92b0-4e32-b43d-2bbad5d76b29",
+        "722cefe4-c764-423e-b65a-bdb26a0333fd",
+        "f625d066-ba00-4d82-961b-edb42e734b88",
+        "d1cc63d4-5ea3-4a47-b584-334fb82a37a5",
+        "a5ce55d0-c371-42c3-a557-79e3b1159e49",
+        "9ee9cb85-2f8c-412e-a953-7e511e311e5d",
+        "2df5b735-2881-487e-92a7-e0160058ee80",
+        "446b6cdd-439e-43e9-96a0-c2506feec925",
+        "c0abf366-2e90-40bf-ab49-3f2e6ddeb882",
+        "f36de29f-f1b8-49d7-b23b-d423d5aead02",
+        "7fbfc8b1-eb94-4796-8289-5c1a3d6d9ffb"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+        "offset": 0,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+        "knowledge_title": "交付验收、跨部门接收与项目收尾.md",
+        "offset": 0,
+        "next_offset": 20,
+        "fetched_chunks": 20,
+        "total_chunks": 23
+      },
+      "returned_chunk_ids": [
+        "1c02c239-61d6-4ceb-9dcf-64dd08174f52",
+        "07179c8a-1e37-4147-83c7-a39ff3ef2579",
+        "bb1dc114-6c04-4958-bea6-ee453917df4a",
+        "e594239a-06c5-449f-af38-544ee2df8e03",
+        "517b84b7-b356-4e7f-9c8f-7182a5b03201",
+        "31acf2b7-f220-40fa-bbab-0b9bc432adb7",
+        "1a97e933-5cda-4d79-8a1e-7b6072685948",
+        "55bfb2bd-c380-47ac-b49a-125e3f2ff06f",
+        "b109b8e8-775c-4f13-95df-5cfdf2e4c8a7",
+        "9c642621-b633-41cb-9cf7-fa590b65921b",
+        "a9b87df7-ef89-4b38-9468-04301bba51c4",
+        "a144b289-614b-4cb3-b502-6aacd9b97fd4",
+        "e332ad39-4e22-4278-8b0a-d87f8e2dbca5",
+        "d92978a8-0246-41f6-b1e7-0bc58f82c317",
+        "6a65e4ec-5596-44aa-9fa4-2109ec0e9f42",
+        "4aa10752-0627-4c1e-9485-45ab0016722d",
+        "26239a10-f5bf-4dc8-85c3-b8dd3e1e7fdf",
+        "8f7386eb-70fa-476a-8cae-b2d7588f9491",
+        "6c9a1fa9-6778-415b-a7d8-e65b4b7e24da",
+        "4e4f4261-719b-4532-a365-c6a4300c8e6b"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "search_knowledge",
+      "arguments": {
+        "knowledge_base_ids": [
+          "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+        ],
+        "query": "跨部门资料交接为什么交出后不能使用：接收标准、输入输出、版本口径、责任与协作，如何区分原因和选择改法",
+        "mode": "hybrid",
+        "limit": 10
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "requested_mode": "hybrid",
+        "mode": "hybrid",
+        "count": 8
+      },
+      "returned_chunk_ids": [],
+      "search_source_titles": [
+        "交付验收、跨部门接收与项目收尾.md",
+        "经营问题辨认、行业差异与跨部门协作.md",
+        "客户方案、服务范围与报价准备.md",
+        "知识过期、冲突与业务影响更新.md"
+      ]
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+        "query": "跨环节交接的输入标准",
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+        "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+        "fetched_chunks": 3,
+        "total_chunks": 2121,
+        "truncated": false
+      },
+      "returned_chunk_ids": [
+        "d9a99019-09f8-47fc-9f0f-3ee4f5e8c0f0",
+        "a0876b78-f996-4974-87f7-f7fee631398f",
+        "cd7c68de-e8a1-4a78-b678-c4011e01ba98"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+        "offset": 20,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+        "knowledge_title": "交付验收、跨部门接收与项目收尾.md",
+        "offset": 20,
+        "fetched_chunks": 3,
+        "total_chunks": 23
+      },
+      "returned_chunk_ids": [
+        "c892f9ad-2c6e-4d4c-bb0d-21af87e76aa7",
+        "098bbcb4-1938-4a3a-8621-69a0b044fdc1",
+        "6943d9a6-aaa5-4d59-b835-479b6023be61"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "4676514a-c101-40cc-9cfe-ea31920d7c8f",
+        "offset": 0,
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "4676514a-c101-40cc-9cfe-ea31920d7c8f",
+        "knowledge_title": "知识过期、冲突与业务影响更新.md",
+        "offset": 0,
+        "fetched_chunks": 17,
+        "total_chunks": 17
+      },
+      "returned_chunk_ids": [
+        "d2e11d44-ecc7-44fd-b55a-0296652d15f7",
+        "9c7a4825-57b5-48b9-b8f6-0477a997f789",
+        "409e5259-4ef4-4832-b23c-f40d43a08f76",
+        "49ef0535-1edb-4caa-9e8e-398fadd1ec94",
+        "8774519b-0c64-40b2-befc-2cc308353bdf",
+        "4abd1202-e0e3-4dab-8aa1-61b9cfeac66f",
+        "99136ed7-cf87-4aaa-bad5-da316ede7769",
+        "3588d533-1fe7-478f-a3aa-1b5838c6a55f",
+        "04ce75ca-0f61-42c6-9486-4cb6dd48c755",
+        "ae0df746-a43e-44b0-bb93-652979470b35",
+        "f41ab464-de1d-44d1-b93b-424f2a0ad30a",
+        "edda6aab-93cd-4969-ba3f-e56c9f3a465d",
+        "f181ca03-9f1f-44d6-9125-f1a31a7ec2f5",
+        "413e6320-0a47-4b9d-aebd-06e6b5af6019",
+        "d0a845d4-eed3-4e81-af63-5bfc82086935",
+        "2d61f022-0cdd-4892-b53c-1a96885e069d",
+        "a8c0a2bd-c5bd-4601-a5b5-c245052b4d67"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "search_knowledge",
+      "arguments": {
+        "knowledge_base_ids": [
+          "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+        ],
+        "query": "跨部门各自完成任务但整体工作停滞，如何辨认职责边界、局部目标冲突和无人负责整体结果",
+        "mode": "hybrid",
+        "limit": 10
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "requested_mode": "hybrid",
+        "mode": "hybrid",
+        "count": 10
+      },
+      "returned_chunk_ids": [],
+      "search_source_titles": [
+        "经营问题辨认、行业差异与跨部门协作.md"
+      ]
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+        "query": "输入要求不清反复补件",
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+        "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+        "fetched_chunks": 4,
+        "total_chunks": 2121,
+        "truncated": false
+      },
+      "returned_chunk_ids": [
+        "a0876b78-f996-4974-87f7-f7fee631398f",
+        "cd7c68de-e8a1-4a78-b678-c4011e01ba98",
+        "c99306c2-204b-4226-8e70-c82f68d4c66f",
+        "9bca44a2-119f-4f02-8824-7d952cab016c"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+        "query": "从局部省时到整体更忙",
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+        "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+        "fetched_chunks": 3,
+        "total_chunks": 2121,
+        "truncated": false
+      },
+      "returned_chunk_ids": [
+        "6042a872-ab33-4d4d-b670-8d8beca9f7c6",
+        "431edff8-cea9-43f2-95cf-6a8c7e200371",
+        "107dc700-2507-4204-932c-f13abb06bd53"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+        "query": "跨部门无人负责最终经营结果",
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+        "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+        "fetched_chunks": 3,
+        "total_chunks": 2121,
+        "truncated": false
+      },
+      "returned_chunk_ids": [
+        "d013fcbd-43cc-4347-b935-00162646a223",
+        "c22201ac-4a84-49cf-911f-62665b534952",
+        "86cba943-abf6-4e44-9752-45048b1f55b1"
+      ],
+      "search_source_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+        "query": "考核与收益分配诱导局部最优",
+        "limit": 20
+      },
+      "status": "completed",
+      "error": null,
+      "structured": {
+        "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+        "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+        "fetched_chunks": 3,
+        "total_chunks": 2121,
+        "truncated": false
+      },
+      "returned_chunk_ids": [
+        "cddf3528-19b2-45c0-bc0a-5f13206eed82",
+        "948bf760-00ed-4484-9edc-fe70664414a0",
+        "2884a936-ba04-4909-9bfa-f8e900ce16ff"
+      ],
+      "search_source_titles": []
+    }
+  ],
+  "usage": {
+    "input_tokens": 566604,
+    "cached_input_tokens": 474368,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 8696,
+    "reasoning_output_tokens": 5607
+  },
+  "event_errors": [],
+  "mechanical_checks": {
+    "only_scoped_native_mcp": true,
+    "tools_within_experiment": true,
+    "search_mode_and_limit": true,
+    "mode_returned_without_fallback": true,
+    "call_budget": true,
+    "mcp_completed_without_error": true
+  },
+  "limitation": "Local read permissions were constrained by prompt and assessed from command trace, not a separate OS filesystem sandbox. Backend model identity not attested. Business quality requires rubric review."
+}

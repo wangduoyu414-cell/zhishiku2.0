@@ -1,0 +1,21 @@
+{
+  "task_id": "T2",
+  "route": "E0_full_material",
+  "result": "PASS",
+  "answer_sha256": "bd45e32bd02bdada54703e5c7f00b359d8634e7c2372f544392ca60d72f66e93",
+  "owner_review": [
+    "Separates aggregate matching, relationship accuracy, factual investigation, explanation acceptance, approval/execution and other period-completion work.",
+    "Concrete questions connect answers and source records to different conditional handling drafts.",
+    "Multiple issues and partial acceptance remain possible; no unique root cause invented.",
+    "Knowledge examples clearly synthetic; unknown client scope, records, authority and completion conditions stay unknown."
+  ],
+  "executed_checks": [
+    "six source hashes and full line counts match trace",
+    "answer hash matches trace"
+  ],
+  "limitations": [
+    "Evaluator-selected full sources confer selection advantage; not native retrieval or accuracy comparison.",
+    "One synthetic run, Owner-scored; no actual customer effect or independently resolved model ID.",
+    "Other test routes have not been run for this task."
+  ]
+}

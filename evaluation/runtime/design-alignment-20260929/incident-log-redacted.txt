@@ -1,0 +1,24 @@
+	/Users/code/zhishiku2.0/.runtime/go-mod/github.com/gin-gonic/gin@v1.12.0/gin.go:672 +0x17c
+net/http.serverHandler.ServeHTTP({0x11211bc08?}, {0x11212e150?, 0x1b8a47aa0000?}, 0x1?)
+	/Users/code/zhishiku2.0/.runtime/go/src/net/http/server.go:3311 +0xb0
+net/http.(*conn).serve(0x1b8a478b4f30, {0x112137b88, 0x1b8a47d38db0})
+	/Users/code/zhishiku2.0/.runtime/go/src/net/http/server.go:2073 +0x51c
+created by net/http.(*Server).Serve in goroutine 1
+	/Users/code/zhishiku2.0/.runtime/go/src/net/http/server.go:3464 +0x37c] recovery.go:24[1]    | 发生错误
+ERROR[2026-09-29 01:14:28.371] [f643f285-4edf-411b-b8d8-3ea73c92399c client_ip=127.0.0.1 latency=11.024375ms method=POST path=/api/v1/knowledge/move request_body={"source_kb_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41", "target_kb_id": "c051c9ea-14ff-4ab6-875a-fcc71bf0de65", "knowledge_ids": ["3f226587-65cc-4fa4-a2a3-0c641b87dff5", "d4a65172-38ff-461a-955c-d9a6e5a78d22"], "mode": "reuse_vectors"} response_body={"error":"Internal Server Error","message":"runtime error: invalid memory address or nil pointer dereference"} size=110 status_code=500]                      | 
+INFO [2026-09-29 01:14:28.381] [] model.go:185[GetModelByID] | Model found, name: bge-m3:latest, status: active
+INFO [2026-09-29 01:14:28.381] [] model.go:495[GetEmbeddingModel] | Getting embedding model: bge-m3:latest, source: local
+INFO [2026-09-29 01:14:28.381] [] model.go:508[GetEmbeddingModel] | Embedding model initialized successfully
+WARNING[2026-09-29 01:14:28.389] [] repository.go:120[DelGraph] | NOT SUPPORT RETRIEVE GRAPH
+panic: runtime error: invalid memory address or nil pointer dereference
+[signal SIGSEGV: segmentation violation code=0x2 addr=0x8 pc=0x1082e2c40]
+
+goroutine 76423 [running]:
+github.com/Tencent/WeKnora/internal/application/service.(*knowledgeService).saveKnowledgeMoveProgress(0x1b8a47cdce00, {0x112137b88, 0x1b8a47d689c0}, 0x1b8a47b0c240)
+	/Users/code/zhishiku2.0/.runtime/weknora-build/internal/application/service/knowledge_clone_move.go:1026 +0xd0
+github.com/Tencent/WeKnora/internal/application/service.(*knowledgeService).ProcessKnowledgeMove(0x1b8a47cdce00, {0x112137b88, 0x1b8a47d58510}, 0x1b8a47a114f0)
+	/Users/code/zhishiku2.0/.runtime/weknora-build/internal/application/service/knowledge_clone_move.go:1172 +0x854
+github.com/Tencent/WeKnora/internal/router.(*SyncTaskExecutor).Enqueue.func1()
+	/Users/code/zhishiku2.0/.runtime/weknora-build/internal/router/sync_task.go:103 +0x27c
+created by github.com/Tencent/WeKnora/internal/router.(*SyncTaskExecutor).Enqueue in goroutine 76397
+	/Users/code/zhishiku2.0/.runtime/weknora-build/internal/router/sync_task.go:78 +0x3d4

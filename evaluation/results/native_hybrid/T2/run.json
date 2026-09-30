@@ -1,0 +1,31 @@
+{
+  "task_id": "T2",
+  "requested_route": "native_hybrid",
+  "mode": "hybrid",
+  "corpus_manifest": "evaluation/corpora/native-16-20260922/manifest.json",
+  "corpus_manifest_sha256": "a3368c48f3ca3e6233f2682f0fd9e1c1c901766a87236c322006193657634601",
+  "skill_files": {
+    ".agents/skills/enterprise-ai-service-advisor/SKILL.md": "9aaa191407054c97714576c5c24cd58b784b5356b1a4e78144e659b352a083a4",
+    ".agents/skills/enterprise-ai-service-advisor/agents/openai.yaml": "6cfcceb026f2f1c77f388026f0b79d06356db463005caf0ab3588bfbeba5e5f0",
+    ".agents/skills/enterprise-ai-service-advisor/references/capability-and-partners.md": "cdc9d86f205d10fda2da715bd0aa11deaec7293028394f1202fa7633e33c4168",
+    ".agents/skills/enterprise-ai-service-advisor/references/delivery-and-operations.md": "2f22cfeb57931dd06605fdce02e1a387f27ce4684657c6ed1bf981f02a214d39",
+    ".agents/skills/enterprise-ai-service-advisor/references/diagnosis-and-route.md": "728746f83b57be02bd77c11b13927583f7ea6878db53ecc06e924b5615e67c33",
+    ".agents/skills/enterprise-ai-service-advisor/references/proposal-and-commercial.md": "c7b58f3277dc12a1b28241fb896af8c20bc26bc8da86ebcc1c417bb6a19133bf",
+    ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md": "f236ec0cb86b9d40643060db1f5061c362b632685d3670041c38fa4fdb729137",
+    ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-live-dialogue.md": "e02d33f22e794d634eca6ada6722218bbf6d3be321f837b8b6d6c7c01c8452b8",
+    ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md": "9c7190d4719e83d95ed344672f0da7c8ccd5112f911e78d2a044aec163895a6a",
+    ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-records.md": "f6e9a3e68d4f900bba02dde5a61b226240d0dd4b3e8f6d02132cadf5f6d2cdda",
+    ".agents/skills/enterprise-ai-service-advisor/references/training-and-adoption.md": "18829ced60655bb33272afda25b449e975ce612d9d3c2c3ea8f93de160c58cda"
+  },
+  "codex_version": "codex-cli 0.155.1",
+  "model": "host default; exact resolved backend model not independently attested",
+  "started_at_epoch": 1790062179.79503,
+  "limitations": [
+    "Small reviewed corpus; existing discovery cues retained.",
+    "E0 ran with earlier shared reading notes and unverified model equality; not a controlled model-effect comparison."
+  ],
+  "pid": 53671,
+  "exit_code": 0,
+  "wall_seconds": 366.75008570800003,
+  "answer_sha256": "5338b8d6551c9677ab7cd43a3275703aa649fd0c64c25e2cc128047932b12dd3"
+}

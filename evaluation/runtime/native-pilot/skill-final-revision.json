@@ -1,0 +1,14 @@
+{
+  "business_runs_revision": "2026-09-22-v2",
+  "business_reading_note_sha256": "f236ec0cb86b9d40643060db1f5061c362b632685d3670041c38fa4fdb729137",
+  "final_reading_revision": "2026-09-22-v3",
+  "final_reading_note_sha256": "9b24a772602e6506ca58416ce71ef870caa331b30446e1d48f3bcd74689d37c2",
+  "reason": "Independent T6 and semantic T7 review found search snippets conflated with unread/unexpanded body.",
+  "final_validation": {
+    "sync_check": "exit0,8 copies match",
+    "link_check": "exit0,59 links no issues",
+    "quick_validate_service": "exit0,Skill is valid!",
+    "quick_validate_content": "exit0,Skill is valid!"
+  },
+  "limitation": "Six business runs bind to v2; v3 clarification has not been rerun through full business tasks."
+}

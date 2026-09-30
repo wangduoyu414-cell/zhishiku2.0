@@ -1,0 +1,8 @@
+>> Skipping frontend (SKIP_FRONTEND=1)
+export EDITION=lite; \
+	eval "$(./scripts/get_version.sh env)"; \
+	LDFLAGS="$(./scripts/get_version.sh ldflags) -X 'google.golang.org/protobuf/reflect/protoregistry.conflictPolicy=warn'"; \
+	CGO_ENABLED=1 \
+	CGO_CFLAGS="-Wno-deprecated-declarations" \
+	CGO_LDFLAGS="$(if [ "$(uname)" = 'Darwin' ]; then echo '-Wl,-no_warn_duplicate_libraries'; fi)" \
+	go build -tags "sqlite_fts5" -ldflags="-w -s $LDFLAGS" -o WeKnora-lite ./cmd/server

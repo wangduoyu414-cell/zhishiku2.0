@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "scope": "Six newly reviewed, qualified service-chain documents; no replacements.",
+  "files": [
+    {
+      "source_path": "knowledge-source/current/场景正文/客户初次沟通与改造机会澄清.md",
+      "snapshot_path": "evaluation/corpora/native-42-20260929/candidate-6/场景正文/客户初次沟通与改造机会澄清.md",
+      "sha256": "2f87cc2f926a8bcef17fd1fcddc7256b3daf5fbf21c1692d883435a04cf50c18",
+      "bytes": 31089,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md",
+      "snapshot_path": "evaluation/corpora/native-42-20260929/candidate-6/框架正文/团队能力、证据与可承诺范围.md",
+      "sha256": "340c85adcf6bd67bb476d132d37a89f0f30cbae8fccee83698a94be255ff7543",
+      "bytes": 21220,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md",
+      "snapshot_path": "evaluation/corpora/native-42-20260929/candidate-6/框架正文/免费投入、客户价值与服务经济性.md",
+      "sha256": "694e3fe377686d7628d3a4837e4f25207699066bc3f4cafbb144db129aaa0f10",
+      "bytes": 15383,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/伙伴能力核实与联合交付安排.md",
+      "snapshot_path": "evaluation/corpora/native-42-20260929/candidate-6/场景正文/伙伴能力核实与联合交付安排.md",
+      "sha256": "6d12860375ccafb6c63aede5522bb9469c8814bc16e3c6553795c37cb3e45cf3",
+      "bytes": 16592,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md",
+      "snapshot_path": "evaluation/corpora/native-42-20260929/candidate-6/场景正文/持续顾问、有限维护与服务范围复审.md",
+      "sha256": "ea420fbbdb9bfc9e22d5dfbf0b51cd107ae16a275760cd3d77df2dd49f73cf63",
+      "bytes": 41615,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "snapshot_path": "evaluation/corpora/native-42-20260929/candidate-6/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "sha256": "897983af7ab1d5b631fa982a9d4b2ddaa853864bdcbf62008b909065565800c7",
+      "bytes": 29131,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    }
+  ]
+}

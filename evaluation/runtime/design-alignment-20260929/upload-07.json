@@ -1,0 +1,57 @@
+{
+  "source_path": "knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+  "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+  "sha256": "777e731666ac045b47d5c9374cdd141e53d7092185ba172e1ce25a29394311e9",
+  "bytes": 12441,
+  "review_status": "full_text_reviewed_with_changes",
+  "use_status": "qualified_with_unresolved_source_or_rule",
+  "existing_discovery_lines": [],
+  "upload_http_status": 200,
+  "upload_response": {
+    "data": {
+      "id": "15badfc0-008c-44a3-9c42-5d7aacd298d0",
+      "tenant_id": 1,
+      "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "tags": null,
+      "type": "file",
+      "title": "重复与定时任务的受控运行、异常和恢复.md",
+      "description": "",
+      "source": "",
+      "channel": "api",
+      "parse_status": "pending",
+      "pending_subtasks_count": 0,
+      "summary_status": "none",
+      "enable_status": "disabled",
+      "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+      "file_name": "重复与定时任务的受控运行、异常和恢复.md",
+      "folder_path": "",
+      "file_type": "md",
+      "file_size": 12441,
+      "file_hash": "1d17de692d56197130a3795b194891e2",
+      "file_path": "resource://OeXq1i8t0Jt2oA9-8vOChQ",
+      "storage_size": 0,
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+        "source_sha256": "777e731666ac045b47d5c9374cdd141e53d7092185ba172e1ce25a29394311e9"
+      },
+      "custom_metadata": {},
+      "last_faq_import_result": null,
+      "created_at": "2026-09-29T01:22:40.95071-04:00",
+      "updated_at": "2026-09-29T01:22:40.95071-04:00",
+      "processed_at": null,
+      "error_message": "",
+      "deleted_at": null,
+      "knowledge_base_name": ""
+    },
+    "success": true
+  }
+}

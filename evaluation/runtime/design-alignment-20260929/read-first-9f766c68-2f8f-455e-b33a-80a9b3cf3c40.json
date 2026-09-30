@@ -1,0 +1,46 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "<document knowledge_id=\"9f766c68-2f8f-455e-b33a-80a9b3cf3c40\" title=\"文章、口播与专业表达初稿制作.md\" total_chunks=\"14\" fetched=\"1\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>source_sha256: 907ac7ab06d2243f0a2a59f6bde542f1808ce2ee45031128b9099ff85b2addde; process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/场景正文/文章、口播与专业表达初稿制作.md</metadata>\n<chunk chunk_id=\"ba2afa47-46f2-4867-82b5-b117f6567f87\" chunk_index=\"0\" type=\"text\">\n<content># 文章、口播与专业表达初稿制作\n\n**分类：**内容研究与表达 / 创作修订与制作。\n\n**定位：**把已经明确的用途、材料或立场写成可以直接阅读或讲述的作品。交付的是完整稿，不是让作者继续自行组装的提纲；文章和口播是同一工作的不同表达形式。</content>\n</chunk>\n</document>"
+    }
+  ],
+  "structuredContent": {
+    "chunks": [
+      {
+        "chunk_id": "ba2afa47-46f2-4867-82b5-b117f6567f87",
+        "chunk_index": 0,
+        "chunk_type": "text",
+        "content": "# 文章、口播与专业表达初稿制作\n\n**分类：**内容研究与表达 / 创作修订与制作。\n\n**定位：**把已经明确的用途、材料或立场写成可以直接阅读或讲述的作品。交付的是完整稿，不是让作者继续自行组装的提纲；文章和口播是同一工作的不同表达形式。\n\n",
+        "end_at": 124,
+        "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "knowledge_id": "9f766c68-2f8f-455e-b33a-80a9b3cf3c40",
+        "parent_chunk_id": "e1f82037-6e8c-44d1-bcde-59a8ec2b9e01",
+        "seq": 1,
+        "start_at": 0
+      }
+    ],
+    "display_type": "knowledge_chunks_list",
+    "document": {
+      "id": "9f766c68-2f8f-455e-b33a-80a9b3cf3c40",
+      "title": "文章、口播与专业表达初稿制作.md",
+      "file_name": "文章、口播与专业表达初稿制作.md",
+      "file_type": "md",
+      "parse_status": "completed",
+      "created_at": "2026-09-29T01:22:41-04:00",
+      "updated_at": "2026-09-29T01:23:02-04:00"
+    },
+    "fetched_chunks": 1,
+    "knowledge_base": {
+      "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "name": "zhishiku-native-pilot-v1"
+    },
+    "knowledge_id": "9f766c68-2f8f-455e-b33a-80a9b3cf3c40",
+    "knowledge_title": "文章、口播与专业表达初稿制作.md",
+    "next_offset": 1,
+    "offset": 0,
+    "page": 1,
+    "page_size": 1,
+    "total_chunks": 14
+  }
+}

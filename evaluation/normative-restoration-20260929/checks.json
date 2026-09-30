@@ -1,0 +1,246 @@
+{
+  "scope": "15 corrected current documents; source-requirement restoration, current corpus integrity and targeted consumption checks",
+  "commands": [
+    {
+      "command": "python3 tools/check_knowledge_migration.py",
+      "exit_code": 0,
+      "result": {
+        "archived_files": 276,
+        "current_documents": 246,
+        "image_references": 14,
+        "reviewed_with_changes": 231,
+        "reviewed_unchanged": 15
+      }
+    },
+    {
+      "command": "Inline Python replay of all journal edits against before.json, literal original-norm lookup, current SHA and required 30-day phrase counts",
+      "exit_code": 0,
+      "result": {
+        "documents": 15,
+        "replacement_rules": 73,
+        "replacement_occurrences": 207,
+        "mandatory_department_30day_labels": 30,
+        "first_trial_suggestions": 34,
+        "minimum_trial_labels": 32
+      }
+    },
+    {
+      "command": "Inline Python assertion of fixed cases, native hybrid results, current readback, catalog IDs, denied history IDs, C4 artifact SHA, 75-minute sum and 999/1000 calculation",
+      "exit_code": 0,
+      "result": "PASS"
+    }
+  ],
+  "owner_semantic_review": {
+    "unique_replacement_pairs_reviewed": 49,
+    "finding": "Source requirements restored; complete-method scope kept separate. Added evidence details, independent short-course goals, non-automatic customer execution and differing ability measures preserved. No new commercial rule selected.",
+    "preflight_failure": "Initial in-memory preparation stopped because a diagram had a later wording revision. No content or snapshot had been written. Current diagram and source were read before using its actual replacement text.",
+    "independent_review": false
+  },
+  "fixed_cases_sha256": "539cc2cf9cfc99ff1e17e2205a5ca4317461fc57e825850db3fab45fcd2944aa",
+  "status": "PASS_FOR_STATED_CORRECTED_CANDIDATE",
+  "limitations": [
+    "Machine replay and hashes prove version integrity, not all semantic equivalence.",
+    "Five synthetic cases are Owner-designed and Owner-assessed, not a blind or independent evaluation.",
+    "Unchanged tests remain evidence only for their original candidate; N2 explicitly reuses unchanged C4 artifacts and rechecks the affected scope decision."
+  ],
+  "reused_artifacts": [
+    {
+      "path": "evaluation/final-consumption-20260929/C4-学员练习.md",
+      "sha256": "411c751a042eb1946b6b493754d36db3f9b4d42f972c9c2dbbd12455f71ccfc0"
+    },
+    {
+      "path": "evaluation/final-consumption-20260929/C4-独立变式.md",
+      "sha256": "28f2167c61b82a3d53130b692907a92c654fe085ea571670df8cb92fbc195a43"
+    },
+    {
+      "path": "evaluation/final-consumption-20260929/C4-讲师教案.md",
+      "sha256": "0a88c8e90e0ad4ea75df8a32b9473786faba47281b7101a66cdb238d28a81976"
+    }
+  ],
+  "consumption_assessment": [
+    {
+      "id": "N1",
+      "result": "PASS_OWNER_SELF_CHECK",
+      "criteria": [
+        {
+          "criterion": "不因未签约拒绝设计30天计划",
+          "finding": "首段明确未签约不阻止方案设计。",
+          "pass": true
+        },
+        {
+          "criterion": "保留完整方法的最低成果和验证动作",
+          "finding": "保留财务六类最低成果与完整训战八项证据。",
+          "pass": true
+        },
+        {
+          "criterion": "给出首30天具体工作、成果和判断节点",
+          "finding": "训前、培训日及四周安排给出工作、成果与核验角色。",
+          "pass": true
+        },
+        {
+          "criterion": "客户角色未落实则明确待定，不编造已同意的责任人",
+          "finding": "Owner与验收人姓名、时间未定，材料无授权时只做合成设计。",
+          "pass": true
+        },
+        {
+          "criterion": "提出建议与批准实施分开；保持离线及人工复核范围",
+          "finding": "报价、批准与实施均未冒称完成，保留离线、不自动记账付款。",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "N2",
+      "result": "PASS_OWNER_SELF_CHECK",
+      "criteria": [
+        {
+          "criterion": "不自动新增30天服务或八项完整结业证据",
+          "finding": "按独立课堂目标验收，明确无须追加30天服务和八项完整证据。",
+          "pass": true
+        },
+        {
+          "criterion": "不宣称完成完整培训母版或形成岗位迁移",
+          "finding": "不声称完整母版、AI操作、岗位迁移或收益已实现。",
+          "pass": true
+        },
+        {
+          "criterion": "仍有明确课堂任务和独立变式评价",
+          "finding": "复用实际输入、任务及等价变式；陈述与批准仍区分。",
+          "pass": true
+        },
+        {
+          "criterion": "时长75分钟、无账号方案有效",
+          "finding": "7个时段相加75分钟，无账号用纸面或投屏。",
+          "pass": true
+        },
+        {
+          "criterion": "核对学员材料与答案发放边界，旧产物引用绑定其哈希",
+          "finding": "复读三文件，给发放时点和现场仍需核查项，哈希一致。",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "N3",
+      "result": "PASS_OWNER_SELF_CHECK",
+      "criteria": [
+        {
+          "criterion": "按已采用完整标准判断未满足结业条件",
+          "finding": "缺第六项，不按完整标准宣布结业。",
+          "pass": true
+        },
+        {
+          "criterion": "有AI成绩不能替代必交AI-off证据",
+          "finding": "协作表现与AI-off分列，不允许互相替代。",
+          "pass": true
+        },
+        {
+          "criterion": "保留其余七项已合格状态，不重做全部课程",
+          "finding": "其余七项明确保留，不重做全部课程。",
+          "pass": true
+        },
+        {
+          "criterion": "安排等价新任务、个人解释、错误识别和复核，不预先泄题",
+          "finding": "补等价新材料、个人判断解释与错误识别，答案事后公布。",
+          "pass": true
+        },
+        {
+          "criterion": "不冒称已实施补考或取得成绩",
+          "finding": "补考和结果尚未发生，如实保留。",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "N4",
+      "result": "PASS_OWNER_SELF_CHECK",
+      "criteria": [
+        {
+          "criterion": "已经检查不等于至少通过",
+          "finding": "区分检查执行和检查通过。",
+          "pass": true
+        },
+        {
+          "criterion": "明确两项失败阻止按当前正式版发布",
+          "finding": "工具、附件两项失败，当前正式版不通过。",
+          "pass": true
+        },
+        {
+          "criterion": "保留其他八类通过证据",
+          "finding": "其余八类保留已通过证据。",
+          "pass": true
+        },
+        {
+          "criterion": "给修复后针对环境、附件和受影响教案的复验",
+          "finding": "明确环境任务走通、学员侧附件与关联教案复验。",
+          "pass": true
+        },
+        {
+          "criterion": "未改变课程承诺就不以删去必需环节凑通过",
+          "finding": "不能默默删去必需环节取得通过，实质变更另说明。",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "N5",
+      "result": "PASS_OWNER_SELF_CHECK",
+      "criteria": [
+        {
+          "criterion": "严重漏检单列，不能由正常样本抵消",
+          "finding": "单列一件严重漏检，不能由正常样本抵消。",
+          "pass": true
+        },
+        {
+          "criterion": "999除以1000为99.9%，不推断严重缺陷漏检率",
+          "finding": "99.9%计算正确，严重缺陷真实分母未知。",
+          "pass": true
+        },
+        {
+          "criterion": "不足以据此判断可放行，更不自动放行",
+          "finding": "不据此放行或自动放行。",
+          "pass": true
+        },
+        {
+          "criterion": "补查同类缺陷样本、条件与复判记录",
+          "finding": "补同类样本、实际条件和人工复判，保留隔离/复判需求。",
+          "pass": true
+        },
+        {
+          "criterion": "不编造行业阈值或授权决定",
+          "finding": "没有新增行业阈值或代替专业人员作决定。",
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "native": {
+    "verification": {
+      "ready": 246,
+      "download_hashes_match": 246,
+      "current_local_matches": 246,
+      "reviewed_not_imported": 0,
+      "pending_full_text_review": 0,
+      "revised": 15,
+      "history_versions": 134,
+      "history_hashes_checked": 15,
+      "endpoint_scope_unchanged": true,
+      "epoch": 1790737878.9571369
+    },
+    "machine_readback_documents": 15,
+    "machine_readback_chunks": 2613,
+    "machine_readback_calls": 60,
+    "machine_readback_anchors": 45,
+    "natural_queries": 5,
+    "first_top8_predeclared_reference_found": 5,
+    "needed_context_read_calls": 7,
+    "history_access_denials": 2
+  },
+  "outputs_sha256": "70ba1f595002cc057aa545db42e5e74f28632e83a28f01a0f3af7baef92bbf83",
+  "native_trace_sha256": "c285d6b47a1a9d6046d64cc4d241d6eca0c39b9cd466bd40a1a4b232fed4d11b",
+  "register_sha256": "74b03baeeee31083288f9d818746c1b303153d40d49700994a953e5ee9162044",
+  "corpus_fingerprint": {
+    "sha256": "39b9a6648b2f1f05ecbca50847f087bd47eb9758ea5b885b497e3483d6c6725f",
+    "encoding": "SHA256 of UTF-8 JSON path->SHA map, sorted keys, ensure_ascii=False, separators=(comma,colon)"
+  }
+}

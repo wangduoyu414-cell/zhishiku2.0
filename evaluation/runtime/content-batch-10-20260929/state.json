@@ -1,0 +1,2360 @@
+{
+  "phase": "verified",
+  "kb_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+  "endpoint_id": "6ae09610-9b9b-49c5-9496-61622c0c55e4",
+  "endpoint_scope": {
+    "id": "6ae09610-9b9b-49c5-9496-61622c0c55e4",
+    "knowledge_base_ids": [
+      "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+    ],
+    "tools": [
+      "list_knowledge_bases",
+      "search_knowledge",
+      "list_documents",
+      "read_document"
+    ],
+    "enabled": true
+  },
+  "before_documents": [
+    {
+      "id": "18b854d7-9a21-4e5b-a2d2-8f3912b2167d",
+      "source_path": "knowledge-source/current/框架正文/服务验证、生产边界与例外.md",
+      "sha256": "ad5539d48e0d627fa0774bc799761762a6acb35d51f88a61c4b39a340905187e",
+      "matches_current_local": true
+    },
+    {
+      "id": "444f8559-2794-4813-8521-e9f967e8cf1a",
+      "source_path": "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "sha256": "6067f0a7f81ca6a10459e4d4c1bd5c2157cff78ee66858a9d4f2ee2a9ecc22ec",
+      "matches_current_local": true
+    },
+    {
+      "id": "22ba6372-ad9c-40b6-ba25-11d082471d95",
+      "source_path": "knowledge-source/current/框架正文/公共活动设计与完整执行工具.md",
+      "sha256": "72e0f118aece59b72afc25593ec7fd953fd48a2691d1d318a929a5da212c2975",
+      "matches_current_local": true
+    },
+    {
+      "id": "a0c8915a-f308-4348-ae01-05b819d747c9",
+      "source_path": "knowledge-source/current/框架正文/合作定位与组织关系经营.md",
+      "sha256": "b8c2424288085c853dcf32e49b128bc7c5a84d59a81483707187289bb0f787b3",
+      "matches_current_local": true
+    },
+    {
+      "id": "d9816f48-2882-420b-bac1-9b97b838755d",
+      "source_path": "knowledge-source/current/场景正文/服务承诺前的能力、投入与排期核对.md",
+      "sha256": "f96cd95034bb42ca149c0da4af189e8ab2706a0ef7d1c13386d9fa7ffa2a72b1",
+      "matches_current_local": true
+    },
+    {
+      "id": "1d3b78eb-48c2-4a4c-9a48-40ba351da59b",
+      "source_path": "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md",
+      "sha256": "e6c82ef70bf4de8cf3db4c9d36f1dacd77f995d68b0a92d1d4dc855dadedec38",
+      "matches_current_local": true
+    },
+    {
+      "id": "c0e7660a-19d8-4f70-871e-ddf075fcb309",
+      "source_path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "sha256": "294f60e74d02a0fefb2fd1c792bde062d2bb15c7684c0f96949f70a9680bae13",
+      "matches_current_local": true
+    },
+    {
+      "id": "9767794c-0078-4eae-93d2-d1fb2cae5bc0",
+      "source_path": "knowledge-source/current/场景正文/伙伴能力核实与联合交付安排.md",
+      "sha256": "95c0ef0676f08db45930ad26441aab667163ac46f7ba0aeeb0047005d7dbd0ca",
+      "matches_current_local": true
+    },
+    {
+      "id": "131014a6-1896-4551-b2e8-18406154946d",
+      "source_path": "knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md",
+      "sha256": "3827a1ce9cea1a9cb793a280720efae9aff764bd29d50a5c1b0c15520aff8ab6",
+      "matches_current_local": true
+    },
+    {
+      "id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+      "source_path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+      "sha256": "89b608080ad57b1e0e6a997fac36cbb792e14d838b8f0ec2aa21ea13e0f3d357",
+      "matches_current_local": true
+    },
+    {
+      "id": "96f90877-4377-4ae7-93e5-ca1fbf6d7bf6",
+      "source_path": "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+      "sha256": "1a14faa7a4816c5a92fe16aa6d1a612b63b2e518111ae6bd1d54c3544a01b179",
+      "matches_current_local": true
+    },
+    {
+      "id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+      "source_path": "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md",
+      "sha256": "694e3fe377686d7628d3a4837e4f25207699066bc3f4cafbb144db129aaa0f10",
+      "matches_current_local": false
+    },
+    {
+      "id": "7530d14f-1cfe-42c7-8c60-4d5782e29184",
+      "source_path": "knowledge-source/current/场景正文/客户初次沟通与改造机会澄清.md",
+      "sha256": "2f87cc2f926a8bcef17fd1fcddc7256b3daf5fbf21c1692d883435a04cf50c18",
+      "matches_current_local": true
+    },
+    {
+      "id": "9f766c68-2f8f-455e-b33a-80a9b3cf3c40",
+      "source_path": "knowledge-source/current/场景正文/文章、口播与专业表达初稿制作.md",
+      "sha256": "907ac7ab06d2243f0a2a59f6bde542f1808ce2ee45031128b9099ff85b2addde",
+      "matches_current_local": true
+    },
+    {
+      "id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+      "source_path": "knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md",
+      "sha256": "fce34809b97e855884ca09441b716e96dc06087ae3b1ae85020214553dfa6ab3",
+      "matches_current_local": true
+    },
+    {
+      "id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+      "source_path": "knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md",
+      "sha256": "14af2e1d41ba83aac7df02aec0ab02f4a12d2a43f5fe50dc299c66e12c08664c",
+      "matches_current_local": true
+    },
+    {
+      "id": "5a81b4f4-2632-4299-bcd4-8e76795d33e2",
+      "source_path": "knowledge-source/current/框架正文/经营记录、业务语义与分域权威.md",
+      "sha256": "d5c7221ab2515d1a22eabd3bdb2538689975ca8f60e45c6222748f3acb185139",
+      "matches_current_local": true
+    },
+    {
+      "id": "15badfc0-008c-44a3-9c42-5d7aacd298d0",
+      "source_path": "knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "sha256": "777e731666ac045b47d5c9374cdd141e53d7092185ba172e1ce25a29394311e9",
+      "matches_current_local": true
+    },
+    {
+      "id": "bb6ad48c-b45f-4bec-8f51-cf2657eafab2",
+      "source_path": "knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "sha256": "325bea6a77235c207a2e6f6f3f8cc1fd26afbd0514f6384f4c177a7cde0ead39",
+      "matches_current_local": true
+    },
+    {
+      "id": "a4b5ba85-d673-4e8c-adc6-030662836ee7",
+      "source_path": "knowledge-source/current/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "sha256": "def4a468f27bce238815f4f4f8bf8543aaaf229910e2dd43f344a499533545f0",
+      "matches_current_local": true
+    },
+    {
+      "id": "7fc14f85-0472-4440-b06b-36c4c9b9df58",
+      "source_path": "knowledge-source/current/场景正文/改进价值、总负担与收益归属核验.md",
+      "sha256": "97db9d1a72caf0278f79d6a3b1ce75fa743768b053cb77934d80addd1922fea9",
+      "matches_current_local": true
+    },
+    {
+      "id": "ffb7c5d2-7741-4e25-a83d-4f08e5f68392",
+      "source_path": "knowledge-source/current/场景正文/研究信源、事实核查与证据综合.md",
+      "sha256": "6f6b98bd67256126a24cb4397b833f31749b46d7c3039242fc86596641ddcdd4",
+      "matches_current_local": true
+    },
+    {
+      "id": "2d1f5a3a-bc10-40b4-85a2-64a0874cadbe",
+      "source_path": "knowledge-source/current/场景正文/独立任务能力评价与复训决定.md",
+      "sha256": "1d01686b5a771348354be5cb1c7b4eae0f8e0cc950f44d553a7fabf5ce38c085",
+      "matches_current_local": true
+    },
+    {
+      "id": "9d51ce17-0f71-4259-a9f4-e1508884cb52",
+      "source_path": "knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md",
+      "sha256": "e65097f4564f82d8eb397b9e98ecd2c43617d762b2c144453efd42bbe3e242e8",
+      "matches_current_local": true
+    },
+    {
+      "id": "1de8894f-e853-43d8-a4f4-68954af2df40",
+      "source_path": "knowledge-source/current/场景正文/内容反馈、实验结果与观点复核.md",
+      "sha256": "218c56a917edbacdae054ff8a1510bfaec1831d0ece6f96a282fa52d229a06fa",
+      "matches_current_local": true
+    },
+    {
+      "id": "1f6b9f0b-0633-47d5-a864-75ea8b1a96c3",
+      "source_path": "knowledge-source/current/场景正文/创意方向、脚本与多模态制作准备.md",
+      "sha256": "3f1c26d95b4a43a4bfa83b1a0424d4441963d51b11c075fef42f8dbfa7896ea1",
+      "matches_current_local": true
+    },
+    {
+      "id": "be1206e5-538a-428c-b60d-bfc030f10af9",
+      "source_path": "knowledge-source/current/场景正文/条件化观点、机制与跨案例判断形成.md",
+      "sha256": "bcef9949ed95fc9563513f03a213b0aa709fd21fd92efee0a16be7bccfe969eb",
+      "matches_current_local": true
+    },
+    {
+      "id": "882b726d-a6ca-41d3-a3f8-59330c75a090",
+      "source_path": "knowledge-source/current/场景正文/选题、受众问题与研究范围确定.md",
+      "sha256": "2e3bab43fffa3d96641a6d9e77fbacd6ff045168d929e58c976192079ff501aa",
+      "matches_current_local": true
+    },
+    {
+      "id": "b0733c0e-2458-496a-a2ee-e4a1bca4d0c1",
+      "source_path": "knowledge-source/current/场景正文/岗位任务陪练、变式训练与反馈.md",
+      "sha256": "cbd7f46cef8136e43fe5ababda89906a7bb34fb69d0e2c09865d07bf1c647423",
+      "matches_current_local": true
+    },
+    {
+      "id": "c53ded64-1a82-4cc4-8b16-f8896850c2ee",
+      "source_path": "knowledge-source/current/场景正文/培训环境准备、现场实施与故障应对.md",
+      "sha256": "563116bb3c37abda6803323a36d3c21349fb09807f1610b42918439de57347ae",
+      "matches_current_local": true
+    },
+    {
+      "id": "0cf30fde-88f7-4bcf-9adc-471ced50f1aa",
+      "source_path": "knowledge-source/current/场景正文/培训需求、受众分层与课程范围设计.md",
+      "sha256": "b939e0e803104e2c1a5ab72b25bc322bc5f7e328273c9e2659081df0e9a22042",
+      "matches_current_local": true
+    },
+    {
+      "id": "c27b765a-d730-41f4-b74e-db993981e5b7",
+      "source_path": "knowledge-source/current/场景正文/AI辅助环节接入原业务与上线交接.md",
+      "sha256": "4ee40ce1f360234cf101b99a2e8a6c3dc924a4240323634f14d52ac3e2f0ee6e",
+      "matches_current_local": true
+    },
+    {
+      "id": "0a5e2a05-0f13-499a-bac0-b3634a8b9fdd",
+      "source_path": "knowledge-source/current/场景正文/客户需求适配与销售方案准备.md",
+      "sha256": "7675a2a844102687be1c12a3dbc44a57d20bcc489bb2f2627848ab9ca656a40e",
+      "matches_current_local": true
+    },
+    {
+      "id": "4676514a-c101-40cc-9cfe-ea31920d7c8f",
+      "source_path": "knowledge-source/current/场景正文/知识过期、冲突与业务影响更新.md",
+      "sha256": "8f42c75f2e10a3ef7a6de636155fb347ae0f8c392df0fd0720040e43e49cb106",
+      "matches_current_local": true
+    },
+    {
+      "id": "d214e8dc-8141-42a7-9808-cd0c4a1c583d",
+      "source_path": "knowledge-source/current/场景正文/知识回答质量定位与有针对性的修复.md",
+      "sha256": "e40c94eabc49e011236627f905b85af50e6ebc64dce6a5c692a69c57471e2318",
+      "matches_current_local": true
+    },
+    {
+      "id": "3aef1524-09e3-4089-bf90-5550997543bb",
+      "source_path": "knowledge-source/current/场景正文/交付验收、跨部门接收与项目收尾.md",
+      "sha256": "80d2c006390353c47230a5fc8289e586f6ab9cd496762e04a30ef65b02bcb73d",
+      "matches_current_local": true
+    },
+    {
+      "id": "fc6c4697-f315-4bd8-8f28-654bdac9d9e2",
+      "source_path": "knowledge-source/current/场景正文/订单变更、取消与履约异常协同.md",
+      "sha256": "f6e8ead89d3282718d5f9a9750995f0e43fbf3b126bc01ded264ab1de16f56ba",
+      "matches_current_local": true
+    },
+    {
+      "id": "369cbf15-280f-4600-acbc-b524864a5cc8",
+      "source_path": "knowledge-source/current/框架正文/内容对话、研究组织与局部改稿.md",
+      "sha256": "c9ae01e95e7fac0b5b617949b30b38b958c42eab0bf4db8f6e5a930af652af96",
+      "matches_current_local": true
+    },
+    {
+      "id": "a9920c90-d524-4596-b5f2-e9e741e6f717",
+      "source_path": "knowledge-source/current/场景正文/内容事实源、商业主张与素材权利校核.md",
+      "sha256": "af8697365e5a18a652589b11ada54ad0e6493412e25ebf882d4312b63afb8dd2",
+      "matches_current_local": true
+    },
+    {
+      "id": "f61d9a06-c496-4b89-9ebf-888b39b941d7",
+      "source_path": "knowledge-source/current/场景正文/成熟内容局部修订与作者表达保护.md",
+      "sha256": "e0874f797b3e2c06bb12281b6e9e6a1f63da9a1c6a6b1e638cfb043e0583c989",
+      "matches_current_local": true
+    },
+    {
+      "id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+      "source_path": "knowledge-source/current/培训与专业详解/教案、示范、练习与现场交付.md",
+      "sha256": "c9ff7bb7b23428ba7204f2f1a0d8fc2edd5c87db556c3bc3d10e2c5b6a89bba9",
+      "matches_current_local": true
+    },
+    {
+      "id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+      "source_path": "knowledge-source/current/框架正文/培训需求适配、教学原型与内容分层.md",
+      "sha256": "dfd1d009b870a20c542b27128e15fb4ceba93a0d0b52ba059b2dc6deb2772c3b",
+      "matches_current_local": true
+    },
+    {
+      "id": "f6eb352a-d929-4362-b20d-e2a7fd796acd",
+      "source_path": "knowledge-source/current/框架正文/最低充分路线与工作包裁剪.md",
+      "sha256": "961cddb8b22ca0daf66f9094cf3ec06508806886c68976d6476e3a9d9ee3b329",
+      "matches_current_local": true
+    },
+    {
+      "id": "dd73d42b-6205-413a-95e7-b25cfb17aa26",
+      "source_path": "knowledge-source/current/场景正文/客户方案、服务范围与报价准备.md",
+      "sha256": "9ff7db374435d5c40fc91b53ac4112e8a269f68e2f1c3fca76c8677e6f8a8702",
+      "matches_current_local": true
+    },
+    {
+      "id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+      "source_path": "knowledge-source/current/框架正文/经营问题辨认、行业差异与跨部门协作.md",
+      "sha256": "3ac98bca1c7554312b2c9ccb093c551d740910bb49f63fce4bacea0ce5139527",
+      "matches_current_local": true
+    },
+    {
+      "id": "fbe577d5-6f62-4be3-b01b-feff2e7c867c",
+      "source_path": "knowledge-source/current/框架正文/客户问题澄清与条件化参考.md",
+      "sha256": "911e37375f059b89f4808729fa73eeedc7c5baedd609031a279c2283412f6282",
+      "matches_current_local": true
+    },
+    {
+      "id": "19d577d0-6843-4771-9157-10a7a93aec3e",
+      "source_path": "knowledge-source/current/场景正文/期间关账协调.md",
+      "sha256": "580785279b3acd2a18ed17f37b1f8b9aef784dafbe3975cc5a95c03a381c164f",
+      "matches_current_local": true
+    },
+    {
+      "id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+      "source_path": "knowledge-source/current/场景正文/记录核对与差异调查.md",
+      "sha256": "75a41909f5d79403c4d139c3244c5fb51e49844c7a67db1c09e12c76e345bdb4",
+      "matches_current_local": true
+    }
+  ],
+  "before_history_ids": [
+    "a1558ad5-febe-4fb4-a0d8-747118d660ee",
+    "4a998d59-15ed-4125-b4e5-eac83f8d1c70",
+    "13987a5e-3f4a-4b17-bee8-c8efff801f9f",
+    "e79406f5-ed90-46b5-bc75-75025c0977a5",
+    "6ab3c430-e733-4649-9899-b2ea8a296d96",
+    "f5fa2f36-c9b6-4f42-b8c1-8b1529efc46f",
+    "a9eb281b-3b35-4800-ac2f-72c11ffda226",
+    "17cf5d7e-2046-46f4-b7bf-f53f565f538a",
+    "b7c766d5-7cfc-4f76-8008-d2be57e77147",
+    "0d1259d6-c07d-4fab-9861-72baa15bac49",
+    "d4a65172-38ff-461a-955c-d9a6e5a78d22",
+    "3f226587-65cc-4fa4-a2a3-0c641b87dff5"
+  ],
+  "pending_local_changes": [
+    "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md"
+  ],
+  "inputs": [
+    {
+      "source_path": "knowledge-source/current/场景正文/费用报销、垫款与政策例外预审.md",
+      "sha256": "db12a28e25f6f0ec64d31dda6a1d2c5f89b20d9252f62f752d39dbc76567c9dc"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/采购收货、发票与付款条件预审.md",
+      "sha256": "d15dc146692416b74625953a0f567a83820e4513f51c7c7f3f52c5d762114b33"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/采购支出异常与控制线索核查.md",
+      "sha256": "ecae56fc2b245a15e9b78bb05baae81292bdf34bfcab5529433312917d539c95"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/应收跟进、争议处理与到账确认.md",
+      "sha256": "ad1041be021a9e9981ed999852da9a9d180176fda1159f8b88f0767762d46579"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/门店闭店、现金与未完事项交接.md",
+      "sha256": "b2dd6ec7905f0d55eab9c732a1449776dd09ff7d7956b853a5c17325c4dc747a"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/考勤、薪酬与员工权益材料核对.md",
+      "sha256": "f7743dfa0b9fb2d611bb14893805302db4753cf4d841add8001e55352b23b7b0"
+    }
+  ],
+  "uploads": [
+    {
+      "id": "9ef712fd-7278-4801-b42e-df81a2a80c65",
+      "source_path": "knowledge-source/current/场景正文/费用报销、垫款与政策例外预审.md",
+      "sha256": "db12a28e25f6f0ec64d31dda6a1d2c5f89b20d9252f62f752d39dbc76567c9dc",
+      "initial_parse_status": "pending"
+    },
+    {
+      "id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+      "source_path": "knowledge-source/current/场景正文/采购收货、发票与付款条件预审.md",
+      "sha256": "d15dc146692416b74625953a0f567a83820e4513f51c7c7f3f52c5d762114b33",
+      "initial_parse_status": "pending"
+    },
+    {
+      "id": "e31bc4fe-5f98-43df-b89f-a60b7a69571e",
+      "source_path": "knowledge-source/current/场景正文/采购支出异常与控制线索核查.md",
+      "sha256": "ecae56fc2b245a15e9b78bb05baae81292bdf34bfcab5529433312917d539c95",
+      "initial_parse_status": "pending"
+    },
+    {
+      "id": "0862f57f-1127-4106-acc6-93640371acc3",
+      "source_path": "knowledge-source/current/场景正文/应收跟进、争议处理与到账确认.md",
+      "sha256": "ad1041be021a9e9981ed999852da9a9d180176fda1159f8b88f0767762d46579",
+      "initial_parse_status": "pending"
+    },
+    {
+      "id": "a97c5ce8-b1ed-4935-bea4-76c0d84f345b",
+      "source_path": "knowledge-source/current/场景正文/门店闭店、现金与未完事项交接.md",
+      "sha256": "b2dd6ec7905f0d55eab9c732a1449776dd09ff7d7956b853a5c17325c4dc747a",
+      "initial_parse_status": "pending"
+    },
+    {
+      "id": "df81cda4-18dc-49e4-aee1-ef85f995492a",
+      "source_path": "knowledge-source/current/场景正文/考勤、薪酬与员工权益材料核对.md",
+      "sha256": "f7743dfa0b9fb2d611bb14893805302db4753cf4d841add8001e55352b23b7b0",
+      "initial_parse_status": "pending"
+    }
+  ],
+  "local_process_recovery": {
+    "initial_request": "URLError",
+    "confirmed_tcp_errno": 61,
+    "ports": [
+      18080,
+      11434
+    ],
+    "actions": [
+      "existing ollama/serve-local.sh",
+      "existing start_weknora.py"
+    ],
+    "weknora_binary_sha256": "85a9dcdf83ba014a5370a07a2f161f80060478a4a92e99b0f0dd53fafa4d366e",
+    "bind": "127.0.0.1",
+    "source_or_config_changes": false,
+    "old_48_download_hashes_verified": true
+  },
+  "status_checks": [
+    {
+      "epoch": 1790681840.1323981,
+      "ready": true,
+      "total": 54,
+      "pending": []
+    }
+  ],
+  "verified_documents": [
+    {
+      "id": "18b854d7-9a21-4e5b-a2d2-8f3912b2167d",
+      "source_path": "knowledge-source/current/框架正文/服务验证、生产边界与例外.md",
+      "sha256": "ad5539d48e0d627fa0774bc799761762a6acb35d51f88a61c4b39a340905187e",
+      "matches_current_local": true
+    },
+    {
+      "id": "444f8559-2794-4813-8521-e9f967e8cf1a",
+      "source_path": "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "sha256": "6067f0a7f81ca6a10459e4d4c1bd5c2157cff78ee66858a9d4f2ee2a9ecc22ec",
+      "matches_current_local": true
+    },
+    {
+      "id": "22ba6372-ad9c-40b6-ba25-11d082471d95",
+      "source_path": "knowledge-source/current/框架正文/公共活动设计与完整执行工具.md",
+      "sha256": "72e0f118aece59b72afc25593ec7fd953fd48a2691d1d318a929a5da212c2975",
+      "matches_current_local": true
+    },
+    {
+      "id": "a0c8915a-f308-4348-ae01-05b819d747c9",
+      "source_path": "knowledge-source/current/框架正文/合作定位与组织关系经营.md",
+      "sha256": "b8c2424288085c853dcf32e49b128bc7c5a84d59a81483707187289bb0f787b3",
+      "matches_current_local": true
+    },
+    {
+      "id": "d9816f48-2882-420b-bac1-9b97b838755d",
+      "source_path": "knowledge-source/current/场景正文/服务承诺前的能力、投入与排期核对.md",
+      "sha256": "f96cd95034bb42ca149c0da4af189e8ab2706a0ef7d1c13386d9fa7ffa2a72b1",
+      "matches_current_local": true
+    },
+    {
+      "id": "1d3b78eb-48c2-4a4c-9a48-40ba351da59b",
+      "source_path": "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md",
+      "sha256": "e6c82ef70bf4de8cf3db4c9d36f1dacd77f995d68b0a92d1d4dc855dadedec38",
+      "matches_current_local": true
+    },
+    {
+      "id": "c0e7660a-19d8-4f70-871e-ddf075fcb309",
+      "source_path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "sha256": "294f60e74d02a0fefb2fd1c792bde062d2bb15c7684c0f96949f70a9680bae13",
+      "matches_current_local": true
+    },
+    {
+      "id": "9767794c-0078-4eae-93d2-d1fb2cae5bc0",
+      "source_path": "knowledge-source/current/场景正文/伙伴能力核实与联合交付安排.md",
+      "sha256": "95c0ef0676f08db45930ad26441aab667163ac46f7ba0aeeb0047005d7dbd0ca",
+      "matches_current_local": true
+    },
+    {
+      "id": "131014a6-1896-4551-b2e8-18406154946d",
+      "source_path": "knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md",
+      "sha256": "3827a1ce9cea1a9cb793a280720efae9aff764bd29d50a5c1b0c15520aff8ab6",
+      "matches_current_local": true
+    },
+    {
+      "id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+      "source_path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+      "sha256": "89b608080ad57b1e0e6a997fac36cbb792e14d838b8f0ec2aa21ea13e0f3d357",
+      "matches_current_local": true
+    },
+    {
+      "id": "96f90877-4377-4ae7-93e5-ca1fbf6d7bf6",
+      "source_path": "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+      "sha256": "1a14faa7a4816c5a92fe16aa6d1a612b63b2e518111ae6bd1d54c3544a01b179",
+      "matches_current_local": true
+    },
+    {
+      "id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+      "source_path": "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md",
+      "sha256": "694e3fe377686d7628d3a4837e4f25207699066bc3f4cafbb144db129aaa0f10",
+      "matches_current_local": false
+    },
+    {
+      "id": "7530d14f-1cfe-42c7-8c60-4d5782e29184",
+      "source_path": "knowledge-source/current/场景正文/客户初次沟通与改造机会澄清.md",
+      "sha256": "2f87cc2f926a8bcef17fd1fcddc7256b3daf5fbf21c1692d883435a04cf50c18",
+      "matches_current_local": true
+    },
+    {
+      "id": "9f766c68-2f8f-455e-b33a-80a9b3cf3c40",
+      "source_path": "knowledge-source/current/场景正文/文章、口播与专业表达初稿制作.md",
+      "sha256": "907ac7ab06d2243f0a2a59f6bde542f1808ce2ee45031128b9099ff85b2addde",
+      "matches_current_local": true
+    },
+    {
+      "id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+      "source_path": "knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md",
+      "sha256": "fce34809b97e855884ca09441b716e96dc06087ae3b1ae85020214553dfa6ab3",
+      "matches_current_local": true
+    },
+    {
+      "id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+      "source_path": "knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md",
+      "sha256": "14af2e1d41ba83aac7df02aec0ab02f4a12d2a43f5fe50dc299c66e12c08664c",
+      "matches_current_local": true
+    },
+    {
+      "id": "5a81b4f4-2632-4299-bcd4-8e76795d33e2",
+      "source_path": "knowledge-source/current/框架正文/经营记录、业务语义与分域权威.md",
+      "sha256": "d5c7221ab2515d1a22eabd3bdb2538689975ca8f60e45c6222748f3acb185139",
+      "matches_current_local": true
+    },
+    {
+      "id": "15badfc0-008c-44a3-9c42-5d7aacd298d0",
+      "source_path": "knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "sha256": "777e731666ac045b47d5c9374cdd141e53d7092185ba172e1ce25a29394311e9",
+      "matches_current_local": true
+    },
+    {
+      "id": "bb6ad48c-b45f-4bec-8f51-cf2657eafab2",
+      "source_path": "knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "sha256": "325bea6a77235c207a2e6f6f3f8cc1fd26afbd0514f6384f4c177a7cde0ead39",
+      "matches_current_local": true
+    },
+    {
+      "id": "a4b5ba85-d673-4e8c-adc6-030662836ee7",
+      "source_path": "knowledge-source/current/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "sha256": "def4a468f27bce238815f4f4f8bf8543aaaf229910e2dd43f344a499533545f0",
+      "matches_current_local": true
+    },
+    {
+      "id": "7fc14f85-0472-4440-b06b-36c4c9b9df58",
+      "source_path": "knowledge-source/current/场景正文/改进价值、总负担与收益归属核验.md",
+      "sha256": "97db9d1a72caf0278f79d6a3b1ce75fa743768b053cb77934d80addd1922fea9",
+      "matches_current_local": true
+    },
+    {
+      "id": "ffb7c5d2-7741-4e25-a83d-4f08e5f68392",
+      "source_path": "knowledge-source/current/场景正文/研究信源、事实核查与证据综合.md",
+      "sha256": "6f6b98bd67256126a24cb4397b833f31749b46d7c3039242fc86596641ddcdd4",
+      "matches_current_local": true
+    },
+    {
+      "id": "2d1f5a3a-bc10-40b4-85a2-64a0874cadbe",
+      "source_path": "knowledge-source/current/场景正文/独立任务能力评价与复训决定.md",
+      "sha256": "1d01686b5a771348354be5cb1c7b4eae0f8e0cc950f44d553a7fabf5ce38c085",
+      "matches_current_local": true
+    },
+    {
+      "id": "9d51ce17-0f71-4259-a9f4-e1508884cb52",
+      "source_path": "knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md",
+      "sha256": "e65097f4564f82d8eb397b9e98ecd2c43617d762b2c144453efd42bbe3e242e8",
+      "matches_current_local": true
+    },
+    {
+      "id": "1de8894f-e853-43d8-a4f4-68954af2df40",
+      "source_path": "knowledge-source/current/场景正文/内容反馈、实验结果与观点复核.md",
+      "sha256": "218c56a917edbacdae054ff8a1510bfaec1831d0ece6f96a282fa52d229a06fa",
+      "matches_current_local": true
+    },
+    {
+      "id": "1f6b9f0b-0633-47d5-a864-75ea8b1a96c3",
+      "source_path": "knowledge-source/current/场景正文/创意方向、脚本与多模态制作准备.md",
+      "sha256": "3f1c26d95b4a43a4bfa83b1a0424d4441963d51b11c075fef42f8dbfa7896ea1",
+      "matches_current_local": true
+    },
+    {
+      "id": "be1206e5-538a-428c-b60d-bfc030f10af9",
+      "source_path": "knowledge-source/current/场景正文/条件化观点、机制与跨案例判断形成.md",
+      "sha256": "bcef9949ed95fc9563513f03a213b0aa709fd21fd92efee0a16be7bccfe969eb",
+      "matches_current_local": true
+    },
+    {
+      "id": "882b726d-a6ca-41d3-a3f8-59330c75a090",
+      "source_path": "knowledge-source/current/场景正文/选题、受众问题与研究范围确定.md",
+      "sha256": "2e3bab43fffa3d96641a6d9e77fbacd6ff045168d929e58c976192079ff501aa",
+      "matches_current_local": true
+    },
+    {
+      "id": "b0733c0e-2458-496a-a2ee-e4a1bca4d0c1",
+      "source_path": "knowledge-source/current/场景正文/岗位任务陪练、变式训练与反馈.md",
+      "sha256": "cbd7f46cef8136e43fe5ababda89906a7bb34fb69d0e2c09865d07bf1c647423",
+      "matches_current_local": true
+    },
+    {
+      "id": "c53ded64-1a82-4cc4-8b16-f8896850c2ee",
+      "source_path": "knowledge-source/current/场景正文/培训环境准备、现场实施与故障应对.md",
+      "sha256": "563116bb3c37abda6803323a36d3c21349fb09807f1610b42918439de57347ae",
+      "matches_current_local": true
+    },
+    {
+      "id": "0cf30fde-88f7-4bcf-9adc-471ced50f1aa",
+      "source_path": "knowledge-source/current/场景正文/培训需求、受众分层与课程范围设计.md",
+      "sha256": "b939e0e803104e2c1a5ab72b25bc322bc5f7e328273c9e2659081df0e9a22042",
+      "matches_current_local": true
+    },
+    {
+      "id": "c27b765a-d730-41f4-b74e-db993981e5b7",
+      "source_path": "knowledge-source/current/场景正文/AI辅助环节接入原业务与上线交接.md",
+      "sha256": "4ee40ce1f360234cf101b99a2e8a6c3dc924a4240323634f14d52ac3e2f0ee6e",
+      "matches_current_local": true
+    },
+    {
+      "id": "0a5e2a05-0f13-499a-bac0-b3634a8b9fdd",
+      "source_path": "knowledge-source/current/场景正文/客户需求适配与销售方案准备.md",
+      "sha256": "7675a2a844102687be1c12a3dbc44a57d20bcc489bb2f2627848ab9ca656a40e",
+      "matches_current_local": true
+    },
+    {
+      "id": "4676514a-c101-40cc-9cfe-ea31920d7c8f",
+      "source_path": "knowledge-source/current/场景正文/知识过期、冲突与业务影响更新.md",
+      "sha256": "8f42c75f2e10a3ef7a6de636155fb347ae0f8c392df0fd0720040e43e49cb106",
+      "matches_current_local": true
+    },
+    {
+      "id": "d214e8dc-8141-42a7-9808-cd0c4a1c583d",
+      "source_path": "knowledge-source/current/场景正文/知识回答质量定位与有针对性的修复.md",
+      "sha256": "e40c94eabc49e011236627f905b85af50e6ebc64dce6a5c692a69c57471e2318",
+      "matches_current_local": true
+    },
+    {
+      "id": "3aef1524-09e3-4089-bf90-5550997543bb",
+      "source_path": "knowledge-source/current/场景正文/交付验收、跨部门接收与项目收尾.md",
+      "sha256": "80d2c006390353c47230a5fc8289e586f6ab9cd496762e04a30ef65b02bcb73d",
+      "matches_current_local": true
+    },
+    {
+      "id": "fc6c4697-f315-4bd8-8f28-654bdac9d9e2",
+      "source_path": "knowledge-source/current/场景正文/订单变更、取消与履约异常协同.md",
+      "sha256": "f6e8ead89d3282718d5f9a9750995f0e43fbf3b126bc01ded264ab1de16f56ba",
+      "matches_current_local": true
+    },
+    {
+      "id": "369cbf15-280f-4600-acbc-b524864a5cc8",
+      "source_path": "knowledge-source/current/框架正文/内容对话、研究组织与局部改稿.md",
+      "sha256": "c9ae01e95e7fac0b5b617949b30b38b958c42eab0bf4db8f6e5a930af652af96",
+      "matches_current_local": true
+    },
+    {
+      "id": "a9920c90-d524-4596-b5f2-e9e741e6f717",
+      "source_path": "knowledge-source/current/场景正文/内容事实源、商业主张与素材权利校核.md",
+      "sha256": "af8697365e5a18a652589b11ada54ad0e6493412e25ebf882d4312b63afb8dd2",
+      "matches_current_local": true
+    },
+    {
+      "id": "f61d9a06-c496-4b89-9ebf-888b39b941d7",
+      "source_path": "knowledge-source/current/场景正文/成熟内容局部修订与作者表达保护.md",
+      "sha256": "e0874f797b3e2c06bb12281b6e9e6a1f63da9a1c6a6b1e638cfb043e0583c989",
+      "matches_current_local": true
+    },
+    {
+      "id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+      "source_path": "knowledge-source/current/培训与专业详解/教案、示范、练习与现场交付.md",
+      "sha256": "c9ff7bb7b23428ba7204f2f1a0d8fc2edd5c87db556c3bc3d10e2c5b6a89bba9",
+      "matches_current_local": true
+    },
+    {
+      "id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+      "source_path": "knowledge-source/current/框架正文/培训需求适配、教学原型与内容分层.md",
+      "sha256": "dfd1d009b870a20c542b27128e15fb4ceba93a0d0b52ba059b2dc6deb2772c3b",
+      "matches_current_local": true
+    },
+    {
+      "id": "f6eb352a-d929-4362-b20d-e2a7fd796acd",
+      "source_path": "knowledge-source/current/框架正文/最低充分路线与工作包裁剪.md",
+      "sha256": "961cddb8b22ca0daf66f9094cf3ec06508806886c68976d6476e3a9d9ee3b329",
+      "matches_current_local": true
+    },
+    {
+      "id": "dd73d42b-6205-413a-95e7-b25cfb17aa26",
+      "source_path": "knowledge-source/current/场景正文/客户方案、服务范围与报价准备.md",
+      "sha256": "9ff7db374435d5c40fc91b53ac4112e8a269f68e2f1c3fca76c8677e6f8a8702",
+      "matches_current_local": true
+    },
+    {
+      "id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+      "source_path": "knowledge-source/current/框架正文/经营问题辨认、行业差异与跨部门协作.md",
+      "sha256": "3ac98bca1c7554312b2c9ccb093c551d740910bb49f63fce4bacea0ce5139527",
+      "matches_current_local": true
+    },
+    {
+      "id": "fbe577d5-6f62-4be3-b01b-feff2e7c867c",
+      "source_path": "knowledge-source/current/框架正文/客户问题澄清与条件化参考.md",
+      "sha256": "911e37375f059b89f4808729fa73eeedc7c5baedd609031a279c2283412f6282",
+      "matches_current_local": true
+    },
+    {
+      "id": "19d577d0-6843-4771-9157-10a7a93aec3e",
+      "source_path": "knowledge-source/current/场景正文/期间关账协调.md",
+      "sha256": "580785279b3acd2a18ed17f37b1f8b9aef784dafbe3975cc5a95c03a381c164f",
+      "matches_current_local": true
+    },
+    {
+      "id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+      "source_path": "knowledge-source/current/场景正文/记录核对与差异调查.md",
+      "sha256": "75a41909f5d79403c4d139c3244c5fb51e49844c7a67db1c09e12c76e345bdb4",
+      "matches_current_local": true
+    },
+    {
+      "id": "9ef712fd-7278-4801-b42e-df81a2a80c65",
+      "source_path": "knowledge-source/current/场景正文/费用报销、垫款与政策例外预审.md",
+      "sha256": "db12a28e25f6f0ec64d31dda6a1d2c5f89b20d9252f62f752d39dbc76567c9dc",
+      "matches_current_local": true
+    },
+    {
+      "id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+      "source_path": "knowledge-source/current/场景正文/采购收货、发票与付款条件预审.md",
+      "sha256": "d15dc146692416b74625953a0f567a83820e4513f51c7c7f3f52c5d762114b33",
+      "matches_current_local": true
+    },
+    {
+      "id": "e31bc4fe-5f98-43df-b89f-a60b7a69571e",
+      "source_path": "knowledge-source/current/场景正文/采购支出异常与控制线索核查.md",
+      "sha256": "ecae56fc2b245a15e9b78bb05baae81292bdf34bfcab5529433312917d539c95",
+      "matches_current_local": true
+    },
+    {
+      "id": "0862f57f-1127-4106-acc6-93640371acc3",
+      "source_path": "knowledge-source/current/场景正文/应收跟进、争议处理与到账确认.md",
+      "sha256": "ad1041be021a9e9981ed999852da9a9d180176fda1159f8b88f0767762d46579",
+      "matches_current_local": true
+    },
+    {
+      "id": "a97c5ce8-b1ed-4935-bea4-76c0d84f345b",
+      "source_path": "knowledge-source/current/场景正文/门店闭店、现金与未完事项交接.md",
+      "sha256": "b2dd6ec7905f0d55eab9c732a1449776dd09ff7d7956b853a5c17325c4dc747a",
+      "matches_current_local": true
+    },
+    {
+      "id": "df81cda4-18dc-49e4-aee1-ef85f995492a",
+      "source_path": "knowledge-source/current/场景正文/考勤、薪酬与员工权益材料核对.md",
+      "sha256": "f7743dfa0b9fb2d611bb14893805302db4753cf4d841add8001e55352b23b7b0",
+      "matches_current_local": true
+    }
+  ],
+  "native_checks": {
+    "route": "existing local HTTP client to unchanged native MCP endpoint; not a desktop callable tool",
+    "calls": [
+      {
+        "tool": "list_knowledge_bases",
+        "arguments": {},
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 3,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "{\n  \"knowledge_bases\": [\n    {\n      \"id\": \"1fac771e-f5c9-4b2c-8c09-231808f7ae41\",\n      \"name\": \"zhishiku-native-pilot-v1\",\n      \"description\": \"本机已审校正文的原生检索试验；非全库迁移完成\",\n      \"type\": \"document\",\n      \"capabilities\": [\n        \"semantic\",\n        \"keyword\"\n      ]\n    }\n  ],\n  \"total\": 1\n}"
+              }
+            ],
+            "structuredContent": {
+              "knowledge_bases": [
+                {
+                  "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "name": "zhishiku-native-pilot-v1",
+                  "description": "本机已审校正文的原生检索试验；非全库迁移完成",
+                  "type": "document",
+                  "capabilities": [
+                    "semantic",
+                    "keyword"
+                  ]
+                }
+              ],
+              "total": 1
+            }
+          }
+        }
+      },
+      {
+        "tool": "search_knowledge",
+        "arguments": {
+          "query": "报销已经批准但员工没有收到钱，预借款和重复提交怎么核",
+          "mode": "hybrid",
+          "limit": 8,
+          "knowledge_base_ids": [
+            "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+          ]
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 4,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "<search_results count=\"8\" mode=\"hybrid\">\n<query>报销已经批准但员工没有收到钱，预借款和重复提交怎么核</query>\n<chunk rank=\"1\" chunk_id=\"71568bba-3a1a-47bd-88ba-e99eaa2718c4\" chunk_index=\"0\" knowledge_id=\"9ef712fd-7278-4801-b42e-df81a2a80c65\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"费用报销、垫款与政策例外预审.md\" score=\"0.016\">\n<match_snippet># 费用报销、垫款与政策例外预审\n\n常见任务或说法：同一张票重复提交怎么办；报销批准了还没付款；预借款怎样抵；费用超标但有例外。\n\n**分类：**客户业务流程与场景 / 财务、计费与资金工作\n\n**定位：**员工和审批人员整理报销材料，核用途、金额、预算和例外。\n\n**范围：**不自动批准或拒绝；采购付款归采购收货、发票与付款条件预审。\n\n## 一、这项工作是什么\n\n员工发生工作支出或垫付后，报销预审需要将真实用途、金额、单据、既有付款、预算与政策条件讲清，减少来回补件，同时让正常工作能被合理处理。预审不是最终批准、拒绝或付款，也不是只检查票面金额是否低于上限。\n\n先区分报销、预借款核销、公司直接付款和个人消费。一次事件可能有多张票，也可能一张票对应多人分摊；收票、申请、批准、支付和垫款结清分别确认。处理的是这次支出的事实与规则，不给员工贴违规标签。</match_snippet>\n<content># 费用报销、垫款与政策例外预审\n\n常见任务或说法：同一张票重复提交怎么办；报销批准了还没付款；预借款怎样抵；费用超标但有例外。\n\n**分类：**客户业务流程与场景 / 财务、计费与资金工作\n\n**定位：**员工和审批人员整理报销材料，核用途、金额、预算和例外。\n\n**范围：**不自动批准或拒绝；采购付款归采购收货、发票与付款条件预审。\n\n## 一、这项工作是什么\n\n员工发生工作支出或垫付后，报销预审需要将真实用途、金额、单据、既有付款、预算与政策条件讲清，减少来回补件，同时让正常工作能被合理处理。预审不是最终批准、拒绝或付款，也不是只检查票面金额是否低于上限。\n\n先区分报销、预借款核销、公司直接付款和个人消费。一次事件可能有多张票，也可能一张票对应多人分摊；收票、申请、批准、支付和垫款结清分别确认。处理的是这次支出的事实与规则，不给员工贴违规标签。\n\n</content>\n</chunk>\n<chunk rank=\"2\" chunk_id=\"e4a4e1f2-2bc3-41ac-a8ed-048a8cdacbbd\" chunk_index=\"11\" knowledge_id=\"9ef712fd-7278-4801-b42e-df81a2a80c65\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"费用报销、垫款与政策例外预审.md\" score=\"0.015\">\n<match_snippet>是否允许先结清部分、以及预借款怎样分配，由实际政策和批准范围决定。\n\n短期改善看员工和财务往返、误拒与未清垫款；长期可积累清楚的规则例外解释；专业或真实性争议保留为待观察、待核实事项。预审更快并不证明款项已付。</match_snippet>\n<content>是否允许先结清部分、以及预借款怎样分配，由实际政策和批准范围决定。\n\n短期改善看员工和财务往返、误拒与未清垫款；长期可积累清楚的规则例外解释；专业或真实性争议保留为待观察、待核实事项。预审更快并不证明款项已付。\n\n</content>\n</chunk>\n<chunk rank=\"3\" chunk_id=\"73cff6ad-81f3-42dc-8d6c-768b0be46658\" chunk_index=\"8\" knowledge_id=\"97ed16f0-ba0d-47d2-be4a-753673d0a943\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"采购收货、发票与付款条件预审.md\" score=\"0.013\">\n<match_snippet>| 辨认项 | 具体内容 |\n|---|---|\n| 需要核实 | 同商户金额日期及凭证的重复核查；重复付款候选；回收金额 |\n| 适用范围 | 有对应业务或风险暴露的企业；具体触发、适用与核验条件直接列在本项中；通用；有费用报销、采购付款或预算管理的企业 |\n| 责任与协作 | 财务／采购／费用归口部门；财务、采购、预算负责人、付款审批人；财务／采购／费用归口部门；财务、采购、预算负责人、付款审批人 |\n| 失效机制 | 反馈与控制失效 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |</match_snippet>\n<content>| 辨认项 | 具体内容 |\n|---|---|\n| 需要核实 | 同商户金额日期及凭证的重复核查；重复付款候选；回收金额 |\n| 适用范围 | 有对应业务或风险暴露的企业；具体触发、适用与核验条件直接列在本项中；通用；有费用报销、采购付款或预算管理的企业 |\n| 责任与协作 | 财务／采购／费用归口部门；财务、采购、预算负责人、付款审批人；财务／采购／费用归口部门；财务、采购、预算负责人、付款审批人 |\n| 失效机制 | 反馈与控制失效 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n\n</content>\n</chunk>\n<chunk rank=\"4\" chunk_id=\"bbd9178b-33e0-416f-84da-bf958e40a792\" chunk_index=\"35\" knowledge_id=\"0862f57f-1127-4106-acc6-93640371acc3\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"应收跟进、争议处理与到账确认.md\" score=\"0.011\">\n<match_snippet>若最终确认条件已经满足、没有未决争议，可按批准方式跟进；若存在实质缺陷则先推进整改及后续安排。\n\n客户随后发来付款截图，只使事项进入待核收款；财务取得本方收款证据并确认其只对应部分金额后，仅更新被确认部分。剩余金额及其条件保持可见，客户负责人据此停止重复催已收部分、继续处理其他部分。该练习不预设客户违约，也不预设整改、减免或核销已经获准。\n\n**反例一：** 催办数量增加，客户回复更快，但款项因交付缺陷尚有争议。提高联系频率不能证明争议已解决，反而可能损害关系。\n\n**反例二：** AI按名称相近和金额相同，把一个主体的付款匹配给另一个项目，生成“已全额回款”。即便总额碰巧对上，对应关系仍错；应撤回受影响结论、由财务核实，并更正已下发的跟进停止信息。</match_snippet>\n<content>若最终确认条件已经满足、没有未决争议，可按批准方式跟进；若存在实质缺陷则先推进整改及后续安排。\n\n客户随后发来付款截图，只使事项进入待核收款；财务取得本方收款证据并确认其只对应部分金额后，仅更新被确认部分。剩余金额及其条件保持可见，客户负责人据此停止重复催已收部分、继续处理其他部分。该练习不预设客户违约，也不预设整改、减免或核销已经获准。\n\n**反例一：** 催办数量增加，客户回复更快，但款项因交付缺陷尚有争议。提高联系频率不能证明争议已解决，反而可能损害关系。\n\n**反例二：** AI按名称相近和金额相同，把一个主体的付款匹配给另一个项目，生成“已全额回款”。即便总额碰巧对上，对应关系仍错；应撤回受影响结论、由财务核实，并更正已下发的跟进停止信息。\n\n</content>\n</chunk>\n<chunk rank=\"5\" chunk_id=\"cc649205-9744-4acf-8076-c4c764cfbf2a\" chunk_index=\"12\" knowledge_id=\"0862f57f-1127-4106-acc6-93640371acc3\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"应收跟进、争议处理与到账确认.md\" score=\"0.011\">\n<match_snippet>即使金额恰好相等，也不能单独证明是同一交易。\n\n**问客户负责人和管理者：“提醒之后，对方能做什么，我们能做什么？过去没有动作，是没收到、缺授权、争议未结，还是确有支付安排困难？”**  \n未收到时改善获准渠道和联系人；内部未批准时明确有权节点；争议未结时转实质处理；暂不能支付时由有权者评估安排而非加密催促。只有跟进遗漏确实可干预，提醒自动化才可能有增量。新增渠道、个人账号采集或第三方催收不属于本场景默认授权。\n\n**问价值负责人：“周期看上去变短，是改了工作，还是这批客户、账期、项目难度、折扣或季节不同？从哪一群款项比较？”**  \n若样本结构变化明显，分组并保留解释；若只有容易回款的项目进入试点，不能外推全部应收；若靠让利换提前付款，现金时点与让利成本应同时说明。没有可信对照时只报告观察差异，不称AI证明了回款增量。</match_snippet>\n<content>即使金额恰好相等，也不能单独证明是同一交易。\n\n**问客户负责人和管理者：“提醒之后，对方能做什么，我们能做什么？过去没有动作，是没收到、缺授权、争议未结，还是确有支付安排困难？”**  \n未收到时改善获准渠道和联系人；内部未批准时明确有权节点；争议未结时转实质处理；暂不能支付时由有权者评估安排而非加密催促。只有跟进遗漏确实可干预，提醒自动化才可能有增量。新增渠道、个人账号采集或第三方催收不属于本场景默认授权。\n\n**问价值负责人：“周期看上去变短，是改了工作，还是这批客户、账期、项目难度、折扣或季节不同？从哪一群款项比较？”**  \n若样本结构变化明显，分组并保留解释；若只有容易回款的项目进入试点，不能外推全部应收；若靠让利换提前付款，现金时点与让利成本应同时说明。没有可信对照时只报告观察差异，不称AI证明了回款增量。\n\n</content>\n</chunk>\n<chunk rank=\"6\" chunk_id=\"d305149e-7648-4aa4-bf46-e4b9a84c8417\" chunk_index=\"10\" knowledge_id=\"97ed16f0-ba0d-47d2-be4a-753673d0a943\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"采购收货、发票与付款条件预审.md\" score=\"0.010\">\n<match_snippet>| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 预付款或里程碑约定 | 实际约定条件、已付金额及本次是否重复提出；不统一套到货付款 | 采购与财务核条款、节点和支付记录 |\n| 票据或金额不能对应 | 原件位置、差异、候选原因和缺件；不靠总额凑平 | 经办方补证，财务与相应专业人员核口径 |\n| 已批但支付结果不明 | 原批准与交易标识、处理中/失败/已付等已知和未知 | 支付责任人查询状态，状态未查明前不盲重试 |\n| 付款条件核对完成 | 本次范围、已满足条件、剩余未决项和实际批准状态 | 有权审批与付款人员，预审结果不代替其决定 |\n\n\n规则核字段、对应与计算，AI解释异常并草拟补件请求；正常匹配可以减少手工重录，争议、质量与付款批准仍由相应人员承担。预审结果不要直接写回已付款状态。</match_snippet>\n<content>| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 预付款或里程碑约定 | 实际约定条件、已付金额及本次是否重复提出；不统一套到货付款 | 采购与财务核条款、节点和支付记录 |\n| 票据或金额不能对应 | 原件位置、差异、候选原因和缺件；不靠总额凑平 | 经办方补证，财务与相应专业人员核口径 |\n| 已批但支付结果不明 | 原批准与交易标识、处理中/失败/已付等已知和未知 | 支付责任人查询状态，状态未查明前不盲重试 |\n| 付款条件核对完成 | 本次范围、已满足条件、剩余未决项和实际批准状态 | 有权审批与付款人员，预审结果不代替其决定 |\n\n\n规则核字段、对应与计算，AI解释异常并草拟补件请求；正常匹配可以减少手工重录，争议、质量与付款批准仍由相应人员承担。预审结果不要直接写回已付款状态。\n\n</content>\n</chunk>\n<chunk rank=\"7\" chunk_id=\"5b486653-360a-4ad7-aaaa-df33f4aeae37\" chunk_index=\"19\" knowledge_id=\"97ed16f0-ba0d-47d2-be4a-753673d0a943\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"采购收货、发票与付款条件预审.md\" score=\"0.010\">\n<match_snippet>**输入材料**\n- 发票原件、报销单、供应商/员工、PO、GRN、合同和审批\n- 实体、金额、税、币种、日期、重复、费用类型和权限规则\n\n**端到端步骤**\n1. 原件保留不变，抽取字段并给出原件位置、缺失与待核项；工具确有置信信息时可附上，没有则不编造分数，分数也不能替代原件核对\n2. 匹配供应商/实体、PO/GRN 和历史票据\n3. 生成重复、缺件、金额/税/币种、权限和政策异常\n4. 人工确认后生成建票/报销预填\n5. 建票、付款和最终记账由授权流程完成并保留终态\n\n**工具分工**\n- Codex：批量抽取后的结构处理、匹配和勾稽\n- WorkBuddy：本地文件/表格查看与交付\n- GPT/ChatGPT Work：异常解释和审批摘要\n\n**可直接用于课堂的任务说明**</match_snippet>\n<content>**输入材料**\n- 发票原件、报销单、供应商/员工、PO、GRN、合同和审批\n- 实体、金额、税、币种、日期、重复、费用类型和权限规则\n\n**端到端步骤**\n1. 原件保留不变，抽取字段并给出原件位置、缺失与待核项；工具确有置信信息时可附上，没有则不编造分数，分数也不能替代原件核对\n2. 匹配供应商/实体、PO/GRN 和历史票据\n3. 生成重复、缺件、金额/税/币种、权限和政策异常\n4. 人工确认后生成建票/报销预填\n5. 建票、付款和最终记账由授权流程完成并保留终态\n\n**工具分工**\n- Codex：批量抽取后的结构处理、匹配和勾稽\n- WorkBuddy：本地文件/表格查看与交付\n- GPT/ChatGPT Work：异常解释和审批摘要\n\n**可直接用于课堂的任务说明**\n\n</content>\n</chunk>\n<chunk rank=\"8\" chunk_id=\"40d0bb6a-1691-43f4-bd75-469736e71f40\" chunk_index=\"8\" knowledge_id=\"df81cda4-18dc-49e4-aee1-ef85f995492a\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"考勤、薪酬与员工权益材料核对.md\" score=\"0.009\">\n<match_snippet>计算已更正、待遇已批准、款项已发和员工确认收到是不同状态。\n\n本篇出现的关键人才、薪酬贡献和激励失衡是可能需要转给人力与管理者的经营线索，不用这些群体判断给某位员工直接调薪或扣薪。具体劳动关系、待遇和申报适用规则由相应专业人员核实。\n\n\n### 可以直接交给执行者的工作说明</match_snippet>\n<content>计算已更正、待遇已批准、款项已发和员工确认收到是不同状态。\n\n本篇出现的关键人才、薪酬贡献和激励失衡是可能需要转给人力与管理者的经营线索，不用这些群体判断给某位员工直接调薪或扣薪。具体劳动关系、待遇和申报适用规则由相应专业人员核实。\n\n\n### 可以直接交给执行者的工作说明\n\n</content>\n</chunk>\n</search_results>"
+              }
+            ],
+            "structuredContent": {
+              "count": 8,
+              "display_type": "search_results",
+              "kb_counts": {
+                "1fac771e-f5c9-4b2c-8c09-231808f7ae41": 8
+              },
+              "knowledge_base_ids": [
+                "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+              ],
+              "mode": "hybrid",
+              "queries": [
+                "报销已经批准但员工没有收到钱，预借款和重复提交怎么核"
+              ],
+              "query": "报销已经批准但员工没有收到钱，预借款和重复提交怎么核",
+              "requested_mode": "hybrid",
+              "results": [
+                {
+                  "chunk_id": "71568bba-3a1a-47bd-88ba-e99eaa2718c4",
+                  "chunk_index": 0,
+                  "content": "# 费用报销、垫款与政策例外预审\n\n常见任务或说法：同一张票重复提交怎么办；报销批准了还没付款；预借款怎样抵；费用超标但有例外。\n\n**分类：**客户业务流程与场景 / 财务、计费与资金工作\n\n**定位：**员工和审批人员整理报销材料，核用途、金额、预算和例外。\n\n**范围：**不自动批准或拒绝；采购付款归采购收货、发票与付款条件预审。\n\n## 一、这项工作是什么\n\n员工发生工作支出或垫付后，报销预审需要将真实用途、金额、单据、既有付款、预算与政策条件讲清，减少来回补件，同时让正常工作能被合理处理。预审不是最终批准、拒绝或付款，也不是只检查票面金额是否低于上限。\n\n先区分报销、预借款核销、公司直接付款和个人消费。一次事件可能有多张票，也可能一张票对应多人分摊；收票、申请、批准、支付和垫款结清分别确认。处理的是这次支出的事实与规则，不给员工贴违规标签。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "9ef712fd-7278-4801-b42e-df81a2a80c65",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "费用报销、垫款与政策例外预审.md",
+                  "match_snippet": "# 费用报销、垫款与政策例外预审\n\n常见任务或说法：同一张票重复提交怎么办；报销批准了还没付款；预借款怎样抵；费用超标但有例外。\n\n**分类：**客户业务流程与场景 / 财务、计费与资金工作\n\n**定位：**员工和审批人员整理报销材料，核用途、金额、预算和例外。\n\n**范围：**不自动批准或拒绝；采购付款归采购收货、发票与付款条件预审。\n\n## 一、这项工作是什么\n\n员工发生工作支出或垫付后，报销预审需要将真实用途、金额、单据、既有付款、预算与政策条件讲清，减少来回补件，同时让正常工作能被合理处理。预审不是最终批准、拒绝或付款，也不是只检查票面金额是否低于上限。\n\n先区分报销、预借款核销、公司直接付款和个人消费。一次事件可能有多张票，也可能一张票对应多人分摊；收票、申请、批准、支付和垫款结清分别确认。处理的是这次支出的事实与规则，不给员工贴违规标签。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 1,
+                  "score": 0.016393442622950817,
+                  "source_query": "报销已经批准但员工没有收到钱，预借款和重复提交怎么核"
+                },
+                {
+                  "chunk_id": "e4a4e1f2-2bc3-41ac-a8ed-048a8cdacbbd",
+                  "chunk_index": 11,
+                  "content": "是否允许先结清部分、以及预借款怎样分配，由实际政策和批准范围决定。\n\n短期改善看员工和财务往返、误拒与未清垫款；长期可积累清楚的规则例外解释；专业或真实性争议保留为待观察、待核实事项。预审更快并不证明款项已付。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "9ef712fd-7278-4801-b42e-df81a2a80c65",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "费用报销、垫款与政策例外预审.md",
+                  "match_snippet": "是否允许先结清部分、以及预借款怎样分配，由实际政策和批准范围决定。\n\n短期改善看员工和财务往返、误拒与未清垫款；长期可积累清楚的规则例外解释；专业或真实性争议保留为待观察、待核实事项。预审更快并不证明款项已付。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 2,
+                  "score": 0.015482954545454545,
+                  "source_query": "报销已经批准但员工没有收到钱，预借款和重复提交怎么核"
+                },
+                {
+                  "chunk_id": "73cff6ad-81f3-42dc-8d6c-768b0be46658",
+                  "chunk_index": 8,
+                  "content": "| 辨认项 | 具体内容 |\n|---|---|\n| 需要核实 | 同商户金额日期及凭证的重复核查；重复付款候选；回收金额 |\n| 适用范围 | 有对应业务或风险暴露的企业；具体触发、适用与核验条件直接列在本项中；通用；有费用报销、采购付款或预算管理的企业 |\n| 责任与协作 | 财务／采购／费用归口部门；财务、采购、预算负责人、付款审批人；财务／采购／费用归口部门；财务、采购、预算负责人、付款审批人 |\n| 失效机制 | 反馈与控制失效 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "采购收货、发票与付款条件预审.md",
+                  "match_snippet": "| 辨认项 | 具体内容 |\n|---|---|\n| 需要核实 | 同商户金额日期及凭证的重复核查；重复付款候选；回收金额 |\n| 适用范围 | 有对应业务或风险暴露的企业；具体触发、适用与核验条件直接列在本项中；通用；有费用报销、采购付款或预算管理的企业 |\n| 责任与协作 | 财务／采购／费用归口部门；财务、采购、预算负责人、付款审批人；财务／采购／费用归口部门；财务、采购、预算负责人、付款审批人 |\n| 失效机制 | 反馈与控制失效 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 3,
+                  "score": 0.012504794783275795,
+                  "source_query": "报销已经批准但员工没有收到钱，预借款和重复提交怎么核"
+                },
+                {
+                  "chunk_id": "bbd9178b-33e0-416f-84da-bf958e40a792",
+                  "chunk_index": 35,
+                  "content": "若最终确认条件已经满足、没有未决争议，可按批准方式跟进；若存在实质缺陷则先推进整改及后续安排。\n\n客户随后发来付款截图，只使事项进入待核收款；财务取得本方收款证据并确认其只对应部分金额后，仅更新被确认部分。剩余金额及其条件保持可见，客户负责人据此停止重复催已收部分、继续处理其他部分。该练习不预设客户违约，也不预设整改、减免或核销已经获准。\n\n**反例一：** 催办数量增加，客户回复更快，但款项因交付缺陷尚有争议。提高联系频率不能证明争议已解决，反而可能损害关系。\n\n**反例二：** AI按名称相近和金额相同，把一个主体的付款匹配给另一个项目，生成“已全额回款”。即便总额碰巧对上，对应关系仍错；应撤回受影响结论、由财务核实，并更正已下发的跟进停止信息。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "应收跟进、争议处理与到账确认.md",
+                  "match_snippet": "若最终确认条件已经满足、没有未决争议，可按批准方式跟进；若存在实质缺陷则先推进整改及后续安排。\n\n客户随后发来付款截图，只使事项进入待核收款；财务取得本方收款证据并确认其只对应部分金额后，仅更新被确认部分。剩余金额及其条件保持可见，客户负责人据此停止重复催已收部分、继续处理其他部分。该练习不预设客户违约，也不预设整改、减免或核销已经获准。\n\n**反例一：** 催办数量增加，客户回复更快，但款项因交付缺陷尚有争议。提高联系频率不能证明争议已解决，反而可能损害关系。\n\n**反例二：** AI按名称相近和金额相同，把一个主体的付款匹配给另一个项目，生成“已全额回款”。即便总额碰巧对上，对应关系仍错；应撤回受影响结论、由财务核实，并更正已下发的跟进停止信息。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 4,
+                  "score": 0.011324350074860486,
+                  "source_query": "报销已经批准但员工没有收到钱，预借款和重复提交怎么核"
+                },
+                {
+                  "chunk_id": "cc649205-9744-4acf-8076-c4c764cfbf2a",
+                  "chunk_index": 12,
+                  "content": "即使金额恰好相等，也不能单独证明是同一交易。\n\n**问客户负责人和管理者：“提醒之后，对方能做什么，我们能做什么？过去没有动作，是没收到、缺授权、争议未结，还是确有支付安排困难？”**  \n未收到时改善获准渠道和联系人；内部未批准时明确有权节点；争议未结时转实质处理；暂不能支付时由有权者评估安排而非加密催促。只有跟进遗漏确实可干预，提醒自动化才可能有增量。新增渠道、个人账号采集或第三方催收不属于本场景默认授权。\n\n**问价值负责人：“周期看上去变短，是改了工作，还是这批客户、账期、项目难度、折扣或季节不同？从哪一群款项比较？”**  \n若样本结构变化明显，分组并保留解释；若只有容易回款的项目进入试点，不能外推全部应收；若靠让利换提前付款，现金时点与让利成本应同时说明。没有可信对照时只报告观察差异，不称AI证明了回款增量。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "应收跟进、争议处理与到账确认.md",
+                  "match_snippet": "即使金额恰好相等，也不能单独证明是同一交易。\n\n**问客户负责人和管理者：“提醒之后，对方能做什么，我们能做什么？过去没有动作，是没收到、缺授权、争议未结，还是确有支付安排困难？”**  \n未收到时改善获准渠道和联系人；内部未批准时明确有权节点；争议未结时转实质处理；暂不能支付时由有权者评估安排而非加密催促。只有跟进遗漏确实可干预，提醒自动化才可能有增量。新增渠道、个人账号采集或第三方催收不属于本场景默认授权。\n\n**问价值负责人：“周期看上去变短，是改了工作，还是这批客户、账期、项目难度、折扣或季节不同？从哪一群款项比较？”**  \n若样本结构变化明显，分组并保留解释；若只有容易回款的项目进入试点，不能外推全部应收；若靠让利换提前付款，现金时点与让利成本应同时说明。没有可信对照时只报告观察差异，不称AI证明了回款增量。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 5,
+                  "score": 0.01115987460815047,
+                  "source_query": "报销已经批准但员工没有收到钱，预借款和重复提交怎么核"
+                },
+                {
+                  "chunk_id": "d305149e-7648-4aa4-bf46-e4b9a84c8417",
+                  "chunk_index": 10,
+                  "content": "| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 预付款或里程碑约定 | 实际约定条件、已付金额及本次是否重复提出；不统一套到货付款 | 采购与财务核条款、节点和支付记录 |\n| 票据或金额不能对应 | 原件位置、差异、候选原因和缺件；不靠总额凑平 | 经办方补证，财务与相应专业人员核口径 |\n| 已批但支付结果不明 | 原批准与交易标识、处理中/失败/已付等已知和未知 | 支付责任人查询状态，状态未查明前不盲重试 |\n| 付款条件核对完成 | 本次范围、已满足条件、剩余未决项和实际批准状态 | 有权审批与付款人员，预审结果不代替其决定 |\n\n\n规则核字段、对应与计算，AI解释异常并草拟补件请求；正常匹配可以减少手工重录，争议、质量与付款批准仍由相应人员承担。预审结果不要直接写回已付款状态。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "采购收货、发票与付款条件预审.md",
+                  "match_snippet": "| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 预付款或里程碑约定 | 实际约定条件、已付金额及本次是否重复提出；不统一套到货付款 | 采购与财务核条款、节点和支付记录 |\n| 票据或金额不能对应 | 原件位置、差异、候选原因和缺件；不靠总额凑平 | 经办方补证，财务与相应专业人员核口径 |\n| 已批但支付结果不明 | 原批准与交易标识、处理中/失败/已付等已知和未知 | 支付责任人查询状态，状态未查明前不盲重试 |\n| 付款条件核对完成 | 本次范围、已满足条件、剩余未决项和实际批准状态 | 有权审批与付款人员，预审结果不代替其决定 |\n\n\n规则核字段、对应与计算，AI解释异常并草拟补件请求；正常匹配可以减少手工重录，争议、质量与付款批准仍由相应人员承担。预审结果不要直接写回已付款状态。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 6,
+                  "score": 0.009948501872659174,
+                  "source_query": "报销已经批准但员工没有收到钱，预借款和重复提交怎么核"
+                },
+                {
+                  "chunk_id": "5b486653-360a-4ad7-aaaa-df33f4aeae37",
+                  "chunk_index": 19,
+                  "content": "**输入材料**\n- 发票原件、报销单、供应商/员工、PO、GRN、合同和审批\n- 实体、金额、税、币种、日期、重复、费用类型和权限规则\n\n**端到端步骤**\n1. 原件保留不变，抽取字段并给出原件位置、缺失与待核项；工具确有置信信息时可附上，没有则不编造分数，分数也不能替代原件核对\n2. 匹配供应商/实体、PO/GRN 和历史票据\n3. 生成重复、缺件、金额/税/币种、权限和政策异常\n4. 人工确认后生成建票/报销预填\n5. 建票、付款和最终记账由授权流程完成并保留终态\n\n**工具分工**\n- Codex：批量抽取后的结构处理、匹配和勾稽\n- WorkBuddy：本地文件/表格查看与交付\n- GPT/ChatGPT Work：异常解释和审批摘要\n\n**可直接用于课堂的任务说明**\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "采购收货、发票与付款条件预审.md",
+                  "match_snippet": "**输入材料**\n- 发票原件、报销单、供应商/员工、PO、GRN、合同和审批\n- 实体、金额、税、币种、日期、重复、费用类型和权限规则\n\n**端到端步骤**\n1. 原件保留不变，抽取字段并给出原件位置、缺失与待核项；工具确有置信信息时可附上，没有则不编造分数，分数也不能替代原件核对\n2. 匹配供应商/实体、PO/GRN 和历史票据\n3. 生成重复、缺件、金额/税/币种、权限和政策异常\n4. 人工确认后生成建票/报销预填\n5. 建票、付款和最终记账由授权流程完成并保留终态\n\n**工具分工**\n- Codex：批量抽取后的结构处理、匹配和勾稽\n- WorkBuddy：本地文件/表格查看与交付\n- GPT/ChatGPT Work：异常解释和审批摘要\n\n**可直接用于课堂的任务说明**",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 7,
+                  "score": 0.009578339041095889,
+                  "source_query": "报销已经批准但员工没有收到钱，预借款和重复提交怎么核"
+                },
+                {
+                  "chunk_id": "40d0bb6a-1691-43f4-bd75-469736e71f40",
+                  "chunk_index": 8,
+                  "content": "计算已更正、待遇已批准、款项已发和员工确认收到是不同状态。\n\n本篇出现的关键人才、薪酬贡献和激励失衡是可能需要转给人力与管理者的经营线索，不用这些群体判断给某位员工直接调薪或扣薪。具体劳动关系、待遇和申报适用规则由相应专业人员核实。\n\n\n### 可以直接交给执行者的工作说明\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "df81cda4-18dc-49e4-aee1-ef85f995492a",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "考勤、薪酬与员工权益材料核对.md",
+                  "match_snippet": "计算已更正、待遇已批准、款项已发和员工确认收到是不同状态。\n\n本篇出现的关键人才、薪酬贡献和激励失衡是可能需要转给人力与管理者的经营线索，不用这些群体判断给某位员工直接调薪或扣薪。具体劳动关系、待遇和申报适用规则由相应专业人员核实。\n\n\n### 可以直接交给执行者的工作说明",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 8,
+                  "score": 0.009386179627188853,
+                  "source_query": "报销已经批准但员工没有收到钱，预借款和重复提交怎么核"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tool": "read_document",
+        "arguments": {
+          "knowledge_id": "9ef712fd-7278-4801-b42e-df81a2a80c65",
+          "query": "让一条预审结论",
+          "offset": 0,
+          "limit": 20
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 5,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "<document knowledge_id=\"9ef712fd-7278-4801-b42e-df81a2a80c65\" title=\"费用报销、垫款与政策例外预审.md\" total_chunks=\"19\" fetched=\"3\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/场景正文/费用报销、垫款与政策例外预审.md; source_sha256: db12a28e25f6f0ec64d31dda6a1d2c5f89b20d9252f62f752d39dbc76567c9dc</metadata>\n<query>让一条预审结论</query>\n<chunk chunk_id=\"c0cf7d6a-1cf0-428c-b8e2-6fe00ee81178\" chunk_index=\"6\" type=\"text\" role=\"context_before\">\n<content>### 费用报销预审草稿\n\n以下把该工作在不同条件下的诊断、短期改善、长期积累和待观察边界连在一起；具体指标仍以实际任务和接收用途为准。\n\n- **触发/痛点**：票据和政策检查耗时。\n- **最小输入**：报销单、票据、政策、预算、项目和身份。\n- **AI 作用**：提取、分类、缺失和政策匹配候选。\n- **确定性规则**：金额、日期、类别、预算、权限。\n- **人工责任**：员工确认，审批人决定。\n- **必交成果**：预审清单、补充材料、表单草稿。\n- **观察指标**：缺失、退回、周期、错误拒绝。\n- **红线/不适用**：不自动审批/拒绝。</content>\n</chunk>\n<match_snippet>... ## 三、可采用的完整改法 ### 让一条预审结论能回到真实支出 可在原申请中保留：事项与申请标识、申请人和承担主体、用途及期间、原件位置、原币金额及折算依据、个人垫付/公司预借/直接支付分别是多少、已处理记录、适用政策、缺件或例外、下一处理人。没有的字段保留待核，不从相似票据补出金额或用途。 | 当前情况 | 进一步核什么 | 可交给下一人的结果 | |---|---|---| | 同一票据再次出现 | 是否同一支出，是否合理分摊，原申请是 ...</match_snippet>\n<chunk chunk_id=\"c34e16d3-c149-45cc-a264-344ea9150862\" chunk_index=\"7\" type=\"text\" role=\"match\">\n<content>## 三、可采用的完整改法\n\n### 让一条预审结论能回到真实支出\n\n可在原申请中保留：事项与申请标识、申请人和承担主体、用途及期间、原件位置、原币金额及折算依据、个人垫付/公司预借/直接支付分别是多少、已处理记录、适用政策、缺件或例外、下一处理人。没有的字段保留待核，不从相似票据补出金额或用途。\n\n| 当前情况 | 进一步核什么 | 可交给下一人的结果 |\n|---|---|---|\n| 同一票据再次出现 | 是否同一支出，是否合理分摊，原申请是否撤回或已支付；不同申请累计是否超过同一可报范围 | 重复候选及关联申请，已说明的分摊部分和仍需核实的金额 |</content>\n</chunk>\n<chunk chunk_id=\"6b02cfec-22ae-4290-92f5-51491d5bd1e4\" chunk_index=\"8\" type=\"text\" role=\"context_after\">\n<content>| 当前情况 | 进一步核什么 | 可交给下一人的结果 |\n|---|---|---|\n| 费用已批准，但员工说没收到 | 原申请批准、实际支付和收款结果分别在哪里；付款是否失败、退回或对应错对象 | 具体停留环节及证据；不能再提交一笔相同付款来代替查明状态 |\n| 一部分费用待说明 | 哪部分已经说明，预借款如何对应，实际政策是否允许分段处理 | 可继续与待核部分并列，交审批人决定范围，不自动将全部申请永久拒绝 |\n| 规则或例外依据变了 | 新规则适用的事项与时点，已批准、未付及已付部分分别是否受影响 | 受影响申请与待决定事项，保留旧依据；不自行追扣或追认例外 |</content>\n</chunk>\n</document>"
+              }
+            ],
+            "structuredContent": {
+              "chunks": [
+                {
+                  "chunk_id": "c0cf7d6a-1cf0-428c-b8e2-6fe00ee81178",
+                  "chunk_index": 6,
+                  "chunk_type": "text",
+                  "content": "### 费用报销预审草稿\n\n以下把该工作在不同条件下的诊断、短期改善、长期积累和待观察边界连在一起；具体指标仍以实际任务和接收用途为准。\n\n- **触发/痛点**：票据和政策检查耗时。\n- **最小输入**：报销单、票据、政策、预算、项目和身份。\n- **AI 作用**：提取、分类、缺失和政策匹配候选。\n- **确定性规则**：金额、日期、类别、预算、权限。\n- **人工责任**：员工确认，审批人决定。\n- **必交成果**：预审清单、补充材料、表单草稿。\n- **观察指标**：缺失、退回、周期、错误拒绝。\n- **红线/不适用**：不自动审批/拒绝。\n\n",
+                  "end_at": 1762,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "9ef712fd-7278-4801-b42e-df81a2a80c65",
+                  "parent_chunk_id": "36f77d85-f07d-460c-b47b-1e2c89b9d67c",
+                  "role": "context_before",
+                  "seq": 1,
+                  "start_at": 1481
+                },
+                {
+                  "chunk_id": "c34e16d3-c149-45cc-a264-344ea9150862",
+                  "chunk_index": 7,
+                  "chunk_type": "text",
+                  "content": "## 三、可采用的完整改法\n\n### 让一条预审结论能回到真实支出\n\n可在原申请中保留：事项与申请标识、申请人和承担主体、用途及期间、原件位置、原币金额及折算依据、个人垫付/公司预借/直接支付分别是多少、已处理记录、适用政策、缺件或例外、下一处理人。没有的字段保留待核，不从相似票据补出金额或用途。\n\n| 当前情况 | 进一步核什么 | 可交给下一人的结果 |\n|---|---|---|\n| 同一票据再次出现 | 是否同一支出，是否合理分摊，原申请是否撤回或已支付；不同申请累计是否超过同一可报范围 | 重复候选及关联申请，已说明的分摊部分和仍需核实的金额 |\n",
+                  "end_at": 2044,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "9ef712fd-7278-4801-b42e-df81a2a80c65",
+                  "match_snippet": "... ## 三、可采用的完整改法 ### 让一条预审结论能回到真实支出 可在原申请中保留：事项与申请标识、申请人和承担主体、用途及期间、原件位置、原币金额及折算依据、个人垫付/公司预借/直接支付分别是多少、已处理记录、适用政策、缺件或例外、下一处理人。没有的字段保留待核，不从相似票据补出金额或用途。 | 当前情况 | 进一步核什么 | 可交给下一人的结果 | |---|---|---| | 同一票据再次出现 | 是否同一支出，是否合理分摊，原申请是 ...",
+                  "parent_chunk_id": "36f77d85-f07d-460c-b47b-1e2c89b9d67c",
+                  "role": "match",
+                  "seq": 2,
+                  "start_at": 1762
+                },
+                {
+                  "chunk_id": "6b02cfec-22ae-4290-92f5-51491d5bd1e4",
+                  "chunk_index": 8,
+                  "chunk_type": "text",
+                  "content": "| 当前情况 | 进一步核什么 | 可交给下一人的结果 |\n|---|---|---|\n| 费用已批准，但员工说没收到 | 原申请批准、实际支付和收款结果分别在哪里；付款是否失败、退回或对应错对象 | 具体停留环节及证据；不能再提交一笔相同付款来代替查明状态 |\n| 一部分费用待说明 | 哪部分已经说明，预借款如何对应，实际政策是否允许分段处理 | 可继续与待核部分并列，交审批人决定范围，不自动将全部申请永久拒绝 |\n| 规则或例外依据变了 | 新规则适用的事项与时点，已批准、未付及已付部分分别是否受影响 | 受影响申请与待决定事项，保留旧依据；不自行追扣或追认例外 |\n\n\n",
+                  "end_at": 2291,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "9ef712fd-7278-4801-b42e-df81a2a80c65",
+                  "parent_chunk_id": "36f77d85-f07d-460c-b47b-1e2c89b9d67c",
+                  "role": "context_after",
+                  "seq": 3,
+                  "start_at": 2044
+                }
+              ],
+              "display_type": "knowledge_chunks_list",
+              "document": {
+                "id": "9ef712fd-7278-4801-b42e-df81a2a80c65",
+                "title": "费用报销、垫款与政策例外预审.md",
+                "file_name": "费用报销、垫款与政策例外预审.md",
+                "file_type": "md",
+                "parse_status": "completed",
+                "created_at": "2026-09-29T07:36:56-04:00",
+                "updated_at": "2026-09-29T07:37:00-04:00"
+              },
+              "fetched_chunks": 3,
+              "knowledge_base": {
+                "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                "name": "zhishiku-native-pilot-v1"
+              },
+              "knowledge_id": "9ef712fd-7278-4801-b42e-df81a2a80c65",
+              "knowledge_title": "费用报销、垫款与政策例外预审.md",
+              "match_count": 1,
+              "query": "让一条预审结论",
+              "total_chunks": 19,
+              "truncated": false
+            }
+          }
+        }
+      },
+      {
+        "tool": "search_knowledge",
+        "arguments": {
+          "query": "采购分批收货还在待检，收到整张发票能付多少",
+          "mode": "hybrid",
+          "limit": 8,
+          "knowledge_base_ids": [
+            "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+          ]
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 6,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "<search_results count=\"7\" mode=\"hybrid\">\n<query>采购分批收货还在待检，收到整张发票能付多少</query>\n<chunk rank=\"1\" chunk_id=\"ed5309ea-79b7-474f-9aa8-7f207ed73665\" chunk_index=\"1\" knowledge_id=\"97ed16f0-ba0d-47d2-be4a-753673d0a943\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"采购收货、发票与付款条件预审.md\" score=\"0.016\">\n<match_snippet>### 结果与工作边界\n\n三单/多单对应、缺件冲突、退回理由和付款待批材料。\n\n不是通用财务核对全部任务；不改供应商账户或自动付款。\n\n### 开始工作需要的材料\n\n合同订单及变更、订单行、收货与退货、质量接受、发票、税币种与单位、付款记录、预付款及里程碑条件。服务采购应核成果与接收，不能硬造实物收货单。\n\n## 二、实际问题与判断分支\n\n### 分批收货却整票申请？\n\n问采购与接收方：“这一行实际到了多少、接受了多少，付款按到货、验收、里程碑还是其他条件？”把未到、待检、拒收和已接受分别对应订单行。只按约定已满足的范围准备材料；分批付款是否允许、其他条件是否满足仍须核实，整张发票不能把未接受部分变成已可付。</match_snippet>\n<content>### 结果与工作边界\n\n三单/多单对应、缺件冲突、退回理由和付款待批材料。\n\n不是通用财务核对全部任务；不改供应商账户或自动付款。\n\n### 开始工作需要的材料\n\n合同订单及变更、订单行、收货与退货、质量接受、发票、税币种与单位、付款记录、预付款及里程碑条件。服务采购应核成果与接收，不能硬造实物收货单。\n\n## 二、实际问题与判断分支\n\n### 分批收货却整票申请？\n\n问采购与接收方：“这一行实际到了多少、接受了多少，付款按到货、验收、里程碑还是其他条件？”把未到、待检、拒收和已接受分别对应订单行。只按约定已满足的范围准备材料；分批付款是否允许、其他条件是否满足仍须核实，整张发票不能把未接受部分变成已可付。\n\n</content>\n</chunk>\n<chunk rank=\"2\" chunk_id=\"b7555fe6-fd53-4442-ad05-923e5836e09c\" chunk_index=\"9\" knowledge_id=\"97ed16f0-ba0d-47d2-be4a-753673d0a943\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"采购收货、发票与付款条件预审.md\" score=\"0.015\">\n<match_snippet>## 三、可采用的完整改法\n\n### 按订单义务核对，不只比较三张纸的总额\n\n从“合同或订单行—有效变更—收货/服务成果—接受结论—票据—已付/预付—本次申请”逐项建立对应。采购订单常写为PO，收货记录或收货单常写为GRN；有些工作需要验收、质量或里程碑等更多证据，三单匹配并不覆盖全部付款条件。一次订单对应多票、多次收货或预付款时，保留每次事件和剩余范围，不能重复使用同一已接受数量作为新的付款依据。\n\n| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 收到但待检、拒收或有质量争议 | 数量、接受状态、原因及关联订单行；不写成已接受 | 质量或业务接收方确认，采购衔接条款与供应商 |</match_snippet>\n<content>## 三、可采用的完整改法\n\n### 按订单义务核对，不只比较三张纸的总额\n\n从“合同或订单行—有效变更—收货/服务成果—接受结论—票据—已付/预付—本次申请”逐项建立对应。采购订单常写为PO，收货记录或收货单常写为GRN；有些工作需要验收、质量或里程碑等更多证据，三单匹配并不覆盖全部付款条件。一次订单对应多票、多次收货或预付款时，保留每次事件和剩余范围，不能重复使用同一已接受数量作为新的付款依据。\n\n| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 收到但待检、拒收或有质量争议 | 数量、接受状态、原因及关联订单行；不写成已接受 | 质量或业务接收方确认，采购衔接条款与供应商 |\n</content>\n</chunk>\n<chunk rank=\"3\" chunk_id=\"f996116d-4991-45e2-a88f-2c7ebfcec1cd\" chunk_index=\"17\" knowledge_id=\"97ed16f0-ba0d-47d2-be4a-753673d0a943\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"采购收货、发票与付款条件预审.md\" score=\"0.015\">\n<match_snippet>### 一次完整的合成工作与条件变化\n\n以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。\n\n**输入、处理与可用产物。** 本例单价与总金额采用同一计价口径，不另设税额、折让或预付款。合成采购一百件，每件一百元；收到六十件，其中十件待检，发票开一百件。若约定只按已接受数量付款，则五十件对应五千元具备该数量条件，其余五千元仍待收货或检验；是否付款还需合同其他条件，不直接发起资金动作。\n\n**新增条件与修订。** 十件后来拒收。更新退货、库存与应付待核范围，不把“已收六十”继续作为接受数量；已付款部分另核追索或后续抵扣授权。\n\n**复核重点。** 分批收货；税币种；重复票；合同里程碑；真实交付。检查改动是否影响对象、范围、计算、接受或动作；未受影响的已确认内容保留。</match_snippet>\n<content>### 一次完整的合成工作与条件变化\n\n以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。\n\n**输入、处理与可用产物。** 本例单价与总金额采用同一计价口径，不另设税额、折让或预付款。合成采购一百件，每件一百元；收到六十件，其中十件待检，发票开一百件。若约定只按已接受数量付款，则五十件对应五千元具备该数量条件，其余五千元仍待收货或检验；是否付款还需合同其他条件，不直接发起资金动作。\n\n**新增条件与修订。** 十件后来拒收。更新退货、库存与应付待核范围，不把“已收六十”继续作为接受数量；已付款部分另核追索或后续抵扣授权。\n\n**复核重点。** 分批收货；税币种；重复票；合同里程碑；真实交付。检查改动是否影响对象、范围、计算、接受或动作；未受影响的已确认内容保留。\n\n</content>\n</chunk>\n<chunk rank=\"4\" chunk_id=\"9c9ec605-9fbd-40a3-9eaf-61fb2f33fbf9\" chunk_index=\"25\" knowledge_id=\"97ed16f0-ba0d-47d2-be4a-753673d0a943\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"采购收货、发票与付款条件预审.md\" score=\"0.012\">\n<match_snippet>## 五、具体业务交接\n\n仓库交数量，质量或业务交接受结论，采购交条款与变更，财务核票据和资金；差异回到能改变对应事实的人。\n\n### 更正、退回与仍未完成的部分\n\n接收方应明确自己接受的对象、范围、版本和用途；有争议或只接受部分时，把剩余问题、下一位处理人和所需证据说明白。本文提供的方法和合成材料不替代当前事实，不自动产生外发、写入、付款、专业签署或人员权益决定的授权。</match_snippet>\n<content>## 五、具体业务交接\n\n仓库交数量，质量或业务交接受结论，采购交条款与变更，财务核票据和资金；差异回到能改变对应事实的人。\n\n### 更正、退回与仍未完成的部分\n\n接收方应明确自己接受的对象、范围、版本和用途；有争议或只接受部分时，把剩余问题、下一位处理人和所需证据说明白。本文提供的方法和合成材料不替代当前事实，不自动产生外发、写入、付款、专业签署或人员权益决定的授权。\n</content>\n</chunk>\n<chunk rank=\"5\" chunk_id=\"062897e4-8626-4a87-8a7b-8b15a01ff907\" chunk_index=\"9\" knowledge_id=\"60e09974-8a3b-45aa-94a8-eb9c91503e55\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"记录核对与差异调查.md\" score=\"0.011\">\n<match_snippet>### 本轮补充：同叫“对账”，先核净额与权利关系\n\n渠道结算先问：“原订单、手续费、退款、拒付和实付分别由什么记录支持？差异是计价规则、结算批次还是实际少付？”例如订单总额与银行净入账不同，可能来自明确费用，也可能漏结，不能直接调成相等。\n\n采购记录核对则问：“订单、收货、验收和发票各自证明什么？同数量是否同批次、同主体，退货是否仍留在记录里？”订单和发票相等不证明已收货或应付款。核对材料可以支持采购收货、发票与付款条件预审，但不自行扩大为付款授权。\n\n对账确认、会计处理、支付执行可以由不同人接受。确认一个列表金额，不代表接受全部差异解释或允许抵销。不能因为对方尚未接受，抹掉已经查清的事实；也不能用已查清的事实代替其接受。</match_snippet>\n<content>### 本轮补充：同叫“对账”，先核净额与权利关系\n\n渠道结算先问：“原订单、手续费、退款、拒付和实付分别由什么记录支持？差异是计价规则、结算批次还是实际少付？”例如订单总额与银行净入账不同，可能来自明确费用，也可能漏结，不能直接调成相等。\n\n采购记录核对则问：“订单、收货、验收和发票各自证明什么？同数量是否同批次、同主体，退货是否仍留在记录里？”订单和发票相等不证明已收货或应付款。核对材料可以支持采购收货、发票与付款条件预审，但不自行扩大为付款授权。\n\n对账确认、会计处理、支付执行可以由不同人接受。确认一个列表金额，不代表接受全部差异解释或允许抵销。不能因为对方尚未接受，抹掉已经查清的事实；也不能用已查清的事实代替其接受。\n\n</content>\n</chunk>\n<chunk rank=\"6\" chunk_id=\"5252b490-ce8c-488c-b726-3a55f0c016ef\" chunk_index=\"10\" knowledge_id=\"0862f57f-1127-4106-acc6-93640371acc3\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"应收跟进、争议处理与到账确认.md\" score=\"0.011\">\n<match_snippet>不能把“技术已上线”替换成“客户应无条件付款”。\n\n**问开票经办和客户对接人：“未进入支付流程，是尚未开票、票据信息被退回、未送到正确接收方，还是客户还有别的请款条件？”**  \n字段或附件错误可用规则核对与人工修正；送达不清先找接收证明及合适联系人；税务、票据更正及开具时点涉及专业判断，交有权人员确认；如果票据和材料已满足要求，就不要继续用“补发发票”掩盖别的阻碍。开票事实与送达事实分开保存。\n\n**问客户负责人和争议处理人：“对方争的是数量、质量、范围、价格、付款条件，还是只是材料不全？谁能确认事实，谁有权同意解决办法？”**  \n材料不全走补件；履约争议走交付核实和补救；商务条款争议准备原约定、变更与双方立场，交有权人员协商；支付安排困难需要商务或风险负责人判断可行方案。几种原因可以并存，不能用单一逾期标签或文本情绪分类替代调查。</match_snippet>\n<content>不能把“技术已上线”替换成“客户应无条件付款”。\n\n**问开票经办和客户对接人：“未进入支付流程，是尚未开票、票据信息被退回、未送到正确接收方，还是客户还有别的请款条件？”**  \n字段或附件错误可用规则核对与人工修正；送达不清先找接收证明及合适联系人；税务、票据更正及开具时点涉及专业判断，交有权人员确认；如果票据和材料已满足要求，就不要继续用“补发发票”掩盖别的阻碍。开票事实与送达事实分开保存。\n\n**问客户负责人和争议处理人：“对方争的是数量、质量、范围、价格、付款条件，还是只是材料不全？谁能确认事实，谁有权同意解决办法？”**  \n材料不全走补件；履约争议走交付核实和补救；商务条款争议准备原约定、变更与双方立场，交有权人员协商；支付安排困难需要商务或风险负责人判断可行方案。几种原因可以并存，不能用单一逾期标签或文本情绪分类替代调查。\n\n</content>\n</chunk>\n<chunk rank=\"7\" chunk_id=\"a4387462-8c1b-4a66-b56c-aab367a42898\" chunk_index=\"2\" knowledge_id=\"0862f57f-1127-4106-acc6-93640371acc3\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"应收跟进、争议处理与到账确认.md\" score=\"0.010\">\n<match_snippet>尚未满足付款条件、交付待验收、待开票和已到期未付都可能值得跟进，但不能不加区分地列成逾期应收；具体合同关系与财务认定分别核实。\n\n对一笔收款事项，**实际资金到账、款项与应收对应关系、差额或剩余款项的处置**都需要相应证据和有权确认。销售收到“已经安排付款”、客户发送转账截图、开出发票或项目经理报告完工，均不能单独等于本方确认到账。实际到账也不等于履约验收、收入确认、发票处理或全部争议自动完成。\n\n“完成”按当前切片判断：无争议且已确认到账与归属的部分，可按授权程序更新跟进记录；部分收款、未明款项和争议余额继续保留。获批延期、减免、冲销或核销属于不同处置，不得记成实际回款，更不能把催办成功、回复率或台账清零当作收款完成。</match_snippet>\n<content>尚未满足付款条件、交付待验收、待开票和已到期未付都可能值得跟进，但不能不加区分地列成逾期应收；具体合同关系与财务认定分别核实。\n\n对一笔收款事项，**实际资金到账、款项与应收对应关系、差额或剩余款项的处置**都需要相应证据和有权确认。销售收到“已经安排付款”、客户发送转账截图、开出发票或项目经理报告完工，均不能单独等于本方确认到账。实际到账也不等于履约验收、收入确认、发票处理或全部争议自动完成。\n\n“完成”按当前切片判断：无争议且已确认到账与归属的部分，可按授权程序更新跟进记录；部分收款、未明款项和争议余额继续保留。获批延期、减免、冲销或核销属于不同处置，不得记成实际回款，更不能把催办成功、回复率或台账清零当作收款完成。\n\n</content>\n</chunk>\n</search_results>"
+              }
+            ],
+            "structuredContent": {
+              "count": 7,
+              "display_type": "search_results",
+              "kb_counts": {
+                "1fac771e-f5c9-4b2c-8c09-231808f7ae41": 7
+              },
+              "knowledge_base_ids": [
+                "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+              ],
+              "mode": "hybrid",
+              "queries": [
+                "采购分批收货还在待检，收到整张发票能付多少"
+              ],
+              "query": "采购分批收货还在待检，收到整张发票能付多少",
+              "requested_mode": "hybrid",
+              "results": [
+                {
+                  "chunk_id": "ed5309ea-79b7-474f-9aa8-7f207ed73665",
+                  "chunk_index": 1,
+                  "content": "### 结果与工作边界\n\n三单/多单对应、缺件冲突、退回理由和付款待批材料。\n\n不是通用财务核对全部任务；不改供应商账户或自动付款。\n\n### 开始工作需要的材料\n\n合同订单及变更、订单行、收货与退货、质量接受、发票、税币种与单位、付款记录、预付款及里程碑条件。服务采购应核成果与接收，不能硬造实物收货单。\n\n## 二、实际问题与判断分支\n\n### 分批收货却整票申请？\n\n问采购与接收方：“这一行实际到了多少、接受了多少，付款按到货、验收、里程碑还是其他条件？”把未到、待检、拒收和已接受分别对应订单行。只按约定已满足的范围准备材料；分批付款是否允许、其他条件是否满足仍须核实，整张发票不能把未接受部分变成已可付。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "采购收货、发票与付款条件预审.md",
+                  "match_snippet": "### 结果与工作边界\n\n三单/多单对应、缺件冲突、退回理由和付款待批材料。\n\n不是通用财务核对全部任务；不改供应商账户或自动付款。\n\n### 开始工作需要的材料\n\n合同订单及变更、订单行、收货与退货、质量接受、发票、税币种与单位、付款记录、预付款及里程碑条件。服务采购应核成果与接收，不能硬造实物收货单。\n\n## 二、实际问题与判断分支\n\n### 分批收货却整票申请？\n\n问采购与接收方：“这一行实际到了多少、接受了多少，付款按到货、验收、里程碑还是其他条件？”把未到、待检、拒收和已接受分别对应订单行。只按约定已满足的范围准备材料；分批付款是否允许、其他条件是否满足仍须核实，整张发票不能把未接受部分变成已可付。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 1,
+                  "score": 0.016393442622950817,
+                  "source_query": "采购分批收货还在待检，收到整张发票能付多少"
+                },
+                {
+                  "chunk_id": "b7555fe6-fd53-4442-ad05-923e5836e09c",
+                  "chunk_index": 9,
+                  "content": "## 三、可采用的完整改法\n\n### 按订单义务核对，不只比较三张纸的总额\n\n从“合同或订单行—有效变更—收货/服务成果—接受结论—票据—已付/预付—本次申请”逐项建立对应。采购订单常写为PO，收货记录或收货单常写为GRN；有些工作需要验收、质量或里程碑等更多证据，三单匹配并不覆盖全部付款条件。一次订单对应多票、多次收货或预付款时，保留每次事件和剩余范围，不能重复使用同一已接受数量作为新的付款依据。\n\n| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 收到但待检、拒收或有质量争议 | 数量、接受状态、原因及关联订单行；不写成已接受 | 质量或业务接收方确认，采购衔接条款与供应商 |\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "采购收货、发票与付款条件预审.md",
+                  "match_snippet": "## 三、可采用的完整改法\n\n### 按订单义务核对，不只比较三张纸的总额\n\n从“合同或订单行—有效变更—收货/服务成果—接受结论—票据—已付/预付—本次申请”逐项建立对应。采购订单常写为PO，收货记录或收货单常写为GRN；有些工作需要验收、质量或里程碑等更多证据，三单匹配并不覆盖全部付款条件。一次订单对应多票、多次收货或预付款时，保留每次事件和剩余范围，不能重复使用同一已接受数量作为新的付款依据。\n\n| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 收到但待检、拒收或有质量争议 | 数量、接受状态、原因及关联订单行；不写成已接受 | 质量或业务接收方确认，采购衔接条款与供应商 |",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 2,
+                  "score": 0.015293560606060606,
+                  "source_query": "采购分批收货还在待检，收到整张发票能付多少"
+                },
+                {
+                  "chunk_id": "f996116d-4991-45e2-a88f-2c7ebfcec1cd",
+                  "chunk_index": 17,
+                  "content": "### 一次完整的合成工作与条件变化\n\n以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。\n\n**输入、处理与可用产物。** 本例单价与总金额采用同一计价口径，不另设税额、折让或预付款。合成采购一百件，每件一百元；收到六十件，其中十件待检，发票开一百件。若约定只按已接受数量付款，则五十件对应五千元具备该数量条件，其余五千元仍待收货或检验；是否付款还需合同其他条件，不直接发起资金动作。\n\n**新增条件与修订。** 十件后来拒收。更新退货、库存与应付待核范围，不把“已收六十”继续作为接受数量；已付款部分另核追索或后续抵扣授权。\n\n**复核重点。** 分批收货；税币种；重复票；合同里程碑；真实交付。检查改动是否影响对象、范围、计算、接受或动作；未受影响的已确认内容保留。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "采购收货、发票与付款条件预审.md",
+                  "match_snippet": "### 一次完整的合成工作与条件变化\n\n以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。\n\n**输入、处理与可用产物。** 本例单价与总金额采用同一计价口径，不另设税额、折让或预付款。合成采购一百件，每件一百元；收到六十件，其中十件待检，发票开一百件。若约定只按已接受数量付款，则五十件对应五千元具备该数量条件，其余五千元仍待收货或检验；是否付款还需合同其他条件，不直接发起资金动作。\n\n**新增条件与修订。** 十件后来拒收。更新退货、库存与应付待核范围，不把“已收六十”继续作为接受数量；已付款部分另核追索或后续抵扣授权。\n\n**复核重点。** 分批收货；税币种；重复票；合同里程碑；真实交付。检查改动是否影响对象、范围、计算、接受或动作；未受影响的已确认内容保留。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 3,
+                  "score": 0.014621059691482224,
+                  "source_query": "采购分批收货还在待检，收到整张发票能付多少"
+                },
+                {
+                  "chunk_id": "9c9ec605-9fbd-40a3-9eaf-61fb2f33fbf9",
+                  "chunk_index": 25,
+                  "content": "## 五、具体业务交接\n\n仓库交数量，质量或业务交接受结论，采购交条款与变更，财务核票据和资金；差异回到能改变对应事实的人。\n\n### 更正、退回与仍未完成的部分\n\n接收方应明确自己接受的对象、范围、版本和用途；有争议或只接受部分时，把剩余问题、下一位处理人和所需证据说明白。本文提供的方法和合成材料不替代当前事实，不自动产生外发、写入、付款、专业签署或人员权益决定的授权。\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "采购收货、发票与付款条件预审.md",
+                  "match_snippet": "## 五、具体业务交接\n\n仓库交数量，质量或业务交接受结论，采购交条款与变更，财务核票据和资金；差异回到能改变对应事实的人。\n\n### 更正、退回与仍未完成的部分\n\n接收方应明确自己接受的对象、范围、版本和用途；有争议或只接受部分时，把剩余问题、下一位处理人和所需证据说明白。本文提供的方法和合成材料不替代当前事实，不自动产生外发、写入、付款、专业签署或人员权益决定的授权。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 4,
+                  "score": 0.012408536585365853,
+                  "source_query": "采购分批收货还在待检，收到整张发票能付多少"
+                },
+                {
+                  "chunk_id": "062897e4-8626-4a87-8a7b-8b15a01ff907",
+                  "chunk_index": 9,
+                  "content": "### 本轮补充：同叫“对账”，先核净额与权利关系\n\n渠道结算先问：“原订单、手续费、退款、拒付和实付分别由什么记录支持？差异是计价规则、结算批次还是实际少付？”例如订单总额与银行净入账不同，可能来自明确费用，也可能漏结，不能直接调成相等。\n\n采购记录核对则问：“订单、收货、验收和发票各自证明什么？同数量是否同批次、同主体，退货是否仍留在记录里？”订单和发票相等不证明已收货或应付款。核对材料可以支持采购收货、发票与付款条件预审，但不自行扩大为付款授权。\n\n对账确认、会计处理、支付执行可以由不同人接受。确认一个列表金额，不代表接受全部差异解释或允许抵销。不能因为对方尚未接受，抹掉已经查清的事实；也不能用已查清的事实代替其接受。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "记录核对与差异调查.md",
+                  "match_snippet": "### 本轮补充：同叫“对账”，先核净额与权利关系\n\n渠道结算先问：“原订单、手续费、退款、拒付和实付分别由什么记录支持？差异是计价规则、结算批次还是实际少付？”例如订单总额与银行净入账不同，可能来自明确费用，也可能漏结，不能直接调成相等。\n\n采购记录核对则问：“订单、收货、验收和发票各自证明什么？同数量是否同批次、同主体，退货是否仍留在记录里？”订单和发票相等不证明已收货或应付款。核对材料可以支持采购收货、发票与付款条件预审，但不自行扩大为付款授权。\n\n对账确认、会计处理、支付执行可以由不同人接受。确认一个列表金额，不代表接受全部差异解释或允许抵销。不能因为对方尚未接受，抹掉已经查清的事实；也不能用已查清的事实代替其接受。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 5,
+                  "score": 0.011017786561264821,
+                  "source_query": "采购分批收货还在待检，收到整张发票能付多少"
+                },
+                {
+                  "chunk_id": "5252b490-ce8c-488c-b726-3a55f0c016ef",
+                  "chunk_index": 10,
+                  "content": "不能把“技术已上线”替换成“客户应无条件付款”。\n\n**问开票经办和客户对接人：“未进入支付流程，是尚未开票、票据信息被退回、未送到正确接收方，还是客户还有别的请款条件？”**  \n字段或附件错误可用规则核对与人工修正；送达不清先找接收证明及合适联系人；税务、票据更正及开具时点涉及专业判断，交有权人员确认；如果票据和材料已满足要求，就不要继续用“补发发票”掩盖别的阻碍。开票事实与送达事实分开保存。\n\n**问客户负责人和争议处理人：“对方争的是数量、质量、范围、价格、付款条件，还是只是材料不全？谁能确认事实，谁有权同意解决办法？”**  \n材料不全走补件；履约争议走交付核实和补救；商务条款争议准备原约定、变更与双方立场，交有权人员协商；支付安排困难需要商务或风险负责人判断可行方案。几种原因可以并存，不能用单一逾期标签或文本情绪分类替代调查。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "应收跟进、争议处理与到账确认.md",
+                  "match_snippet": "不能把“技术已上线”替换成“客户应无条件付款”。\n\n**问开票经办和客户对接人：“未进入支付流程，是尚未开票、票据信息被退回、未送到正确接收方，还是客户还有别的请款条件？”**  \n字段或附件错误可用规则核对与人工修正；送达不清先找接收证明及合适联系人；税务、票据更正及开具时点涉及专业判断，交有权人员确认；如果票据和材料已满足要求，就不要继续用“补发发票”掩盖别的阻碍。开票事实与送达事实分开保存。\n\n**问客户负责人和争议处理人：“对方争的是数量、质量、范围、价格、付款条件，还是只是材料不全？谁能确认事实，谁有权同意解决办法？”**  \n材料不全走补件；履约争议走交付核实和补救；商务条款争议准备原约定、变更与双方立场，交有权人员协商；支付安排困难需要商务或风险负责人判断可行方案。几种原因可以并存，不能用单一逾期标签或文本情绪分类替代调查。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 6,
+                  "score": 0.010690399137001079,
+                  "source_query": "采购分批收货还在待检，收到整张发票能付多少"
+                },
+                {
+                  "chunk_id": "a4387462-8c1b-4a66-b56c-aab367a42898",
+                  "chunk_index": 2,
+                  "content": "尚未满足付款条件、交付待验收、待开票和已到期未付都可能值得跟进，但不能不加区分地列成逾期应收；具体合同关系与财务认定分别核实。\n\n对一笔收款事项，**实际资金到账、款项与应收对应关系、差额或剩余款项的处置**都需要相应证据和有权确认。销售收到“已经安排付款”、客户发送转账截图、开出发票或项目经理报告完工，均不能单独等于本方确认到账。实际到账也不等于履约验收、收入确认、发票处理或全部争议自动完成。\n\n“完成”按当前切片判断：无争议且已确认到账与归属的部分，可按授权程序更新跟进记录；部分收款、未明款项和争议余额继续保留。获批延期、减免、冲销或核销属于不同处置，不得记成实际回款，更不能把催办成功、回复率或台账清零当作收款完成。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "应收跟进、争议处理与到账确认.md",
+                  "match_snippet": "尚未满足付款条件、交付待验收、待开票和已到期未付都可能值得跟进，但不能不加区分地列成逾期应收；具体合同关系与财务认定分别核实。\n\n对一笔收款事项，**实际资金到账、款项与应收对应关系、差额或剩余款项的处置**都需要相应证据和有权确认。销售收到“已经安排付款”、客户发送转账截图、开出发票或项目经理报告完工，均不能单独等于本方确认到账。实际到账也不等于履约验收、收入确认、发票处理或全部争议自动完成。\n\n“完成”按当前切片判断：无争议且已确认到账与归属的部分，可按授权程序更新跟进记录；部分收款、未明款项和争议余额继续保留。获批延期、减免、冲销或核销属于不同处置，不得记成实际回款，更不能把催办成功、回复率或台账清零当作收款完成。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 7,
+                  "score": 0.010253036437246963,
+                  "source_query": "采购分批收货还在待检，收到整张发票能付多少"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tool": "read_document",
+        "arguments": {
+          "knowledge_id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+          "query": "按订单义务核对",
+          "offset": 0,
+          "limit": 20
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 7,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "<document knowledge_id=\"97ed16f0-ba0d-47d2-be4a-753673d0a943\" title=\"采购收货、发票与付款条件预审.md\" total_chunks=\"26\" fetched=\"3\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/场景正文/采购收货、发票与付款条件预审.md; source_sha256: d15dc146692416b74625953a0f567a83820e4513f51c7c7f3f52c5d762114b33</metadata>\n<query>按订单义务核对</query>\n<chunk chunk_id=\"73cff6ad-81f3-42dc-8d6c-768b0be46658\" chunk_index=\"8\" type=\"text\" role=\"context_before\">\n<content>| 辨认项 | 具体内容 |\n|---|---|\n| 需要核实 | 同商户金额日期及凭证的重复核查；重复付款候选；回收金额 |\n| 适用范围 | 有对应业务或风险暴露的企业；具体触发、适用与核验条件直接列在本项中；通用；有费用报销、采购付款或预算管理的企业 |\n| 责任与协作 | 财务／采购／费用归口部门；财务、采购、预算负责人、付款审批人；财务／采购／费用归口部门；财务、采购、预算负责人、付款审批人 |\n| 失效机制 | 反馈与控制失效 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |</content>\n</chunk>\n<match_snippet>... ## 三、可采用的完整改法 ### 按订单义务核对，不只比较三张纸的总额 从“合同或订单行—有效变更—收货/服务成果—接受结论—票据—已付/预付—本次申请”逐项建立对应。采购订单常写为PO，收货记录或收货单常写为GRN；有些工作需要验收、质量或里程碑等更多证据，三单匹配并不覆盖全部付款条件。一次订单对应多票、多次收货或预付款时，保留每次事件和剩余范围，不能重复使用同一已接受数量作为新的付款依据。 | 状态 | 应输出什么 | 由谁接下一步 | ...</match_snippet>\n<chunk chunk_id=\"b7555fe6-fd53-4442-ad05-923e5836e09c\" chunk_index=\"9\" type=\"text\" role=\"match\">\n<content>## 三、可采用的完整改法\n\n### 按订单义务核对，不只比较三张纸的总额\n\n从“合同或订单行—有效变更—收货/服务成果—接受结论—票据—已付/预付—本次申请”逐项建立对应。采购订单常写为PO，收货记录或收货单常写为GRN；有些工作需要验收、质量或里程碑等更多证据，三单匹配并不覆盖全部付款条件。一次订单对应多票、多次收货或预付款时，保留每次事件和剩余范围，不能重复使用同一已接受数量作为新的付款依据。\n\n| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 收到但待检、拒收或有质量争议 | 数量、接受状态、原因及关联订单行；不写成已接受 | 质量或业务接收方确认，采购衔接条款与供应商 |</content>\n</chunk>\n<chunk chunk_id=\"d305149e-7648-4aa4-bf46-e4b9a84c8417\" chunk_index=\"10\" type=\"text\" role=\"context_after\">\n<content>| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 预付款或里程碑约定 | 实际约定条件、已付金额及本次是否重复提出；不统一套到货付款 | 采购与财务核条款、节点和支付记录 |\n| 票据或金额不能对应 | 原件位置、差异、候选原因和缺件；不靠总额凑平 | 经办方补证，财务与相应专业人员核口径 |\n| 已批但支付结果不明 | 原批准与交易标识、处理中/失败/已付等已知和未知 | 支付责任人查询状态，状态未查明前不盲重试 |\n| 付款条件核对完成 | 本次范围、已满足条件、剩余未决项和实际批准状态 | 有权审批与付款人员，预审结果不代替其决定 |\n\n\n规则核字段、对应与计算，AI解释异常并草拟补件请求；正常匹配可以减少手工重录，争议、质量与付款批准仍由相应人员承担。预审结果不要直接写回已付款状态。</content>\n</chunk>\n</document>"
+              }
+            ],
+            "structuredContent": {
+              "chunks": [
+                {
+                  "chunk_id": "73cff6ad-81f3-42dc-8d6c-768b0be46658",
+                  "chunk_index": 8,
+                  "chunk_type": "text",
+                  "content": "| 辨认项 | 具体内容 |\n|---|---|\n| 需要核实 | 同商户金额日期及凭证的重复核查；重复付款候选；回收金额 |\n| 适用范围 | 有对应业务或风险暴露的企业；具体触发、适用与核验条件直接列在本项中；通用；有费用报销、采购付款或预算管理的企业 |\n| 责任与协作 | 财务／采购／费用归口部门；财务、采购、预算负责人、付款审批人；财务／采购／费用归口部门；财务、采购、预算负责人、付款审批人 |\n| 失效机制 | 反馈与控制失效 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n\n",
+                  "end_at": 2244,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+                  "parent_chunk_id": "2bb6defd-efbe-4a1c-bb8c-3fc71cdcac01",
+                  "role": "context_before",
+                  "seq": 1,
+                  "start_at": 2006
+                },
+                {
+                  "chunk_id": "b7555fe6-fd53-4442-ad05-923e5836e09c",
+                  "chunk_index": 9,
+                  "chunk_type": "text",
+                  "content": "## 三、可采用的完整改法\n\n### 按订单义务核对，不只比较三张纸的总额\n\n从“合同或订单行—有效变更—收货/服务成果—接受结论—票据—已付/预付—本次申请”逐项建立对应。采购订单常写为PO，收货记录或收货单常写为GRN；有些工作需要验收、质量或里程碑等更多证据，三单匹配并不覆盖全部付款条件。一次订单对应多票、多次收货或预付款时，保留每次事件和剩余范围，不能重复使用同一已接受数量作为新的付款依据。\n\n| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 收到但待检、拒收或有质量争议 | 数量、接受状态、原因及关联订单行；不写成已接受 | 质量或业务接收方确认，采购衔接条款与供应商 |\n",
+                  "end_at": 2554,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+                  "match_snippet": "... ## 三、可采用的完整改法 ### 按订单义务核对，不只比较三张纸的总额 从“合同或订单行—有效变更—收货/服务成果—接受结论—票据—已付/预付—本次申请”逐项建立对应。采购订单常写为PO，收货记录或收货单常写为GRN；有些工作需要验收、质量或里程碑等更多证据，三单匹配并不覆盖全部付款条件。一次订单对应多票、多次收货或预付款时，保留每次事件和剩余范围，不能重复使用同一已接受数量作为新的付款依据。 | 状态 | 应输出什么 | 由谁接下一步 | ...",
+                  "parent_chunk_id": "afd8f020-bf4c-408d-8ee4-0ccf9b979945",
+                  "role": "match",
+                  "seq": 2,
+                  "start_at": 2244
+                },
+                {
+                  "chunk_id": "d305149e-7648-4aa4-bf46-e4b9a84c8417",
+                  "chunk_index": 10,
+                  "chunk_type": "text",
+                  "content": "| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 预付款或里程碑约定 | 实际约定条件、已付金额及本次是否重复提出；不统一套到货付款 | 采购与财务核条款、节点和支付记录 |\n| 票据或金额不能对应 | 原件位置、差异、候选原因和缺件；不靠总额凑平 | 经办方补证，财务与相应专业人员核口径 |\n| 已批但支付结果不明 | 原批准与交易标识、处理中/失败/已付等已知和未知 | 支付责任人查询状态，状态未查明前不盲重试 |\n| 付款条件核对完成 | 本次范围、已满足条件、剩余未决项和实际批准状态 | 有权审批与付款人员，预审结果不代替其决定 |\n\n\n规则核字段、对应与计算，AI解释异常并草拟补件请求；正常匹配可以减少手工重录，争议、质量与付款批准仍由相应人员承担。预审结果不要直接写回已付款状态。\n\n",
+                  "end_at": 2883,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+                  "parent_chunk_id": "afd8f020-bf4c-408d-8ee4-0ccf9b979945",
+                  "role": "context_after",
+                  "seq": 3,
+                  "start_at": 2554
+                }
+              ],
+              "display_type": "knowledge_chunks_list",
+              "document": {
+                "id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+                "title": "采购收货、发票与付款条件预审.md",
+                "file_name": "采购收货、发票与付款条件预审.md",
+                "file_type": "md",
+                "parse_status": "completed",
+                "created_at": "2026-09-29T07:36:56-04:00",
+                "updated_at": "2026-09-29T07:37:09-04:00"
+              },
+              "fetched_chunks": 3,
+              "knowledge_base": {
+                "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                "name": "zhishiku-native-pilot-v1"
+              },
+              "knowledge_id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+              "knowledge_title": "采购收货、发票与付款条件预审.md",
+              "match_count": 1,
+              "query": "按订单义务核对",
+              "total_chunks": 26,
+              "truncated": false
+            }
+          }
+        }
+      },
+      {
+        "tool": "search_knowledge",
+        "arguments": {
+          "query": "同一天同供应商几笔小额采购，怎么判断拆单还是正常维修",
+          "mode": "hybrid",
+          "limit": 8,
+          "knowledge_base_ids": [
+            "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+          ]
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 8,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "<search_results count=\"8\" mode=\"hybrid\">\n<query>同一天同供应商几笔小额采购，怎么判断拆单还是正常维修</query>\n<chunk rank=\"1\" chunk_id=\"a86e71b1-5625-4496-922b-f577b361d17a\" chunk_index=\"0\" knowledge_id=\"e31bc4fe-5f98-43df-b89f-a60b7a69571e\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"采购支出异常与控制线索核查.md\" score=\"0.016\">\n<match_snippet># 采购支出异常与控制线索核查\n\n常见任务或说法：小额采购是否拆单；供应商改名但账户相同；价格上涨是否异常；查出线索后谁来核实。\n\n分类：客户业务流程与场景 / 采购、供应商与外包\n\n工作定位：采购或内控人员识别可能需要调查的拆单、重复、关联或价格异常。\n\n## 一、这项工作是什么\n\n从可疑支出模式形成待核线索，回到交易、授权、履约和例外事实，比较正常原因与控制缺口。异常筛查不是舞弊定性，更不能用模型给个人贴标签。\n\n### 结果与工作边界\n\n线索、原交易证据、替代解释、调查责任及后续改进。\n\n风险信号不等于舞弊事实；正式调查证据组织归调查材料、证据时间线与争议事实整理。\n\n### 开始工作需要的材料\n\n完整期间采购、订单、发票、收货、供应商关系、审批规则、预算与例外记录，数据缺失和检查范围。对关联方和调查资料按相应权限访问。</match_snippet>\n<content># 采购支出异常与控制线索核查\n\n常见任务或说法：小额采购是否拆单；供应商改名但账户相同；价格上涨是否异常；查出线索后谁来核实。\n\n分类：客户业务流程与场景 / 采购、供应商与外包\n\n工作定位：采购或内控人员识别可能需要调查的拆单、重复、关联或价格异常。\n\n## 一、这项工作是什么\n\n从可疑支出模式形成待核线索，回到交易、授权、履约和例外事实，比较正常原因与控制缺口。异常筛查不是舞弊定性，更不能用模型给个人贴标签。\n\n### 结果与工作边界\n\n线索、原交易证据、替代解释、调查责任及后续改进。\n\n风险信号不等于舞弊事实；正式调查证据组织归调查材料、证据时间线与争议事实整理。\n\n### 开始工作需要的材料\n\n完整期间采购、订单、发票、收货、供应商关系、审批规则、预算与例外记录，数据缺失和检查范围。对关联方和调查资料按相应权限访问。\n\n</content>\n</chunk>\n<chunk rank=\"2\" chunk_id=\"236ef4d2-6a15-4760-9033-5d450a117b3e\" chunk_index=\"2081\" knowledge_id=\"0b1b812d-be54-4f48-a064-1d6e6338bf63\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"经营问题辨认、行业差异与跨部门协作.md\" score=\"0.014\">\n<match_snippet>| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 各级补货行为放大了真实需求波动 | 不同于单层预测失真：真实需求不变也可被多级补货决策逐层放大。 | 各级补货行为放大了真实需求波动 |\n| 交易被拆分后规避了累计审批约束 | 不同于授权范围不清：范围已明确，却利用单笔判断规避应适用的累计约束。 | 交易被拆分后规避了累计审批约束 |\n| 多家供应商实际共用同一上游工厂 | 属于主备同源失效，供应商数量并不证明独立；补充：替代来源核验延伸到关键二级供应商及地域依赖 | 备用方案与主方案同源失效 |</match_snippet>\n<content>| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 各级补货行为放大了真实需求波动 | 不同于单层预测失真：真实需求不变也可被多级补货决策逐层放大。 | 各级补货行为放大了真实需求波动 |\n| 交易被拆分后规避了累计审批约束 | 不同于授权范围不清：范围已明确，却利用单笔判断规避应适用的累计约束。 | 交易被拆分后规避了累计审批约束 |\n| 多家供应商实际共用同一上游工厂 | 属于主备同源失效，供应商数量并不证明独立；补充：替代来源核验延伸到关键二级供应商及地域依赖 | 备用方案与主方案同源失效 |\n</content>\n</chunk>\n<chunk rank=\"3\" chunk_id=\"93f42943-ed23-4c6e-99f8-ec3b763505ea\" chunk_index=\"2116\" knowledge_id=\"0b1b812d-be54-4f48-a064-1d6e6338bf63\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"经营问题辨认、行业差异与跨部门协作.md\" score=\"0.012\">\n<match_snippet>| 检查方向 | 相反条件 | 需要辨认的具体内容 |\n|---|---|---|\n| 报价、承诺与收入完整性 | 按承诺→使用→计费→续购追查收入遗漏 | 补查计量准确性、承诺消耗、上下游责任差和存量增购。 |\n| 支付、回款与退款逆向 | 把授权、扣款、入账、退款和拒付拆成不同状态 | 补查支付未完成、非主动流失、收款后撤款及双重赔付；不把退款发起当作退款成功。 |\n| 采购源头与供应链放大 | 从批准供应商反查实际来源，从单笔合规反查累计越权 | 补查替代验证、实际来源变更、真伪、需求放大和拆单；二级同源依赖并回既有类型。 |</match_snippet>\n<content>| 检查方向 | 相反条件 | 需要辨认的具体内容 |\n|---|---|---|\n| 报价、承诺与收入完整性 | 按承诺→使用→计费→续购追查收入遗漏 | 补查计量准确性、承诺消耗、上下游责任差和存量增购。 |\n| 支付、回款与退款逆向 | 把授权、扣款、入账、退款和拒付拆成不同状态 | 补查支付未完成、非主动流失、收款后撤款及双重赔付；不把退款发起当作退款成功。 |\n| 采购源头与供应链放大 | 从批准供应商反查实际来源，从单笔合规反查累计越权 | 补查替代验证、实际来源变更、真伪、需求放大和拆单；二级同源依赖并回既有类型。 |\n</content>\n</chunk>\n<chunk rank=\"4\" chunk_id=\"41ad3caf-692e-4479-8478-dda01be13777\" chunk_index=\"2057\" knowledge_id=\"0b1b812d-be54-4f48-a064-1d6e6338bf63\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"经营问题辨认、行业差异与跨部门协作.md\" score=\"0.012\">\n<match_snippet>#### 从采购低价到交付总损失\n\n| 说明项 | 完整内容 |\n|---|---|\n| 原完整说明 | 采购便宜但质量、供期、替代和退出不可控，总成本更高。&lt;br&gt;&lt;br&gt;共同责任方：采购、生产、质量、财务。核验：全口径总成本；共同依赖；替代导入时间；索赔回收。 |\n| 标准问题编号 | “采购和投资忽略全生命周期经济性”；“备用方案与主方案同源失效”；“关键供应来源没有替代”；“外部服务缺少可执行的迁移和退出安排”；“争议证据与索赔机会流失” |\n| 使用边界 | 只表示问题之间的链式关联，不作为额外问题条目，也不重复汇总同一损失。 |</match_snippet>\n<content>#### 从采购低价到交付总损失\n\n| 说明项 | 完整内容 |\n|---|---|\n| 原完整说明 | 采购便宜但质量、供期、替代和退出不可控，总成本更高。<br><br>共同责任方：采购、生产、质量、财务。核验：全口径总成本；共同依赖；替代导入时间；索赔回收。 |\n| 标准问题编号 | “采购和投资忽略全生命周期经济性”；“备用方案与主方案同源失效”；“关键供应来源没有替代”；“外部服务缺少可执行的迁移和退出安排”；“争议证据与索赔机会流失” |\n| 使用边界 | 只表示问题之间的链式关联，不作为额外问题条目，也不重复汇总同一损失。 |\n\n</content>\n</chunk>\n<chunk rank=\"5\" chunk_id=\"b7555fe6-fd53-4442-ad05-923e5836e09c\" chunk_index=\"9\" knowledge_id=\"97ed16f0-ba0d-47d2-be4a-753673d0a943\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"采购收货、发票与付款条件预审.md\" score=\"0.011\">\n<match_snippet>## 三、可采用的完整改法\n\n### 按订单义务核对，不只比较三张纸的总额\n\n从“合同或订单行—有效变更—收货/服务成果—接受结论—票据—已付/预付—本次申请”逐项建立对应。采购订单常写为PO，收货记录或收货单常写为GRN；有些工作需要验收、质量或里程碑等更多证据，三单匹配并不覆盖全部付款条件。一次订单对应多票、多次收货或预付款时，保留每次事件和剩余范围，不能重复使用同一已接受数量作为新的付款依据。\n\n| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 收到但待检、拒收或有质量争议 | 数量、接受状态、原因及关联订单行；不写成已接受 | 质量或业务接收方确认，采购衔接条款与供应商 |</match_snippet>\n<content>## 三、可采用的完整改法\n\n### 按订单义务核对，不只比较三张纸的总额\n\n从“合同或订单行—有效变更—收货/服务成果—接受结论—票据—已付/预付—本次申请”逐项建立对应。采购订单常写为PO，收货记录或收货单常写为GRN；有些工作需要验收、质量或里程碑等更多证据，三单匹配并不覆盖全部付款条件。一次订单对应多票、多次收货或预付款时，保留每次事件和剩余范围，不能重复使用同一已接受数量作为新的付款依据。\n\n| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 收到但待检、拒收或有质量争议 | 数量、接受状态、原因及关联订单行；不写成已接受 | 质量或业务接收方确认，采购衔接条款与供应商 |\n</content>\n</chunk>\n<chunk rank=\"6\" chunk_id=\"613e6b46-5e1b-439a-a772-1f31777cb481\" chunk_index=\"2084\" knowledge_id=\"0b1b812d-be54-4f48-a064-1d6e6338bf63\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"经营问题辨认、行业差异与跨部门协作.md\" score=\"0.011\">\n<match_snippet>| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 试制合格被当作量产过程稳定 | 区别于测试使用场景不足：这里是制造过程在规模和波动下能否持续满足要求。 | 试制合格被当作量产过程稳定 |\n| 子系统分别通过验收，整体联调仍然失败 | 不同于运营人员接不住：交接前的整体技术功能本身还没有得到验证。 | 子系统分别通过验收，整体联调仍然失败 |\n| 安全联锁和保护装置潜在失效未发现 | 不同于普通设备故障维修：潜在失效在正常产出中不显现，需主动检验保护功能。 | 安全联锁和保护装置潜在失效未发现 |</match_snippet>\n<content>| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 试制合格被当作量产过程稳定 | 区别于测试使用场景不足：这里是制造过程在规模和波动下能否持续满足要求。 | 试制合格被当作量产过程稳定 |\n| 子系统分别通过验收，整体联调仍然失败 | 不同于运营人员接不住：交接前的整体技术功能本身还没有得到验证。 | 子系统分别通过验收，整体联调仍然失败 |\n| 安全联锁和保护装置潜在失效未发现 | 不同于普通设备故障维修：潜在失效在正常产出中不显现，需主动检验保护功能。 | 安全联锁和保护装置潜在失效未发现 |\n</content>\n</chunk>\n<chunk rank=\"7\" chunk_id=\"9ab12a0d-f117-49d7-9b43-b1ecb3edfdf3\" chunk_index=\"467\" knowledge_id=\"0b1b812d-be54-4f48-a064-1d6e6338bf63\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"经营问题辨认、行业差异与跨部门协作.md\" score=\"0.010\">\n<match_snippet>| 说明项 | 完整内容 |\n|---|---|\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n\n**具体情境：频繁插单与优先级调整没有计算连带影响**\n\n| 说明项 | 完整内容 |\n|---|---|\n| 原领域 | 计划、产能与资源统筹 |\n| 触发 | 急单、大客户临时要求 |\n| 损失 | 原订单连锁延期、切换成本上升 |\n| 核验 | 插单次数；被挤占订单损失 |\n| 适用 | 有共享产能、人力或供给约束的企业 |\n| 协作方 | 经营计划、销售、生产、采购、项目经理 |\n| 风险分组 | 经营损失 |\n| 条目层级 | 通用问题 |\n| 资料关系 | 分析推演：来源用于议题定位，不证明本条发生率 |\n\n**补充表现与核验差异：**</match_snippet>\n<content>| 说明项 | 完整内容 |\n|---|---|\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n\n**具体情境：频繁插单与优先级调整没有计算连带影响**\n\n| 说明项 | 完整内容 |\n|---|---|\n| 原领域 | 计划、产能与资源统筹 |\n| 触发 | 急单、大客户临时要求 |\n| 损失 | 原订单连锁延期、切换成本上升 |\n| 核验 | 插单次数；被挤占订单损失 |\n| 适用 | 有共享产能、人力或供给约束的企业 |\n| 协作方 | 经营计划、销售、生产、采购、项目经理 |\n| 风险分组 | 经营损失 |\n| 条目层级 | 通用问题 |\n| 资料关系 | 分析推演：来源用于议题定位，不证明本条发生率 |\n\n**补充表现与核验差异：**\n\n</content>\n</chunk>\n<chunk rank=\"8\" chunk_id=\"5ae613e3-b94f-4e85-bc1c-13bcfb805154\" chunk_index=\"2109\" knowledge_id=\"0b1b812d-be54-4f48-a064-1d6e6338bf63\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"经营问题辨认、行业差异与跨部门协作.md\" score=\"0.010\">\n<match_snippet>| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 专业服务漏记可收费加班和追加任务 | 原有可计费工作遗漏已覆盖，工时形式不是新类型；补充：核验合同可计费工作与现场工时、变更和账单的对应 | 实际可计费工作、用量或事件遗漏、重复或计量不准 |\n| 工程封闭后无法补验已完成的隐蔽工作 | 隐蔽工程证据问题已保留，不并入普通签收而丢掉不可逆特征；补充：保留封闭前联合确认和不可逆施工节点证据 | 工程隐蔽作业证据断档 |</match_snippet>\n<content>| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 专业服务漏记可收费加班和追加任务 | 原有可计费工作遗漏已覆盖，工时形式不是新类型；补充：核验合同可计费工作与现场工时、变更和账单的对应 | 实际可计费工作、用量或事件遗漏、重复或计量不准 |\n| 工程封闭后无法补验已完成的隐蔽工作 | 隐蔽工程证据问题已保留，不并入普通签收而丢掉不可逆特征；补充：保留封闭前联合确认和不可逆施工节点证据 | 工程隐蔽作业证据断档 |\n</content>\n</chunk>\n</search_results>"
+              }
+            ],
+            "structuredContent": {
+              "count": 8,
+              "display_type": "search_results",
+              "kb_counts": {
+                "1fac771e-f5c9-4b2c-8c09-231808f7ae41": 8
+              },
+              "knowledge_base_ids": [
+                "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+              ],
+              "mode": "hybrid",
+              "queries": [
+                "同一天同供应商几笔小额采购，怎么判断拆单还是正常维修"
+              ],
+              "query": "同一天同供应商几笔小额采购，怎么判断拆单还是正常维修",
+              "requested_mode": "hybrid",
+              "results": [
+                {
+                  "chunk_id": "a86e71b1-5625-4496-922b-f577b361d17a",
+                  "chunk_index": 0,
+                  "content": "# 采购支出异常与控制线索核查\n\n常见任务或说法：小额采购是否拆单；供应商改名但账户相同；价格上涨是否异常；查出线索后谁来核实。\n\n分类：客户业务流程与场景 / 采购、供应商与外包\n\n工作定位：采购或内控人员识别可能需要调查的拆单、重复、关联或价格异常。\n\n## 一、这项工作是什么\n\n从可疑支出模式形成待核线索，回到交易、授权、履约和例外事实，比较正常原因与控制缺口。异常筛查不是舞弊定性，更不能用模型给个人贴标签。\n\n### 结果与工作边界\n\n线索、原交易证据、替代解释、调查责任及后续改进。\n\n风险信号不等于舞弊事实；正式调查证据组织归调查材料、证据时间线与争议事实整理。\n\n### 开始工作需要的材料\n\n完整期间采购、订单、发票、收货、供应商关系、审批规则、预算与例外记录，数据缺失和检查范围。对关联方和调查资料按相应权限访问。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "e31bc4fe-5f98-43df-b89f-a60b7a69571e",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "采购支出异常与控制线索核查.md",
+                  "match_snippet": "# 采购支出异常与控制线索核查\n\n常见任务或说法：小额采购是否拆单；供应商改名但账户相同；价格上涨是否异常；查出线索后谁来核实。\n\n分类：客户业务流程与场景 / 采购、供应商与外包\n\n工作定位：采购或内控人员识别可能需要调查的拆单、重复、关联或价格异常。\n\n## 一、这项工作是什么\n\n从可疑支出模式形成待核线索，回到交易、授权、履约和例外事实，比较正常原因与控制缺口。异常筛查不是舞弊定性，更不能用模型给个人贴标签。\n\n### 结果与工作边界\n\n线索、原交易证据、替代解释、调查责任及后续改进。\n\n风险信号不等于舞弊事实；正式调查证据组织归调查材料、证据时间线与争议事实整理。\n\n### 开始工作需要的材料\n\n完整期间采购、订单、发票、收货、供应商关系、审批规则、预算与例外记录，数据缺失和检查范围。对关联方和调查资料按相应权限访问。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 1,
+                  "score": 0.016393442622950817,
+                  "source_query": "同一天同供应商几笔小额采购，怎么判断拆单还是正常维修"
+                },
+                {
+                  "chunk_id": "236ef4d2-6a15-4760-9033-5d450a117b3e",
+                  "chunk_index": 2081,
+                  "content": "| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 各级补货行为放大了真实需求波动 | 不同于单层预测失真：真实需求不变也可被多级补货决策逐层放大。 | 各级补货行为放大了真实需求波动 |\n| 交易被拆分后规避了累计审批约束 | 不同于授权范围不清：范围已明确，却利用单笔判断规避应适用的累计约束。 | 交易被拆分后规避了累计审批约束 |\n| 多家供应商实际共用同一上游工厂 | 属于主备同源失效，供应商数量并不证明独立；补充：替代来源核验延伸到关键二级供应商及地域依赖 | 备用方案与主方案同源失效 |\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+                  "match_snippet": "| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 各级补货行为放大了真实需求波动 | 不同于单层预测失真：真实需求不变也可被多级补货决策逐层放大。 | 各级补货行为放大了真实需求波动 |\n| 交易被拆分后规避了累计审批约束 | 不同于授权范围不清：范围已明确，却利用单笔判断规避应适用的累计约束。 | 交易被拆分后规避了累计审批约束 |\n| 多家供应商实际共用同一上游工厂 | 属于主备同源失效，供应商数量并不证明独立；补充：替代来源核验延伸到关键二级供应商及地域依赖 | 备用方案与主方案同源失效 |",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 2,
+                  "score": 0.013609154929577464,
+                  "source_query": "同一天同供应商几笔小额采购，怎么判断拆单还是正常维修"
+                },
+                {
+                  "chunk_id": "93f42943-ed23-4c6e-99f8-ec3b763505ea",
+                  "chunk_index": 2116,
+                  "content": "| 检查方向 | 相反条件 | 需要辨认的具体内容 |\n|---|---|---|\n| 报价、承诺与收入完整性 | 按承诺→使用→计费→续购追查收入遗漏 | 补查计量准确性、承诺消耗、上下游责任差和存量增购。 |\n| 支付、回款与退款逆向 | 把授权、扣款、入账、退款和拒付拆成不同状态 | 补查支付未完成、非主动流失、收款后撤款及双重赔付；不把退款发起当作退款成功。 |\n| 采购源头与供应链放大 | 从批准供应商反查实际来源，从单笔合规反查累计越权 | 补查替代验证、实际来源变更、真伪、需求放大和拆单；二级同源依赖并回既有类型。 |\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+                  "match_snippet": "| 检查方向 | 相反条件 | 需要辨认的具体内容 |\n|---|---|---|\n| 报价、承诺与收入完整性 | 按承诺→使用→计费→续购追查收入遗漏 | 补查计量准确性、承诺消耗、上下游责任差和存量增购。 |\n| 支付、回款与退款逆向 | 把授权、扣款、入账、退款和拒付拆成不同状态 | 补查支付未完成、非主动流失、收款后撤款及双重赔付；不把退款发起当作退款成功。 |\n| 采购源头与供应链放大 | 从批准供应商反查实际来源，从单笔合规反查累计越权 | 补查替代验证、实际来源变更、真伪、需求放大和拆单；二级同源依赖并回既有类型。 |",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 3,
+                  "score": 0.012364886996396986,
+                  "source_query": "同一天同供应商几笔小额采购，怎么判断拆单还是正常维修"
+                },
+                {
+                  "chunk_id": "41ad3caf-692e-4479-8478-dda01be13777",
+                  "chunk_index": 2057,
+                  "content": "#### 从采购低价到交付总损失\n\n| 说明项 | 完整内容 |\n|---|---|\n| 原完整说明 | 采购便宜但质量、供期、替代和退出不可控，总成本更高。<br><br>共同责任方：采购、生产、质量、财务。核验：全口径总成本；共同依赖；替代导入时间；索赔回收。 |\n| 标准问题编号 | “采购和投资忽略全生命周期经济性”；“备用方案与主方案同源失效”；“关键供应来源没有替代”；“外部服务缺少可执行的迁移和退出安排”；“争议证据与索赔机会流失” |\n| 使用边界 | 只表示问题之间的链式关联，不作为额外问题条目，也不重复汇总同一损失。 |\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+                  "match_snippet": "#### 从采购低价到交付总损失\n\n| 说明项 | 完整内容 |\n|---|---|\n| 原完整说明 | 采购便宜但质量、供期、替代和退出不可控，总成本更高。<br><br>共同责任方：采购、生产、质量、财务。核验：全口径总成本；共同依赖；替代导入时间；索赔回收。 |\n| 标准问题编号 | “采购和投资忽略全生命周期经济性”；“备用方案与主方案同源失效”；“关键供应来源没有替代”；“外部服务缺少可执行的迁移和退出安排”；“争议证据与索赔机会流失” |\n| 使用边界 | 只表示问题之间的链式关联，不作为额外问题条目，也不重复汇总同一损失。 |",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 4,
+                  "score": 0.01191117582817619,
+                  "source_query": "同一天同供应商几笔小额采购，怎么判断拆单还是正常维修"
+                },
+                {
+                  "chunk_id": "b7555fe6-fd53-4442-ad05-923e5836e09c",
+                  "chunk_index": 9,
+                  "content": "## 三、可采用的完整改法\n\n### 按订单义务核对，不只比较三张纸的总额\n\n从“合同或订单行—有效变更—收货/服务成果—接受结论—票据—已付/预付—本次申请”逐项建立对应。采购订单常写为PO，收货记录或收货单常写为GRN；有些工作需要验收、质量或里程碑等更多证据，三单匹配并不覆盖全部付款条件。一次订单对应多票、多次收货或预付款时，保留每次事件和剩余范围，不能重复使用同一已接受数量作为新的付款依据。\n\n| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 收到但待检、拒收或有质量争议 | 数量、接受状态、原因及关联订单行；不写成已接受 | 质量或业务接收方确认，采购衔接条款与供应商 |\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "97ed16f0-ba0d-47d2-be4a-753673d0a943",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "采购收货、发票与付款条件预审.md",
+                  "match_snippet": "## 三、可采用的完整改法\n\n### 按订单义务核对，不只比较三张纸的总额\n\n从“合同或订单行—有效变更—收货/服务成果—接受结论—票据—已付/预付—本次申请”逐项建立对应。采购订单常写为PO，收货记录或收货单常写为GRN；有些工作需要验收、质量或里程碑等更多证据，三单匹配并不覆盖全部付款条件。一次订单对应多票、多次收货或预付款时，保留每次事件和剩余范围，不能重复使用同一已接受数量作为新的付款依据。\n\n| 状态 | 应输出什么 | 由谁接下一步 |\n|---|---|---|\n| 收到但待检、拒收或有质量争议 | 数量、接受状态、原因及关联订单行；不写成已接受 | 质量或业务接收方确认，采购衔接条款与供应商 |",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 5,
+                  "score": 0.01125,
+                  "source_query": "同一天同供应商几笔小额采购，怎么判断拆单还是正常维修"
+                },
+                {
+                  "chunk_id": "613e6b46-5e1b-439a-a772-1f31777cb481",
+                  "chunk_index": 2084,
+                  "content": "| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 试制合格被当作量产过程稳定 | 区别于测试使用场景不足：这里是制造过程在规模和波动下能否持续满足要求。 | 试制合格被当作量产过程稳定 |\n| 子系统分别通过验收，整体联调仍然失败 | 不同于运营人员接不住：交接前的整体技术功能本身还没有得到验证。 | 子系统分别通过验收，整体联调仍然失败 |\n| 安全联锁和保护装置潜在失效未发现 | 不同于普通设备故障维修：潜在失效在正常产出中不显现，需主动检验保护功能。 | 安全联锁和保护装置潜在失效未发现 |\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+                  "match_snippet": "| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 试制合格被当作量产过程稳定 | 区别于测试使用场景不足：这里是制造过程在规模和波动下能否持续满足要求。 | 试制合格被当作量产过程稳定 |\n| 子系统分别通过验收，整体联调仍然失败 | 不同于运营人员接不住：交接前的整体技术功能本身还没有得到验证。 | 子系统分别通过验收，整体联调仍然失败 |\n| 安全联锁和保护装置潜在失效未发现 | 不同于普通设备故障维修：潜在失效在正常产出中不显现，需主动检验保护功能。 | 安全联锁和保护装置潜在失效未发现 |",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 6,
+                  "score": 0.010856175972927241,
+                  "source_query": "同一天同供应商几笔小额采购，怎么判断拆单还是正常维修"
+                },
+                {
+                  "chunk_id": "9ab12a0d-f117-49d7-9b43-b1ecb3edfdf3",
+                  "chunk_index": 467,
+                  "content": "| 说明项 | 完整内容 |\n|---|---|\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n\n**具体情境：频繁插单与优先级调整没有计算连带影响**\n\n| 说明项 | 完整内容 |\n|---|---|\n| 原领域 | 计划、产能与资源统筹 |\n| 触发 | 急单、大客户临时要求 |\n| 损失 | 原订单连锁延期、切换成本上升 |\n| 核验 | 插单次数；被挤占订单损失 |\n| 适用 | 有共享产能、人力或供给约束的企业 |\n| 协作方 | 经营计划、销售、生产、采购、项目经理 |\n| 风险分组 | 经营损失 |\n| 条目层级 | 通用问题 |\n| 资料关系 | 分析推演：来源用于议题定位，不证明本条发生率 |\n\n**补充表现与核验差异：**\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+                  "match_snippet": "| 说明项 | 完整内容 |\n|---|---|\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n\n**具体情境：频繁插单与优先级调整没有计算连带影响**\n\n| 说明项 | 完整内容 |\n|---|---|\n| 原领域 | 计划、产能与资源统筹 |\n| 触发 | 急单、大客户临时要求 |\n| 损失 | 原订单连锁延期、切换成本上升 |\n| 核验 | 插单次数；被挤占订单损失 |\n| 适用 | 有共享产能、人力或供给约束的企业 |\n| 协作方 | 经营计划、销售、生产、采购、项目经理 |\n| 风险分组 | 经营损失 |\n| 条目层级 | 通用问题 |\n| 资料关系 | 分析推演：来源用于议题定位，不证明本条发生率 |\n\n**补充表现与核验差异：**",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 7,
+                  "score": 0.010294117647058823,
+                  "source_query": "同一天同供应商几笔小额采购，怎么判断拆单还是正常维修"
+                },
+                {
+                  "chunk_id": "5ae613e3-b94f-4e85-bc1c-13bcfb805154",
+                  "chunk_index": 2109,
+                  "content": "| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 专业服务漏记可收费加班和追加任务 | 原有可计费工作遗漏已覆盖，工时形式不是新类型；补充：核验合同可计费工作与现场工时、变更和账单的对应 | 实际可计费工作、用量或事件遗漏、重复或计量不准 |\n| 工程封闭后无法补验已完成的隐蔽工作 | 隐蔽工程证据问题已保留，不并入普通签收而丢掉不可逆特征；补充：保留封闭前联合确认和不可逆施工节点证据 | 工程隐蔽作业证据断档 |\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+                  "match_snippet": "| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 专业服务漏记可收费加班和追加任务 | 原有可计费工作遗漏已覆盖，工时形式不是新类型；补充：核验合同可计费工作与现场工时、变更和账单的对应 | 实际可计费工作、用量或事件遗漏、重复或计量不准 |\n| 工程封闭后无法补验已完成的隐蔽工作 | 隐蔽工程证据问题已保留，不并入普通签收而丢掉不可逆特征；补充：保留封闭前联合确认和不可逆施工节点证据 | 工程隐蔽作业证据断档 |",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 8,
+                  "score": 0.00958904109589041,
+                  "source_query": "同一天同供应商几笔小额采购，怎么判断拆单还是正常维修"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tool": "read_document",
+        "arguments": {
+          "knowledge_id": "e31bc4fe-5f98-43df-b89f-a60b7a69571e",
+          "query": "一条可用线索",
+          "offset": 0,
+          "limit": 20
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 9,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "<document knowledge_id=\"e31bc4fe-5f98-43df-b89f-a60b7a69571e\" title=\"采购支出异常与控制线索核查.md\" total_chunks=\"14\" fetched=\"3\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/场景正文/采购支出异常与控制线索核查.md; source_sha256: ecae56fc2b245a15e9b78bb05baae81292bdf34bfcab5529433312917d539c95</metadata>\n<query>一条可用线索</query>\n<chunk chunk_id=\"94fbc9b5-db25-400d-b0ac-c18e818292a8\" chunk_index=\"4\" type=\"text\" role=\"context_before\">\n<content>| 辨认项 | 具体内容 |\n|---|---|\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |</content>\n</chunk>\n<match_snippet>... ## 三、可采用的完整改法 规则筛重复、拆单和不一致，AI整理时间线、解释候选与补证问题；有权调查人员决定进一步程序。保留未命中样本和误报原因，防止只展示查出多少“问题”。 一条可用线索应关联原交易、检查范围与规则、为何命中、可能的正常解释、缺少什么证据、负责核实的人以及当前处理结果。名称合并保留原值与映射依据；账户相同、地址相近或人员关联只能支持进一步核实，不能自动合并主体或定性。 结果可区分正常原因已解释、证据不足仍待核、控制缺口待整改、需按授权进入正式调查。它们不是AI作出的违规定性；“已转交”也不等于调查完成或损失已经追回。记录实际损失、确认回收与预计可避免损失时分别说 ...</match_snippet>\n<chunk chunk_id=\"cdaae708-3c9f-465f-9e0f-3c71f64f2d73\" chunk_index=\"5\" type=\"text\" role=\"match\">\n<content>## 三、可采用的完整改法\n\n规则筛重复、拆单和不一致，AI整理时间线、解释候选与补证问题；有权调查人员决定进一步程序。保留未命中样本和误报原因，防止只展示查出多少“问题”。\n\n一条可用线索应关联原交易、检查范围与规则、为何命中、可能的正常解释、缺少什么证据、负责核实的人以及当前处理结果。名称合并保留原值与映射依据；账户相同、地址相近或人员关联只能支持进一步核实，不能自动合并主体或定性。\n\n结果可区分正常原因已解释、证据不足仍待核、控制缺口待整改、需按授权进入正式调查。它们不是AI作出的违规定性；“已转交”也不等于调查完成或损失已经追回。记录实际损失、确认回收与预计可避免损失时分别说明，避免重复算成节省。\n\n\n### 具体做法、任务要求与适用差异\n\n#### 采购异常、合规与舞弊线索</content>\n</chunk>\n<chunk chunk_id=\"7fdd8a62-dad9-4a40-8fd9-5d5c68968997\" chunk_index=\"6\" type=\"text\" role=\"context_after\">\n<content>#### 采购异常、合规与舞弊线索\n\n- **本质类型**：分类、分诊与例外路由；安全、欺诈、合规与持续监控\n- **适用对象**：大集团、公共部门、工程、医药、金融\n- **诊断与所需证据**：异常是否有明确调查路径；阈值规避、拆单、关联交易和价格偏差能否被合法关联。\n- **近期可尝试的改善**：在规则基础上识别重复付款、拆单、异常价格、缺证和职责分离冲突，输出线索而非定罪。\n- **长期可积累的能力**：把调查、处置和误报反馈到控制规则，形成跨系统、跨主体的持续风险网络。\n- **尚需验证或限制的部分**：基于文本或关系自动判断腐败/舞弊；标签稀缺且后果严重，需长期观察并采用人机调查和独立复核。\n- **指标与人工边界**：线索命中率、重大漏检、误报调查成本、整改闭环、损失回收；保留证据链、访问隔离和正当程序；不得将风险分数当事实。</content>\n</chunk>\n</document>"
+              }
+            ],
+            "structuredContent": {
+              "chunks": [
+                {
+                  "chunk_id": "94fbc9b5-db25-400d-b0ac-c18e818292a8",
+                  "chunk_index": 4,
+                  "chunk_type": "text",
+                  "content": "| 辨认项 | 具体内容 |\n|---|---|\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n\n",
+                  "end_at": 1335,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "e31bc4fe-5f98-43df-b89f-a60b7a69571e",
+                  "parent_chunk_id": "f4f427c3-da92-468b-85af-cca42ba77497",
+                  "role": "context_before",
+                  "seq": 1,
+                  "start_at": 1296
+                },
+                {
+                  "chunk_id": "cdaae708-3c9f-465f-9e0f-3c71f64f2d73",
+                  "chunk_index": 5,
+                  "chunk_type": "text",
+                  "content": "## 三、可采用的完整改法\n\n规则筛重复、拆单和不一致，AI整理时间线、解释候选与补证问题；有权调查人员决定进一步程序。保留未命中样本和误报原因，防止只展示查出多少“问题”。\n\n一条可用线索应关联原交易、检查范围与规则、为何命中、可能的正常解释、缺少什么证据、负责核实的人以及当前处理结果。名称合并保留原值与映射依据；账户相同、地址相近或人员关联只能支持进一步核实，不能自动合并主体或定性。\n\n结果可区分正常原因已解释、证据不足仍待核、控制缺口待整改、需按授权进入正式调查。它们不是AI作出的违规定性；“已转交”也不等于调查完成或损失已经追回。记录实际损失、确认回收与预计可避免损失时分别说明，避免重复算成节省。\n\n\n### 具体做法、任务要求与适用差异\n\n#### 采购异常、合规与舞弊线索\n\n",
+                  "end_at": 1683,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "e31bc4fe-5f98-43df-b89f-a60b7a69571e",
+                  "match_snippet": "... ## 三、可采用的完整改法 规则筛重复、拆单和不一致，AI整理时间线、解释候选与补证问题；有权调查人员决定进一步程序。保留未命中样本和误报原因，防止只展示查出多少“问题”。 一条可用线索应关联原交易、检查范围与规则、为何命中、可能的正常解释、缺少什么证据、负责核实的人以及当前处理结果。名称合并保留原值与映射依据；账户相同、地址相近或人员关联只能支持进一步核实，不能自动合并主体或定性。 结果可区分正常原因已解释、证据不足仍待核、控制缺口待整改、需按授权进入正式调查。它们不是AI作出的违规定性；“已转交”也不等于调查完成或损失已经追回。记录实际损失、确认回收与预计可避免损失时分别说 ...",
+                  "parent_chunk_id": "f4f427c3-da92-468b-85af-cca42ba77497",
+                  "role": "match",
+                  "seq": 2,
+                  "start_at": 1335
+                },
+                {
+                  "chunk_id": "7fdd8a62-dad9-4a40-8fd9-5d5c68968997",
+                  "chunk_index": 6,
+                  "chunk_type": "text",
+                  "content": "#### 采购异常、合规与舞弊线索\n\n- **本质类型**：分类、分诊与例外路由；安全、欺诈、合规与持续监控\n- **适用对象**：大集团、公共部门、工程、医药、金融\n- **诊断与所需证据**：异常是否有明确调查路径；阈值规避、拆单、关联交易和价格偏差能否被合法关联。\n- **近期可尝试的改善**：在规则基础上识别重复付款、拆单、异常价格、缺证和职责分离冲突，输出线索而非定罪。\n- **长期可积累的能力**：把调查、处置和误报反馈到控制规则，形成跨系统、跨主体的持续风险网络。\n- **尚需验证或限制的部分**：基于文本或关系自动判断腐败/舞弊；标签稀缺且后果严重，需长期观察并采用人机调查和独立复核。\n- **指标与人工边界**：线索命中率、重大漏检、误报调查成本、整改闭环、损失回收；保留证据链、访问隔离和正当程序；不得将风险分数当事实。\n\n",
+                  "end_at": 2040,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "e31bc4fe-5f98-43df-b89f-a60b7a69571e",
+                  "parent_chunk_id": "f4f427c3-da92-468b-85af-cca42ba77497",
+                  "role": "context_after",
+                  "seq": 3,
+                  "start_at": 1664
+                }
+              ],
+              "display_type": "knowledge_chunks_list",
+              "document": {
+                "id": "e31bc4fe-5f98-43df-b89f-a60b7a69571e",
+                "title": "采购支出异常与控制线索核查.md",
+                "file_name": "采购支出异常与控制线索核查.md",
+                "file_type": "md",
+                "parse_status": "completed",
+                "created_at": "2026-09-29T07:36:56-04:00",
+                "updated_at": "2026-09-29T07:37:07-04:00"
+              },
+              "fetched_chunks": 3,
+              "knowledge_base": {
+                "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                "name": "zhishiku-native-pilot-v1"
+              },
+              "knowledge_id": "e31bc4fe-5f98-43df-b89f-a60b7a69571e",
+              "knowledge_title": "采购支出异常与控制线索核查.md",
+              "match_count": 1,
+              "query": "一条可用线索",
+              "total_chunks": 14,
+              "truncated": false
+            }
+          }
+        }
+      },
+      {
+        "tool": "search_knowledge",
+        "arguments": {
+          "query": "客户发付款截图但本方没确认到账，还有部分争议应该怎么跟进",
+          "mode": "hybrid",
+          "limit": 8,
+          "knowledge_base_ids": [
+            "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+          ]
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 10,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "<search_results count=\"5\" mode=\"hybrid\">\n<query>客户发付款截图但本方没确认到账，还有部分争议应该怎么跟进</query>\n<chunk rank=\"1\" chunk_id=\"e2b07e66-27a8-4adf-b2e5-7bdd6b6e4632\" chunk_index=\"0\" knowledge_id=\"0862f57f-1127-4106-acc6-93640371acc3\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"应收跟进、争议处理与到账确认.md\" score=\"0.016\">\n<match_snippet># 应收跟进、争议处理与到账确认\n\n常见任务或说法：催了很多次仍不回款；客户发截图说已付；部分收款怎样继续跟进；款到账却对不上项目。\n\n**分类：**客户业务流程与场景 / 财务、计费与资金工作\n\n**定位：**财务与销售处理一笔或一组债权，从付款条件走到可确认款项及剩余事项。\n\n**范围：**截图不是到账，减免不是回款；支付渠道失败处理归客户支付异常、退款拒付与渠道结算核验。\n\n## 一、这项工作是什么</match_snippet>\n<content># 应收跟进、争议处理与到账确认\n\n常见任务或说法：催了很多次仍不回款；客户发截图说已付；部分收款怎样继续跟进；款到账却对不上项目。\n\n**分类：**客户业务流程与场景 / 财务、计费与资金工作\n\n**定位：**财务与销售处理一笔或一组债权，从付款条件走到可确认款项及剩余事项。\n\n**范围：**截图不是到账，减免不是回款；支付渠道失败处理归客户支付异常、退款拒付与渠道结算核验。\n\n## 一、这项工作是什么\n\n</content>\n</chunk>\n<chunk rank=\"2\" chunk_id=\"f43be711-8cb3-49af-ae92-8ad168e66a80\" chunk_index=\"44\" knowledge_id=\"0862f57f-1127-4106-acc6-93640371acc3\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"应收跟进、争议处理与到账确认.md\" score=\"0.016\">\n<match_snippet>### 催款次数翻倍，现金没有改善\n\n以下为合成情境，不代表当前客户事实。\n\n**情境。**销售认为客户拖欠，AI不断生成催办消息；交付记录却显示验收争议未解决。后来收到付款截图，系统又把整笔款标为已到账。\n\n**推进方式。**分别核合同及节点、交付与接受、票据与接收、客户承诺、本方实际到账和款项归属。AI装配材料与沟通草稿；相关业务和专业人员处理争议、确认款项与后续动作。截图只是待核线索，部分到账不能清掉余额，减免或核销也不是回款。\n\n**值得补强的动作。**把“当前障碍对应的实质处理人”放到每次跟进中：补件、整改、争议协商、到账核对，各有不同动作。把反复出现的上游承诺不清送回销售与范围约定。\n\n**结束标准。**可确认的收款部分及剩余事项准确，正常沟通与争议处理受控。只能把已验证的准备和协作改善记为过程结果，不能将全部收回本金算作AI收益。</match_snippet>\n<content>### 催款次数翻倍，现金没有改善\n\n以下为合成情境，不代表当前客户事实。\n\n**情境。**销售认为客户拖欠，AI不断生成催办消息；交付记录却显示验收争议未解决。后来收到付款截图，系统又把整笔款标为已到账。\n\n**推进方式。**分别核合同及节点、交付与接受、票据与接收、客户承诺、本方实际到账和款项归属。AI装配材料与沟通草稿；相关业务和专业人员处理争议、确认款项与后续动作。截图只是待核线索，部分到账不能清掉余额，减免或核销也不是回款。\n\n**值得补强的动作。**把“当前障碍对应的实质处理人”放到每次跟进中：补件、整改、争议协商、到账核对，各有不同动作。把反复出现的上游承诺不清送回销售与范围约定。\n\n**结束标准。**可确认的收款部分及剩余事项准确，正常沟通与争议处理受控。只能把已验证的准备和协作改善记为过程结果，不能将全部收回本金算作AI收益。\n\n</content>\n</chunk>\n<chunk rank=\"3\" chunk_id=\"ccf7cdce-eae6-4fca-854f-445693e9a857\" chunk_index=\"11\" knowledge_id=\"0862f57f-1127-4106-acc6-93640371acc3\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"应收跟进、争议处理与到账确认.md\" score=\"0.015\">\n<match_snippet>几种原因可以并存，不能用单一逾期标签或文本情绪分类替代调查。\n\n**问销售与财务：“说已付的是谁、通过什么途径、指向哪笔款？我们是否取得对应的本方收款证据？”**  \n只有承诺或截图时记录为待核线索，保持未确认到账；有本方到账记录但对应不明时转未明款核对；付款主体、金额、币种或所涉项目不一致时，要求必要的明细和确认，不按客户名称相似度自动匹配。该问题决定下一步应联系客户还是调查内部核对差异。\n\n**问财务：“一笔钱付多张单、多次付款付一张单、存在差额或退回时，现在怎样确认归属和剩余金额？”**  \n若已有清楚规则，先用确定性匹配和校验，AI只整理说明；规则不明或涉及折让、抵扣、手续费、退款及核销等处理，保留未决项交有权财务与相应业务人员，不擅自分摊或调整账目。即使金额恰好相等，也不能单独证明是同一交易。</match_snippet>\n<content>几种原因可以并存，不能用单一逾期标签或文本情绪分类替代调查。\n\n**问销售与财务：“说已付的是谁、通过什么途径、指向哪笔款？我们是否取得对应的本方收款证据？”**  \n只有承诺或截图时记录为待核线索，保持未确认到账；有本方到账记录但对应不明时转未明款核对；付款主体、金额、币种或所涉项目不一致时，要求必要的明细和确认，不按客户名称相似度自动匹配。该问题决定下一步应联系客户还是调查内部核对差异。\n\n**问财务：“一笔钱付多张单、多次付款付一张单、存在差额或退回时，现在怎样确认归属和剩余金额？”**  \n若已有清楚规则，先用确定性匹配和校验，AI只整理说明；规则不明或涉及折让、抵扣、手续费、退款及核销等处理，保留未决项交有权财务与相应业务人员，不擅自分摊或调整账目。即使金额恰好相等，也不能单独证明是同一交易。\n\n</content>\n</chunk>\n<chunk rank=\"4\" chunk_id=\"0780ed0a-dda1-4b2b-95cf-137f59365b69\" chunk_index=\"29\" knowledge_id=\"0862f57f-1127-4106-acc6-93640371acc3\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"应收跟进、争议处理与到账确认.md\" score=\"0.015\">\n<match_snippet>| 产物 | 必要内容 | 接受责任 |\n|---|---|---|\n| 争议处理与交接包 | 涉及事项与金额范围、双方观点、证据版本、未决问题、具名处理者、获批处理及履行条件 | 交付接收整改/验收问题，有权商务及专业人员接收其职责内争议；客户侧接受也须有可核依据 |\n| 到账核对与剩余项反馈 | 收款证据位置、确认主体与时点、对应关系、部分/未明/差额/退回情况、剩余待处理事项 | 有权财务确认到账及核对结果，客户负责人据此调整跟进；专业调整和核销由另行授权流程接受 |</match_snippet>\n<content>| 产物 | 必要内容 | 接受责任 |\n|---|---|---|\n| 争议处理与交接包 | 涉及事项与金额范围、双方观点、证据版本、未决问题、具名处理者、获批处理及履行条件 | 交付接收整改/验收问题，有权商务及专业人员接收其职责内争议；客户侧接受也须有可核依据 |\n| 到账核对与剩余项反馈 | 收款证据位置、确认主体与时点、对应关系、部分/未明/差额/退回情况、剩余待处理事项 | 有权财务确认到账及核对结果，客户负责人据此调整跟进；专业调整和核销由另行授权流程接受 |\n\n</content>\n</chunk>\n<chunk rank=\"5\" chunk_id=\"c4dea8be-2e1b-462e-98b2-c942a88caab7\" chunk_index=\"46\" knowledge_id=\"0862f57f-1127-4106-acc6-93640371acc3\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"应收跟进、争议处理与到账确认.md\" score=\"0.013\">\n<match_snippet>## 五、协作交接与变化后的处理\n\n销售或客户接口保留沟通与付款承诺，交付方处理履约缺陷及验收，票据责任人补齐开票与送达，财务核本方到账、主体、款项归属及余额，商务有权者处理争议与让步。每次跟进必须把障碍交给真正能改变它的人。付款截图、抵销、减免和核销分别记录；更正金额或归属后同步修正余额、催办和已形成的结果判断。</match_snippet>\n<content>## 五、协作交接与变化后的处理\n\n销售或客户接口保留沟通与付款承诺，交付方处理履约缺陷及验收，票据责任人补齐开票与送达，财务核本方到账、主体、款项归属及余额，商务有权者处理争议与让步。每次跟进必须把障碍交给真正能改变它的人。付款截图、抵销、减免和核销分别记录；更正金额或归属后同步修正余额、催办和已形成的结果判断。\n</content>\n</chunk>\n</search_results>"
+              }
+            ],
+            "structuredContent": {
+              "count": 5,
+              "display_type": "search_results",
+              "kb_counts": {
+                "1fac771e-f5c9-4b2c-8c09-231808f7ae41": 5
+              },
+              "knowledge_base_ids": [
+                "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+              ],
+              "mode": "hybrid",
+              "queries": [
+                "客户发付款截图但本方没确认到账，还有部分争议应该怎么跟进"
+              ],
+              "query": "客户发付款截图但本方没确认到账，还有部分争议应该怎么跟进",
+              "requested_mode": "hybrid",
+              "results": [
+                {
+                  "chunk_id": "e2b07e66-27a8-4adf-b2e5-7bdd6b6e4632",
+                  "chunk_index": 0,
+                  "content": "# 应收跟进、争议处理与到账确认\n\n常见任务或说法：催了很多次仍不回款；客户发截图说已付；部分收款怎样继续跟进；款到账却对不上项目。\n\n**分类：**客户业务流程与场景 / 财务、计费与资金工作\n\n**定位：**财务与销售处理一笔或一组债权，从付款条件走到可确认款项及剩余事项。\n\n**范围：**截图不是到账，减免不是回款；支付渠道失败处理归客户支付异常、退款拒付与渠道结算核验。\n\n## 一、这项工作是什么\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "应收跟进、争议处理与到账确认.md",
+                  "match_snippet": "# 应收跟进、争议处理与到账确认\n\n常见任务或说法：催了很多次仍不回款；客户发截图说已付；部分收款怎样继续跟进；款到账却对不上项目。\n\n**分类：**客户业务流程与场景 / 财务、计费与资金工作\n\n**定位：**财务与销售处理一笔或一组债权，从付款条件走到可确认款项及剩余事项。\n\n**范围：**截图不是到账，减免不是回款；支付渠道失败处理归客户支付异常、退款拒付与渠道结算核验。\n\n## 一、这项工作是什么",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 1,
+                  "score": 0.016237314597970336,
+                  "source_query": "客户发付款截图但本方没确认到账，还有部分争议应该怎么跟进"
+                },
+                {
+                  "chunk_id": "f43be711-8cb3-49af-ae92-8ad168e66a80",
+                  "chunk_index": 44,
+                  "content": "### 催款次数翻倍，现金没有改善\n\n以下为合成情境，不代表当前客户事实。\n\n**情境。**销售认为客户拖欠，AI不断生成催办消息；交付记录却显示验收争议未解决。后来收到付款截图，系统又把整笔款标为已到账。\n\n**推进方式。**分别核合同及节点、交付与接受、票据与接收、客户承诺、本方实际到账和款项归属。AI装配材料与沟通草稿；相关业务和专业人员处理争议、确认款项与后续动作。截图只是待核线索，部分到账不能清掉余额，减免或核销也不是回款。\n\n**值得补强的动作。**把“当前障碍对应的实质处理人”放到每次跟进中：补件、整改、争议协商、到账核对，各有不同动作。把反复出现的上游承诺不清送回销售与范围约定。\n\n**结束标准。**可确认的收款部分及剩余事项准确，正常沟通与争议处理受控。只能把已验证的准备和协作改善记为过程结果，不能将全部收回本金算作AI收益。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "应收跟进、争议处理与到账确认.md",
+                  "match_snippet": "### 催款次数翻倍，现金没有改善\n\n以下为合成情境，不代表当前客户事实。\n\n**情境。**销售认为客户拖欠，AI不断生成催办消息；交付记录却显示验收争议未解决。后来收到付款截图，系统又把整笔款标为已到账。\n\n**推进方式。**分别核合同及节点、交付与接受、票据与接收、客户承诺、本方实际到账和款项归属。AI装配材料与沟通草稿；相关业务和专业人员处理争议、确认款项与后续动作。截图只是待核线索，部分到账不能清掉余额，减免或核销也不是回款。\n\n**值得补强的动作。**把“当前障碍对应的实质处理人”放到每次跟进中：补件、整改、争议协商、到账核对，各有不同动作。把反复出现的上游承诺不清送回销售与范围约定。\n\n**结束标准。**可确认的收款部分及剩余事项准确，正常沟通与争议处理受控。只能把已验证的准备和协作改善记为过程结果，不能将全部收回本金算作AI收益。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 2,
+                  "score": 0.015726495726495725,
+                  "source_query": "客户发付款截图但本方没确认到账，还有部分争议应该怎么跟进"
+                },
+                {
+                  "chunk_id": "ccf7cdce-eae6-4fca-854f-445693e9a857",
+                  "chunk_index": 11,
+                  "content": "几种原因可以并存，不能用单一逾期标签或文本情绪分类替代调查。\n\n**问销售与财务：“说已付的是谁、通过什么途径、指向哪笔款？我们是否取得对应的本方收款证据？”**  \n只有承诺或截图时记录为待核线索，保持未确认到账；有本方到账记录但对应不明时转未明款核对；付款主体、金额、币种或所涉项目不一致时，要求必要的明细和确认，不按客户名称相似度自动匹配。该问题决定下一步应联系客户还是调查内部核对差异。\n\n**问财务：“一笔钱付多张单、多次付款付一张单、存在差额或退回时，现在怎样确认归属和剩余金额？”**  \n若已有清楚规则，先用确定性匹配和校验，AI只整理说明；规则不明或涉及折让、抵扣、手续费、退款及核销等处理，保留未决项交有权财务与相应业务人员，不擅自分摊或调整账目。即使金额恰好相等，也不能单独证明是同一交易。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "应收跟进、争议处理与到账确认.md",
+                  "match_snippet": "几种原因可以并存，不能用单一逾期标签或文本情绪分类替代调查。\n\n**问销售与财务：“说已付的是谁、通过什么途径、指向哪笔款？我们是否取得对应的本方收款证据？”**  \n只有承诺或截图时记录为待核线索，保持未确认到账；有本方到账记录但对应不明时转未明款核对；付款主体、金额、币种或所涉项目不一致时，要求必要的明细和确认，不按客户名称相似度自动匹配。该问题决定下一步应联系客户还是调查内部核对差异。\n\n**问财务：“一笔钱付多张单、多次付款付一张单、存在差额或退回时，现在怎样确认归属和剩余金额？”**  \n若已有清楚规则，先用确定性匹配和校验，AI只整理说明；规则不明或涉及折让、抵扣、手续费、退款及核销等处理，保留未决项交有权财务与相应业务人员，不擅自分摊或调整账目。即使金额恰好相等，也不能单独证明是同一交易。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 3,
+                  "score": 0.015017825311942958,
+                  "source_query": "客户发付款截图但本方没确认到账，还有部分争议应该怎么跟进"
+                },
+                {
+                  "chunk_id": "0780ed0a-dda1-4b2b-95cf-137f59365b69",
+                  "chunk_index": 29,
+                  "content": "| 产物 | 必要内容 | 接受责任 |\n|---|---|---|\n| 争议处理与交接包 | 涉及事项与金额范围、双方观点、证据版本、未决问题、具名处理者、获批处理及履行条件 | 交付接收整改/验收问题，有权商务及专业人员接收其职责内争议；客户侧接受也须有可核依据 |\n| 到账核对与剩余项反馈 | 收款证据位置、确认主体与时点、对应关系、部分/未明/差额/退回情况、剩余待处理事项 | 有权财务确认到账及核对结果，客户负责人据此调整跟进；专业调整和核销由另行授权流程接受 |\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "应收跟进、争议处理与到账确认.md",
+                  "match_snippet": "| 产物 | 必要内容 | 接受责任 |\n|---|---|---|\n| 争议处理与交接包 | 涉及事项与金额范围、双方观点、证据版本、未决问题、具名处理者、获批处理及履行条件 | 交付接收整改/验收问题，有权商务及专业人员接收其职责内争议；客户侧接受也须有可核依据 |\n| 到账核对与剩余项反馈 | 收款证据位置、确认主体与时点、对应关系、部分/未明/差额/退回情况、剩余待处理事项 | 有权财务确认到账及核对结果，客户负责人据此调整跟进；专业调整和核销由另行授权流程接受 |",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 4,
+                  "score": 0.014733475479744136,
+                  "source_query": "客户发付款截图但本方没确认到账，还有部分争议应该怎么跟进"
+                },
+                {
+                  "chunk_id": "c4dea8be-2e1b-462e-98b2-c942a88caab7",
+                  "chunk_index": 46,
+                  "content": "## 五、协作交接与变化后的处理\n\n销售或客户接口保留沟通与付款承诺，交付方处理履约缺陷及验收，票据责任人补齐开票与送达，财务核本方到账、主体、款项归属及余额，商务有权者处理争议与让步。每次跟进必须把障碍交给真正能改变它的人。付款截图、抵销、减免和核销分别记录；更正金额或归属后同步修正余额、催办和已形成的结果判断。\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "应收跟进、争议处理与到账确认.md",
+                  "match_snippet": "## 五、协作交接与变化后的处理\n\n销售或客户接口保留沟通与付款承诺，交付方处理履约缺陷及验收，票据责任人补齐开票与送达，财务核本方到账、主体、款项归属及余额，商务有权者处理争议与让步。每次跟进必须把障碍交给真正能改变它的人。付款截图、抵销、减免和核销分别记录；更正金额或归属后同步修正余额、催办和已形成的结果判断。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 5,
+                  "score": 0.013020833333333332,
+                  "source_query": "客户发付款截图但本方没确认到账，还有部分争议应该怎么跟进"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tool": "read_document",
+        "arguments": {
+          "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+          "query": "比较路线时先看当前障碍",
+          "offset": 0,
+          "limit": 20
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 11,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "<document knowledge_id=\"0862f57f-1127-4106-acc6-93640371acc3\" title=\"应收跟进、争议处理与到账确认.md\" total_chunks=\"47\" fetched=\"3\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/场景正文/应收跟进、争议处理与到账确认.md; source_sha256: ad1041be021a9e9981ed999852da9a9d180176fda1159f8b88f0767762d46579</metadata>\n<query>比较路线时先看当前障碍</query>\n<chunk chunk_id=\"d4548630-14a0-4a6a-a6c0-9e0f63fa6994\" chunk_index=\"21\" type=\"text\" role=\"context_before\">\n<content>### 应收与回款风险助手\n\n以下把该工作在不同条件下的诊断、短期改善、长期积累和待观察边界连在一起；具体指标仍以实际任务和接收用途为准。\n\n- **触发/痛点**：欠款分散，催收优先级不清。\n- **最小输入**：应收、合同、沟通、争议、客户状态。\n- **AI 作用**：整理已按确认口径计算的账龄、争议与承诺，给出有理由的优先级候选和沟通草稿；日期、金额与余额由确定性规则核算。\n- **确定性规则**：客户ID、到期、金额、状态、权限。\n- **人工责任**：财务/销售决定催收和外发。\n- **必交成果**：风险清单、联系草稿、行动台账。\n- **观察指标**：逾期、承诺兑现、重复联系、回款。\n- **红线/不适用**：不自动威胁/法律承诺。</content>\n</chunk>\n<match_snippet>... ## 三、可采用的完整改法 ### 把跟进、争议和到账接成一条可用的改法 比较路线时先看当前障碍：责任或口径不清先理交接，明确规则能处理的先用规则，获准非结构化材料确实需要整理时再加入AI；只有实际规模、收益与运行条件支持才考虑集成。以下按本项工作展开，不要求先购置新平台，也不等于服务报价套餐。 ...</match_snippet>\n<chunk chunk_id=\"a55637de-ea5e-4f01-8540-36033b04b1ab\" chunk_index=\"22\" type=\"text\" role=\"match\">\n<content>## 三、可采用的完整改法\n\n### 把跟进、争议和到账接成一条可用的改法\n\n比较路线时先看当前障碍：责任或口径不清先理交接，明确规则能处理的先用规则，获准非结构化材料确实需要整理时再加入AI；只有实际规模、收益与运行条件支持才考虑集成。以下按本项工作展开，不要求先购置新平台，也不等于服务报价套餐。</content>\n</chunk>\n<chunk chunk_id=\"26154b69-4d7e-43ec-a892-117fbaa73e5b\" chunk_index=\"23\" type=\"text\" role=\"context_after\">\n<content>#### 从现有应收记录接起事实与责任\n\n先选同一业务范围内可核对的一类收款事项。复用现有合同/订单、交付验收、开票、应收和收款记录；确认用于关联的标识、来源位置、时点和负责人，不把所有原始资料集中复制到一个新库。用规则核对对象、必填项、金额及日期，用人工确定合同解释、专业口径与例外。\n\n如果当前主要问题是付款节点没人维护、销售与财务各记一套到期日，先改交接和规则即可；不能把未经整理的数据直接交给模型算“风险分”。如果信息齐全，只因待办没人接，改责任与经营节奏比生成更多提醒更直接。</content>\n</chunk>\n</document>"
+              }
+            ],
+            "structuredContent": {
+              "chunks": [
+                {
+                  "chunk_id": "d4548630-14a0-4a6a-a6c0-9e0f63fa6994",
+                  "chunk_index": 21,
+                  "chunk_type": "text",
+                  "content": "### 应收与回款风险助手\n\n以下把该工作在不同条件下的诊断、短期改善、长期积累和待观察边界连在一起；具体指标仍以实际任务和接收用途为准。\n\n- **触发/痛点**：欠款分散，催收优先级不清。\n- **最小输入**：应收、合同、沟通、争议、客户状态。\n- **AI 作用**：整理已按确认口径计算的账龄、争议与承诺，给出有理由的优先级候选和沟通草稿；日期、金额与余额由确定性规则核算。\n- **确定性规则**：客户ID、到期、金额、状态、权限。\n- **人工责任**：财务/销售决定催收和外发。\n- **必交成果**：风险清单、联系草稿、行动台账。\n- **观察指标**：逾期、承诺兑现、重复联系、回款。\n- **红线/不适用**：不自动威胁/法律承诺。\n\n",
+                  "end_at": 5530,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+                  "parent_chunk_id": "2a68c49d-5c4d-4962-9a25-af529c6c595b",
+                  "role": "context_before",
+                  "seq": 1,
+                  "start_at": 5201
+                },
+                {
+                  "chunk_id": "a55637de-ea5e-4f01-8540-36033b04b1ab",
+                  "chunk_index": 22,
+                  "chunk_type": "text",
+                  "content": "## 三、可采用的完整改法\n\n### 把跟进、争议和到账接成一条可用的改法\n\n比较路线时先看当前障碍：责任或口径不清先理交接，明确规则能处理的先用规则，获准非结构化材料确实需要整理时再加入AI；只有实际规模、收益与运行条件支持才考虑集成。以下按本项工作展开，不要求先购置新平台，也不等于服务报价套餐。\n\n",
+                  "end_at": 5682,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+                  "match_snippet": "... ## 三、可采用的完整改法 ### 把跟进、争议和到账接成一条可用的改法 比较路线时先看当前障碍：责任或口径不清先理交接，明确规则能处理的先用规则，获准非结构化材料确实需要整理时再加入AI；只有实际规模、收益与运行条件支持才考虑集成。以下按本项工作展开，不要求先购置新平台，也不等于服务报价套餐。 ...",
+                  "parent_chunk_id": "66037a9e-a0c5-4d7d-951d-60560422cb80",
+                  "role": "match",
+                  "seq": 2,
+                  "start_at": 5530
+                },
+                {
+                  "chunk_id": "26154b69-4d7e-43ec-a892-117fbaa73e5b",
+                  "chunk_index": 23,
+                  "chunk_type": "text",
+                  "content": "#### 从现有应收记录接起事实与责任\n\n先选同一业务范围内可核对的一类收款事项。复用现有合同/订单、交付验收、开票、应收和收款记录；确认用于关联的标识、来源位置、时点和负责人，不把所有原始资料集中复制到一个新库。用规则核对对象、必填项、金额及日期，用人工确定合同解释、专业口径与例外。\n\n如果当前主要问题是付款节点没人维护、销售与财务各记一套到期日，先改交接和规则即可；不能把未经整理的数据直接交给模型算“风险分”。如果信息齐全，只因待办没人接，改责任与经营节奏比生成更多提醒更直接。\n\n",
+                  "end_at": 5927,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+                  "parent_chunk_id": "66037a9e-a0c5-4d7d-951d-60560422cb80",
+                  "role": "context_after",
+                  "seq": 3,
+                  "start_at": 5682
+                }
+              ],
+              "display_type": "knowledge_chunks_list",
+              "document": {
+                "id": "0862f57f-1127-4106-acc6-93640371acc3",
+                "title": "应收跟进、争议处理与到账确认.md",
+                "file_name": "应收跟进、争议处理与到账确认.md",
+                "file_type": "md",
+                "parse_status": "completed",
+                "created_at": "2026-09-29T07:36:56-04:00",
+                "updated_at": "2026-09-29T07:37:12-04:00"
+              },
+              "fetched_chunks": 3,
+              "knowledge_base": {
+                "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                "name": "zhishiku-native-pilot-v1"
+              },
+              "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+              "knowledge_title": "应收跟进、争议处理与到账确认.md",
+              "match_count": 1,
+              "query": "比较路线时先看当前障碍",
+              "total_chunks": 47,
+              "truncated": false
+            }
+          }
+        }
+      },
+      {
+        "tool": "search_knowledge",
+        "arguments": {
+          "query": "闭店现金和销售额对不上，有备用金找零和次日渠道结算怎么交接",
+          "mode": "hybrid",
+          "limit": 8,
+          "knowledge_base_ids": [
+            "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+          ]
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 12,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "<search_results count=\"8\" mode=\"hybrid\">\n<query>闭店现金和销售额对不上，有备用金找零和次日渠道结算怎么交接</query>\n<chunk rank=\"1\" chunk_id=\"745bf641-a42f-48f3-b41c-78762c89b1e6\" chunk_index=\"3\" knowledge_id=\"a97c5ce8-b1ed-4935-bea4-76c0d84f345b\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"门店闭店、现金与未完事项交接.md\" score=\"0.016\">\n<match_snippet>## 三、可采用的完整改法\n\n在现有收银与交班记录中关联未完事项，规则核金额和重复，AI整理原因与下一动作。保留必要双人或专业核对要求，不因新助手方便取消实际现金控制。\n\n先统一班次与币种，再核现金、渠道结算及非销售收支。现金应存可从期初备用金加本班净现金收款，加其他已核现金收入，减已实际发生且未在净收款中扣过的现金退款、缴存和其他获准支出，再与实点比较。现金销售若已按找零后净额记录，不能再扣一次找零；退款和垫支同样只计一次。净额不能掩盖原事件，异常需保留凭据和处理人。\n\n渠道流水保留交易毛额、实际结算批次、费用、退款与净入账的对应；未到结算时点的部分单列。AI可以整理差异理由，不能代替实际盘点、银行/渠道核对和接班确认。下一班应能看出哪些已核、哪些仍在途、哪些需要继续服务，以及分别找谁。\n\n\n### 具体做法、任务要求与适用差异</match_snippet>\n<content>## 三、可采用的完整改法\n\n在现有收银与交班记录中关联未完事项，规则核金额和重复，AI整理原因与下一动作。保留必要双人或专业核对要求，不因新助手方便取消实际现金控制。\n\n先统一班次与币种，再核现金、渠道结算及非销售收支。现金应存可从期初备用金加本班净现金收款，加其他已核现金收入，减已实际发生且未在净收款中扣过的现金退款、缴存和其他获准支出，再与实点比较。现金销售若已按找零后净额记录，不能再扣一次找零；退款和垫支同样只计一次。净额不能掩盖原事件，异常需保留凭据和处理人。\n\n渠道流水保留交易毛额、实际结算批次、费用、退款与净入账的对应；未到结算时点的部分单列。AI可以整理差异理由，不能代替实际盘点、银行/渠道核对和接班确认。下一班应能看出哪些已核、哪些仍在途、哪些需要继续服务，以及分别找谁。\n\n\n### 具体做法、任务要求与适用差异\n\n</content>\n</chunk>\n<chunk rank=\"2\" chunk_id=\"75621d61-3297-4346-a59e-db14a9f6a62c\" chunk_index=\"9\" knowledge_id=\"a97c5ce8-b1ed-4935-bea4-76c0d84f345b\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"门店闭店、现金与未完事项交接.md\" score=\"0.014\">\n<match_snippet>## 五、具体业务交接\n\n下一班接待办、限制和实物，财务接结算差异，维修接设施问题；完成哪部分就确认哪部分，不用全绿交班表覆盖未知。\n\n### 更正、退回与仍未完成的部分\n\n接收方应明确自己接受的对象、范围、版本和用途；有争议或只接受部分时，把剩余问题、下一位处理人和所需证据说明白。本文提供的方法和合成材料不替代当前事实，不自动产生外发、写入、付款、专业签署或人员权益决定的授权。</match_snippet>\n<content>## 五、具体业务交接\n\n下一班接待办、限制和实物，财务接结算差异，维修接设施问题；完成哪部分就确认哪部分，不用全绿交班表覆盖未知。\n\n### 更正、退回与仍未完成的部分\n\n接收方应明确自己接受的对象、范围、版本和用途；有争议或只接受部分时，把剩余问题、下一位处理人和所需证据说明白。本文提供的方法和合成材料不替代当前事实，不自动产生外发、写入、付款、专业签署或人员权益决定的授权。\n</content>\n</chunk>\n<chunk rank=\"3\" chunk_id=\"062897e4-8626-4a87-8a7b-8b15a01ff907\" chunk_index=\"9\" knowledge_id=\"60e09974-8a3b-45aa-94a8-eb9c91503e55\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"记录核对与差异调查.md\" score=\"0.012\">\n<match_snippet>### 本轮补充：同叫“对账”，先核净额与权利关系\n\n渠道结算先问：“原订单、手续费、退款、拒付和实付分别由什么记录支持？差异是计价规则、结算批次还是实际少付？”例如订单总额与银行净入账不同，可能来自明确费用，也可能漏结，不能直接调成相等。\n\n采购记录核对则问：“订单、收货、验收和发票各自证明什么？同数量是否同批次、同主体，退货是否仍留在记录里？”订单和发票相等不证明已收货或应付款。核对材料可以支持采购收货、发票与付款条件预审，但不自行扩大为付款授权。\n\n对账确认、会计处理、支付执行可以由不同人接受。确认一个列表金额，不代表接受全部差异解释或允许抵销。不能因为对方尚未接受，抹掉已经查清的事实；也不能用已查清的事实代替其接受。</match_snippet>\n<content>### 本轮补充：同叫“对账”，先核净额与权利关系\n\n渠道结算先问：“原订单、手续费、退款、拒付和实付分别由什么记录支持？差异是计价规则、结算批次还是实际少付？”例如订单总额与银行净入账不同，可能来自明确费用，也可能漏结，不能直接调成相等。\n\n采购记录核对则问：“订单、收货、验收和发票各自证明什么？同数量是否同批次、同主体，退货是否仍留在记录里？”订单和发票相等不证明已收货或应付款。核对材料可以支持采购收货、发票与付款条件预审，但不自行扩大为付款授权。\n\n对账确认、会计处理、支付执行可以由不同人接受。确认一个列表金额，不代表接受全部差异解释或允许抵销。不能因为对方尚未接受，抹掉已经查清的事实；也不能用已查清的事实代替其接受。\n\n</content>\n</chunk>\n<chunk rank=\"4\" chunk_id=\"2b5c2a60-7bdd-428b-90d7-20ae36b0165f\" chunk_index=\"3\" knowledge_id=\"0862f57f-1127-4106-acc6-93640371acc3\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"应收跟进、争议处理与到账确认.md\" score=\"0.010\">\n<match_snippet>### 商机、交付、开票和现金有关联，却不是同一个状态\n\n商机阶段提供的是客户需求、报价与承诺来源；有效合同和经批准的变更才提供后续核对所需约定。交付提供履约、测试、验收、遗留问题和移交证据；开票提供经核实的票据信息及送达情况；应收跟进结合约定条件与客户反馈安排动作；财务用获准的收款证据确认到账和对应关系。\n\n可以用以下差异检查交接，不能把它们做成未经确认的统一会计状态机：</match_snippet>\n<content>### 商机、交付、开票和现金有关联，却不是同一个状态\n\n商机阶段提供的是客户需求、报价与承诺来源；有效合同和经批准的变更才提供后续核对所需约定。交付提供履约、测试、验收、遗留问题和移交证据；开票提供经核实的票据信息及送达情况；应收跟进结合约定条件与客户反馈安排动作；财务用获准的收款证据确认到账和对应关系。\n\n可以用以下差异检查交接，不能把它们做成未经确认的统一会计状态机：\n\n</content>\n</chunk>\n<chunk rank=\"5\" chunk_id=\"915bdbe0-ce3c-4496-962c-61a0e5e29271\" chunk_index=\"1939\" knowledge_id=\"0b1b812d-be54-4f48-a064-1d6e6338bf63\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"经营问题辨认、行业差异与跨部门协作.md\" score=\"0.009\">\n<match_snippet>| 说明项 | 完整内容 |\n|---|---|\n| 首要核验 | 备用操作与恢复后补账测试 |\n| 适用场景 | 通用 |\n| 主要失效机制 | 能力与容量不足 |\n| 生命周期 | 异常／恢复 |\n| 牵头角色候选 | 经营层／风险管理／各业务负责人 |\n| 与相近问题的边界 | 按具体表现与首要核验确定适用边界。 |\n| 本轮补充的场景与核验 | 人工替代方案包含唯一编号、去重、对账和恢复后回填规则 |\n| 原表述与并入线索 | 缺少可控的人工替代方式；灾后人工单据无法回并正式账 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n\n**具体情境：恢复系统后业务记录和线下补单无法一致合并**\n\n| 说明项 | 完整内容 |\n|---|---|</match_snippet>\n<content>| 说明项 | 完整内容 |\n|---|---|\n| 首要核验 | 备用操作与恢复后补账测试 |\n| 适用场景 | 通用 |\n| 主要失效机制 | 能力与容量不足 |\n| 生命周期 | 异常／恢复 |\n| 牵头角色候选 | 经营层／风险管理／各业务负责人 |\n| 与相近问题的边界 | 按具体表现与首要核验确定适用边界。 |\n| 本轮补充的场景与核验 | 人工替代方案包含唯一编号、去重、对账和恢复后回填规则 |\n| 原表述与并入线索 | 缺少可控的人工替代方式；灾后人工单据无法回并正式账 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n\n**具体情境：恢复系统后业务记录和线下补单无法一致合并**\n\n| 说明项 | 完整内容 |\n|---|---|\n</content>\n</chunk>\n<chunk rank=\"6\" chunk_id=\"198252b7-65c1-4640-8557-f6a2a2637fbd\" chunk_index=\"27\" knowledge_id=\"0862f57f-1127-4106-acc6-93640371acc3\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"应收跟进、争议处理与到账确认.md\" score=\"0.009\">\n<match_snippet>#### 声称已付后转到账核对，未确认部分保持可见\n\n财务在获准范围内依据本方收款记录及必要辅助材料确认实际到账。已有确定性规则时可以生成候选匹配，但错主体、错币种、错项目、部分付款、合并付款、差额和重复记录都要显式保留，不能用模型置信度覆盖。\n\n核对结果由有权财务确认后交回客户负责人：哪些已收、对应什么、哪些还待核、是否可以停止相应跟进。系统写回、销账或其他会计处理另按已批准流程执行；本场景知识不授予动作权限。出现到账退回、匹配更正或新证据时，恢复受影响待核项并更新相关提醒和现金预测，保留原记录与更正依据。</match_snippet>\n<content>#### 声称已付后转到账核对，未确认部分保持可见\n\n财务在获准范围内依据本方收款记录及必要辅助材料确认实际到账。已有确定性规则时可以生成候选匹配，但错主体、错币种、错项目、部分付款、合并付款、差额和重复记录都要显式保留，不能用模型置信度覆盖。\n\n核对结果由有权财务确认后交回客户负责人：哪些已收、对应什么、哪些还待核、是否可以停止相应跟进。系统写回、销账或其他会计处理另按已批准流程执行；本场景知识不授予动作权限。出现到账退回、匹配更正或新证据时，恢复受影响待核项并更新相关提醒和现金预测，保留原记录与更正依据。\n\n</content>\n</chunk>\n<chunk rank=\"7\" chunk_id=\"e90ff3da-e144-4d37-bd8f-80ebdde098aa\" chunk_index=\"2101\" knowledge_id=\"0b1b812d-be54-4f48-a064-1d6e6338bf63\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"经营问题辨认、行业差异与跨部门协作.md\" score=\"0.009\">\n<match_snippet>| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 渠道冻结或留存款被算作可动用余额 | 属于受限资金不可见，而非新的现金类型；补充：受限资金核验包括渠道保证金、风险准备和延后结算 | 融资到期与附带约束未持续监控；受限资金和跨主体调拨约束导致资金不可实际动用 |\n| 行业季节和生物周期导致计划无法随时调整 | 原有农业生鲜生物周期已覆盖，不按品种重列；补充：核验生长、采收与保鲜窗口，而不只看月度财务预算 | 农业生鲜生物周期与商业计划冲突 |\n| 同一房间或设备时段被多次售出 | 属于库存或时段被重复承诺，不按行业改名计数；补充：共享库存承诺扩展到租赁和预约时段 | 同一库存、时段或共享资源被多个订单与项目重复承诺 |</match_snippet>\n<content>| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 渠道冻结或留存款被算作可动用余额 | 属于受限资金不可见，而非新的现金类型；补充：受限资金核验包括渠道保证金、风险准备和延后结算 | 融资到期与附带约束未持续监控；受限资金和跨主体调拨约束导致资金不可实际动用 |\n| 行业季节和生物周期导致计划无法随时调整 | 原有农业生鲜生物周期已覆盖，不按品种重列；补充：核验生长、采收与保鲜窗口，而不只看月度财务预算 | 农业生鲜生物周期与商业计划冲突 |\n| 同一房间或设备时段被多次售出 | 属于库存或时段被重复承诺，不按行业改名计数；补充：共享库存承诺扩展到租赁和预约时段 | 同一库存、时段或共享资源被多个订单与项目重复承诺 |\n</content>\n</chunk>\n<chunk rank=\"8\" chunk_id=\"a0c49ff3-6dab-46dd-baa8-4d88f546f55a\" chunk_index=\"2063\" knowledge_id=\"0b1b812d-be54-4f48-a064-1d6e6338bf63\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"经营问题辨认、行业差异与跨部门协作.md\" score=\"0.009\">\n<match_snippet>#### 从退出决定到剩余义务\n\n| 说明项 | 完整内容 |\n|---|---|\n| 原完整说明 | 关店、停产或注销不是业务终点，退款、人员、档案与长期责任仍存在。&lt;br&gt;&lt;br&gt;共同责任方：负责人、财务、人力、法务。核验：未履行义务；待退款；剩余合同；资产和档案移交。 |\n| 标准问题编号 | “退市停产没有存量安排”；“预收款、储值与未来履约退款义务不匹配”；“合作或网点退出缺少完整善后”；“注销、清算或终止服务后档案、隐私和长期责任无人承接”；“受托客户资金与资产未独立识别、保管或核对” |\n| 使用边界 | 只表示问题之间的链式关联，不作为额外问题条目，也不重复汇总同一损失。 |</match_snippet>\n<content>#### 从退出决定到剩余义务\n\n| 说明项 | 完整内容 |\n|---|---|\n| 原完整说明 | 关店、停产或注销不是业务终点，退款、人员、档案与长期责任仍存在。<br><br>共同责任方：负责人、财务、人力、法务。核验：未履行义务；待退款；剩余合同；资产和档案移交。 |\n| 标准问题编号 | “退市停产没有存量安排”；“预收款、储值与未来履约退款义务不匹配”；“合作或网点退出缺少完整善后”；“注销、清算或终止服务后档案、隐私和长期责任无人承接”；“受托客户资金与资产未独立识别、保管或核对” |\n| 使用边界 | 只表示问题之间的链式关联，不作为额外问题条目，也不重复汇总同一损失。 |\n\n</content>\n</chunk>\n</search_results>"
+              }
+            ],
+            "structuredContent": {
+              "count": 8,
+              "display_type": "search_results",
+              "kb_counts": {
+                "1fac771e-f5c9-4b2c-8c09-231808f7ae41": 8
+              },
+              "knowledge_base_ids": [
+                "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+              ],
+              "mode": "hybrid",
+              "queries": [
+                "闭店现金和销售额对不上，有备用金找零和次日渠道结算怎么交接"
+              ],
+              "query": "闭店现金和销售额对不上，有备用金找零和次日渠道结算怎么交接",
+              "requested_mode": "hybrid",
+              "results": [
+                {
+                  "chunk_id": "745bf641-a42f-48f3-b41c-78762c89b1e6",
+                  "chunk_index": 3,
+                  "content": "## 三、可采用的完整改法\n\n在现有收银与交班记录中关联未完事项，规则核金额和重复，AI整理原因与下一动作。保留必要双人或专业核对要求，不因新助手方便取消实际现金控制。\n\n先统一班次与币种，再核现金、渠道结算及非销售收支。现金应存可从期初备用金加本班净现金收款，加其他已核现金收入，减已实际发生且未在净收款中扣过的现金退款、缴存和其他获准支出，再与实点比较。现金销售若已按找零后净额记录，不能再扣一次找零；退款和垫支同样只计一次。净额不能掩盖原事件，异常需保留凭据和处理人。\n\n渠道流水保留交易毛额、实际结算批次、费用、退款与净入账的对应；未到结算时点的部分单列。AI可以整理差异理由，不能代替实际盘点、银行/渠道核对和接班确认。下一班应能看出哪些已核、哪些仍在途、哪些需要继续服务，以及分别找谁。\n\n\n### 具体做法、任务要求与适用差异\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "a97c5ce8-b1ed-4935-bea4-76c0d84f345b",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "门店闭店、现金与未完事项交接.md",
+                  "match_snippet": "## 三、可采用的完整改法\n\n在现有收银与交班记录中关联未完事项，规则核金额和重复，AI整理原因与下一动作。保留必要双人或专业核对要求，不因新助手方便取消实际现金控制。\n\n先统一班次与币种，再核现金、渠道结算及非销售收支。现金应存可从期初备用金加本班净现金收款，加其他已核现金收入，减已实际发生且未在净收款中扣过的现金退款、缴存和其他获准支出，再与实点比较。现金销售若已按找零后净额记录，不能再扣一次找零；退款和垫支同样只计一次。净额不能掩盖原事件，异常需保留凭据和处理人。\n\n渠道流水保留交易毛额、实际结算批次、费用、退款与净入账的对应；未到结算时点的部分单列。AI可以整理差异理由，不能代替实际盘点、银行/渠道核对和接班确认。下一班应能看出哪些已核、哪些仍在途、哪些需要继续服务，以及分别找谁。\n\n\n### 具体做法、任务要求与适用差异",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 1,
+                  "score": 0.016393442622950817,
+                  "source_query": "闭店现金和销售额对不上，有备用金找零和次日渠道结算怎么交接"
+                },
+                {
+                  "chunk_id": "75621d61-3297-4346-a59e-db14a9f6a62c",
+                  "chunk_index": 9,
+                  "content": "## 五、具体业务交接\n\n下一班接待办、限制和实物，财务接结算差异，维修接设施问题；完成哪部分就确认哪部分，不用全绿交班表覆盖未知。\n\n### 更正、退回与仍未完成的部分\n\n接收方应明确自己接受的对象、范围、版本和用途；有争议或只接受部分时，把剩余问题、下一位处理人和所需证据说明白。本文提供的方法和合成材料不替代当前事实，不自动产生外发、写入、付款、专业签署或人员权益决定的授权。\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "a97c5ce8-b1ed-4935-bea4-76c0d84f345b",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "门店闭店、现金与未完事项交接.md",
+                  "match_snippet": "## 五、具体业务交接\n\n下一班接待办、限制和实物，财务接结算差异，维修接设施问题；完成哪部分就确认哪部分，不用全绿交班表覆盖未知。\n\n### 更正、退回与仍未完成的部分\n\n接收方应明确自己接受的对象、范围、版本和用途；有争议或只接受部分时，把剩余问题、下一位处理人和所需证据说明白。本文提供的方法和合成材料不替代当前事实，不自动产生外发、写入、付款、专业签署或人员权益决定的授权。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 2,
+                  "score": 0.014492753623188404,
+                  "source_query": "闭店现金和销售额对不上，有备用金找零和次日渠道结算怎么交接"
+                },
+                {
+                  "chunk_id": "062897e4-8626-4a87-8a7b-8b15a01ff907",
+                  "chunk_index": 9,
+                  "content": "### 本轮补充：同叫“对账”，先核净额与权利关系\n\n渠道结算先问：“原订单、手续费、退款、拒付和实付分别由什么记录支持？差异是计价规则、结算批次还是实际少付？”例如订单总额与银行净入账不同，可能来自明确费用，也可能漏结，不能直接调成相等。\n\n采购记录核对则问：“订单、收货、验收和发票各自证明什么？同数量是否同批次、同主体，退货是否仍留在记录里？”订单和发票相等不证明已收货或应付款。核对材料可以支持采购收货、发票与付款条件预审，但不自行扩大为付款授权。\n\n对账确认、会计处理、支付执行可以由不同人接受。确认一个列表金额，不代表接受全部差异解释或允许抵销。不能因为对方尚未接受，抹掉已经查清的事实；也不能用已查清的事实代替其接受。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "记录核对与差异调查.md",
+                  "match_snippet": "### 本轮补充：同叫“对账”，先核净额与权利关系\n\n渠道结算先问：“原订单、手续费、退款、拒付和实付分别由什么记录支持？差异是计价规则、结算批次还是实际少付？”例如订单总额与银行净入账不同，可能来自明确费用，也可能漏结，不能直接调成相等。\n\n采购记录核对则问：“订单、收货、验收和发票各自证明什么？同数量是否同批次、同主体，退货是否仍留在记录里？”订单和发票相等不证明已收货或应付款。核对材料可以支持采购收货、发票与付款条件预审，但不自行扩大为付款授权。\n\n对账确认、会计处理、支付执行可以由不同人接受。确认一个列表金额，不代表接受全部差异解释或允许抵销。不能因为对方尚未接受，抹掉已经查清的事实；也不能用已查清的事实代替其接受。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 3,
+                  "score": 0.011915535444947209,
+                  "source_query": "闭店现金和销售额对不上，有备用金找零和次日渠道结算怎么交接"
+                },
+                {
+                  "chunk_id": "2b5c2a60-7bdd-428b-90d7-20ae36b0165f",
+                  "chunk_index": 3,
+                  "content": "### 商机、交付、开票和现金有关联，却不是同一个状态\n\n商机阶段提供的是客户需求、报价与承诺来源；有效合同和经批准的变更才提供后续核对所需约定。交付提供履约、测试、验收、遗留问题和移交证据；开票提供经核实的票据信息及送达情况；应收跟进结合约定条件与客户反馈安排动作；财务用获准的收款证据确认到账和对应关系。\n\n可以用以下差异检查交接，不能把它们做成未经确认的统一会计状态机：\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "应收跟进、争议处理与到账确认.md",
+                  "match_snippet": "### 商机、交付、开票和现金有关联，却不是同一个状态\n\n商机阶段提供的是客户需求、报价与承诺来源；有效合同和经批准的变更才提供后续核对所需约定。交付提供履约、测试、验收、遗留问题和移交证据；开票提供经核实的票据信息及送达情况；应收跟进结合约定条件与客户反馈安排动作；财务用获准的收款证据确认到账和对应关系。\n\n可以用以下差异检查交接，不能把它们做成未经确认的统一会计状态机：",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 4,
+                  "score": 0.009859154929577464,
+                  "source_query": "闭店现金和销售额对不上，有备用金找零和次日渠道结算怎么交接"
+                },
+                {
+                  "chunk_id": "915bdbe0-ce3c-4496-962c-61a0e5e29271",
+                  "chunk_index": 1939,
+                  "content": "| 说明项 | 完整内容 |\n|---|---|\n| 首要核验 | 备用操作与恢复后补账测试 |\n| 适用场景 | 通用 |\n| 主要失效机制 | 能力与容量不足 |\n| 生命周期 | 异常／恢复 |\n| 牵头角色候选 | 经营层／风险管理／各业务负责人 |\n| 与相近问题的边界 | 按具体表现与首要核验确定适用边界。 |\n| 本轮补充的场景与核验 | 人工替代方案包含唯一编号、去重、对账和恢复后回填规则 |\n| 原表述与并入线索 | 缺少可控的人工替代方式；灾后人工单据无法回并正式账 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n\n**具体情境：恢复系统后业务记录和线下补单无法一致合并**\n\n| 说明项 | 完整内容 |\n|---|---|\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+                  "match_snippet": "| 说明项 | 完整内容 |\n|---|---|\n| 首要核验 | 备用操作与恢复后补账测试 |\n| 适用场景 | 通用 |\n| 主要失效机制 | 能力与容量不足 |\n| 生命周期 | 异常／恢复 |\n| 牵头角色候选 | 经营层／风险管理／各业务负责人 |\n| 与相近问题的边界 | 按具体表现与首要核验确定适用边界。 |\n| 本轮补充的场景与核验 | 人工替代方案包含唯一编号、去重、对账和恢复后回填规则 |\n| 原表述与并入线索 | 缺少可控的人工替代方式；灾后人工单据无法回并正式账 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n\n**具体情境：恢复系统后业务记录和线下补单无法一致合并**\n\n| 说明项 | 完整内容 |\n|---|---|",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 5,
+                  "score": 0.009210526315789473,
+                  "source_query": "闭店现金和销售额对不上，有备用金找零和次日渠道结算怎么交接"
+                },
+                {
+                  "chunk_id": "198252b7-65c1-4640-8557-f6a2a2637fbd",
+                  "chunk_index": 27,
+                  "content": "#### 声称已付后转到账核对，未确认部分保持可见\n\n财务在获准范围内依据本方收款记录及必要辅助材料确认实际到账。已有确定性规则时可以生成候选匹配，但错主体、错币种、错项目、部分付款、合并付款、差额和重复记录都要显式保留，不能用模型置信度覆盖。\n\n核对结果由有权财务确认后交回客户负责人：哪些已收、对应什么、哪些还待核、是否可以停止相应跟进。系统写回、销账或其他会计处理另按已批准流程执行；本场景知识不授予动作权限。出现到账退回、匹配更正或新证据时，恢复受影响待核项并更新相关提醒和现金预测，保留原记录与更正依据。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0862f57f-1127-4106-acc6-93640371acc3",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "应收跟进、争议处理与到账确认.md",
+                  "match_snippet": "#### 声称已付后转到账核对，未确认部分保持可见\n\n财务在获准范围内依据本方收款记录及必要辅助材料确认实际到账。已有确定性规则时可以生成候选匹配，但错主体、错币种、错项目、部分付款、合并付款、差额和重复记录都要显式保留，不能用模型置信度覆盖。\n\n核对结果由有权财务确认后交回客户负责人：哪些已收、对应什么、哪些还待核、是否可以停止相应跟进。系统写回、销账或其他会计处理另按已批准流程执行；本场景知识不授予动作权限。出现到账退回、匹配更正或新证据时，恢复受影响待核项并更新相关提醒和现金预测，保留原记录与更正依据。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 6,
+                  "score": 0.00909090909090909,
+                  "source_query": "闭店现金和销售额对不上，有备用金找零和次日渠道结算怎么交接"
+                },
+                {
+                  "chunk_id": "e90ff3da-e144-4d37-bd8f-80ebdde098aa",
+                  "chunk_index": 2101,
+                  "content": "| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 渠道冻结或留存款被算作可动用余额 | 属于受限资金不可见，而非新的现金类型；补充：受限资金核验包括渠道保证金、风险准备和延后结算 | 融资到期与附带约束未持续监控；受限资金和跨主体调拨约束导致资金不可实际动用 |\n| 行业季节和生物周期导致计划无法随时调整 | 原有农业生鲜生物周期已覆盖，不按品种重列；补充：核验生长、采收与保鲜窗口，而不只看月度财务预算 | 农业生鲜生物周期与商业计划冲突 |\n| 同一房间或设备时段被多次售出 | 属于库存或时段被重复承诺，不按行业改名计数；补充：共享库存承诺扩展到租赁和预约时段 | 同一库存、时段或共享资源被多个订单与项目重复承诺 |\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+                  "match_snippet": "| 问题线索 | 应保留的区别与判断理由 | 当前具体问题 |\n|---|---|---|\n| 渠道冻结或留存款被算作可动用余额 | 属于受限资金不可见，而非新的现金类型；补充：受限资金核验包括渠道保证金、风险准备和延后结算 | 融资到期与附带约束未持续监控；受限资金和跨主体调拨约束导致资金不可实际动用 |\n| 行业季节和生物周期导致计划无法随时调整 | 原有农业生鲜生物周期已覆盖，不按品种重列；补充：核验生长、采收与保鲜窗口，而不只看月度财务预算 | 农业生鲜生物周期与商业计划冲突 |\n| 同一房间或设备时段被多次售出 | 属于库存或时段被重复承诺，不按行业改名计数；补充：共享库存承诺扩展到租赁和预约时段 | 同一库存、时段或共享资源被多个订单与项目重复承诺 |",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 7,
+                  "score": 0.008929194279734914,
+                  "source_query": "闭店现金和销售额对不上，有备用金找零和次日渠道结算怎么交接"
+                },
+                {
+                  "chunk_id": "a0c49ff3-6dab-46dd-baa8-4d88f546f55a",
+                  "chunk_index": 2063,
+                  "content": "#### 从退出决定到剩余义务\n\n| 说明项 | 完整内容 |\n|---|---|\n| 原完整说明 | 关店、停产或注销不是业务终点，退款、人员、档案与长期责任仍存在。<br><br>共同责任方：负责人、财务、人力、法务。核验：未履行义务；待退款；剩余合同；资产和档案移交。 |\n| 标准问题编号 | “退市停产没有存量安排”；“预收款、储值与未来履约退款义务不匹配”；“合作或网点退出缺少完整善后”；“注销、清算或终止服务后档案、隐私和长期责任无人承接”；“受托客户资金与资产未独立识别、保管或核对” |\n| 使用边界 | 只表示问题之间的链式关联，不作为额外问题条目，也不重复汇总同一损失。 |\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+                  "match_snippet": "#### 从退出决定到剩余义务\n\n| 说明项 | 完整内容 |\n|---|---|\n| 原完整说明 | 关店、停产或注销不是业务终点，退款、人员、档案与长期责任仍存在。<br><br>共同责任方：负责人、财务、人力、法务。核验：未履行义务；待退款；剩余合同；资产和档案移交。 |\n| 标准问题编号 | “退市停产没有存量安排”；“预收款、储值与未来履约退款义务不匹配”；“合作或网点退出缺少完整善后”；“注销、清算或终止服务后档案、隐私和长期责任无人承接”；“受托客户资金与资产未独立识别、保管或核对” |\n| 使用边界 | 只表示问题之间的链式关联，不作为额外问题条目，也不重复汇总同一损失。 |",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 8,
+                  "score": 0.008860759493670885,
+                  "source_query": "闭店现金和销售额对不上，有备用金找零和次日渠道结算怎么交接"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tool": "read_document",
+        "arguments": {
+          "knowledge_id": "a97c5ce8-b1ed-4935-bea4-76c0d84f345b",
+          "query": "现金应存",
+          "offset": 0,
+          "limit": 20
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 13,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "<document knowledge_id=\"a97c5ce8-b1ed-4935-bea4-76c0d84f345b\" title=\"门店闭店、现金与未完事项交接.md\" total_chunks=\"10\" fetched=\"3\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/场景正文/门店闭店、现金与未完事项交接.md; source_sha256: b2dd6ec7905f0d55eab9c732a1449776dd09ff7d7956b853a5c17325c4dc747a</metadata>\n<query>现金应存</query>\n<chunk chunk_id=\"381bd40b-0569-4995-a998-14e6e448a35d\" chunk_index=\"2\" type=\"text\" role=\"context_before\">\n<content>### 接班人没确认？\n\n记录提供给谁、什么时间、交哪些钱物与待办以及未接受原因；关键现金、钥匙、设备和权限按实际控制完成点交。无人接班时依已有安排交店长或指定负责人，不能补签、把发送表格当接受或独自改变保管责任。</content>\n</chunk>\n<match_snippet>... ## 三、可采用的完整改法 在现有收银与交班记录中关联未完事项，规则核金额和重复，AI整理原因与下一动作。保留必要双人或专业核对要求，不因新助手方便取消实际现金控制。 先统一班次与币种，再核现金、渠道结算及非销售收支。现金应存可从期初备用金加本班净现金收款，加其他已核现金收入，减已实际发生且未在净收款中扣过的现金退款、缴存和其他获准支出，再与实点比较。现金销售若已按找零后净额记录，不能再扣一次找零；退款和垫支同样只计一次。净额不能掩盖原事件，异常需保留凭据和处理人。 渠道流水保留交易毛额、实际结算批次、费用、退款与净入账的对应；未到结算时点的部分单列。AI可以整理差异理由，不能代替实际盘点、银行/渠道核对和接班确认。 ...</match_snippet>\n<chunk chunk_id=\"745bf641-a42f-48f3-b41c-78762c89b1e6\" chunk_index=\"3\" type=\"text\" role=\"match\">\n<content>## 三、可采用的完整改法\n\n在现有收银与交班记录中关联未完事项，规则核金额和重复，AI整理原因与下一动作。保留必要双人或专业核对要求，不因新助手方便取消实际现金控制。\n\n先统一班次与币种，再核现金、渠道结算及非销售收支。现金应存可从期初备用金加本班净现金收款，加其他已核现金收入，减已实际发生且未在净收款中扣过的现金退款、缴存和其他获准支出，再与实点比较。现金销售若已按找零后净额记录，不能再扣一次找零；退款和垫支同样只计一次。净额不能掩盖原事件，异常需保留凭据和处理人。\n\n渠道流水保留交易毛额、实际结算批次、费用、退款与净入账的对应；未到结算时点的部分单列。AI可以整理差异理由，不能代替实际盘点、银行/渠道核对和接班确认。下一班应能看出哪些已核、哪些仍在途、哪些需要继续服务，以及分别找谁。\n\n\n### 具体做法、任务要求与适用差异</content>\n</chunk>\n<chunk chunk_id=\"5e28b5be-af81-4281-8828-69b5430f83d2\" chunk_index=\"4\" type=\"text\" role=\"context_after\">\n<content>### 具体做法、任务要求与适用差异\n\n#### 闭店复盘、现金与异常交接\n\n- **本质类型**：文档/消息采集与结构化；规则审核与质量保障；跨角色工作流协调与案例管理\n- **适用对象**：多门店、加盟、餐饮、服务网点\n- **诊断与所需证据**：现金、退款、库存、设备、客诉和未完成任务是否形成统一闭环。\n- **近期可尝试的改善**：自动汇总当日异常、对账和交接草稿，店长确认。\n- **长期可积累的能力**：形成门店日循环事件数据，识别结构性损失和复制优秀实践。\n- **尚需验证或限制的部分**：自动归责或基于单日波动调整人员；需观察季节与管理行为。\n- **指标与人工边界**：闭店时间、对账差异、遗留项、重复异常、交接完整；AI总结不能替代现金盘点和实际签字。\n\n### 可以直接交给执行者的工作说明</content>\n</chunk>\n</document>"
+              }
+            ],
+            "structuredContent": {
+              "chunks": [
+                {
+                  "chunk_id": "381bd40b-0569-4995-a998-14e6e448a35d",
+                  "chunk_index": 2,
+                  "chunk_type": "text",
+                  "content": "### 接班人没确认？\n\n记录提供给谁、什么时间、交哪些钱物与待办以及未接受原因；关键现金、钥匙、设备和权限按实际控制完成点交。无人接班时依已有安排交店长或指定负责人，不能补签、把发送表格当接受或独自改变保管责任。\n\n",
+                  "end_at": 804,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "a97c5ce8-b1ed-4935-bea4-76c0d84f345b",
+                  "parent_chunk_id": "baa1eb7e-c43e-4981-9325-212a31d09508",
+                  "role": "context_before",
+                  "seq": 1,
+                  "start_at": 695
+                },
+                {
+                  "chunk_id": "745bf641-a42f-48f3-b41c-78762c89b1e6",
+                  "chunk_index": 3,
+                  "chunk_type": "text",
+                  "content": "## 三、可采用的完整改法\n\n在现有收银与交班记录中关联未完事项，规则核金额和重复，AI整理原因与下一动作。保留必要双人或专业核对要求，不因新助手方便取消实际现金控制。\n\n先统一班次与币种，再核现金、渠道结算及非销售收支。现金应存可从期初备用金加本班净现金收款，加其他已核现金收入，减已实际发生且未在净收款中扣过的现金退款、缴存和其他获准支出，再与实点比较。现金销售若已按找零后净额记录，不能再扣一次找零；退款和垫支同样只计一次。净额不能掩盖原事件，异常需保留凭据和处理人。\n\n渠道流水保留交易毛额、实际结算批次、费用、退款与净入账的对应；未到结算时点的部分单列。AI可以整理差异理由，不能代替实际盘点、银行/渠道核对和接班确认。下一班应能看出哪些已核、哪些仍在途、哪些需要继续服务，以及分别找谁。\n\n\n### 具体做法、任务要求与适用差异\n\n",
+                  "end_at": 1176,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "a97c5ce8-b1ed-4935-bea4-76c0d84f345b",
+                  "match_snippet": "... ## 三、可采用的完整改法 在现有收银与交班记录中关联未完事项，规则核金额和重复，AI整理原因与下一动作。保留必要双人或专业核对要求，不因新助手方便取消实际现金控制。 先统一班次与币种，再核现金、渠道结算及非销售收支。现金应存可从期初备用金加本班净现金收款，加其他已核现金收入，减已实际发生且未在净收款中扣过的现金退款、缴存和其他获准支出，再与实点比较。现金销售若已按找零后净额记录，不能再扣一次找零；退款和垫支同样只计一次。净额不能掩盖原事件，异常需保留凭据和处理人。 渠道流水保留交易毛额、实际结算批次、费用、退款与净入账的对应；未到结算时点的部分单列。AI可以整理差异理由，不能代替实际盘点、银行/渠道核对和接班确认。 ...",
+                  "parent_chunk_id": "baa1eb7e-c43e-4981-9325-212a31d09508",
+                  "role": "match",
+                  "seq": 2,
+                  "start_at": 804
+                },
+                {
+                  "chunk_id": "5e28b5be-af81-4281-8828-69b5430f83d2",
+                  "chunk_index": 4,
+                  "chunk_type": "text",
+                  "content": "\n### 具体做法、任务要求与适用差异\n\n#### 闭店复盘、现金与异常交接\n\n- **本质类型**：文档/消息采集与结构化；规则审核与质量保障；跨角色工作流协调与案例管理\n- **适用对象**：多门店、加盟、餐饮、服务网点\n- **诊断与所需证据**：现金、退款、库存、设备、客诉和未完成任务是否形成统一闭环。\n- **近期可尝试的改善**：自动汇总当日异常、对账和交接草稿，店长确认。\n- **长期可积累的能力**：形成门店日循环事件数据，识别结构性损失和复制优秀实践。\n- **尚需验证或限制的部分**：自动归责或基于单日波动调整人员；需观察季节与管理行为。\n- **指标与人工边界**：闭店时间、对账差异、遗留项、重复异常、交接完整；AI总结不能替代现金盘点和实际签字。\n\n### 可以直接交给执行者的工作说明\n\n",
+                  "end_at": 1516,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "a97c5ce8-b1ed-4935-bea4-76c0d84f345b",
+                  "parent_chunk_id": "baa1eb7e-c43e-4981-9325-212a31d09508",
+                  "role": "context_after",
+                  "seq": 3,
+                  "start_at": 1155
+                }
+              ],
+              "display_type": "knowledge_chunks_list",
+              "document": {
+                "id": "a97c5ce8-b1ed-4935-bea4-76c0d84f345b",
+                "title": "门店闭店、现金与未完事项交接.md",
+                "file_name": "门店闭店、现金与未完事项交接.md",
+                "file_type": "md",
+                "parse_status": "completed",
+                "created_at": "2026-09-29T07:36:56-04:00",
+                "updated_at": "2026-09-29T07:37:05-04:00"
+              },
+              "fetched_chunks": 3,
+              "knowledge_base": {
+                "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                "name": "zhishiku-native-pilot-v1"
+              },
+              "knowledge_id": "a97c5ce8-b1ed-4935-bea4-76c0d84f345b",
+              "knowledge_title": "门店闭店、现金与未完事项交接.md",
+              "match_count": 1,
+              "query": "现金应存",
+              "total_chunks": 10,
+              "truncated": false
+            }
+          }
+        }
+      },
+      {
+        "tool": "search_knowledge",
+        "arguments": {
+          "query": "员工同名工时合并，规则又变了，应更正哪些工资期间和记录",
+          "mode": "hybrid",
+          "limit": 8,
+          "knowledge_base_ids": [
+            "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+          ]
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 14,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "<search_results count=\"8\" mode=\"hybrid\">\n<query>员工同名工时合并，规则又变了，应更正哪些工资期间和记录</query>\n<chunk rank=\"1\" chunk_id=\"85952f42-1a62-437b-8b48-29767ea45bcc\" chunk_index=\"0\" knowledge_id=\"df81cda4-18dc-49e4-aee1-ef85f995492a\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"考勤、薪酬与员工权益材料核对.md\" score=\"0.016\">\n<match_snippet># 考勤、薪酬与员工权益材料核对\n\n常见任务或说法：缺一次打卡就扣工资吗；同名员工工时混了；调岗当月怎么算；规则更正后哪些人和期间受影响。\n\n分类：客户业务流程与场景 / 人员、用工与员工支持\n\n工作定位：HR/财务需对工时、计件、假期、津贴与人员变化形成可审查处理。</match_snippet>\n<content># 考勤、薪酬与员工权益材料核对\n\n常见任务或说法：缺一次打卡就扣工资吗；同名员工工时混了；调岗当月怎么算；规则更正后哪些人和期间受影响。\n\n分类：客户业务流程与场景 / 人员、用工与员工支持\n\n工作定位：HR/财务需对工时、计件、假期、津贴与人员变化形成可审查处理。\n\n</content>\n</chunk>\n<chunk rank=\"2\" chunk_id=\"dbc7d425-cede-4aa8-a59f-d7aaac217063\" chunk_index=\"8\" knowledge_id=\"19d577d0-6843-4771-9157-10a7a93aec3e\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"期间关账协调.md\" score=\"0.013\">\n<match_snippet>需要实际可用且获准的入口，不把工具推荐当成已集成。若来源不可靠或更新成本太高，应先缩小接入范围。\n\n**围绕阻塞点调整节奏和并行。**辨认哪些工作真的依赖上游结果，哪些能独立推进；将未决项交给有权者决定补证、例外程序或暂缓。不能为了提前完成而取消必要审核。若瓶颈是专业争议或授权，增加提醒或生成汇报不会替代裁决。\n\n这些改法可以组合。应说明改善的是状态可见性、协调等待还是基础作业；对于已完成且依据未变的工作，不因采用新方法重新全部核定。</match_snippet>\n<content>需要实际可用且获准的入口，不把工具推荐当成已集成。若来源不可靠或更新成本太高，应先缩小接入范围。\n\n**围绕阻塞点调整节奏和并行。**辨认哪些工作真的依赖上游结果，哪些能独立推进；将未决项交给有权者决定补证、例外程序或暂缓。不能为了提前完成而取消必要审核。若瓶颈是专业争议或授权，增加提醒或生成汇报不会替代裁决。\n\n这些改法可以组合。应说明改善的是状态可见性、协调等待还是基础作业；对于已完成且依据未变的工作，不因采用新方法重新全部核定。\n\n</content>\n</chunk>\n<chunk rank=\"3\" chunk_id=\"18507139-3deb-4344-b762-32b8673cf857\" chunk_index=\"18\" knowledge_id=\"60e09974-8a3b-45aa-94a8-eb9c91503e55\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"记录核对与差异调查.md\" score=\"0.012\">\n<match_snippet>### 账户对账\n\n下面的任务说明可直接使用。填写当前获准材料、范围和目标，不复制旧客户事实；涉及外发或系统操作时，草稿与执行授权分别确认。\n\n**业务目标**：连接明细、总账和银行/平台记录并输出差异。\n\n**最小输入**：账户明细、总账、规则、期间、历史调整。\n\n**可直接改写的任务指令**：\n\n&gt; 请围绕“连接明细、总账和银行/平台记录并输出差异”完成本任务。只使用我提供或明确批准的材料：账户明细、总账、规则、期间、历史调整。先列出你识别到的资料版本、缺口、冲突和关键假设，再按业务步骤处理。最终交付：匹配、未匹配、误差、老化、调整候选和签署清单。把已确认事实、来源解释、合理推断和待确认事项分开；资料不足时不要补造。涉及外发、系统写入、金额、合同、人事、客户承诺或其他高影响动作时只生成草稿并标记人工确认点。</match_snippet>\n<content>### 账户对账\n\n下面的任务说明可直接使用。填写当前获准材料、范围和目标，不复制旧客户事实；涉及外发或系统操作时，草稿与执行授权分别确认。\n\n**业务目标**：连接明细、总账和银行/平台记录并输出差异。\n\n**最小输入**：账户明细、总账、规则、期间、历史调整。\n\n**可直接改写的任务指令**：\n\n> 请围绕“连接明细、总账和银行/平台记录并输出差异”完成本任务。只使用我提供或明确批准的材料：账户明细、总账、规则、期间、历史调整。先列出你识别到的资料版本、缺口、冲突和关键假设，再按业务步骤处理。最终交付：匹配、未匹配、误差、老化、调整候选和签署清单。把已确认事实、来源解释、合理推断和待确认事项分开；资料不足时不要补造。涉及外发、系统写入、金额、合同、人事、客户承诺或其他高影响动作时只生成草稿并标记人工确认点。\n\n</content>\n</chunk>\n<chunk rank=\"4\" chunk_id=\"dfeda223-9824-40d5-862e-8ded24d90eba\" chunk_index=\"2\" knowledge_id=\"7fc14f85-0472-4440-b06b-36c4c9b9df58\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"改进价值、总负担与收益归属核验.md\" score=\"0.012\">\n<match_snippet>### 释放工时如何兑现\n\n减少作业时间可以先确认为容量；实际减少加班/外包/新增岗位需求，需要相应安排和记录。用释放时间服务更多客户，须核新增需求与完成，不把同一小时同时全计工资节省和新增收入。\n\n专业复核、休息和成长机会的合理改善可以报告，但不随意给“避免事故”“信任提升”填写金额。\n\n### 成本下降后谁留下收益\n\n同时核价格、数量、质量、供应收费、客户自做及竞争复制。单位成本下降不保证企业总贡献上升，也不证明改善无价值；可能由客户得到更低价，员工得到更少重复，企业得到更多容量或新需求。把对象与口径说明，而不是争抢一个总ROI。</match_snippet>\n<content>### 释放工时如何兑现\n\n减少作业时间可以先确认为容量；实际减少加班/外包/新增岗位需求，需要相应安排和记录。用释放时间服务更多客户，须核新增需求与完成，不把同一小时同时全计工资节省和新增收入。\n\n专业复核、休息和成长机会的合理改善可以报告，但不随意给“避免事故”“信任提升”填写金额。\n\n### 成本下降后谁留下收益\n\n同时核价格、数量、质量、供应收费、客户自做及竞争复制。单位成本下降不保证企业总贡献上升，也不证明改善无价值；可能由客户得到更低价，员工得到更少重复，企业得到更多容量或新需求。把对象与口径说明，而不是争抢一个总ROI。\n\n</content>\n</chunk>\n<chunk rank=\"5\" chunk_id=\"99136ed7-cf87-4aaa-bad5-da316ede7769\" chunk_index=\"6\" knowledge_id=\"4676514a-c101-40cc-9cfe-ea31920d7c8f\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"知识过期、冲突与业务影响更新.md\" score=\"0.011\">\n<match_snippet>| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 计价、工资、模型或流程错误修好后，只处理未来交易，没有找出过去受影响对象 |\n| 可能后果 | 历史多收少付持续、客户或员工权益受损和补偿成本扩大 |\n| 需要核实 | 核验影响起止时间、完整对象范围、逐笔重算、补退及通知结果 |\n| 适用范围 | 批量计算、规则执行、自动决策和重复性业务 |\n| 责任与协作 | 流程负责人／运营管理 |\n| 失效机制 | 反馈与控制失效 |\n| 本轮补充的场景与核验 | 历史补退、通知与对象覆盖率须有关闭证据 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n\n#### 共同服务方法中的具体要求\n\n以下为业务审阅中的场景分析，不代表当前客户已经发生的问题；具体事实与约定仍由本次材料确认。</match_snippet>\n<content>| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 计价、工资、模型或流程错误修好后，只处理未来交易，没有找出过去受影响对象 |\n| 可能后果 | 历史多收少付持续、客户或员工权益受损和补偿成本扩大 |\n| 需要核实 | 核验影响起止时间、完整对象范围、逐笔重算、补退及通知结果 |\n| 适用范围 | 批量计算、规则执行、自动决策和重复性业务 |\n| 责任与协作 | 流程负责人／运营管理 |\n| 失效机制 | 反馈与控制失效 |\n| 本轮补充的场景与核验 | 历史补退、通知与对象覆盖率须有关闭证据 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n\n#### 共同服务方法中的具体要求\n\n以下为业务审阅中的场景分析，不代表当前客户已经发生的问题；具体事实与约定仍由本次材料确认。\n\n</content>\n</chunk>\n<chunk rank=\"6\" chunk_id=\"7a713885-46bf-45a6-9cbb-dd19d6b3b990\" chunk_index=\"28\" knowledge_id=\"d7713ce4-0b5f-44fd-8983-4657a7014094\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"知识权威、适用冲突与版本更正.md\" score=\"0.011\">\n<match_snippet>##### 重复、冲突与合并规则\n\n- 相似标题不等于重复；比较定义、适用范围、证据和操作用途；\n- 同一事实的不同来源可保留，但明确权威和新鲜度；\n- 新旧版本不静默覆盖，保留生效与退役关系；\n- 方法冲突时记录条件和取舍，不强行合并为平均答案；\n- 客户事实与通用框架冲突时，以客户核验事实决定项目，不修改通用框架为客户事实；\n- 合并后必须维护旧ID、链接或迁移关系，避免下游断裂；\n- 删除前检查课程、案例、测试、自动化和外部发布的引用。</match_snippet>\n<content>##### 重复、冲突与合并规则\n\n- 相似标题不等于重复；比较定义、适用范围、证据和操作用途；\n- 同一事实的不同来源可保留，但明确权威和新鲜度；\n- 新旧版本不静默覆盖，保留生效与退役关系；\n- 方法冲突时记录条件和取舍，不强行合并为平均答案；\n- 客户事实与通用框架冲突时，以客户核验事实决定项目，不修改通用框架为客户事实；\n- 合并后必须维护旧ID、链接或迁移关系，避免下游断裂；\n- 删除前检查课程、案例、测试、自动化和外部发布的引用。\n\n</content>\n</chunk>\n<chunk rank=\"7\" chunk_id=\"a70039db-4380-4b76-b33d-4cdde6f739ca\" chunk_index=\"1944\" knowledge_id=\"0b1b812d-be54-4f48-a064-1d6e6338bf63\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"经营问题辨认、行业差异与跨部门协作.md\" score=\"0.011\">\n<match_snippet>### 归并判断与容易混淆的边界\n\n以下规则说明哪些信息可以合并、哪些差异必须保留；不是用通用词语把不同工作强并。\n\n本节的“本次”沿用原资料形成统一条目、分类与映射时的分析语境。471项问题、788项来源记录、64项行业场景与92条来源说明分别属于原整理口径，不表示本次迁移重新取得了全部原表、逐项复核了外部来源或验证了企业实际发生率。\n\n#### 分类轴冲突\n\n| 说明项 | 完整内容 |\n|---|---|\n| 涉及标准问题 | 全表 |\n| 处理原则 | 不选择旧版任一分类作为唯一真理 |\n| 具体边界 | 主归属按主要业务对象和失效环节；部门、行业、原因、风险和生命周期保留为附加维度，不再并列充当一级分类。 |</match_snippet>\n<content>### 归并判断与容易混淆的边界\n\n以下规则说明哪些信息可以合并、哪些差异必须保留；不是用通用词语把不同工作强并。\n\n本节的“本次”沿用原资料形成统一条目、分类与映射时的分析语境。471项问题、788项来源记录、64项行业场景与92条来源说明分别属于原整理口径，不表示本次迁移重新取得了全部原表、逐项复核了外部来源或验证了企业实际发生率。\n\n#### 分类轴冲突\n\n| 说明项 | 完整内容 |\n|---|---|\n| 涉及标准问题 | 全表 |\n| 处理原则 | 不选择旧版任一分类作为唯一真理 |\n| 具体边界 | 主归属按主要业务对象和失效环节；部门、行业、原因、风险和生命周期保留为附加维度，不再并列充当一级分类。 |\n\n</content>\n</chunk>\n<chunk rank=\"8\" chunk_id=\"95d5a918-b8c7-4035-b063-8a9f7a1c70fb\" chunk_index=\"2\" knowledge_id=\"60e09974-8a3b-45aa-94a8-eb9c91503e55\" knowledge_base_id=\"1fac771e-f5c9-4b2c-8c09-231808f7ae41\" knowledge_title=\"记录核对与差异调查.md\" score=\"0.011\">\n<match_snippet>期间关账协调面向本期各项工作是否具备完成条件；付款、冲销、源头主数据更正等另有批准、执行和验收责任。\n\n**可选用的区分问法：**“现在最费时间的是找齐记录、逐项对应、查清差异，还是把已有解释交给相关人确认？您说的核完，指的是哪一步？”\n\n若答案已明确某一步，不必重做前面所有步骤；若多种问题并存，保留对应分支及其交接。</match_snippet>\n<content>期间关账协调面向本期各项工作是否具备完成条件；付款、冲销、源头主数据更正等另有批准、执行和验收责任。\n\n**可选用的区分问法：**“现在最费时间的是找齐记录、逐项对应、查清差异，还是把已有解释交给相关人确认？您说的核完，指的是哪一步？”\n\n若答案已明确某一步，不必重做前面所有步骤；若多种问题并存，保留对应分支及其交接。\n\n</content>\n</chunk>\n</search_results>"
+              }
+            ],
+            "structuredContent": {
+              "count": 8,
+              "display_type": "search_results",
+              "kb_counts": {
+                "1fac771e-f5c9-4b2c-8c09-231808f7ae41": 8
+              },
+              "knowledge_base_ids": [
+                "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+              ],
+              "mode": "hybrid",
+              "queries": [
+                "员工同名工时合并，规则又变了，应更正哪些工资期间和记录"
+              ],
+              "query": "员工同名工时合并，规则又变了，应更正哪些工资期间和记录",
+              "requested_mode": "hybrid",
+              "results": [
+                {
+                  "chunk_id": "85952f42-1a62-437b-8b48-29767ea45bcc",
+                  "chunk_index": 0,
+                  "content": "# 考勤、薪酬与员工权益材料核对\n\n常见任务或说法：缺一次打卡就扣工资吗；同名员工工时混了；调岗当月怎么算；规则更正后哪些人和期间受影响。\n\n分类：客户业务流程与场景 / 人员、用工与员工支持\n\n工作定位：HR/财务需对工时、计件、假期、津贴与人员变化形成可审查处理。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "df81cda4-18dc-49e4-aee1-ef85f995492a",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "考勤、薪酬与员工权益材料核对.md",
+                  "match_snippet": "# 考勤、薪酬与员工权益材料核对\n\n常见任务或说法：缺一次打卡就扣工资吗；同名员工工时混了；调岗当月怎么算；规则更正后哪些人和期间受影响。\n\n分类：客户业务流程与场景 / 人员、用工与员工支持\n\n工作定位：HR/财务需对工时、计件、假期、津贴与人员变化形成可审查处理。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 1,
+                  "score": 0.016208355367530406,
+                  "source_query": "员工同名工时合并，规则又变了，应更正哪些工资期间和记录"
+                },
+                {
+                  "chunk_id": "dbc7d425-cede-4aa8-a59f-d7aaac217063",
+                  "chunk_index": 8,
+                  "content": "需要实际可用且获准的入口，不把工具推荐当成已集成。若来源不可靠或更新成本太高，应先缩小接入范围。\n\n**围绕阻塞点调整节奏和并行。**辨认哪些工作真的依赖上游结果，哪些能独立推进；将未决项交给有权者决定补证、例外程序或暂缓。不能为了提前完成而取消必要审核。若瓶颈是专业争议或授权，增加提醒或生成汇报不会替代裁决。\n\n这些改法可以组合。应说明改善的是状态可见性、协调等待还是基础作业；对于已完成且依据未变的工作，不因采用新方法重新全部核定。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "19d577d0-6843-4771-9157-10a7a93aec3e",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "期间关账协调.md",
+                  "match_snippet": "需要实际可用且获准的入口，不把工具推荐当成已集成。若来源不可靠或更新成本太高，应先缩小接入范围。\n\n**围绕阻塞点调整节奏和并行。**辨认哪些工作真的依赖上游结果，哪些能独立推进；将未决项交给有权者决定补证、例外程序或暂缓。不能为了提前完成而取消必要审核。若瓶颈是专业争议或授权，增加提醒或生成汇报不会替代裁决。\n\n这些改法可以组合。应说明改善的是状态可见性、协调等待还是基础作业；对于已完成且依据未变的工作，不因采用新方法重新全部核定。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 2,
+                  "score": 0.012536585365853658,
+                  "source_query": "员工同名工时合并，规则又变了，应更正哪些工资期间和记录"
+                },
+                {
+                  "chunk_id": "18507139-3deb-4344-b762-32b8673cf857",
+                  "chunk_index": 18,
+                  "content": "### 账户对账\n\n下面的任务说明可直接使用。填写当前获准材料、范围和目标，不复制旧客户事实；涉及外发或系统操作时，草稿与执行授权分别确认。\n\n**业务目标**：连接明细、总账和银行/平台记录并输出差异。\n\n**最小输入**：账户明细、总账、规则、期间、历史调整。\n\n**可直接改写的任务指令**：\n\n> 请围绕“连接明细、总账和银行/平台记录并输出差异”完成本任务。只使用我提供或明确批准的材料：账户明细、总账、规则、期间、历史调整。先列出你识别到的资料版本、缺口、冲突和关键假设，再按业务步骤处理。最终交付：匹配、未匹配、误差、老化、调整候选和签署清单。把已确认事实、来源解释、合理推断和待确认事项分开；资料不足时不要补造。涉及外发、系统写入、金额、合同、人事、客户承诺或其他高影响动作时只生成草稿并标记人工确认点。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "记录核对与差异调查.md",
+                  "match_snippet": "### 账户对账\n\n下面的任务说明可直接使用。填写当前获准材料、范围和目标，不复制旧客户事实；涉及外发或系统操作时，草稿与执行授权分别确认。\n\n**业务目标**：连接明细、总账和银行/平台记录并输出差异。\n\n**最小输入**：账户明细、总账、规则、期间、历史调整。\n\n**可直接改写的任务指令**：\n\n> 请围绕“连接明细、总账和银行/平台记录并输出差异”完成本任务。只使用我提供或明确批准的材料：账户明细、总账、规则、期间、历史调整。先列出你识别到的资料版本、缺口、冲突和关键假设，再按业务步骤处理。最终交付：匹配、未匹配、误差、老化、调整候选和签署清单。把已确认事实、来源解释、合理推断和待确认事项分开；资料不足时不要补造。涉及外发、系统写入、金额、合同、人事、客户承诺或其他高影响动作时只生成草稿并标记人工确认点。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 3,
+                  "score": 0.011899971256108076,
+                  "source_query": "员工同名工时合并，规则又变了，应更正哪些工资期间和记录"
+                },
+                {
+                  "chunk_id": "dfeda223-9824-40d5-862e-8ded24d90eba",
+                  "chunk_index": 2,
+                  "content": "### 释放工时如何兑现\n\n减少作业时间可以先确认为容量；实际减少加班/外包/新增岗位需求，需要相应安排和记录。用释放时间服务更多客户，须核新增需求与完成，不把同一小时同时全计工资节省和新增收入。\n\n专业复核、休息和成长机会的合理改善可以报告，但不随意给“避免事故”“信任提升”填写金额。\n\n### 成本下降后谁留下收益\n\n同时核价格、数量、质量、供应收费、客户自做及竞争复制。单位成本下降不保证企业总贡献上升，也不证明改善无价值；可能由客户得到更低价，员工得到更少重复，企业得到更多容量或新需求。把对象与口径说明，而不是争抢一个总ROI。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "7fc14f85-0472-4440-b06b-36c4c9b9df58",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "改进价值、总负担与收益归属核验.md",
+                  "match_snippet": "### 释放工时如何兑现\n\n减少作业时间可以先确认为容量；实际减少加班/外包/新增岗位需求，需要相应安排和记录。用释放时间服务更多客户，须核新增需求与完成，不把同一小时同时全计工资节省和新增收入。\n\n专业复核、休息和成长机会的合理改善可以报告，但不随意给“避免事故”“信任提升”填写金额。\n\n### 成本下降后谁留下收益\n\n同时核价格、数量、质量、供应收费、客户自做及竞争复制。单位成本下降不保证企业总贡献上升，也不证明改善无价值；可能由客户得到更低价，员工得到更少重复，企业得到更多容量或新需求。把对象与口径说明，而不是争抢一个总ROI。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 4,
+                  "score": 0.01150220913107511,
+                  "source_query": "员工同名工时合并，规则又变了，应更正哪些工资期间和记录"
+                },
+                {
+                  "chunk_id": "99136ed7-cf87-4aaa-bad5-da316ede7769",
+                  "chunk_index": 6,
+                  "content": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 计价、工资、模型或流程错误修好后，只处理未来交易，没有找出过去受影响对象 |\n| 可能后果 | 历史多收少付持续、客户或员工权益受损和补偿成本扩大 |\n| 需要核实 | 核验影响起止时间、完整对象范围、逐笔重算、补退及通知结果 |\n| 适用范围 | 批量计算、规则执行、自动决策和重复性业务 |\n| 责任与协作 | 流程负责人／运营管理 |\n| 失效机制 | 反馈与控制失效 |\n| 本轮补充的场景与核验 | 历史补退、通知与对象覆盖率须有关闭证据 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n\n#### 共同服务方法中的具体要求\n\n以下为业务审阅中的场景分析，不代表当前客户已经发生的问题；具体事实与约定仍由本次材料确认。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "4676514a-c101-40cc-9cfe-ea31920d7c8f",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "知识过期、冲突与业务影响更新.md",
+                  "match_snippet": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 计价、工资、模型或流程错误修好后，只处理未来交易，没有找出过去受影响对象 |\n| 可能后果 | 历史多收少付持续、客户或员工权益受损和补偿成本扩大 |\n| 需要核实 | 核验影响起止时间、完整对象范围、逐笔重算、补退及通知结果 |\n| 适用范围 | 批量计算、规则执行、自动决策和重复性业务 |\n| 责任与协作 | 流程负责人／运营管理 |\n| 失效机制 | 反馈与控制失效 |\n| 本轮补充的场景与核验 | 历史补退、通知与对象覆盖率须有关闭证据 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n\n#### 共同服务方法中的具体要求\n\n以下为业务审阅中的场景分析，不代表当前客户已经发生的问题；具体事实与约定仍由本次材料确认。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 5,
+                  "score": 0.011284722222222222,
+                  "source_query": "员工同名工时合并，规则又变了，应更正哪些工资期间和记录"
+                },
+                {
+                  "chunk_id": "7a713885-46bf-45a6-9cbb-dd19d6b3b990",
+                  "chunk_index": 28,
+                  "content": "##### 重复、冲突与合并规则\n\n- 相似标题不等于重复；比较定义、适用范围、证据和操作用途；\n- 同一事实的不同来源可保留，但明确权威和新鲜度；\n- 新旧版本不静默覆盖，保留生效与退役关系；\n- 方法冲突时记录条件和取舍，不强行合并为平均答案；\n- 客户事实与通用框架冲突时，以客户核验事实决定项目，不修改通用框架为客户事实；\n- 合并后必须维护旧ID、链接或迁移关系，避免下游断裂；\n- 删除前检查课程、案例、测试、自动化和外部发布的引用。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "知识权威、适用冲突与版本更正.md",
+                  "match_snippet": "##### 重复、冲突与合并规则\n\n- 相似标题不等于重复；比较定义、适用范围、证据和操作用途；\n- 同一事实的不同来源可保留，但明确权威和新鲜度；\n- 新旧版本不静默覆盖，保留生效与退役关系；\n- 方法冲突时记录条件和取舍，不强行合并为平均答案；\n- 客户事实与通用框架冲突时，以客户核验事实决定项目，不修改通用框架为客户事实；\n- 合并后必须维护旧ID、链接或迁移关系，避免下游断裂；\n- 删除前检查课程、案例、测试、自动化和外部发布的引用。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 6,
+                  "score": 0.011223153483499212,
+                  "source_query": "员工同名工时合并，规则又变了，应更正哪些工资期间和记录"
+                },
+                {
+                  "chunk_id": "a70039db-4380-4b76-b33d-4cdde6f739ca",
+                  "chunk_index": 1944,
+                  "content": "### 归并判断与容易混淆的边界\n\n以下规则说明哪些信息可以合并、哪些差异必须保留；不是用通用词语把不同工作强并。\n\n本节的“本次”沿用原资料形成统一条目、分类与映射时的分析语境。471项问题、788项来源记录、64项行业场景与92条来源说明分别属于原整理口径，不表示本次迁移重新取得了全部原表、逐项复核了外部来源或验证了企业实际发生率。\n\n#### 分类轴冲突\n\n| 说明项 | 完整内容 |\n|---|---|\n| 涉及标准问题 | 全表 |\n| 处理原则 | 不选择旧版任一分类作为唯一真理 |\n| 具体边界 | 主归属按主要业务对象和失效环节；部门、行业、原因、风险和生命周期保留为附加维度，不再并列充当一级分类。 |\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "经营问题辨认、行业差异与跨部门协作.md",
+                  "match_snippet": "### 归并判断与容易混淆的边界\n\n以下规则说明哪些信息可以合并、哪些差异必须保留；不是用通用词语把不同工作强并。\n\n本节的“本次”沿用原资料形成统一条目、分类与映射时的分析语境。471项问题、788项来源记录、64项行业场景与92条来源说明分别属于原整理口径，不表示本次迁移重新取得了全部原表、逐项复核了外部来源或验证了企业实际发生率。\n\n#### 分类轴冲突\n\n| 说明项 | 完整内容 |\n|---|---|\n| 涉及标准问题 | 全表 |\n| 处理原则 | 不选择旧版任一分类作为唯一真理 |\n| 具体边界 | 主归属按主要业务对象和失效环节；部门、行业、原因、风险和生命周期保留为附加维度，不再并列充当一级分类。 |",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 7,
+                  "score": 0.010972222222222222,
+                  "source_query": "员工同名工时合并，规则又变了，应更正哪些工资期间和记录"
+                },
+                {
+                  "chunk_id": "95d5a918-b8c7-4035-b063-8a9f7a1c70fb",
+                  "chunk_index": 2,
+                  "content": "期间关账协调面向本期各项工作是否具备完成条件；付款、冲销、源头主数据更正等另有批准、执行和验收责任。\n\n**可选用的区分问法：**“现在最费时间的是找齐记录、逐项对应、查清差异，还是把已有解释交给相关人确认？您说的核完，指的是哪一步？”\n\n若答案已明确某一步，不必重做前面所有步骤；若多种问题并存，保留对应分支及其交接。\n\n",
+                  "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_base_type": "document",
+                  "knowledge_id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+                  "knowledge_metadata": "",
+                  "knowledge_title": "记录核对与差异调查.md",
+                  "match_snippet": "期间关账协调面向本期各项工作是否具备完成条件；付款、冲销、源头主数据更正等另有批准、执行和验收责任。\n\n**可选用的区分问法：**“现在最费时间的是找齐记录、逐项对应、查清差异，还是把已有解释交给相关人确认？您说的核完，指的是哪一步？”\n\n若答案已明确某一步，不必重做前面所有步骤；若多种问题并存，保留对应分支及其交接。",
+                  "match_type": 0,
+                  "query_type": "hybrid",
+                  "result_index": 8,
+                  "score": 0.01050802139037433,
+                  "source_query": "员工同名工时合并，规则又变了，应更正哪些工资期间和记录"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tool": "read_document",
+        "arguments": {
+          "knowledge_id": "df81cda4-18dc-49e4-aee1-ef85f995492a",
+          "query": "一项可接手的核对结果",
+          "offset": 0,
+          "limit": 20
+        },
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 15,
+          "result": {
+            "content": [
+              {
+                "type": "text",
+                "text": "<document knowledge_id=\"df81cda4-18dc-49e4-aee1-ef85f995492a\" title=\"考勤、薪酬与员工权益材料核对.md\" total_chunks=\"12\" fetched=\"3\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/场景正文/考勤、薪酬与员工权益材料核对.md; source_sha256: f7743dfa0b9fb2d611bb14893805302db4753cf4d841add8001e55352b23b7b0</metadata>\n<query>一项可接手的核对结果</query>\n<chunk chunk_id=\"e5dc6d82-521a-41d8-b9bf-e66712114bea\" chunk_index=\"6\" type=\"text\" role=\"context_before\">\n<content>| 辨认项 | 具体内容 |\n|---|---|\n| 失效机制 | 流程与交接失配 |\n| 补充核验 | 核验用工主体、实际指挥方式及合同约定是否一致 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n\n#### 劳动合同、续签与岗位变动没有及时处理\n\n| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 入离职、调岗、试用转正 |\n| 可能后果 | 权责不清与劳动争议 |\n| 需要核实 | 合同覆盖；到期和变更处理 |\n| 适用范围 | 有雇佣、派遣、承揽或多地用工关系的企业 |\n| 责任与协作 | 人力、财务、用人经理、法务 |</content>\n</chunk>\n<match_snippet>... ## 三、可采用的完整改法 确定性计算处理已确认口径，AI整理差异、证据和员工可理解说明；人事、薪酬与有权者确认待遇。保留原数据与更正原因，敏感个体信息不进入公开团队材料。 一项可接手的核对结果，应写清人员标识与承担主体、期间、原始记录位置、规则版本和参数、原结果与差异、更正依据、待确认事项、接收人及实际发放状态。未知参数留待核，不能用同事或上一期间的数值代填。 按以下关系推进：先核身份与期间，再分别确认工时/计件/休假/人员变动的来源，按有效口径计算，交适当人员处理争议或更正，最后核实际发放及必要申报结果。员工对计算有异议时保留原值、异议与复核结论；修正后只传播必要且获准的结果，并检 ...</match_snippet>\n<chunk chunk_id=\"4f13b156-ed03-4e5c-a61a-4710ae6282e0\" chunk_index=\"7\" type=\"text\" role=\"match\">\n<content>## 三、可采用的完整改法\n\n确定性计算处理已确认口径，AI整理差异、证据和员工可理解说明；人事、薪酬与有权者确认待遇。保留原数据与更正原因，敏感个体信息不进入公开团队材料。\n\n一项可接手的核对结果，应写清人员标识与承担主体、期间、原始记录位置、规则版本和参数、原结果与差异、更正依据、待确认事项、接收人及实际发放状态。未知参数留待核，不能用同事或上一期间的数值代填。\n\n按以下关系推进：先核身份与期间，再分别确认工时/计件/休假/人员变动的来源，按有效口径计算，交适当人员处理争议或更正，最后核实际发放及必要申报结果。员工对计算有异议时保留原值、异议与复核结论；修正后只传播必要且获准的结果，并检查已经形成的工资条、汇总与发放准备是否受到影响。计算已更正、待遇已批准、款项已发和员工确认收到是不同状态。</content>\n</chunk>\n<chunk chunk_id=\"40d0bb6a-1691-43f4-bd75-469736e71f40\" chunk_index=\"8\" type=\"text\" role=\"context_after\">\n<content>计算已更正、待遇已批准、款项已发和员工确认收到是不同状态。\n\n本篇出现的关键人才、薪酬贡献和激励失衡是可能需要转给人力与管理者的经营线索，不用这些群体判断给某位员工直接调薪或扣薪。具体劳动关系、待遇和申报适用规则由相应专业人员核实。\n\n\n### 可以直接交给执行者的工作说明</content>\n</chunk>\n</document>"
+              }
+            ],
+            "structuredContent": {
+              "chunks": [
+                {
+                  "chunk_id": "e5dc6d82-521a-41d8-b9bf-e66712114bea",
+                  "chunk_index": 6,
+                  "chunk_type": "text",
+                  "content": "| 辨认项 | 具体内容 |\n|---|---|\n| 失效机制 | 流程与交接失配 |\n| 补充核验 | 核验用工主体、实际指挥方式及合同约定是否一致 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n\n#### 劳动合同、续签与岗位变动没有及时处理\n\n| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 入离职、调岗、试用转正 |\n| 可能后果 | 权责不清与劳动争议 |\n| 需要核实 | 合同覆盖；到期和变更处理 |\n| 适用范围 | 有雇佣、派遣、承揽或多地用工关系的企业 |\n| 责任与协作 | 人力、财务、用人经理、法务 |\n\n",
+                  "end_at": 1837,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "df81cda4-18dc-49e4-aee1-ef85f995492a",
+                  "parent_chunk_id": "10a3ce9b-59c8-4245-8ea4-b33567b781d7",
+                  "role": "context_before",
+                  "seq": 1,
+                  "start_at": 1568
+                },
+                {
+                  "chunk_id": "4f13b156-ed03-4e5c-a61a-4710ae6282e0",
+                  "chunk_index": 7,
+                  "chunk_type": "text",
+                  "content": "## 三、可采用的完整改法\n\n确定性计算处理已确认口径，AI整理差异、证据和员工可理解说明；人事、薪酬与有权者确认待遇。保留原数据与更正原因，敏感个体信息不进入公开团队材料。\n\n一项可接手的核对结果，应写清人员标识与承担主体、期间、原始记录位置、规则版本和参数、原结果与差异、更正依据、待确认事项、接收人及实际发放状态。未知参数留待核，不能用同事或上一期间的数值代填。\n\n按以下关系推进：先核身份与期间，再分别确认工时/计件/休假/人员变动的来源，按有效口径计算，交适当人员处理争议或更正，最后核实际发放及必要申报结果。员工对计算有异议时保留原值、异议与复核结论；修正后只传播必要且获准的结果，并检查已经形成的工资条、汇总与发放准备是否受到影响。计算已更正、待遇已批准、款项已发和员工确认收到是不同状态。\n\n",
+                  "end_at": 2191,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "df81cda4-18dc-49e4-aee1-ef85f995492a",
+                  "match_snippet": "... ## 三、可采用的完整改法 确定性计算处理已确认口径，AI整理差异、证据和员工可理解说明；人事、薪酬与有权者确认待遇。保留原数据与更正原因，敏感个体信息不进入公开团队材料。 一项可接手的核对结果，应写清人员标识与承担主体、期间、原始记录位置、规则版本和参数、原结果与差异、更正依据、待确认事项、接收人及实际发放状态。未知参数留待核，不能用同事或上一期间的数值代填。 按以下关系推进：先核身份与期间，再分别确认工时/计件/休假/人员变动的来源，按有效口径计算，交适当人员处理争议或更正，最后核实际发放及必要申报结果。员工对计算有异议时保留原值、异议与复核结论；修正后只传播必要且获准的结果，并检 ...",
+                  "parent_chunk_id": "10a3ce9b-59c8-4245-8ea4-b33567b781d7",
+                  "role": "match",
+                  "seq": 2,
+                  "start_at": 1837
+                },
+                {
+                  "chunk_id": "40d0bb6a-1691-43f4-bd75-469736e71f40",
+                  "chunk_index": 8,
+                  "chunk_type": "text",
+                  "content": "计算已更正、待遇已批准、款项已发和员工确认收到是不同状态。\n\n本篇出现的关键人才、薪酬贡献和激励失衡是可能需要转给人力与管理者的经营线索，不用这些群体判断给某位员工直接调薪或扣薪。具体劳动关系、待遇和申报适用规则由相应专业人员核实。\n\n\n### 可以直接交给执行者的工作说明\n\n",
+                  "end_at": 2299,
+                  "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                  "knowledge_id": "df81cda4-18dc-49e4-aee1-ef85f995492a",
+                  "parent_chunk_id": "10a3ce9b-59c8-4245-8ea4-b33567b781d7",
+                  "role": "context_after",
+                  "seq": 3,
+                  "start_at": 2160
+                }
+              ],
+              "display_type": "knowledge_chunks_list",
+              "document": {
+                "id": "df81cda4-18dc-49e4-aee1-ef85f995492a",
+                "title": "考勤、薪酬与员工权益材料核对.md",
+                "file_name": "考勤、薪酬与员工权益材料核对.md",
+                "file_type": "md",
+                "parse_status": "completed",
+                "created_at": "2026-09-29T07:36:56-04:00",
+                "updated_at": "2026-09-29T07:37:08-04:00"
+              },
+              "fetched_chunks": 3,
+              "knowledge_base": {
+                "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+                "name": "zhishiku-native-pilot-v1"
+              },
+              "knowledge_id": "df81cda4-18dc-49e4-aee1-ef85f995492a",
+              "knowledge_title": "考勤、薪酬与员工权益材料核对.md",
+              "match_count": 1,
+              "query": "一项可接手的核对结果",
+              "total_chunks": 12,
+              "truncated": false
+            }
+          }
+        }
+      }
+    ],
+    "results": [
+      {
+        "title": "费用报销、垫款与政策例外预审.md",
+        "query": "报销已经批准但员工没有收到钱，预借款和重复提交怎么核",
+        "title_in_top8": true,
+        "returned_titles": [
+          "费用报销、垫款与政策例外预审.md",
+          "费用报销、垫款与政策例外预审.md",
+          "采购收货、发票与付款条件预审.md",
+          "应收跟进、争议处理与到账确认.md",
+          "应收跟进、争议处理与到账确认.md",
+          "采购收货、发票与付款条件预审.md",
+          "采购收货、发票与付款条件预审.md",
+          "考勤、薪酬与员工权益材料核对.md"
+        ],
+        "read_marker": "付款是否失败",
+        "marker_found": true,
+        "returned_chunks": 3,
+        "read_scope": "Matched chunks plus native context only; not full parsed body."
+      },
+      {
+        "title": "采购收货、发票与付款条件预审.md",
+        "query": "采购分批收货还在待检，收到整张发票能付多少",
+        "title_in_top8": true,
+        "returned_titles": [
+          "采购收货、发票与付款条件预审.md",
+          "采购收货、发票与付款条件预审.md",
+          "采购收货、发票与付款条件预审.md",
+          "采购收货、发票与付款条件预审.md",
+          "记录核对与差异调查.md",
+          "应收跟进、争议处理与到账确认.md",
+          "应收跟进、争议处理与到账确认.md"
+        ],
+        "read_marker": "同一已接受数量",
+        "marker_found": true,
+        "returned_chunks": 3,
+        "read_scope": "Matched chunks plus native context only; not full parsed body."
+      },
+      {
+        "title": "采购支出异常与控制线索核查.md",
+        "query": "同一天同供应商几笔小额采购，怎么判断拆单还是正常维修",
+        "title_in_top8": true,
+        "returned_titles": [
+          "采购支出异常与控制线索核查.md",
+          "经营问题辨认、行业差异与跨部门协作.md",
+          "经营问题辨认、行业差异与跨部门协作.md",
+          "经营问题辨认、行业差异与跨部门协作.md",
+          "采购收货、发票与付款条件预审.md",
+          "经营问题辨认、行业差异与跨部门协作.md",
+          "经营问题辨认、行业差异与跨部门协作.md",
+          "经营问题辨认、行业差异与跨部门协作.md"
+        ],
+        "read_marker": "正常原因已解释",
+        "marker_found": true,
+        "returned_chunks": 3,
+        "read_scope": "Matched chunks plus native context only; not full parsed body."
+      },
+      {
+        "title": "应收跟进、争议处理与到账确认.md",
+        "query": "客户发付款截图但本方没确认到账，还有部分争议应该怎么跟进",
+        "title_in_top8": true,
+        "returned_titles": [
+          "应收跟进、争议处理与到账确认.md",
+          "应收跟进、争议处理与到账确认.md",
+          "应收跟进、争议处理与到账确认.md",
+          "应收跟进、争议处理与到账确认.md",
+          "应收跟进、争议处理与到账确认.md"
+        ],
+        "read_marker": "明确规则能处理的先用规则",
+        "marker_found": true,
+        "returned_chunks": 3,
+        "read_scope": "Matched chunks plus native context only; not full parsed body."
+      },
+      {
+        "title": "门店闭店、现金与未完事项交接.md",
+        "query": "闭店现金和销售额对不上，有备用金找零和次日渠道结算怎么交接",
+        "title_in_top8": true,
+        "returned_titles": [
+          "门店闭店、现金与未完事项交接.md",
+          "门店闭店、现金与未完事项交接.md",
+          "记录核对与差异调查.md",
+          "应收跟进、争议处理与到账确认.md",
+          "经营问题辨认、行业差异与跨部门协作.md",
+          "应收跟进、争议处理与到账确认.md",
+          "经营问题辨认、行业差异与跨部门协作.md",
+          "经营问题辨认、行业差异与跨部门协作.md"
+        ],
+        "read_marker": "不能再扣一次找零",
+        "marker_found": true,
+        "returned_chunks": 3,
+        "read_scope": "Matched chunks plus native context only; not full parsed body."
+      },
+      {
+        "title": "考勤、薪酬与员工权益材料核对.md",
+        "query": "员工同名工时合并，规则又变了，应更正哪些工资期间和记录",
+        "title_in_top8": true,
+        "returned_titles": [
+          "考勤、薪酬与员工权益材料核对.md",
+          "期间关账协调.md",
+          "记录核对与差异调查.md",
+          "改进价值、总负担与收益归属核验.md",
+          "知识过期、冲突与业务影响更新.md",
+          "知识权威、适用冲突与版本更正.md",
+          "经营问题辨认、行业差异与跨部门协作.md",
+          "记录核对与差异调查.md"
+        ],
+        "read_marker": "人员标识与承担主体",
+        "marker_found": true,
+        "returned_chunks": 3,
+        "read_scope": "Matched chunks plus native context only; not full parsed body."
+      }
+    ],
+    "summary": {
+      "calls": 13,
+      "queries": 6,
+      "title_in_top8": 6,
+      "updated_markers_read": 6,
+      "scope": "Post-ingestion targeted checks; no blind trial, whole-corpus accuracy or tag benefit."
+    }
+  }
+}

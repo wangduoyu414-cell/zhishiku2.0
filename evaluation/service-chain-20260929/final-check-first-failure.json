@@ -1,0 +1,59 @@
+{
+  "command": "First one-off final reconciliation Python check",
+  "exit_code": 1,
+  "reason": "Local Markdown link checker mistakenly treated supported :line suffix as part of the filename.",
+  "reported_broken_links": [
+    "/Users/zj/Downloads/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/校验与范围说明.md:89",
+    "/Users/zj/Downloads/剩余109张场景卡_完整正文与本轮校验/01_编校与检查说明.md:25",
+    "/Users/code/zhishiku2.0/WeKnora/internal/mcpserver/tools_retrieve.go:31",
+    "/Users/code/zhishiku2.0/WeKnora/internal/agent/tools/read_document.go:295",
+    "/Users/code/zhishiku2.0/WeKnora/internal/agent/tools/read_document.go:401",
+    "/Users/code/zhishiku2.0/WeKnora/internal/application/repository/knowledge.go:1112",
+    "/Users/code/zhishiku2.0/WeKnora/internal/mcpserver/scope.go:15"
+  ],
+  "fresh_evidence": [
+    {
+      "target": "/Users/zj/Downloads/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/校验与范围说明.md:89",
+      "underlying_file_exists": true,
+      "line": 89,
+      "actual_lines": 99
+    },
+    {
+      "target": "/Users/zj/Downloads/剩余109张场景卡_完整正文与本轮校验/01_编校与检查说明.md:25",
+      "underlying_file_exists": true,
+      "line": 25,
+      "actual_lines": 62
+    },
+    {
+      "target": "/Users/code/zhishiku2.0/WeKnora/internal/mcpserver/tools_retrieve.go:31",
+      "underlying_file_exists": true,
+      "line": 31,
+      "actual_lines": 385
+    },
+    {
+      "target": "/Users/code/zhishiku2.0/WeKnora/internal/agent/tools/read_document.go:295",
+      "underlying_file_exists": true,
+      "line": 295,
+      "actual_lines": 649
+    },
+    {
+      "target": "/Users/code/zhishiku2.0/WeKnora/internal/agent/tools/read_document.go:401",
+      "underlying_file_exists": true,
+      "line": 401,
+      "actual_lines": 649
+    },
+    {
+      "target": "/Users/code/zhishiku2.0/WeKnora/internal/application/repository/knowledge.go:1112",
+      "underlying_file_exists": true,
+      "line": 1112,
+      "actual_lines": 1130
+    },
+    {
+      "target": "/Users/code/zhishiku2.0/WeKnora/internal/mcpserver/scope.go:15",
+      "underlying_file_exists": true,
+      "line": 15,
+      "actual_lines": 222
+    }
+  ],
+  "scope": "Failure of the checker; underlying files and referenced lines exist. No source or product change; correct validator parsing before rerun."
+}

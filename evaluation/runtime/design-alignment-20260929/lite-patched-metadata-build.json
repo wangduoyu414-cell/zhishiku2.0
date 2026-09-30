@@ -1,0 +1,14 @@
+{
+  "command": [
+    "make",
+    "build-lite"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 15.81992225,
+  "GOFLAGS": "-buildvcs=false",
+  "GITHUB_SHA": "33c0333ec9474a6d090bab346e1d631a842bafaf",
+  "patch_sha256": "9f9b0f01554e4b4470e57344719b700aef30532c1eee157ca7ed21bd12260475",
+  "binary_sha256": "85a9dcdf83ba014a5370a07a2f161f80060478a4a92e99b0f0dd53fafa4d366e",
+  "metadata_check": "correct upstream base, no inherited outer-repository VCS identity",
+  "reason": "First patched compilation passed but embedded outer repo identity; rebuilt without source changes."
+}

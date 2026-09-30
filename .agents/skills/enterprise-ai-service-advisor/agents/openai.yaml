@@ -1,0 +1,4 @@
+interface:
+  display_name: "企业 AI 服务事项辅助"
+  short_description: "结合知识与客户材料完成诊断、方案、培训、交付及有依据的局部修订"
+  default_prompt: "使用 $enterprise-ai-service-advisor 处理本次服务任务，按当前材料形成实际成果，需要时再取知识依据。"

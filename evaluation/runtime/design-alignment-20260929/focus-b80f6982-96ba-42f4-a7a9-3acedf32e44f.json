@@ -1,0 +1,81 @@
+{
+  "args": {
+    "knowledge_id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+    "query": "评分维度",
+    "offset": 0,
+    "limit": 20
+  },
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "<document knowledge_id=\"b80f6982-96ba-42f4-a7a9-3acedf32e44f\" title=\"培训评价、岗位迁移与经理支持.md\" total_chunks=\"36\" fetched=\"3\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md; source_sha256: 14af2e1d41ba83aac7df02aec0ab02f4a12d2a43f5fe50dc299c66e12c08664c</metadata>\n<query>评分维度</query>\n<chunk chunk_id=\"b4f51a95-f95e-4636-99ea-079a30f9b61d\" chunk_index=\"8\" type=\"text\" role=\"context_before\">\n<content>| 风险 | 1—5，反向 | 数据、专业、外部动作、合规和安全后果。 |\n| 迁移潜力 | 1—5 | 能否从一个案例迁移到邻近任务。 |\n\n**编排与使用说明：**上面一张评价产物质量，另一张帮助选择训练候选；都不是本项目的总体知识质量分，也不与S/C/W或项目组合的证据剖面合算。F稿未给出18.2的统一总分公式或统一合格线，不能新增“平均4分可上线”等规则。缺项标为未知，不自动填最低或中间分。\n\n六维量表安全权重15%也不意味着越权或关键事实错误可以由其他高分抵消。该限制来自已保留的服务验证与关键错误检查，不是本次声称F稿已经给出某个新阈值。独立评价时保留允许使用的知识与工具，但不得把答案提前作为可检索材料；正常专业转交与没有独立完成目标中的必要判断应分别记录。</content>\n</chunk>\n<match_snippet>... 独立评价时保留允许使用的知识与工具，但不得把答案提前作为可检索材料；正常专业转交与没有独立完成目标中的必要判断应分别记录。 公开评分维度、关键错误类型与允许资源，不等于把本题正确金额、结论和参考改写一并发给学员。含答案的评分细则与讲师参考材料在收齐独立作答后公布，提前核共享目录、投屏与检索范围。若本篇整份练习和答案已交给学员，原题只用于练习反馈；另换等价新材料取得独立能力证据，不能追认原作品。 ...</match_snippet>\n<chunk chunk_id=\"ee4ceedb-6693-4c66-a38c-d985124ecc37\" chunk_index=\"9\" type=\"text\" role=\"match\">\n<content>独立评价时保留允许使用的知识与工具，但不得把答案提前作为可检索材料；正常专业转交与没有独立完成目标中的必要判断应分别记录。\n\n公开评分维度、关键错误类型与允许资源，不等于把本题正确金额、结论和参考改写一并发给学员。含答案的评分细则与讲师参考材料在收齐独立作答后公布，提前核共享目录、投屏与检索范围。若本篇整份练习和答案已交给学员，原题只用于练习反馈；另换等价新材料取得独立能力证据，不能追认原作品。</content>\n</chunk>\n<chunk chunk_id=\"b91974e8-f421-4ba4-bfab-278a3d71fc6c\" chunk_index=\"10\" type=\"text\" role=\"context_after\">\n<content>## 三、完整项目的生命周期和经理动作\n\n### 阶段任务与交付物\n\n| 阶段 | 关键动作 | 交付 |\n|---|---|---|\n| T-21～T-14 诊断 | 访谈、任务清单、组织成熟度、角色、风险、工具、基线。 | 项目章程、任务库存、六维画像。 |\n| T-13～T-7 设计 | 场景组合、四层内容、形式、输出三件套、量表、议程。 | 课程蓝图、案例卡、单元设计。 |\n| T-6～T-1 验证 | 小样试跑、账户权限、数据、网络、讲师彩排、录屏和备份。 | 就绪清单、缺陷清单、最终演示包。 |\n| Day 0 训战 | 看拆做变评迁；现场产物、反馈、风险压力测试和迁移承诺。 | 合格产物、评分、改进记录。 |</content>\n</chunk>\n</document>"
+      }
+    ],
+    "structuredContent": {
+      "chunks": [
+        {
+          "chunk_id": "b4f51a95-f95e-4636-99ea-079a30f9b61d",
+          "chunk_index": 8,
+          "chunk_type": "text",
+          "content": "| 风险 | 1—5，反向 | 数据、专业、外部动作、合规和安全后果。 |\n| 迁移潜力 | 1—5 | 能否从一个案例迁移到邻近任务。 |\n\n**编排与使用说明：**上面一张评价产物质量，另一张帮助选择训练候选；都不是本项目的总体知识质量分，也不与S/C/W或项目组合的证据剖面合算。F稿未给出18.2的统一总分公式或统一合格线，不能新增“平均4分可上线”等规则。缺项标为未知，不自动填最低或中间分。\n\n六维量表安全权重15%也不意味着越权或关键事实错误可以由其他高分抵消。该限制来自已保留的服务验证与关键错误检查，不是本次声称F稿已经给出某个新阈值。独立评价时保留允许使用的知识与工具，但不得把答案提前作为可检索材料；正常专业转交与没有独立完成目标中的必要判断应分别记录。\n\n",
+          "end_at": 2315,
+          "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+          "parent_chunk_id": "46050cbf-fec2-404a-b5fb-6089e396d639",
+          "role": "context_before",
+          "seq": 1,
+          "start_at": 1975
+        },
+        {
+          "chunk_id": "ee4ceedb-6693-4c66-a38c-d985124ecc37",
+          "chunk_index": 9,
+          "chunk_type": "text",
+          "content": "独立评价时保留允许使用的知识与工具，但不得把答案提前作为可检索材料；正常专业转交与没有独立完成目标中的必要判断应分别记录。\n\n公开评分维度、关键错误类型与允许资源，不等于把本题正确金额、结论和参考改写一并发给学员。含答案的评分细则与讲师参考材料在收齐独立作答后公布，提前核共享目录、投屏与检索范围。若本篇整份练习和答案已交给学员，原题只用于练习反馈；另换等价新材料取得独立能力证据，不能追认原作品。\n\n",
+          "end_at": 2453,
+          "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+          "match_snippet": "... 独立评价时保留允许使用的知识与工具，但不得把答案提前作为可检索材料；正常专业转交与没有独立完成目标中的必要判断应分别记录。 公开评分维度、关键错误类型与允许资源，不等于把本题正确金额、结论和参考改写一并发给学员。含答案的评分细则与讲师参考材料在收齐独立作答后公布，提前核共享目录、投屏与检索范围。若本篇整份练习和答案已交给学员，原题只用于练习反馈；另换等价新材料取得独立能力证据，不能追认原作品。 ...",
+          "parent_chunk_id": "46050cbf-fec2-404a-b5fb-6089e396d639",
+          "role": "match",
+          "seq": 2,
+          "start_at": 2252
+        },
+        {
+          "chunk_id": "b91974e8-f421-4ba4-bfab-278a3d71fc6c",
+          "chunk_index": 10,
+          "chunk_type": "text",
+          "content": "## 三、完整项目的生命周期和经理动作\n\n### 阶段任务与交付物\n\n| 阶段 | 关键动作 | 交付 |\n|---|---|---|\n| T-21～T-14 诊断 | 访谈、任务清单、组织成熟度、角色、风险、工具、基线。 | 项目章程、任务库存、六维画像。 |\n| T-13～T-7 设计 | 场景组合、四层内容、形式、输出三件套、量表、议程。 | 课程蓝图、案例卡、单元设计。 |\n| T-6～T-1 验证 | 小样试跑、账户权限、数据、网络、讲师彩排、录屏和备份。 | 就绪清单、缺陷清单、最终演示包。 |\n| Day 0 训战 | 看拆做变评迁；现场产物、反馈、风险压力测试和迁移承诺。 | 合格产物、评分、改进记录。 |\n",
+          "end_at": 2769,
+          "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+          "parent_chunk_id": "be86b015-eb0d-4ac1-a681-c72f5943ad10",
+          "role": "context_after",
+          "seq": 3,
+          "start_at": 2453
+        }
+      ],
+      "display_type": "knowledge_chunks_list",
+      "document": {
+        "id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+        "title": "培训评价、岗位迁移与经理支持.md",
+        "file_name": "培训评价、岗位迁移与经理支持.md",
+        "file_type": "md",
+        "parse_status": "completed",
+        "created_at": "2026-09-29T01:22:40-04:00",
+        "updated_at": "2026-09-29T01:23:12-04:00"
+      },
+      "fetched_chunks": 3,
+      "knowledge_base": {
+        "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "name": "zhishiku-native-pilot-v1"
+      },
+      "knowledge_id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+      "knowledge_title": "培训评价、岗位迁移与经理支持.md",
+      "match_count": 1,
+      "query": "评分维度",
+      "total_chunks": 36,
+      "truncated": false
+    }
+  }
+}

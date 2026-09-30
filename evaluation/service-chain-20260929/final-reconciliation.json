@@ -1,0 +1,147 @@
+{
+  "pass": true,
+  "scope": "Final reconciliation of this six-document batch and one synthetic business task; not whole-project completion.",
+  "verification_command": "python3 (one-off final reconciliation with supported local :line links, 2026-09-29)",
+  "review_status_counts": {
+    "full_text_reviewed_with_changes": 60,
+    "full_text_reviewed_no_change": 16,
+    "pending_full_text_review": 165,
+    "full_text_reviewed_unchanged": 5
+  },
+  "reviewed_total": 81,
+  "remaining_full_text_reviews": 165,
+  "native_current_documents": 42,
+  "native_archived_versions": 2,
+  "new_current_documents": 6,
+  "current_documents_match_review_snapshot_download": 42,
+  "skills_unchanged_since_trial_start": 22,
+  "prior_modified_skill_candidates_still_unchanged": 3,
+  "business_result": "PASS",
+  "business_answer_sha256": "b7c3efc926330029c13942afc007605688da9690bfed6503ffb8d241221af814",
+  "business_mcp_calls": 12,
+  "business_read_documents": 5,
+  "behavior_runs_registered": 20,
+  "historical_run_results_preserved": 19,
+  "local_links_checked": 42,
+  "line_links_checked": 7,
+  "broken_links": [],
+  "runtime_identity": {
+    "checked_epoch": 1790663694.7014668,
+    "http_statuses": {
+      "/health": 200,
+      "/": 200
+    },
+    "binary_sha256": "85a9dcdf83ba014a5370a07a2f161f80060478a4a92e99b0f0dd53fafa4d366e",
+    "pid": 68155,
+    "listen": "127.0.0.1:18080",
+    "binary_changed_this_batch": false,
+    "restart_this_batch": false,
+    "upstream_commit": "33c0333ec9474a6d090bab346e1d631a842bafaf",
+    "upstream_clean": true
+  },
+  "root_status_counts": {
+    " M": 1,
+    " D": 153,
+    "??": 9
+  },
+  "evidence_files": [
+    {
+      "path": "evaluation/service-chain-20260929/candidate.json",
+      "sha256": "a4cf3af324f779944127536bd9b3e3eeae5474c2f78ff4ebe363d33a62cde939"
+    },
+    {
+      "path": "evaluation/service-chain-20260929/content-checks.json",
+      "sha256": "c0588b13168d1e1c15a73b90468e385b8bfe6346c92a2f5b451d4feac92ef775"
+    },
+    {
+      "path": "evaluation/service-chain-20260929/review-evidence.json",
+      "sha256": "0ebafeaaf90f6a9ac6b81f41ee3b3917b828ab175549e8ccefa817359666354f"
+    },
+    {
+      "path": "evaluation/service-chain-20260929/migration-check.json",
+      "sha256": "20d85c4f1eba57b4d661a23f1136a0410c687ba8e9d8acb37f3a532a55340403"
+    },
+    {
+      "path": "knowledge-source/review-register.json",
+      "sha256": "05cfdd6843a76b4e4cd9d755c94d1527a21dfd647557c63153ee498a5349f066"
+    },
+    {
+      "path": "evaluation/corpora/native-42-20260929/manifest.json",
+      "sha256": "e63ca17fa9c4e31ae12a1bcb9ed1213d251e6dd7ae8237f78cf099232f69f76a"
+    },
+    {
+      "path": "evaluation/runtime/service-chain-20260929/ready-and-preservation.json",
+      "sha256": "c5724cc1dcd9e6f81b0819ab396b923d790ba1831cd54f3748b3bcdd3fe49e39"
+    },
+    {
+      "path": "evaluation/runtime/service-chain-20260929/native-checks.json",
+      "sha256": "ffc6e76d88d246633c0b4982bc0bc3921bf11dea5a8f08c14d1fc2a6c250d559"
+    },
+    {
+      "path": "evaluation/runtime/service-chain-20260929/runtime-health.json",
+      "sha256": "5d8793fd907f22624ec593bcbc0700c69badf40ff41f08016e18346ee09a9093"
+    },
+    {
+      "path": "evaluation/service-chain-20260929/owner-business-evidence-check.json",
+      "sha256": "a311befa13306605fedfdef8b7a252d767e521cd70b7590ae114d25343bc684c"
+    },
+    {
+      "path": "evaluation/service-chain-20260929/owner-business-grade.json",
+      "sha256": "c5e700871d8a014453d2e316df7b569765c4c27689986bcb44060e78e185f387"
+    },
+    {
+      "path": "evaluation/service-chain-20260929/behavior-service/artifact-sha256.json",
+      "sha256": "ef746b65110b8d859650cadf430bc3228f51f5a4ad2203b15a4c3b7bf192e03c"
+    },
+    {
+      "path": "evaluation/service-chain-20260929/skill-files-at-trial-start.json",
+      "sha256": "ff078e8ed5bb1fa33e6d144eddd008d615d319ff3a0ca3f22c27dab92aeddcc7"
+    },
+    {
+      "path": "evaluation/service-chain-20260929/final-check-first-failure.json",
+      "sha256": "390c127183e6da62e968ae24737d39b6b114895f61f990a5fc396ec7837f22f6"
+    },
+    {
+      "path": "evaluation/run-index.json",
+      "sha256": "aa6e567af4b5384042632fa6b246a91cc8c7506c60f0d111a70ae463e3791d41"
+    }
+  ],
+  "updated_documents": [
+    {
+      "path": "analysis/content-batch-08.md",
+      "sha256": "098ff9bfed96896b00e2b31562da5c6b0fef6b081e211f621ccd1125cdbfb982"
+    },
+    {
+      "path": "analysis/WeKnora服务业务链审校与原生验收_20260929.md",
+      "sha256": "4e23df34089ee9c2de1d55fdd21118f359ec7e3c4932facc0a0065ff340c7263"
+    },
+    {
+      "path": "analysis/实施进度.md",
+      "sha256": "d719aad57d488905425ac8333cde77c92c4b772dc08b3595a6fe547bf9da35b1"
+    },
+    {
+      "path": "analysis/WeKnora日常使用说明.md",
+      "sha256": "e719668965444b5ba492a90208c33ff40f0d67fe1f059b2e64f571af9f90c030"
+    },
+    {
+      "path": "analysis/WeKnora本机运行准备.md",
+      "sha256": "a07bdef676cb56e5bf155da4f0bfc8619217022e4f6c5f7eecec87f914324f46"
+    },
+    {
+      "path": "analysis/WeKnora下一步完整执行计划与目标校验_20260922.md",
+      "sha256": "39fc0525e1d7c5523040691ab62f8013e1134f8620e121bb23d7ecf1983084c8"
+    }
+  ],
+  "resolved_process_failures": [
+    "Author usage-record generation command failed before execution due input-encoding SyntaxError; filesystem reconciled and apply_patch completed record.",
+    "Owner report patch rejected due an unmatched final context line; re-read exact current lines, removed unrelated hunk and applied corrected patch.",
+    "First final-link check failed by treating supported :line suffix as filename; fresh file/line evidence retained, validator corrected and rerun."
+  ],
+  "limitations": [
+    "165 documents still await full-text review; historical source gaps remain.",
+    "Targeted search checks and one synthetic task do not establish whole-corpus accuracy, label uplift or real outcomes.",
+    "Raw MCP events are author-retained responses checked by Owner, not independent complete host audit.",
+    "Five business documents partially read; image consumption and WorkBuddy remain insufficiently tested.",
+    "Existing Lite memory-progress and runtime model identity limitations remain; no broader runtime validation claimed."
+  ]
+}

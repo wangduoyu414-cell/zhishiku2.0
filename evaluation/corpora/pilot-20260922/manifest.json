@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "source_path": "knowledge-source/current/场景正文/记录核对与差异调查.md",
+      "snapshot_path": "evaluation/corpora/pilot-20260922/场景正文/记录核对与差异调查.md",
+      "sha256": "75a41909f5d79403c4d139c3244c5fb51e49844c7a67db1c09e12c76e345bdb4",
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "reviewed_for_current_reference"
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/期间关账协调.md",
+      "snapshot_path": "evaluation/corpora/pilot-20260922/场景正文/期间关账协调.md",
+      "sha256": "580785279b3acd2a18ed17f37b1f8b9aef784dafbe3975cc5a95c03a381c164f",
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "reviewed_for_current_reference"
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/客户问题澄清与条件化参考.md",
+      "snapshot_path": "evaluation/corpora/pilot-20260922/框架正文/客户问题澄清与条件化参考.md",
+      "sha256": "911e37375f059b89f4808729fa73eeedc7c5baedd609031a279c2283412f6282",
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_rule"
+    }
+  ],
+  "scope": "Fixed reviewed source snapshots for full-material E0; no rubric or expected answer included."
+}

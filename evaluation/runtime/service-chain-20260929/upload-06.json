@@ -1,0 +1,57 @@
+{
+  "source_path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+  "snapshot_path": "evaluation/corpora/native-42-20260929/candidate-6/场景正文/服务终止、客户接管与剩余责任移交.md",
+  "sha256": "897983af7ab1d5b631fa982a9d4b2ddaa853864bdcbf62008b909065565800c7",
+  "bytes": 29131,
+  "review_status": "full_text_reviewed_with_changes",
+  "use_status": "qualified_with_unresolved_source_or_rule",
+  "existing_discovery_lines": [],
+  "upload_http_status": 200,
+  "upload_response": {
+    "data": {
+      "id": "f5fa2f36-c9b6-4f42-b8c1-8b1529efc46f",
+      "tenant_id": 1,
+      "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "tags": null,
+      "type": "file",
+      "title": "服务终止、客户接管与剩余责任移交.md",
+      "description": "",
+      "source": "",
+      "channel": "api",
+      "parse_status": "pending",
+      "pending_subtasks_count": 0,
+      "summary_status": "none",
+      "enable_status": "disabled",
+      "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+      "file_name": "服务终止、客户接管与剩余责任移交.md",
+      "folder_path": "",
+      "file_type": "md",
+      "file_size": 29131,
+      "file_hash": "beb24c5a822101289c4bcf95ad12ad8a",
+      "file_path": "resource://KB4rzxgm2dWC3SqfumEQUw",
+      "storage_size": 0,
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+        "source_sha256": "897983af7ab1d5b631fa982a9d4b2ddaa853864bdcbf62008b909065565800c7"
+      },
+      "custom_metadata": {},
+      "last_faq_import_result": null,
+      "created_at": "2026-09-29T02:30:06.406251-04:00",
+      "updated_at": "2026-09-29T02:30:06.406252-04:00",
+      "processed_at": null,
+      "error_message": "",
+      "deleted_at": null,
+      "knowledge_base_name": ""
+    },
+    "success": true
+  }
+}

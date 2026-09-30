@@ -1,0 +1,526 @@
+{
+  "batch": 24,
+  "status": "CONTENT_REVIEWED_REGISTER_UPDATED",
+  "scope": "Six entity change, business exit, IP, rights usage, renewal and grant application articles.",
+  "files": [
+    {
+      "path": "knowledge-source/current/场景正文/企业设立、主体变更与开业迁址协作.md",
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/企业设立、主体变更与开业迁址协作.md",
+      "before_sha256": "2ad8416127fd733401db82edc2f824d35baaaaa657e33647ae6dabeb81341c54",
+      "before_lines": 128,
+      "edits": [
+        {
+          "old": "# 企业设立、主体变更与开业迁址协作\n",
+          "new": "# 企业设立、主体变更与开业迁址协作\n\n常见任务或说法：公司改名还是新公司接业务；搬家后旧址许可证能否沿用；客户收到改收款账户邮件；多系统名称不同。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "reason": "编写历史留记录，正文保留合成身份和适用限制。",
+          "kind": "editorial"
+        },
+        {
+          "old": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 网络、资产、租约、客户通知和人员安排脱节 |\n| 可能后果 | 停工、尾租和服务中断 |\n| 需要核实 | 开闭点依赖清单及遗留费用 |\n| 适用范围 | 有办公场所和行政资源的企业 |\n| 责任与协作 | 行政／综合管理／支持部门；行政、设施、资产、财务、信息技术；股东、负责人、法务、人力、财务、信息技术 |\n| 失效机制 | 流程与交接失配 |\n| 责任与协作 | 行政／综合管理／支持部门 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n| 表现或触发 | 扩张、缩编或地址变化 |\n| 可能后果 | 网络、证照、收发货和客户接待中断 |\n| 需要核实 | 搬迁缺项；停工停业时间 |\n| 适用范围 | 有办公场所、设备、车辆或后勤服务的企业 |\n| 责任与协作 | 行政、设施、资产、财务、信息技术 |\n| 表现或触发 | 新公司、新门店或新事业部启动 |\n| 可能后果 | 能注册却不能正常营业与收款 |\n| 需要核实 | 开业前置条件；补办与延期开业 |\n| 适用范围 | 企业创立、扩张、迁移、重组、传承或退出时 |\n| 责任与协作 | 股东、负责人、法务、人力、财务、信息技术 |\n| 证据性质 | 分析推导；外部资料支持领域或机制，非逐条发生率 |\n",
+          "new": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 网络、资产、租约、客户通知和人员安排脱节 |\n| 可能后果 | 停工、尾租和服务中断 |\n| 需要核实 | 开闭点依赖清单及遗留费用 |\n| 适用范围 | 有办公场所和行政资源的企业 |\n| 责任与协作 | 行政／综合管理／支持部门；行政、设施、资产、财务、信息技术；股东、负责人、法务、人力、财务、信息技术 |\n| 失效机制 | 流程与交接失配 |\n| 责任与协作 | 行政／综合管理／支持部门 |\n| 表现或触发 | 扩张、缩编或地址变化 |\n| 可能后果 | 网络、证照、收发货和客户接待中断 |\n| 需要核实 | 搬迁缺项；停工停业时间 |\n| 适用范围 | 有办公场所、设备、车辆或后勤服务的企业 |\n| 责任与协作 | 行政、设施、资产、财务、信息技术 |\n| 表现或触发 | 新公司、新门店或新事业部启动 |\n| 可能后果 | 能注册却不能正常营业与收款 |\n| 需要核实 | 开业前置条件；补办与延期开业 |\n| 适用范围 | 企业创立、扩张、迁移、重组、传承或退出时 |\n| 责任与协作 | 股东、负责人、法务、人力、财务、信息技术 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n",
+          "occurrences": 1,
+          "reason": "原业务表格行及顺序全保留；泛泛来源支持说法留精确记录，保留分析与未核状态。",
+          "kind": "evidence_status_cleanup"
+        },
+        {
+          "old": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 办事、许可或多地手续的材料与等待约束未提前核实 |\n| 可能后果 | 项目延期、反复补件和非生产性成本 |\n| 需要核实 | 外部手续关键路径及实际办理偏差 |\n| 适用范围 | 有对应业务或风险暴露的企业；具体触发、适用与核验条件直接列在本项中 |\n| 责任与协作 | 经营层／风险管理／各业务负责人 |\n| 失效机制 | 外部依赖与环境约束 |\n| 适用范围 | 通用 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n| 证据性质 | 分析推导；外部资料支持领域或机制，非逐条发生率 |\n",
+          "new": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 办事、许可或多地手续的材料与等待约束未提前核实 |\n| 可能后果 | 项目延期、反复补件和非生产性成本 |\n| 需要核实 | 外部手续关键路径及实际办理偏差 |\n| 适用范围 | 有对应业务或风险暴露的企业；具体触发、适用与核验条件直接列在本项中 |\n| 责任与协作 | 经营层／风险管理／各业务负责人 |\n| 失效机制 | 外部依赖与环境约束 |\n| 适用范围 | 通用 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n",
+          "occurrences": 1,
+          "reason": "原业务表格行及顺序全保留；泛泛来源支持说法留精确记录，保留分析与未核状态。",
+          "kind": "evidence_status_cleanup"
+        },
+        {
+          "old": "分别核合同、债权和许可。",
+          "new": "先核实际主体标识、变更证明、生效范围和承接安排，区分同一主体更名与新主体承接，再分别核合同、债权、债务及许可。不能只因品牌、人员或办公地相同就认定主体未变。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "转专业核适用，不自行宣布可营业。",
+          "new": "将实际场所、活动和迁移时点对到现有资格范围，转专业核适用、需办事项和过渡条件，不自行宣布可营业。地址字段改完不证明场地、许可与现场条件都已满足。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "通过可靠授权渠道确认，防止仅据一封邮件改收款方。",
+          "new": "通过已有可靠授权渠道核提出者、主体、账户、适用合同及生效时点，防止仅据一封邮件改收款方。确认后的新资料用于相应业务，历史付款与凭据保留原样；准备更新不等于银行或客户已经接受。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "记录过渡身份与禁止误用范围。",
+          "new": "记录各系统当前主体、名称、账户与生效状态，建立清楚的新旧对应和禁止误用范围。按实际依赖切换并核接收结果，不批量覆盖历史交易；同一字段同步成功不能代替其他系统完成。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "### 可以直接交给执行者的工作说明\n",
+          "new": "### 把主体变化落实到业务切换\n\n每项变更列当前事实、批准或生效依据、受影响合同与系统、前置事项、负责者和实际接收状态。新记录使用适用的新资料，历史合同、发票和付款保持原事实，并通过对应关系继续追溯。\n\n本篇合成例后来确认由新公司承接时，应撤回“只是更名”的假设，重新核承接所需的合同、许可、员工及数据安排。原来的实际业务记录仍然存在，不能改名称来制造从未发生过主体变化的表象；未来业务怎样接续，以真实已完成部分为依据。\n\n### 可以直接交给执行者的工作说明\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "fba93c11add2a4fe56ada3afea437fc52a8ab7ad9c515d425f8fa3c791004793",
+      "after_lines": 134,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/业务关闭、合同资产数据退出与相关方沟通.md",
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/业务关闭、合同资产数据退出与相关方沟通.md",
+      "before_sha256": "baac8a2d5167b9e3486fc140a9f60dc91cc42f7fb70ea451f87008470f574bfe",
+      "before_lines": 149,
+      "edits": [
+        {
+          "old": "# 业务关闭、合同资产数据退出与相关方沟通\n",
+          "new": "# 业务关闭、合同资产数据退出与相关方沟通\n\n常见任务或说法：产品停产还有三年保修；预付服务没用完；接手伙伴不干了；关系统前怎样留下可用资料。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "reason": "编写历史留记录，正文保留合成身份和适用限制。",
+          "kind": "editorial"
+        },
+        {
+          "old": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 停止新业务后，客户余额、押金、库存、员工、资料和未结承诺仍未清理 |\n| 可能后果 | 责任长期残留、退出成本扩大 |\n| 需要核实 | 核验终止或闭点清单及残留资产、客户和服务义务 |\n| 适用范围 | 合同与订单；多主体、多网点、加盟或合资 |\n| 交叉涉及领域 | 支付、结算与客户权益 |\n| 责任与协作 | 项目发起人／运营负责人；股东、负责人、法务、人力、财务、信息技术；教学、教务、招生、财务、学员或家长服务 |\n| 失效机制 | 流程与交接失配 |\n| 责任与协作 | 项目发起人／运营负责人 |\n| 本轮补充的场景与核验 | 退出清单明确客户余额与转接服务责任，保留可追索主体 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n| 表现或触发 | 止损退出、租约到期或业务调整 |\n| 可能后果 | 退款、劳动、尾款和资产损失扩大 |\n| 需要核实 | 退出义务清单；未闭事项 |\n| 适用范围 | 企业创立、扩张、迁移、重组、传承或退出时 |\n| 责任与协作 | 股东、负责人、法务、人力、财务、信息技术 |\n| 表现或触发 | 长期课程、关店、转校或集中退费 |\n| 可能后果 | 退费难和停课后无法履约 |\n| 需要核实 | 未履行义务；可退资金与退费时长 |\n| 适用范围 | 教育培训、职业训练、托管及相关服务 |\n| 责任与协作 | 教学、教务、招生、财务、学员或家长服务 |\n| 具体表现 | 只停止新订单，押金、资料、授权和未结事项未清 |\n| 可能后果 | 持续收费、资产损失和争议 |\n| 核验信号 | 终止清单及残留未结事项 |\n| 适用范围 | 有合同或订单的企业 |\n| 牵头候选 | 商务／法务／业务负责人 |\n| 证据性质 | 分析推导；外部资料支持领域或机制，非逐条发生率 |\n| 具体表现 | 合同、客户余额、库存、员工和声誉责任未安排 |\n| 可能后果 | 持续补贴、闭店和解约纠纷 |\n| 核验信号 | 退出可执行性及未结经营责任 |\n| 适用范围 | 多主体、多网点、加盟或合资企业 |\n| 主要机制 | 资产复用与退出缺口 |\n| 牵头候选 | 集团经营层／区域管理／财务 |\n",
+          "new": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 停止新业务后，客户余额、押金、库存、员工、资料和未结承诺仍未清理 |\n| 可能后果 | 责任长期残留、退出成本扩大 |\n| 需要核实 | 核验终止或闭点清单及残留资产、客户和服务义务 |\n| 适用范围 | 合同与订单；多主体、多网点、加盟或合资 |\n| 交叉涉及领域 | 支付、结算与客户权益 |\n| 责任与协作 | 项目发起人／运营负责人；股东、负责人、法务、人力、财务、信息技术；教学、教务、招生、财务、学员或家长服务 |\n| 失效机制 | 流程与交接失配 |\n| 责任与协作 | 项目发起人／运营负责人 |\n| 补充场景与核验 | 退出清单明确客户余额与转接服务责任，保留可追索主体 |\n| 表现或触发 | 止损退出、租约到期或业务调整 |\n| 可能后果 | 退款、劳动、尾款和资产损失扩大 |\n| 需要核实 | 退出义务清单；未闭事项 |\n| 适用范围 | 企业创立、扩张、迁移、重组、传承或退出时 |\n| 责任与协作 | 股东、负责人、法务、人力、财务、信息技术 |\n| 表现或触发 | 长期课程、关店、转校或集中退费 |\n| 可能后果 | 退费难和停课后无法履约 |\n| 需要核实 | 未履行义务；可退资金与退费时长 |\n| 适用范围 | 教育培训、职业训练、托管及相关服务 |\n| 责任与协作 | 教学、教务、招生、财务、学员或家长服务 |\n| 具体表现 | 只停止新订单，押金、资料、授权和未结事项未清 |\n| 可能后果 | 持续收费、资产损失和争议 |\n| 核验信号 | 终止清单及残留未结事项 |\n| 适用范围 | 有合同或订单的企业 |\n| 牵头候选 | 商务／法务／业务负责人 |\n| 具体表现 | 合同、客户余额、库存、员工和声誉责任未安排 |\n| 可能后果 | 持续补贴、闭店和解约纠纷 |\n| 核验信号 | 退出可执行性及未结经营责任 |\n| 适用范围 | 多主体、多网点、加盟或合资企业 |\n| 主要机制 | 资产复用与退出缺口 |\n| 牵头候选 | 集团经营层／区域管理／财务 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n",
+          "occurrences": 1,
+          "reason": "原业务表格行及顺序全保留；泛泛来源支持说法留精确记录，保留分析与未核状态。",
+          "kind": "evidence_status_cleanup"
+        },
+        {
+          "old": "保留可承担的支持或获准转接。",
+          "new": "对到存量客户、保修、预付余额和未完服务，保留可承担的支持或获准转接，明确接口、资源、期限和未决安排。停止新销售不自动消除旧义务，不能把未确认退款或接续写成已经落实。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "不能写已经移交，比较替代与缩限。",
+          "new": "核原交接接受到哪一步、哪些对象已实际接续，未被接受部分不能写已经移交，比较替代与缩限。撤回失去前提的安排，并让受影响客户有可达接口；已安全完成且未受影响部分保留。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "先在合法范围保全并确认接收，不无限保留访问。",
+          "new": "先按所需用途和权限保全原始证据、必要数据与解释，验证接收人能实际读取和使用，再按约定处理权限、留存和删除。保全与访问授权分开，不无限保留访问，也不为关账号先毁掉未完成事项所需资料。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "分别安排状态、期限和重新进入条件。",
+          "new": "分别说明暂停与永久退出的对象、决定权限、期限、可恢复条件、仍持续的费用与责任。恢复依赖、备份和接管要可用，永久停止也需核外部实际状态，不把内部标记等同全部活动已停止。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "### 可以直接交给执行者的工作说明\n",
+          "new": "### 退出清单要留下可接续的剩余事项\n\n| 对象 | 核实的实际结果 | 未完时怎样接续 |\n|---|---|---|\n| 客户权益 | 余额、保修、订单与服务安排 | 明确仍承担责任的人、可达接口和待确认方案 |\n| 合同与费用 | 通知、接收、结算和仍持续费用 | 不以停产或注销标记抵消有效义务 |\n| 资产与数据 | 权属、移交、可读性和受控处置 | 保全有依据，接收可验证，访问按用途收回 |\n| 人员与外包 | 实际接手范围、能力和剩余工作 | 拒接或退出后调整对应安排，不虚写完成 |\n\n合成例的三年保修和未用完预付服务仍分别核。伙伴退出后重新安排其尚未承接部分，不让“项目结束”成为无人回应客户的理由，也不把未决安排承诺成已经交付。\n\n### 可以直接交给执行者的工作说明\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "4be2e27f1939c3ab0a2f63a59bda98df68784103d97404b94a72a784dc82f859",
+      "after_lines": 161,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/知识产权线索、权属与组合运营准备.md",
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/知识产权线索、权属与组合运营准备.md",
+      "before_sha256": "281c98ce404864761d4edcbaa98d52b05db91a8d3d92e98bf27ebb48c102efe1",
+      "before_lines": 114,
+      "edits": [
+        {
+          "old": "# 知识产权线索、权属与组合运营准备\n",
+          "new": "# 知识产权线索、权属与组合运营准备\n\n常见任务或说法：算法在我仓库是否归我；联合研发再许可没约定；研究用图片想拿去宣传；离职成果和公开展示。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "reason": "编写历史留记录，正文保留合成身份和适用限制。",
+          "kind": "editorial"
+        },
+        {
+          "old": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 合作研发、委外设计或自有成果在发布使用前未明确归属和可用权利 |\n| 可能后果 | 权属争议、无法独占复用或转让 |\n| 需要核实 | 核验成果权属链、合作条款与发布前确权；第三方许可另列 |\n| 适用范围 | 通用；具体义务按地区核验 |\n| 责任与协作 | 法务／合规／审计／业务负责人；产品、研发、销售、生产、售后；法务、负责人、合规、业务、研发 |\n| 失效机制 | 信任与权限边界失守 |\n| 表现或触发 | 图片、软件、设计、数据或合作成果未确认权利 |\n| 可能后果 | 下架、索赔和成果无法商用 |\n| 需要核实 | 使用来源、许可和成果归属证据 |\n| 责任与协作 | 法务／合规／审计／业务负责人 |\n| 本轮补充的场景与核验 | 核验软件、模型、图片和字体等授权及再分发限制 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n| 表现或触发 | 外包研发、联名或联合创新 |\n| 可能后果 | 成果不能合法独占、转让或复用 |\n| 需要核实 | 知识产权与使用许可条款 |\n| 适用范围 | 有产品开发或服务设计活动的企业 |\n| 责任与协作 | 产品、研发、销售、生产、售后 |\n| 表现或触发 | 新品发布、合作研发、创作和代工 |\n| 可能后果 | 被抢注、侵权或成果权属争议 |\n| 需要核实 | 权属链；发布前审查 |\n| 适用范围 | 按地区、行业及交易条件适用 |\n| 责任与协作 | 法务、负责人、合规、业务、研发 |\n| 适用范围 | 通用；适用要求需按辖区确认 |\n| 证据性质 | 分析推导；外部资料支持领域或机制，非逐条发生率 |\n",
+          "new": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 合作研发、委外设计或自有成果在发布使用前未明确归属和可用权利 |\n| 可能后果 | 权属争议、无法独占复用或转让 |\n| 需要核实 | 核验成果权属链、合作条款与发布前确权；第三方许可另列 |\n| 适用范围 | 通用；具体义务按地区核验 |\n| 责任与协作 | 法务／合规／审计／业务负责人；产品、研发、销售、生产、售后；法务、负责人、合规、业务、研发 |\n| 失效机制 | 信任与权限边界失守 |\n| 表现或触发 | 图片、软件、设计、数据或合作成果未确认权利 |\n| 可能后果 | 下架、索赔和成果无法商用 |\n| 需要核实 | 使用来源、许可和成果归属证据 |\n| 责任与协作 | 法务／合规／审计／业务负责人 |\n| 补充场景与核验 | 核验软件、模型、图片和字体等授权及再分发限制 |\n| 表现或触发 | 外包研发、联名或联合创新 |\n| 可能后果 | 成果不能合法独占、转让或复用 |\n| 需要核实 | 知识产权与使用许可条款 |\n| 适用范围 | 有产品开发或服务设计活动的企业 |\n| 责任与协作 | 产品、研发、销售、生产、售后 |\n| 表现或触发 | 新品发布、合作研发、创作和代工 |\n| 可能后果 | 被抢注、侵权或成果权属争议 |\n| 需要核实 | 权属链；发布前审查 |\n| 适用范围 | 按地区、行业及交易条件适用 |\n| 责任与协作 | 法务、负责人、合规、业务、研发 |\n| 适用范围 | 通用；适用要求需按辖区确认 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n",
+          "occurrences": 1,
+          "reason": "原业务表格行及顺序全保留；泛泛来源支持说法留精确记录，保留分析与未核状态。",
+          "kind": "evidence_status_cleanup"
+        },
+        {
+          "old": "核约定和贡献，不能按文件存在哪家决定。",
+          "new": "保留参与方、实际贡献、成果版本、合同与后续确认，分别核所有、使用、修改、公开、许可和再许可范围。不能按文件存在哪家、谁付款或谁署名就直接决定全部权利。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "按实际权利与保密要求核，不凭常识定性。",
+          "new": "按职责、合同、成果形成与贡献记录、相关许可和保密要求核，区分个人材料、受托成果和第三方内容。不凭常识定性，离职交接、访问撤回与权利归属分别处理。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "核范围与许可条件。",
+          "new": "对到实际素材或代码版本、来源、许可文本和本次用途，核修改、分发、商用、署名及下游交付条件。AI生成、可下载或已脱敏都不自动排除第三方权利；识别线索由相应专业人员判断。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "及时交相关专业人员判断，不能先发布再补手续。",
+          "new": "保留拟公开内容、渠道、时间和已有公开事实，及时交相关专业人员判断保护与保密影响，不能先发布再补手续。可先准备展示方案及替代材料，尚未确认的权利不写成已取得。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "### 可以直接交给执行者的工作说明\n",
+          "new": "### 权属、使用和经营价值不要混成一项\n\n对每个成果保留版本、贡献、适用合同、第三方依赖、已确认用途与待专业判断。某方拥有一个部分不必然拥有整个组合的全部使用与再许可权；申请数量、仓库位置和宣传称谓都不能替代具体依据。\n\n合成合作例中的算法、数据和现场验证分别保留贡献与权利问题。研究用途图片发现不适合宣传后，检查最终稿、视频、下载件和其他衍生版本的实际使用；替换或取得相应许可只解决该图片问题，不能顺带认定整个合作成果权属已清。\n\n### 可以直接交给执行者的工作说明\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        },
+        {
+          "old": "分别核所有、使用、修改、公开、许可和再许可范围",
+          "new": "分别核所有权、使用、修改、公开、许可和再许可范围",
+          "occurrences": 1,
+          "reason": "Clarify wording without changing the original condition.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "50e276b52b9577ab0d2fac822a88f8f40bb9bb7e9afd97f1a076892eae0b9831",
+      "after_lines": 121,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/许可、资格与合同权利的取得使用核查.md",
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/许可、资格与合同权利的取得使用核查.md",
+      "before_sha256": "d3733771b1d0fb49c722746c24bbf6a935786ebe7b9a04c071bedb88665416eb",
+      "before_lines": 148,
+      "edits": [
+        {
+          "old": "# 许可、资格与合同权利的取得使用核查\n",
+          "new": "# 许可、资格与合同权利的取得使用核查\n\n常见任务或说法：内部培训素材能否放广告；集团许可证给子公司用；活动能直播但不能录播；有账号是否就有使用权。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "reason": "编写历史留记录，正文保留合成身份和适用限制。",
+          "kind": "editorial"
+        },
+        {
+          "old": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 设备和人员足够，但许可产能、排放额度、营业时段或其他授权总量低于计划需求 |\n| 可能后果 | 有物理产能却不能合法使用、订单无法兑现 |\n| 需要核实 | 将有效许可范围和剩余额度与产销计划对照，核验变更所需前置条件 |\n| 适用范围 | 受产能、资源、时段或配额约束的业务 |\n| 责任与协作 | 计划负责人／产销协调 |\n| 失效机制 | 外部依赖与环境约束 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n",
+          "new": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 设备和人员足够，但许可产能、排放额度、营业时段或其他授权总量低于计划需求 |\n| 可能后果 | 有物理产能却不能合法使用、订单无法兑现 |\n| 需要核实 | 将有效许可范围和剩余额度与产销计划对照，核验变更所需前置条件 |\n| 适用范围 | 受产能、资源、时段或配额约束的业务 |\n| 责任与协作 | 计划负责人／产销协调 |\n| 失效机制 | 外部依赖与环境约束 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n",
+          "occurrences": 1,
+          "reason": "原业务表格行及顺序全保留；泛泛来源支持说法留精确记录，保留分析与未核状态。",
+          "kind": "evidence_status_cleanup"
+        },
+        {
+          "old": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 证照、从业资格和认证续期依赖个人提醒 |\n| 可能后果 | 停业、拒单或履约受阻 |\n| 需要核实 | 资质到期与续期准备状态 |\n| 适用范围 | 通用；具体义务按地区核验 |\n| 责任与协作 | 法务／合规／审计／业务负责人；法务、负责人、合规、业务、研发 |\n| 失效机制 | 反馈与控制失效 |\n| 责任与协作 | 法务／合规／审计／业务负责人 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n| 表现或触发 | 扩品类、新地区、续期或投标 |\n| 可能后果 | 被迫停业、废标和责任风险 |\n| 需要核实 | 资质有效性与经营范围匹配 |\n| 适用范围 | 按地区、行业及交易条件适用 |\n| 责任与协作 | 法务、负责人、合规、业务、研发 |\n| 适用范围 | 通用；适用要求需按辖区确认 |\n| 证据性质 | 分析推导；外部资料支持领域或机制，非逐条发生率 |\n",
+          "new": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 证照、从业资格和认证续期依赖个人提醒 |\n| 可能后果 | 停业、拒单或履约受阻 |\n| 需要核实 | 资质到期与续期准备状态 |\n| 适用范围 | 通用；具体义务按地区核验 |\n| 责任与协作 | 法务／合规／审计／业务负责人；法务、负责人、合规、业务、研发 |\n| 失效机制 | 反馈与控制失效 |\n| 责任与协作 | 法务／合规／审计／业务负责人 |\n| 表现或触发 | 扩品类、新地区、续期或投标 |\n| 可能后果 | 被迫停业、废标和责任风险 |\n| 需要核实 | 资质有效性与经营范围匹配 |\n| 适用范围 | 按地区、行业及交易条件适用 |\n| 责任与协作 | 法务、负责人、合规、业务、研发 |\n| 适用范围 | 通用；适用要求需按辖区确认 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n",
+          "occurrences": 1,
+          "reason": "原业务表格行及顺序全保留；泛泛来源支持说法留精确记录，保留分析与未核状态。",
+          "kind": "evidence_status_cleanup"
+        },
+        {
+          "old": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 宣传、交付、内部工具和训练数据使用 |\n| 可能后果 | 侵权、下架和追偿 |\n| 需要核实 | 许可证范围；第三方素材清单 |\n| 适用范围 | 按地区、行业及交易条件适用 |\n| 责任与协作 | 法务／合规／审计／业务负责人；法务、负责人、合规、业务、研发 |\n| 失效机制 | 信任与权限边界失守 |\n| 表现或触发 | 图片、软件、设计、数据或合作成果未确认权利 |\n| 可能后果 | 下架、索赔和成果无法商用 |\n| 需要核实 | 使用来源、许可和成果归属证据 |\n| 适用范围 | 通用；具体义务按地区核验 |\n| 责任与协作 | 法务／合规／审计／业务负责人 |\n| 本轮补充的场景与核验 | 核验软件、模型、图片和字体等授权及再分发限制 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n| 责任与协作 | 法务、负责人、合规、业务、研发 |\n| 适用范围 | 通用；适用要求需按辖区确认 |\n| 证据性质 | 分析推导；外部资料支持领域或机制，非逐条发生率 |\n",
+          "new": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 宣传、交付、内部工具和训练数据使用 |\n| 可能后果 | 侵权、下架和追偿 |\n| 需要核实 | 许可证范围；第三方素材清单 |\n| 适用范围 | 按地区、行业及交易条件适用 |\n| 责任与协作 | 法务／合规／审计／业务负责人；法务、负责人、合规、业务、研发 |\n| 失效机制 | 信任与权限边界失守 |\n| 表现或触发 | 图片、软件、设计、数据或合作成果未确认权利 |\n| 可能后果 | 下架、索赔和成果无法商用 |\n| 需要核实 | 使用来源、许可和成果归属证据 |\n| 适用范围 | 通用；具体义务按地区核验 |\n| 责任与协作 | 法务／合规／审计／业务负责人 |\n| 补充场景与核验 | 核验软件、模型、图片和字体等授权及再分发限制 |\n| 责任与协作 | 法务、负责人、合规、业务、研发 |\n| 适用范围 | 通用；适用要求需按辖区确认 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n",
+          "occurrences": 1,
+          "reason": "原业务表格行及顺序全保留；泛泛来源支持说法留精确记录，保留分析与未核状态。",
+          "kind": "evidence_status_cleanup"
+        },
+        {
+          "old": "软件许可是否包含新用户？经营资格是否覆盖新场地？分别核原约定，不互相类推。",
+          "new": "软件许可是否包含新用户？经营资格是否覆盖新场地？分别核完整原约定、对象、主体、渠道和适用时点，不互相类推。技术上可以登录、导出或公开，不证明合同或许可允许该用途。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "核存量处置条件，不假定可无限继续。",
+          "new": "分别核到期前形成的库存、作品、服务义务与到期后拟做动作，核原条款及有权解释下的存量处置条件，不假定可无限继续。续期申请已交也不等于权利已经延长。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "核主体范围。",
+          "new": "核实际使用主体是否在许可列明或获准范围，以及集团关系、地域、用户与用途条件。集团统一付款、同品牌或共用账号不能单独证明子公司获准使用，已有合法用途继续按其范围处理。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "保留待确认，不由AI推定允许。",
+          "new": "定位原文及相关变更，明确拟让谁用、用于什么、以何种方式再提供，保留具体待确认项，不由AI推定允许。内部使用、向客户交付、再分发和转授权分别核，不能把一个获准动作扩成全部权利。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "### 可以直接交给执行者的工作说明\n",
+          "new": "### 使用边界要能落到实际传播方式\n\n将一项许可对应到谁、什么对象、什么用途、何地何时、多少次或额度，以及修改、保存、公开和转用条件。已经确认允许的用途可继续，缺口只限制受影响部分；例外须有相应依据，不能靠技术设置猜权利。\n\n本篇合成例中，内部培训、公开广告、一次线上活动、录播回放和二次剪辑是不同用途。取得一次活动许可但禁止录播时，应核实际发布方式及自动回放设置，不能因直播获准留下未经允许的回放或宣传片；保存证据与公开传播也分别判断。\n\n### 可以直接交给执行者的工作说明\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "16290cc0cb6126bc2dfb6657f895749f68d30ee3d3545225e496d57d5086d8cf",
+      "after_lines": 154,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/许可续期、替代与退出谈判准备.md",
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/许可续期、替代与退出谈判准备.md",
+      "before_sha256": "4f22bdbdf1a71768544a690f99dc283e79a57de76f9a02f97d223a8be5a4d8ec",
+      "before_lines": 116,
+      "edits": [
+        {
+          "old": "# 许可续期、替代与退出谈判准备\n",
+          "new": "# 许可续期、替代与退出谈判准备\n\n常见任务或说法：两月没登录为什么继续扣费；降级后不能导出；少买席位会不会断服务；续费和替代怎样比较。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "reason": "编写历史留记录，正文保留合成身份和适用限制。",
+          "kind": "editorial"
+        },
+        {
+          "old": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 人员离开、项目结束后服务仍续费 |\n| 可能后果 | 持续性费用泄漏 |\n| 需要核实 | 无人使用或无人认领的周期性支出 |\n| 适用范围 | 有对应业务或风险暴露的企业；具体触发、适用与核验条件直接列在本项中 |\n| 责任与协作 | 财务／采购／费用归口部门；财务、采购、预算负责人、付款审批人 |\n| 失效机制 | 资产复用与退出缺口 |\n| 适用范围 | 通用 |\n| 责任与协作 | 财务／采购／费用归口部门 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n| 表现或触发 | 工具采购分散、负责人离职 |\n| 可能后果 | 闲置付费和重复购买 |\n| 需要核实 | 活跃使用与付费席位；续费净价值 |\n| 适用范围 | 有费用报销、采购付款或预算管理的企业 |\n| 责任与协作 | 财务、采购、预算负责人、付款审批人 |\n| 证据性质 | 分析推导；外部资料支持领域或机制，非逐条发生率 |\n",
+          "new": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 人员离开、项目结束后服务仍续费 |\n| 可能后果 | 持续性费用泄漏 |\n| 需要核实 | 无人使用或无人认领的周期性支出 |\n| 适用范围 | 有对应业务或风险暴露的企业；具体触发、适用与核验条件直接列在本项中 |\n| 责任与协作 | 财务／采购／费用归口部门；财务、采购、预算负责人、付款审批人 |\n| 失效机制 | 资产复用与退出缺口 |\n| 适用范围 | 通用 |\n| 责任与协作 | 财务／采购／费用归口部门 |\n| 表现或触发 | 工具采购分散、负责人离职 |\n| 可能后果 | 闲置付费和重复购买 |\n| 需要核实 | 活跃使用与付费席位；续费净价值 |\n| 适用范围 | 有费用报销、采购付款或预算管理的企业 |\n| 责任与协作 | 财务、采购、预算负责人、付款审批人 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n",
+          "occurrences": 1,
+          "reason": "原业务表格行及顺序全保留；泛泛来源支持说法留精确记录，保留分析与未核状态。",
+          "kind": "evidence_status_cleanup"
+        },
+        {
+          "old": "先辨原因。",
+          "new": "区分没有需求、任务周期未到、账号未开通、功能受限、采用困难和其他替代渠道，核实际完成的业务与依赖。登录少不自动等于无价值，也不因为历史采购存在就默认值得续费。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "按实际有效条款和专业确认处理，不给通用天数。",
+          "new": "核实际有效条款、通知对象、形式、时点、送达或接收证据及必要专业确认，不给通用天数。停用、取消意向、发出通知、合同变更和停止扣费分别核，不能用零登录替代终止手续。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "计转换、培训、质量和退出负担。",
+          "new": "先核替代是否能接住关键任务、数据、配置、权限和未完服务，再比较转换、并行、核对、培训、质量及退出负担。更低报价不证明可迁移，已沉没成本与未来增量费用也分开呈现。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "提前安排合规接续，不只关闭账号。",
+          "new": "对到受影响客户、产品、历史查看、导出与支持，提前安排合规接续并验证接收人能继续工作，不只关闭账号。过渡保留要有范围、期限与责任，不能以临时延长掩盖没有迁移安排。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "### 可以直接交给执行者的工作说明\n",
+          "new": "### 谈成条件后还要验证能够接管\n\n把续期、减量、短期过渡、替代和退出放在同一业务任务与时间范围比较，分别呈现有效承诺、尚待谈判条件、转换负担和剩余义务。不能只拿报价差额当真实节省，也不以替代方案演示成功代替实际接管。\n\n合成例中，降级会使导出失效，就把获准导出、内容完整与可读、接收方验证和降级时点按依赖安排好。尚未实施时可先谈过渡；如果已经失效，先核当前可用恢复或提供数据的安排，不能假装导出早已完成。\n\n### 可以直接交给执行者的工作说明\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "35680724ece3f374928b4afe67f4c8c83eb431278c70610247d5da653c442009",
+      "after_lines": 123,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/补助、项目资助与资格申请材料组织.md",
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/补助、项目资助与资格申请材料组织.md",
+      "before_sha256": "6218d14e630ba94c2447bb52402448f701a4a4de2aa51f1954fbb9a96f19a34d",
+      "before_lines": 129,
+      "edits": [
+        {
+          "old": "# 补助、项目资助与资格申请材料组织\n",
+          "new": "# 补助、项目资助与资格申请材料组织\n\n常见任务或说法：补助上限十万是不是净收益；同一支出已获其他资助；没有凭据怎么办；获批后还有什么义务。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "reason": "编写历史留记录，正文保留合成身份和适用限制。",
+          "kind": "editorial"
+        },
+        {
+          "old": "以下情境来自课程设计材料，用于讲解和演练，不证明当前用户已经交付这些项目。",
+          "new": "以下为教学与演练情境，不证明当前用户已经交付这些项目。",
+          "occurrences": 1,
+          "reason": "移出来源编排说明，保留教学用途和非实绩边界。",
+          "kind": "editorial"
+        },
+        {
+          "old": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 跨主体、跨地区的期限和条件无人统筹 |\n| 可能后果 | 漏报、资格中断和政策收益丧失 |\n| 需要核实 | 申报日历及资格条件维护情况 |\n| 适用范围 | 通用；规则因辖区而异 |\n| 交叉涉及领域 | 法务、监管义务与知识产权 |\n| 责任与协作 | 财务／税务／业务数据责任人；财务、税务、业务、资产管理员 |\n| 失效机制 | 反馈与控制失效 |\n| 责任与协作 | 财务／税务／业务数据责任人 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n| 表现或触发 | 跨期税制变动、多地经营 |\n| 可能后果 | 漏报、错报或不当享受优惠 |\n| 需要核实 | 适用政策清单；申报更正记录 |\n| 适用范围 | 各行业；具体会计税务规则按地区与身份核验 |\n| 责任与协作 | 财务、税务、业务、资产管理员 |\n| 证据性质 | 分析推导；外部资料支持领域或机制，非逐条发生率 |\n",
+          "new": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 跨主体、跨地区的期限和条件无人统筹 |\n| 可能后果 | 漏报、资格中断和政策收益丧失 |\n| 需要核实 | 申报日历及资格条件维护情况 |\n| 适用范围 | 通用；规则因辖区而异 |\n| 交叉涉及领域 | 法务、监管义务与知识产权 |\n| 责任与协作 | 财务／税务／业务数据责任人；财务、税务、业务、资产管理员 |\n| 失效机制 | 反馈与控制失效 |\n| 责任与协作 | 财务／税务／业务数据责任人 |\n| 表现或触发 | 跨期税制变动、多地经营 |\n| 可能后果 | 漏报、错报或不当享受优惠 |\n| 需要核实 | 适用政策清单；申报更正记录 |\n| 适用范围 | 各行业；具体会计税务规则按地区与身份核验 |\n| 责任与协作 | 财务、税务、业务、资产管理员 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n",
+          "occurrences": 1,
+          "reason": "原业务表格行及顺序全保留；泛泛来源支持说法留精确记录，保留分析与未核状态。",
+          "kind": "evidence_status_cleanup"
+        },
+        {
+          "old": "同时评价资源与长期义务。",
+          "new": "同时评价申请、配套资源、维护、人员、报告、验收和可能偿还义务，核资金可用时点与企业承受能力。资助上限不是承诺拨付，也不是净收益，不因看似满足资格就默认值得申请。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "核允许规则与已用范围，不重复包装。",
+          "new": "把同一真实活动、费用、凭据、期间和其他资助记录对应，核当期规则、允许范围及已经补偿部分，不重复包装。预算分摊保留依据，不能靠换科目名或换文件名把同一费用变成新的支出。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "说明缺口与可用替代，不倒造。",
+          "new": "说明所缺事实、原凭据和缺失原因，核允许采用的替代及其能支持的范围，不倒造合同、票据、成果或日期。计划支出、已承诺、已发生与已支付分别表达，资料不足不补成已经落实。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "核适用申请批次与在途处理。",
+          "new": "核正式来源、适用申请批次、时点、变更范围与在途处理，保留原提交版本和回执。只修订受影响的资格、材料、预算及义务，不把新指南无差别套到所有旧申请。",
+          "occurrences": 1,
+          "reason": "Expand original evidence, conditions and continuation; no new business policy or external facts.",
+          "kind": "content"
+        },
+        {
+          "old": "### 可以直接交给执行者的工作说明\n",
+          "new": "### 从申报判断延续到获批后执行\n\n申请准备同时写清真实项目活动、预算依据、拟取得资金的限制、实际承担者与后续报告和验收责任。申请、受理、批准、拨付、投入使用与履约各有自己的证据，不能在同一状态栏里都写“完成”。\n\n本篇十万元上限的合成例需保留上限身份，按可证费用和真实后续义务比较是否值得申请。发现另一项目已补偿某项支出时，保留原支出与补偿证据，核本次允许范围后调整申请；不能将获得资金写成全部净赚或无需后续履约。\n\n### 可以直接交给执行者的工作说明\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        },
+        {
+          "old": "合成例需保留上限身份",
+          "new": "合成例需保留上限含义",
+          "occurrences": 1,
+          "reason": "Clarify wording without changing the original condition.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "11aca0acd9f69bd7f1069eb5fa7df5afe0c421d36273d698ec4ccb9e9d0d125a",
+      "after_lines": 136,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    }
+  ],
+  "limitations": "Owner self-review, not independent Review. Original archives, pending A/B/C choices, customer records and external accounts untouched.",
+  "owner_self_review": {
+    "full_originals_read": 6,
+    "final_substantive_diffs_read": 6,
+    "post_edit_corrections": 2,
+    "notes": "Preserved original obligations, permissions, limits and grant ceiling. Clarified ambiguous wording. New-entity versus rename, actual accepted transfer versus pending handoff, and pre/post downgrade recovery remain distinct; no current legal decisions added."
+  },
+  "checks": {
+    "command": "python3 .runtime/check_content_batch24.py",
+    "result": "PASS",
+    "documents": [
+      {
+        "path": "knowledge-source/current/场景正文/企业设立、主体变更与开业迁址协作.md",
+        "sha256": "fba93c11add2a4fe56ada3afea437fc52a8ab7ad9c515d425f8fa3c791004793",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 3,
+        "edit_records": 9
+      },
+      {
+        "path": "knowledge-source/current/场景正文/业务关闭、合同资产数据退出与相关方沟通.md",
+        "sha256": "4be2e27f1939c3ab0a2f63a59bda98df68784103d97404b94a72a784dc82f859",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 3,
+        "edit_records": 8
+      },
+      {
+        "path": "knowledge-source/current/场景正文/知识产权线索、权属与组合运营准备.md",
+        "sha256": "50e276b52b9577ab0d2fac822a88f8f40bb9bb7e9afd97f1a076892eae0b9831",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 1,
+        "edit_records": 9
+      },
+      {
+        "path": "knowledge-source/current/场景正文/许可、资格与合同权利的取得使用核查.md",
+        "sha256": "16290cc0cb6126bc2dfb6657f895749f68d30ee3d3545225e496d57d5086d8cf",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 3,
+        "edit_records": 10
+      },
+      {
+        "path": "knowledge-source/current/场景正文/许可续期、替代与退出谈判准备.md",
+        "sha256": "35680724ece3f374928b4afe67f4c8c83eb431278c70610247d5da653c442009",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 2,
+        "edit_records": 8
+      },
+      {
+        "path": "knowledge-source/current/场景正文/补助、项目资助与资格申请材料组织.md",
+        "sha256": "11aca0acd9f69bd7f1069eb5fa7df5afe0c421d36273d698ec4ccb9e9d0d125a",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 2,
+        "edit_records": 10
+      }
+    ],
+    "calculations": {},
+    "limitations": "Source preservation, structure, Owner semantic self-review; not independent Review, actual customer results or retrieval-quality evidence."
+  }
+}

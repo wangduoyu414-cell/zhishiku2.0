@@ -1,0 +1,22 @@
+{
+  "base_commit": "33c0333ec9474a6d090bab346e1d631a842bafaf",
+  "patch_path": "tools/weknora-lite-patches/move-progress-no-redis.patch",
+  "patch_sha256": "9f9b0f01554e4b4470e57344719b700aef30532c1eee157ca7ed21bd12260475",
+  "files": [
+    {
+      "path": "internal/application/service/knowledge.go",
+      "before_sha256": "e602e4c1a489d3560f9020a882e713c0d3483a4c91c767252eea7e161b6797be",
+      "candidate_sha256": "853f579195a8d9550c01ae8abc819919ba4658ed45c3643ba9246483f837a52c"
+    },
+    {
+      "path": "internal/application/service/knowledge_clone_move.go",
+      "before_sha256": "bb044866da1287009e0f7d6df539422cd312dd893d9f180ba5f602abee772fae",
+      "candidate_sha256": "23c552c02609ef52026dd2dcdc3b083ad2565149eedf3f8e971882361d985694"
+    },
+    {
+      "path": "internal/application/service/knowledge_move_lite_progress_test.go",
+      "before_sha256": null,
+      "candidate_sha256": "92f75cd139767c295c44391807aa3d5e1393b9cb8486af3ba173dba707cf5f19"
+    }
+  ]
+}

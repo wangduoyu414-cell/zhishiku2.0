@@ -1,0 +1,46 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "<document knowledge_id=\"2d1f5a3a-bc10-40b4-85a2-64a0874cadbe\" title=\"独立任务能力评价与复训决定.md\" total_chunks=\"15\" fetched=\"1\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>source_path: knowledge-source/current/场景正文/独立任务能力评价与复训决定.md; source_sha256: 1d01686b5a771348354be5cb1c7b4eae0f8e0cc950f44d553a7fabf5ce38c085; process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]</metadata>\n<chunk chunk_id=\"a0adc63f-c1fd-4454-942b-c88436cfc582\" chunk_index=\"0\" type=\"text\">\n<content># 独立任务能力评价与复训决定\n\n**分类：**培训与组织采用 / 岗位训练与能力评价。\n\n**定位：**判断特定使用者在明确材料、工具和责任范围内，能否独立完成约定工作，并据实际缺口决定补练或复核。评价结果不等于职业资质、系统权限或企业全部AI能力。\n\n## 一、这项工作是什么\n\n评价要把六类证据分开：环境就绪、参加与触达、独立能力、真实工作迁移、业务结果、跨团队规模化。一次课堂作品可以支持能力范围内判断，但不自动证明已经进入岗位；没有真实使用机会，也不能直接判定个人不会。\n\n先写清要证明的任务、允许的工具与资料、必要的无AI判断、关键错误和接受者，再用没有泄漏答案的新材料执行。记录实际帮助、作品、错误及更正。结束可以是范围内通过、某项需补练、某项未获得证据，不能只剩一个平均分。</content>\n</chunk>\n</document>"
+    }
+  ],
+  "structuredContent": {
+    "chunks": [
+      {
+        "chunk_id": "a0adc63f-c1fd-4454-942b-c88436cfc582",
+        "chunk_index": 0,
+        "chunk_type": "text",
+        "content": "# 独立任务能力评价与复训决定\n\n**分类：**培训与组织采用 / 岗位训练与能力评价。\n\n**定位：**判断特定使用者在明确材料、工具和责任范围内，能否独立完成约定工作，并据实际缺口决定补练或复核。评价结果不等于职业资质、系统权限或企业全部AI能力。\n\n## 一、这项工作是什么\n\n评价要把六类证据分开：环境就绪、参加与触达、独立能力、真实工作迁移、业务结果、跨团队规模化。一次课堂作品可以支持能力范围内判断，但不自动证明已经进入岗位；没有真实使用机会，也不能直接判定个人不会。\n\n先写清要证明的任务、允许的工具与资料、必要的无AI判断、关键错误和接受者，再用没有泄漏答案的新材料执行。记录实际帮助、作品、错误及更正。结束可以是范围内通过、某项需补练、某项未获得证据，不能只剩一个平均分。\n\n",
+        "end_at": 347,
+        "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "knowledge_id": "2d1f5a3a-bc10-40b4-85a2-64a0874cadbe",
+        "parent_chunk_id": "deee1e26-0db8-4515-82bd-50888302eb94",
+        "seq": 1,
+        "start_at": 0
+      }
+    ],
+    "display_type": "knowledge_chunks_list",
+    "document": {
+      "id": "2d1f5a3a-bc10-40b4-85a2-64a0874cadbe",
+      "title": "独立任务能力评价与复训决定.md",
+      "file_name": "独立任务能力评价与复训决定.md",
+      "file_type": "md",
+      "parse_status": "completed",
+      "created_at": "2026-09-29T01:22:40-04:00",
+      "updated_at": "2026-09-29T01:22:52-04:00"
+    },
+    "fetched_chunks": 1,
+    "knowledge_base": {
+      "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "name": "zhishiku-native-pilot-v1"
+    },
+    "knowledge_id": "2d1f5a3a-bc10-40b4-85a2-64a0874cadbe",
+    "knowledge_title": "独立任务能力评价与复训决定.md",
+    "next_offset": 1,
+    "offset": 0,
+    "page": 1,
+    "page_size": 1,
+    "total_chunks": 15
+  }
+}

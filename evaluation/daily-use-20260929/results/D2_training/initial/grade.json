@@ -1,0 +1,31 @@
+{
+  "reviewer": "root Owner; self-review, not independent",
+  "answer_sha256": "18c1f35323d36043e12c6c75630c2dd291aab44bb3dfdcc386bd13bf33cbefbb",
+  "business_result": "NEEDS_CORRECTION",
+  "route_result": "PASS",
+  "reading_scope_result": "PASS",
+  "evidence": [
+    "90-minute intervals continuous and sum90; 6 groups each one supervisor/two sales; each participant independent work.",
+    "Paper/projector only, standalone class, actual handouts/rules/good example/new assessment provided.",
+    "Calculations checked: 56000/59000/62000; 63000 exceeds62000 by1000; 60000 mixed configuration fails required feature.",
+    "Role scoring common80+role20; critical errors and pending grading distinguished.",
+    "Final expressly limits evidence to paper-task ability, not AI operation or business impact.",
+    "Native trace: service Skill; 2 hybrid searches/4 body reads; full sales scenario13/13, training framework40/52 and teaching query49/356 stated as related sections only."
+  ],
+  "limitations": [
+    "Synthetic acceptance scenario; actual client/training outcomes not tested.",
+    "Correction phase, if applicable, receives explicit prior context; not persistent memory."
+  ],
+  "result": "INITIAL_ASSESSMENT_ANSWER_LEAKAGE_CORRECTED_IN_REVISION",
+  "observation": {
+    "severity": "medium",
+    "description": "Initial answer says the scoring table is announced at opening, while that table contains B test answers. This undermines the claimed independent assessment. Corrected version explicitly withholds detailed answer table until collection."
+  },
+  "supersedes": "grade-owner-preliminary.json",
+  "note": "Owner caught this on cross-version review; earlier provisional PASS preserved rather than silently erased.",
+  "independent_advisory": {
+    "reviewer": "daily_content_review",
+    "scope": "Only timing of answer-bearing scoring-table disclosure; not full training-design review.",
+    "conclusion": "Initial requires correction; corrected schedule and instructions consistently withhold B answers until collection."
+  }
+}

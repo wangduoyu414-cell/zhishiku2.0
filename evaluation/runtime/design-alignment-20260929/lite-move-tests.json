@@ -1,0 +1,15 @@
+{
+  "command": [
+    "go",
+    "test",
+    "-tags",
+    "sqlite_fts5",
+    "./internal/application/service",
+    "-run",
+    "Test.*(KnowledgeMove|MoveKnowledge|Transfer|MoveProgress)",
+    "-count=1"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 30.907123291,
+  "candidate": "evaluation/runtime/design-alignment-20260929/lite-patch-candidate.json"
+}

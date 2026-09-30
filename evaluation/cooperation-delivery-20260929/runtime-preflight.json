@@ -1,0 +1,18 @@
+{
+  "health_http": 200,
+  "current_documents": 42,
+  "all_completed": true,
+  "endpoint_scope": {
+    "id": "6ae09610-9b9b-49c5-9496-61622c0c55e4",
+    "knowledge_base_ids": [
+      "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+    ],
+    "tools": [
+      "list_knowledge_bases",
+      "search_knowledge",
+      "list_documents",
+      "read_document"
+    ],
+    "enabled": true
+  }
+}

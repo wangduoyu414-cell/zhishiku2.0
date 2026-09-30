@@ -1,0 +1,165 @@
+{
+  "kb_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+  "endpoint_id": "6ae09610-9b9b-49c5-9496-61622c0c55e4",
+  "old_versions": [
+    {
+      "id": "3f226587-65cc-4fa4-a2a3-0c641b87dff5",
+      "title": "教案、练习与完整教学材料制作.md",
+      "source_path": "knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "source_sha256": "827e4cc770a5da29a80c32b6ecfa95be3339741e8e75d1d99e86898ff71960b6",
+      "download_sha256": "827e4cc770a5da29a80c32b6ecfa95be3339741e8e75d1d99e86898ff71960b6",
+      "snapshot_sha256": "827e4cc770a5da29a80c32b6ecfa95be3339741e8e75d1d99e86898ff71960b6"
+    },
+    {
+      "id": "d4a65172-38ff-461a-955c-d9a6e5a78d22",
+      "title": "独立任务能力评价与复训决定.md",
+      "source_path": "knowledge-source/current/场景正文/独立任务能力评价与复训决定.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "source_sha256": "5913fd5b787f2b029e8e37115297f992b9f3036db4294467bd450538ab019087",
+      "download_sha256": "5913fd5b787f2b029e8e37115297f992b9f3036db4294467bd450538ab019087",
+      "snapshot_sha256": "5913fd5b787f2b029e8e37115297f992b9f3036db4294467bd450538ab019087"
+    }
+  ],
+  "archive_id": "c051c9ea-14ff-4ab6-875a-fcc71bf0de65",
+  "move": {
+    "task_id": "kg_move_1_1790659354523_9e661ee1_1fac771ef5c",
+    "source_kb_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+    "target_kb_id": "c051c9ea-14ff-4ab6-875a-fcc71bf0de65",
+    "knowledge_count": 1,
+    "message": "Knowledge move task started"
+  },
+  "uploads": [
+    {
+      "id": "9d51ce17-0f71-4259-a9f4-e1508884cb52",
+      "source_path": "knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md",
+      "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/场景正文/教案、练习与完整教学材料制作.md",
+      "sha256": "e65097f4564f82d8eb397b9e98ecd2c43617d762b2c144453efd42bbe3e242e8",
+      "bytes": 10538,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "reviewed_for_current_reference",
+      "existing_discovery_lines": [
+        "常见任务或说法：不要只有课程大纲，要可发的练习和答案；换一组条件怎么判；交给另一位讲师也能讲。"
+      ]
+    },
+    {
+      "id": "2d1f5a3a-bc10-40b4-85a2-64a0874cadbe",
+      "source_path": "knowledge-source/current/场景正文/独立任务能力评价与复训决定.md",
+      "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/场景正文/独立任务能力评价与复训决定.md",
+      "sha256": "1d01686b5a771348354be5cb1c7b4eae0f8e0cc950f44d553a7fabf5ce38c085",
+      "bytes": 10453,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "reviewed_for_current_reference",
+      "existing_discovery_lines": []
+    },
+    {
+      "id": "ffb7c5d2-7741-4e25-a83d-4f08e5f68392",
+      "source_path": "knowledge-source/current/场景正文/研究信源、事实核查与证据综合.md",
+      "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/场景正文/研究信源、事实核查与证据综合.md",
+      "sha256": "6f6b98bd67256126a24cb4397b833f31749b46d7c3039242fc86596641ddcdd4",
+      "bytes": 9644,
+      "review_status": "full_text_reviewed_no_change",
+      "use_status": "reviewed_for_current_reference",
+      "existing_discovery_lines": []
+    },
+    {
+      "id": "7fc14f85-0472-4440-b06b-36c4c9b9df58",
+      "source_path": "knowledge-source/current/场景正文/改进价值、总负担与收益归属核验.md",
+      "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/场景正文/改进价值、总负担与收益归属核验.md",
+      "sha256": "97db9d1a72caf0278f79d6a3b1ce75fa743768b053cb77934d80addd1922fea9",
+      "bytes": 20337,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "id": "a4b5ba85-d673-4e8c-adc6-030662836ee7",
+      "source_path": "knowledge-source/current/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "sha256": "def4a468f27bce238815f4f4f8bf8543aaaf229910e2dd43f344a499533545f0",
+      "bytes": 9944,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "id": "bb6ad48c-b45f-4bec-8f51-cf2657eafab2",
+      "source_path": "knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "sha256": "325bea6a77235c207a2e6f6f3f8cc1fd26afbd0514f6384f4c177a7cde0ead39",
+      "bytes": 13730,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "id": "15badfc0-008c-44a3-9c42-5d7aacd298d0",
+      "source_path": "knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "sha256": "777e731666ac045b47d5c9374cdd141e53d7092185ba172e1ce25a29394311e9",
+      "bytes": 12441,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "id": "5a81b4f4-2632-4299-bcd4-8e76795d33e2",
+      "source_path": "knowledge-source/current/框架正文/经营记录、业务语义与分域权威.md",
+      "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/框架正文/经营记录、业务语义与分域权威.md",
+      "sha256": "d5c7221ab2515d1a22eabd3bdb2538689975ca8f60e45c6222748f3acb185139",
+      "bytes": 11368,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+      "source_path": "knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md",
+      "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/框架正文/培训评价、岗位迁移与经理支持.md",
+      "sha256": "14af2e1d41ba83aac7df02aec0ab02f4a12d2a43f5fe50dc299c66e12c08664c",
+      "bytes": 23267,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+      "source_path": "knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md",
+      "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/框架正文/知识权威、适用冲突与版本更正.md",
+      "sha256": "fce34809b97e855884ca09441b716e96dc06087ae3b1ae85020214553dfa6ab3",
+      "bytes": 42521,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "id": "9f766c68-2f8f-455e-b33a-80a9b3cf3c40",
+      "source_path": "knowledge-source/current/场景正文/文章、口播与专业表达初稿制作.md",
+      "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/场景正文/文章、口播与专业表达初稿制作.md",
+      "sha256": "907ac7ab06d2243f0a2a59f6bde542f1808ce2ee45031128b9099ff85b2addde",
+      "bytes": 9608,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "reviewed_for_current_reference",
+      "existing_discovery_lines": []
+    },
+    {
+      "id": "0d1259d6-c07d-4fab-9861-72baa15bac49",
+      "source_path": "knowledge-source/current/场景正文/服务承诺前的能力、投入与排期核对.md",
+      "snapshot_path": "evaluation/corpora/native-36-20260929/candidate-12/场景正文/服务承诺前的能力、投入与排期核对.md",
+      "sha256": "52257dff56d198a98216b44ea655eb8165446744c3511794bcf2903400b55b96",
+      "bytes": 27524,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    }
+  ],
+  "maintenance_started": 1790658868.236939,
+  "move_verified": true,
+  "maintenance_ready": 1790659433.288092
+}

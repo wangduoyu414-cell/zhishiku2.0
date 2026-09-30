@@ -1,0 +1,30 @@
+{
+  "task_id": "T6",
+  "requested_route": "native_hybrid",
+  "mode": "hybrid",
+  "corpus_manifest": "evaluation/corpora/native-16-20260922/manifest.json",
+  "corpus_manifest_sha256": "a3368c48f3ca3e6233f2682f0fd9e1c1c901766a87236c322006193657634601",
+  "skill_files": {
+    ".agents/skills/enterprise-ai-content-dialogue/SKILL.md": "1d4447a34042c7f9d2398725cbe15210c69990298acb1eec350433e5c6169944",
+    ".agents/skills/enterprise-ai-content-dialogue/agents/openai.yaml": "52032b8f402a9c2be78e18f55b85aec55b6eec443963c44dd5191bd561fba852",
+    ".agents/skills/enterprise-ai-content-dialogue/references/personal-voice-profile.md": "64dee94409d58cdb7790dbaa9932331d0462682b4c48b224af86b2663fdb2aa6",
+    ".agents/skills/enterprise-ai-content-dialogue/references/publication-and-feedback.md": "a22f31b4ba9f7c29662f2d67fd319a7679b25a2efdfe6642d1338b78e0967061",
+    ".agents/skills/enterprise-ai-content-dialogue/references/research-and-evidence.md": "0fa2e186de141638e2fe431afa573203dc58ecc2a2f647e21a8aeec3e82f95e1",
+    ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-knowledge-access.md": "f236ec0cb86b9d40643060db1f5061c362b632685d3670041c38fa4fdb729137",
+    ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-live-dialogue.md": "e02d33f22e794d634eca6ada6722218bbf6d3be321f837b8b6d6c7c01c8452b8",
+    ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-work-contract.md": "9c7190d4719e83d95ed344672f0da7c8ccd5112f911e78d2a044aec163895a6a",
+    ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-work-records.md": "f6e9a3e68d4f900bba02dde5a61b226240d0dd4b3e8f6d02132cadf5f6d2cdda",
+    ".agents/skills/enterprise-ai-content-dialogue/references/writing-and-revision.md": "75309188f7dab49e0354a4972718149eb8180f32c2669bc30be9305a8593b5cc"
+  },
+  "codex_version": "codex-cli 0.155.1",
+  "model": "host default; exact resolved backend model not independently attested",
+  "started_at_epoch": 1790062108.3057559,
+  "limitations": [
+    "Small reviewed corpus; existing discovery cues retained.",
+    "E0 ran with earlier shared reading notes and unverified model equality; not a controlled model-effect comparison."
+  ],
+  "pid": 53331,
+  "exit_code": 0,
+  "wall_seconds": 339.737808541,
+  "answer_sha256": "d77f9448e12c8810aaae8370dff04ce814afda71ba6ae1903c1ac668b59a2c18"
+}

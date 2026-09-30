@@ -1,0 +1,57 @@
+{
+  "source_path": "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+  "snapshot_path": "evaluation/corpora/native-48-20260929/candidate-6/框架正文/工作包、成熟度与参考交付物.md",
+  "sha256": "1a14faa7a4816c5a92fe16aa6d1a612b63b2e518111ae6bd1d54c3544a01b179",
+  "bytes": 34689,
+  "review_status": "full_text_reviewed_with_changes",
+  "use_status": "qualified_with_unresolved_source_or_rule",
+  "existing_discovery_lines": [],
+  "upload_http_status": 200,
+  "upload_response": {
+    "data": {
+      "id": "96f90877-4377-4ae7-93e5-ca1fbf6d7bf6",
+      "tenant_id": 1,
+      "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "tags": null,
+      "type": "file",
+      "title": "工作包、成熟度与参考交付物.md",
+      "description": "",
+      "source": "",
+      "channel": "api",
+      "parse_status": "pending",
+      "pending_subtasks_count": 0,
+      "summary_status": "none",
+      "enable_status": "disabled",
+      "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+      "file_name": "工作包、成熟度与参考交付物.md",
+      "folder_path": "",
+      "file_type": "md",
+      "file_size": 34689,
+      "file_hash": "c2445064dc8d34e8d78f94a06364323d",
+      "file_path": "resource://LGbPVnX5x_znAV_HYFLZGA",
+      "storage_size": 0,
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+        "source_sha256": "1a14faa7a4816c5a92fe16aa6d1a612b63b2e518111ae6bd1d54c3544a01b179"
+      },
+      "custom_metadata": {},
+      "last_faq_import_result": null,
+      "created_at": "2026-09-29T04:09:40.888859-04:00",
+      "updated_at": "2026-09-29T04:09:40.888859-04:00",
+      "processed_at": null,
+      "error_message": "",
+      "deleted_at": null,
+      "knowledge_base_name": ""
+    },
+    "success": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "phase": "verified",
+  "before": {
+    "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+    "name": "zhishiku-native-pilot-v1",
+    "description": "本机已审校正文的原生检索试验；非全库迁移完成"
+  },
+  "payload": {
+    "name": "企业 AI 业务知识库",
+    "description": "两包原始材料重建的246篇业务正文：186篇场景、44篇框架、16卷培训与专业详解。用于内部工作参考；客户事实、经营决定与实际成效另按当前材料确认。旧版存于独立历史库。"
+  },
+  "configuration_sha256": "c954666b7485d0650a025aa31e04b10758da1df7cdf07dd5f7e0b72b3bed3f71",
+  "endpoint_scope": {
+    "id": "6ae09610-9b9b-49c5-9496-61622c0c55e4",
+    "knowledge_base_ids": [
+      "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+    ],
+    "tools": [
+      "list_knowledge_bases",
+      "search_knowledge",
+      "list_documents",
+      "read_document"
+    ],
+    "enabled": true
+  },
+  "after": {
+    "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+    "name": "企业 AI 业务知识库",
+    "description": "两包原始材料重建的246篇业务正文：186篇场景、44篇框架、16卷培训与专业详解。用于内部工作参考；客户事实、经营决定与实际成效另按当前材料确认。旧版存于独立历史库。"
+  },
+  "configuration_unchanged": true,
+  "endpoint_scope_unchanged": true
+}

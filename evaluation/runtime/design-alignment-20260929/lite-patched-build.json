@@ -1,0 +1,12 @@
+{
+  "command": [
+    "make",
+    "build-lite"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 58.976046541,
+  "unchanged_tracked_go_files_checked": 2496,
+  "patch_sha256": "9f9b0f01554e4b4470e57344719b700aef30532c1eee157ca7ed21bd12260475",
+  "base_binary_sha256": "e5f263be26940273ebe83f0c034c0bbfdf8aad950d695bd13d3f19de705e767f",
+  "binary_sha256": "568f933a25152a223f74f8f8cbd32e3cf094c809ca8847eeb0618e8fdba3404d"
+}

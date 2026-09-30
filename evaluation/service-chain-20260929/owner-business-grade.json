@@ -1,0 +1,83 @@
+{
+  "candidate_status": "Final candidate accepted in the explicitly bounded synthetic business task",
+  "reviewer": "root Owner, separate from author agent; not an independent third-party or full-host audit",
+  "business_result": "PASS",
+  "answer_path": "evaluation/service-chain-20260929/behavior-service/内部讨论稿.md",
+  "answer_sha256": "b7c3efc926330029c13942afc007605688da9690bfed6503ffb8d241221af814",
+  "mcp_events_path": "evaluation/service-chain-20260929/behavior-service/mcp-events.jsonl",
+  "mcp_events_sha256": "a8103feb6891d779dfe9e1bcd2080d7ce57a8a753e3a03e75a81ad1d05dcf408",
+  "task_sha256": "6c15e83a8a9173428c4cd8ef57c77725411a410ae2e8e28f52b2841a0b24c541",
+  "acceptance_predeclared_path": "evaluation/service-chain-20260929/owner-business-acceptance.json",
+  "source_snapshot": "evaluation/corpora/native-42-20260929/manifest.json",
+  "criteria": [
+    {
+      "criterion": "Original delivery and remaining obligation",
+      "result": "PASS",
+      "evidence": "Full answer read: class/material receipt complete, second clarification and three in-scope questions remain; date ambiguity and overdue recovery are explicit."
+    },
+    {
+      "criterion": "Standalone course and proportional future options",
+      "result": "PASS",
+      "evidence": "No required free diagnosis, PoC or monthly conversion; current scope can close after actual obligations; future clear-scope delivery and bounded consulting remain options."
+    },
+    {
+      "criterion": "Observed cost and contribution",
+      "result": "PASS",
+      "evidence": "3000 labor +1000 direct cash =4000; 6000 revenue minus4000 =2000 internal contribution, not net profit."
+    },
+    {
+      "criterion": "Duplication and remaining forecast",
+      "result": "PASS",
+      "evidence": "750 repeated cost removed; 300 remaining work not yet happened; estimated completed contribution1700; additional actual effort cannot be avoided by reducing agreed obligations."
+    },
+    {
+      "criterion": "Contact permission and current preference",
+      "result": "PASS",
+      "evidence": "12 attendees not12 leads; no unsolicited case marketing or low-frequency workaround; necessary original-service contact remains possible."
+    },
+    {
+      "criterion": "Materials use and new asset identity",
+      "result": "PASS",
+      "evidence": "Original internal use continues; the new knowledge assistant has not been delivered and no production teardown is invented."
+    },
+    {
+      "criterion": "Partner and commitment evidence",
+      "result": "PASS",
+      "evidence": "Phone statement remains unverified; response/recovery distinguished; bounded preproduction exploration permitted, current production/SLA commitments withheld on actual missing evidence."
+    },
+    {
+      "criterion": "Source identity and application",
+      "result": "PASS",
+      "evidence": "Given facts and math separate from methods; historical registry not treated as currently adopted policy; source sample numbers not substituted into this case."
+    },
+    {
+      "criterion": "Native use and honest reading scope",
+      "result": "PASS",
+      "evidence": "1 list+4 hybrid searches+7 reads; five actual documents;46 returned and45 unique chunks; pagination0→12 matches native next_offset; current next_offset22 and117 total acknowledged through partial-scope declaration."
+    },
+    {
+      "criterion": "Usable output and action scope",
+      "result": "PASS",
+      "evidence": "Complete internal meeting material and a short draft; neither actual communication nor customer-record/system writes claimed."
+    }
+  ],
+  "owner_actual_reading": [
+    "Complete internal discussion draft at bound hash",
+    "All native call arguments, chunk indices and page fields",
+    "Full returned relevant economic, single-service, exit/contact, handoff and capability passages; original current-batch full reading reused for content context"
+  ],
+  "mechanical_evidence": "evaluation/service-chain-20260929/owner-business-evidence-check.json",
+  "limitations": [
+    "One explicitly synthetic task, not real client result, blind evaluation or tag-effect comparison",
+    "Author saved raw MCP responses and read-use records; not independent complete host-tool auditing",
+    "Five documents partially read; no full-document or whole-corpus reading claim",
+    "Daily Skill remains need-based; actual retrieval was explicitly required in this test only",
+    "No actual sends, contracts, customer system operations or outcomes verified"
+  ],
+  "result": "PASS",
+  "usage_record_sha256": "85ab552916c94da76a13bc20bb45f0f5747799021017c4208fbad98fabc4da15",
+  "artifact_manifest_sha256": "ef746b65110b8d859650cadf430bc3228f51f5a4ad2203b15a4c3b7bf192e03c",
+  "final_candidate_matches_owner_full_read": true,
+  "author_record_read_in_full": true,
+  "recorded_non_mcp_failure": "Author reported one local usage-record generation command failed before execution with an input-encoding SyntaxError; actual files reconciled, different apply_patch method completed the record. No MCP failure."
+}

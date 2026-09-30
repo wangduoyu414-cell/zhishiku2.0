@@ -1,0 +1,8 @@
+{
+  "source_kb_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+  "target_kb_id": "c051c9ea-14ff-4ab6-875a-fcc71bf0de65",
+  "knowledge_ids": [
+    "d4a65172-38ff-461a-955c-d9a6e5a78d22"
+  ],
+  "mode": "reuse_vectors"
+}

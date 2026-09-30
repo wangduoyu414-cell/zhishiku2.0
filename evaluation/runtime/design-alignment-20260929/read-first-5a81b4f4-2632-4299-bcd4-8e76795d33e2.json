@@ -1,0 +1,46 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "<document knowledge_id=\"5a81b4f4-2632-4299-bcd4-8e76795d33e2\" title=\"经营记录、业务语义与分域权威.md\" total_chunks=\"18\" fetched=\"1\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>source_path: knowledge-source/current/框架正文/经营记录、业务语义与分域权威.md; source_sha256: d5c7221ab2515d1a22eabd3bdb2538689975ca8f60e45c6222748f3acb185139; process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]</metadata>\n<chunk chunk_id=\"63c29bf5-7b47-4992-8a38-ba313c3d8565\" chunk_index=\"0\" type=\"text\">\n<content># 经营记录、业务语义与分域权威\n\n> 适用说明：完整保留对象、事件、状态、政策、决定、动作、推断及价值确认的区别。四类逻辑经营记录不是四个必须新建的系统；跨域可查询也不等于可以写入其他领域。此篇讨论客户企业的经营知识，不是本项目的工具参数或当前客户台账。\n\n这是原文重整阅读本，不是新场景卡、当前客户事实或已启用的系统规则。下文来源正文保留原词、数字、规范强度及适用限制；本次新增说明与来源正文分开。原稿后半再次呈现部分方法，保留其历史编排，不将重复段落当作第二份独立依据。</content>\n</chunk>\n</document>"
+    }
+  ],
+  "structuredContent": {
+    "chunks": [
+      {
+        "chunk_id": "63c29bf5-7b47-4992-8a38-ba313c3d8565",
+        "chunk_index": 0,
+        "chunk_type": "text",
+        "content": "# 经营记录、业务语义与分域权威\n\n> 适用说明：完整保留对象、事件、状态、政策、决定、动作、推断及价值确认的区别。四类逻辑经营记录不是四个必须新建的系统；跨域可查询也不等于可以写入其他领域。此篇讨论客户企业的经营知识，不是本项目的工具参数或当前客户台账。\n\n这是原文重整阅读本，不是新场景卡、当前客户事实或已启用的系统规则。下文来源正文保留原词、数字、规范强度及适用限制；本次新增说明与来源正文分开。原稿后半再次呈现部分方法，保留其历史编排，不将重复段落当作第二份独立依据。\n\n",
+        "end_at": 240,
+        "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "knowledge_id": "5a81b4f4-2632-4299-bcd4-8e76795d33e2",
+        "parent_chunk_id": "8de46726-912a-45e9-9631-034164c71ca9",
+        "seq": 1,
+        "start_at": 0
+      }
+    ],
+    "display_type": "knowledge_chunks_list",
+    "document": {
+      "id": "5a81b4f4-2632-4299-bcd4-8e76795d33e2",
+      "title": "经营记录、业务语义与分域权威.md",
+      "file_name": "经营记录、业务语义与分域权威.md",
+      "file_type": "md",
+      "parse_status": "completed",
+      "created_at": "2026-09-29T01:22:40-04:00",
+      "updated_at": "2026-09-29T01:23:05-04:00"
+    },
+    "fetched_chunks": 1,
+    "knowledge_base": {
+      "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "name": "zhishiku-native-pilot-v1"
+    },
+    "knowledge_id": "5a81b4f4-2632-4299-bcd4-8e76795d33e2",
+    "knowledge_title": "经营记录、业务语义与分域权威.md",
+    "next_offset": 1,
+    "offset": 0,
+    "page": 1,
+    "page_size": 1,
+    "total_chunks": 18
+  }
+}

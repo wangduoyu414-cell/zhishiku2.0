@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "command": "python3 (bounded inverse, archive, table-row and candidate identity check after retention correction)",
+  "changed_path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+  "sha256": "89b608080ad57b1e0e6a997fac36cbb792e14d838b8f0ec2aa21ea13e0f3d357",
+  "inverse_restores_v1": true,
+  "archive_unchanged": true,
+  "table_rows_unchanged": true,
+  "other_five_source_bytes_unchanged": [
+    "knowledge-source/current/框架正文/公共活动设计与完整执行工具.md",
+    "knowledge-source/current/框架正文/合作定位与组织关系经营.md",
+    "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+    "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+    "knowledge-source/current/框架正文/服务验证、生产边界与例外.md"
+  ],
+  "prior_unaffected_evidence": "content-checks-candidate-v1.json",
+  "aggregate_recorded_changes": 64,
+  "aggregate_occurrences": 67,
+  "limits": "Retains prior table/math evidence for unchanged contents; does not reclassify old native or business results as v2."
+}

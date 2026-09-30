@@ -1,0 +1,46 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "<document knowledge_id=\"b80f6982-96ba-42f4-a7a9-3acedf32e44f\" title=\"培训评价、岗位迁移与经理支持.md\" total_chunks=\"36\" fetched=\"1\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md; source_sha256: 14af2e1d41ba83aac7df02aec0ab02f4a12d2a43f5fe50dc299c66e12c08664c</metadata>\n<chunk chunk_id=\"e7e7d8c0-4297-49c8-9a10-fb9a6c6622e5\" chunk_index=\"0\" type=\"text\">\n<content># 培训评价、岗位迁移与经理支持\n\n本文完整展开课程需求、教学选择、训练与评价的相关方法。原完整培训项目的要求保留其适用范围；本次补充的使用说明用于区分独立短课、岗位训练与持续迁移，不取消已经约定的责任，也不预填客户事实。\n\nF稿同时讨论认知课、岗位训练、技术实训和带训后支持的项目，但部分段落使用了“任何”“必须”“至少30天”等普遍表述。它们与独立认知课、局部教学修订、未约定后续服务的完成边界存在适用差异。本篇保留这些原要求的具体内容，不将其自动施加给所有培训，也不称已经取消或满足原稿全部标准。适用时先明确本次购买的是认知、岗位训练还是包含迁移支持的完整项目。完整项目保留原要求；未约定长期支持的独立活动不能因引用该方法自动扩大合同。</content>\n</chunk>\n</document>"
+    }
+  ],
+  "structuredContent": {
+    "chunks": [
+      {
+        "chunk_id": "e7e7d8c0-4297-49c8-9a10-fb9a6c6622e5",
+        "chunk_index": 0,
+        "chunk_type": "text",
+        "content": "# 培训评价、岗位迁移与经理支持\n\n本文完整展开课程需求、教学选择、训练与评价的相关方法。原完整培训项目的要求保留其适用范围；本次补充的使用说明用于区分独立短课、岗位训练与持续迁移，不取消已经约定的责任，也不预填客户事实。\n\nF稿同时讨论认知课、岗位训练、技术实训和带训后支持的项目，但部分段落使用了“任何”“必须”“至少30天”等普遍表述。它们与独立认知课、局部教学修订、未约定后续服务的完成边界存在适用差异。本篇保留这些原要求的具体内容，不将其自动施加给所有培训，也不称已经取消或满足原稿全部标准。适用时先明确本次购买的是认知、岗位训练还是包含迁移支持的完整项目。完整项目保留原要求；未约定长期支持的独立活动不能因引用该方法自动扩大合同。\n\n",
+        "end_at": 323,
+        "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "knowledge_id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+        "parent_chunk_id": "46050cbf-fec2-404a-b5fb-6089e396d639",
+        "seq": 1,
+        "start_at": 0
+      }
+    ],
+    "display_type": "knowledge_chunks_list",
+    "document": {
+      "id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+      "title": "培训评价、岗位迁移与经理支持.md",
+      "file_name": "培训评价、岗位迁移与经理支持.md",
+      "file_type": "md",
+      "parse_status": "completed",
+      "created_at": "2026-09-29T01:22:40-04:00",
+      "updated_at": "2026-09-29T01:23:12-04:00"
+    },
+    "fetched_chunks": 1,
+    "knowledge_base": {
+      "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "name": "zhishiku-native-pilot-v1"
+    },
+    "knowledge_id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+    "knowledge_title": "培训评价、岗位迁移与经理支持.md",
+    "next_offset": 1,
+    "offset": 0,
+    "page": 1,
+    "page_size": 1,
+    "total_chunks": 36
+  }
+}

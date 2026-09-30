@@ -1,0 +1,220 @@
+{
+  "protocol_checks_pass": true,
+  "search_queries": [
+    {
+      "query_id": "Q1",
+      "query": "客户只说想用AI，初次沟通应了解什么，怎么选择现成工具、工作流改造或定制开发",
+      "mode": "hybrid",
+      "count": 8,
+      "expected_title": "客户初次沟通与改造机会澄清.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "客户初次沟通与改造机会澄清.md",
+        "客户初次沟通与改造机会澄清.md",
+        "客户方案、服务范围与报价准备.md",
+        "AI辅助环节接入原业务与上线交接.md",
+        "客户初次沟通与改造机会澄清.md",
+        "客户方案、服务范围与报价准备.md",
+        "客户初次沟通与改造机会澄清.md",
+        "客户方案、服务范围与报价准备.md"
+      ]
+    },
+    {
+      "query_id": "Q2",
+      "query": "我们能讲清楚方法也做过演示，能否对客户承诺生产交付，应该核什么证据",
+      "mode": "semantic",
+      "count": 8,
+      "expected_title": "团队能力、证据与可承诺范围.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "团队能力、证据与可承诺范围.md",
+        "伙伴能力核实与联合交付安排.md",
+        "服务承诺前的能力、投入与排期核对.md",
+        "教案、示范、练习与现场交付.md",
+        "教案、示范、练习与现场交付.md",
+        "教案、示范、练习与现场交付.md",
+        "客户方案、服务范围与报价准备.md",
+        "教案、示范、练习与现场交付.md"
+      ]
+    },
+    {
+      "query_id": "Q3",
+      "query": "核算服务项目贡献，返工和支持工时已经算在总工时里，还要再扣一次吗",
+      "mode": "hybrid",
+      "count": 8,
+      "expected_title": "免费投入、客户价值与服务经济性.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "服务承诺前的能力、投入与排期核对.md",
+        "记录核对与差异调查.md",
+        "改进价值、总负担与收益归属核验.md",
+        "客户方案、服务范围与报价准备.md",
+        "免费投入、客户价值与服务经济性.md",
+        "AI辅助环节接入原业务与上线交接.md",
+        "服务承诺前的能力、投入与排期核对.md",
+        "期间关账协调.md"
+      ]
+    },
+    {
+      "query_id": "Q4",
+      "query": "伙伴能力 联合交付 证据",
+      "mode": "keyword",
+      "count": 8,
+      "expected_title": "伙伴能力核实与联合交付安排.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "伙伴能力核实与联合交付安排.md",
+        "伙伴能力核实与联合交付安排.md",
+        "伙伴能力核实与联合交付安排.md",
+        "服务终止、客户接管与剩余责任移交.md",
+        "最低充分路线与工作包裁剪.md",
+        "客户方案、服务范围与报价准备.md",
+        "团队能力、证据与可承诺范围.md",
+        "客户方案、服务范围与报价准备.md"
+      ]
+    },
+    {
+      "query_id": "Q5",
+      "query": "一次短课或单次咨询必须转成长期顾问吗，维护范围怎么定",
+      "mode": "hybrid",
+      "count": 5,
+      "expected_title": "持续顾问、有限维护与服务范围复审.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "持续顾问、有限维护与服务范围复审.md",
+        "持续顾问、有限维护与服务范围复审.md",
+        "持续顾问、有限维护与服务范围复审.md",
+        "持续顾问、有限维护与服务范围复审.md",
+        "持续顾问、有限维护与服务范围复审.md"
+      ]
+    },
+    {
+      "query_id": "Q6",
+      "query": "客户结束项目，只同意领一次资料，剩余责任和后续联系怎么处理",
+      "mode": "hybrid",
+      "count": 7,
+      "expected_title": "服务终止、客户接管与剩余责任移交.md",
+      "expected_document_in_top8": true,
+      "titles": [
+        "服务终止、客户接管与剩余责任移交.md",
+        "服务终止、客户接管与剩余责任移交.md",
+        "服务终止、客户接管与剩余责任移交.md",
+        "服务终止、客户接管与剩余责任移交.md",
+        "服务终止、客户接管与剩余责任移交.md",
+        "交付验收、跨部门接收与项目收尾.md",
+        "交付验收、跨部门接收与项目收尾.md"
+      ]
+    }
+  ],
+  "focused_reads": [
+    {
+      "title": "客户初次沟通与改造机会澄清.md",
+      "id": "7530d14f-1cfe-42c7-8c60-4d5782e29184",
+      "query": "三种落地方式",
+      "marker": "现有体系 AI 工作流改造",
+      "marker_found": true,
+      "fetched_chunks": 6,
+      "pages": [
+        {
+          "offset": null,
+          "fetched_chunks": 6,
+          "total_chunks": 47,
+          "next_offset": null,
+          "truncated": false
+        }
+      ],
+      "scope": "Phrase-matching chunks and native neighboring context only; not a whole-document reading claim."
+    },
+    {
+      "title": "团队能力、证据与可承诺范围.md",
+      "id": "b7c766d5-7cfc-4f76-8008-d2be57e77147",
+      "query": "登记适用说明",
+      "marker": "不产生客户授权",
+      "marker_found": true,
+      "fetched_chunks": 6,
+      "pages": [
+        {
+          "offset": null,
+          "fetched_chunks": 6,
+          "total_chunks": 43,
+          "next_offset": null,
+          "truncated": false
+        }
+      ],
+      "scope": "Phrase-matching chunks and native neighboring context only; not a whole-document reading claim."
+    },
+    {
+      "title": "免费投入、客户价值与服务经济性.md",
+      "id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+      "query": "已发生支持和返工",
+      "marker": "未来仍需履行的义务单独估计",
+      "marker_found": true,
+      "fetched_chunks": 3,
+      "pages": [
+        {
+          "offset": null,
+          "fetched_chunks": 3,
+          "total_chunks": 37,
+          "next_offset": null,
+          "truncated": false
+        }
+      ],
+      "scope": "Phrase-matching chunks and native neighboring context only; not a whole-document reading claim."
+    },
+    {
+      "title": "伙伴能力核实与联合交付安排.md",
+      "id": "17cf5d7e-2046-46f4-b7bf-f53f565f538a",
+      "query": "历史维护说明",
+      "marker": "不能证明本项目仍按该机制维护",
+      "marker_found": true,
+      "fetched_chunks": 3,
+      "pages": [
+        {
+          "offset": null,
+          "fetched_chunks": 3,
+          "total_chunks": 22,
+          "next_offset": null,
+          "truncated": false
+        }
+      ],
+      "scope": "Phrase-matching chunks and native neighboring context only; not a whole-document reading claim."
+    },
+    {
+      "title": "持续顾问、有限维护与服务范围复审.md",
+      "id": "a9eb281b-3b35-4800-ac2f-72c11ffda226",
+      "query": "以下保留组织合作",
+      "marker": "短课可按认知或练习目标独立验收",
+      "marker_found": true,
+      "fetched_chunks": 3,
+      "pages": [
+        {
+          "offset": null,
+          "fetched_chunks": 3,
+          "total_chunks": 117,
+          "next_offset": null,
+          "truncated": false
+        }
+      ],
+      "scope": "Phrase-matching chunks and native neighboring context only; not a whole-document reading claim."
+    },
+    {
+      "title": "服务终止、客户接管与剩余责任移交.md",
+      "id": "f5fa2f36-c9b6-4f42-b8c1-8b1529efc46f",
+      "query": "核后续联系许可与需要",
+      "marker": "可暂停或结束",
+      "marker_found": true,
+      "fetched_chunks": 4,
+      "pages": [
+        {
+          "offset": null,
+          "fetched_chunks": 4,
+          "total_chunks": 75,
+          "next_offset": null,
+          "truncated": false
+        }
+      ],
+      "scope": "Phrase-matching chunks and native neighboring context only; not a whole-document reading claim."
+    }
+  ],
+  "scope": "Post-edit targeted retrieval and amendment presence, not overall accuracy, unbiased testing, tag uplift, or business acceptance."
+}

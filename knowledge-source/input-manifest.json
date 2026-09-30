@@ -1,0 +1,2217 @@
+{
+  "schema_version": 1,
+  "source_roots": [
+    "/Users/zj/Downloads/企业AI知识_累计77张场景与框架_独立正文_20260921",
+    "/Users/zj/Downloads/剩余109张场景卡_完整正文与本轮校验"
+  ],
+  "files": [
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": ".DS_Store",
+      "sha256": "e4e6c5b823f4079fce7d18cefbb9ed1900c5c0c31b3de5623a1f39839c638b19",
+      "bytes": 6148,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/.DS_Store",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "00_阅读说明.md",
+      "sha256": "141e8681dc468df8ec4aba5c5e37775f66547a7065fc3b8797694e51e465b11d",
+      "bytes": 2996,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/00_阅读说明.md",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "77张场景卡_完整连续阅读.md",
+      "sha256": "ef54f075aa62f36a8ad1a6a8f9bae384a02b57f6387dd808687cc6fdb482395a",
+      "bytes": 1216210,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/77张场景卡_完整连续阅读.md",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "图示/图示1.png",
+      "sha256": "2a8097eee66c818102de141b307bdd4e92076f254d998f0f8c6c00dd49aa8c22",
+      "bytes": 130220,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/图示/图示1.png",
+      "current_path": "knowledge-source/current/图示/图示1.png"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "图示/图示2.png",
+      "sha256": "eeb87dee1e4914afd859a3a8f003aa32983033efb9d7c614b9f284f0b5666f67",
+      "bytes": 119803,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/图示/图示2.png",
+      "current_path": "knowledge-source/current/图示/图示2.png"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "图示/图示3.png",
+      "sha256": "b6639d267b437f10490bac4caacbddab1309455759dd306c9e318883c8ad745e",
+      "bytes": 164537,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/图示/图示3.png",
+      "current_path": "knowledge-source/current/图示/图示3.png"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "图示/图示4.png",
+      "sha256": "455a8ca9cc094e7a67cddc0cc2430f0a0d55c81fa094fe8e5eef5596634aaace",
+      "bytes": 126502,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/图示/图示4.png",
+      "current_path": "knowledge-source/current/图示/图示4.png"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "图示/图示5.png",
+      "sha256": "fb528953275aad33ad115c495f737dd6a7446b14152ea6c15c9b8de9c909c98f",
+      "bytes": 118738,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/图示/图示5.png",
+      "current_path": "knowledge-source/current/图示/图示5.png"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "图示/图示6.png",
+      "sha256": "77f07d3be747c6b240d128a9d736f08693144b88d2507c7404d98836f0111282",
+      "bytes": 87381,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/图示/图示6.png",
+      "current_path": "knowledge-source/current/图示/图示6.png"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "图示/图示7.png",
+      "sha256": "465e248857f9b835e101fc98f5906ef5c690cbcd90ce09ad840096862cca9989",
+      "bytes": 124323,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/图示/图示7.png",
+      "current_path": "knowledge-source/current/图示/图示7.png"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "图示/图示8.png",
+      "sha256": "b8dec690d91b9f216561e55db8f69e7c08cdc8379f0323e4af572d24a8441a65",
+      "bytes": 140694,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/图示/图示8.png",
+      "current_path": "knowledge-source/current/图示/图示8.png"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "图示/图示9.png",
+      "sha256": "db5a0905224e3bd81e0e47b57e6945075ba14a0bc0e95be2f0eb011fadbdecfd",
+      "bytes": 117121,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/图示/图示9.png",
+      "current_path": "knowledge-source/current/图示/图示9.png"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/AI辅助环节接入原业务与上线交接.md",
+      "sha256": "e2bcba07959b4ed9734d6e68598fccccff797243ffc752f0c472c550a18279ed",
+      "bytes": 18325,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/AI辅助环节接入原业务与上线交接.md",
+      "current_path": "knowledge-source/current/场景正文/AI辅助环节接入原业务与上线交接.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/专家隐性经验采集、工作说明与迁移确认.md",
+      "sha256": "667532ca342441098d7ea48c00de0756da21eb88435b7eeee5fe36647d11cd68",
+      "bytes": 7876,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/专家隐性经验采集、工作说明与迁移确认.md",
+      "current_path": "knowledge-source/current/场景正文/专家隐性经验采集、工作说明与迁移确认.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/业务文档与多受众材料起草.md",
+      "sha256": "634def8954bb7f11c248f595ebdf0b583f5abe5df6924cc7cdb4d27381027482",
+      "bytes": 20938,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/业务文档与多受众材料起草.md",
+      "current_path": "knowledge-source/current/场景正文/业务文档与多受众材料起草.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/业务连续性、共同依赖与应急接续设计.md",
+      "sha256": "ee2fb9d188ee237ebba669300d126c545856c2c10f0e4750433dc4c4f7905bf4",
+      "bytes": 12145,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/业务连续性、共同依赖与应急接续设计.md",
+      "current_path": "knowledge-source/current/场景正文/业务连续性、共同依赖与应急接续设计.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/业务重组、保留与退出方案比较.md",
+      "sha256": "1a3eaead4737b62847d00020b3d21c04837c566a5a1ab65ecb5259a4a7280983",
+      "bytes": 12092,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/业务重组、保留与退出方案比较.md",
+      "current_path": "knowledge-source/current/场景正文/业务重组、保留与退出方案比较.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/交易分类、凭证与会计处理准备.md",
+      "sha256": "82588e3ac9c9418ae487068447721d020c5c3b9edb6b616511492bc2333bcc6f",
+      "bytes": 10919,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/交易分类、凭证与会计处理准备.md",
+      "current_path": "knowledge-source/current/场景正文/交易分类、凭证与会计处理准备.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/伙伴能力核实与联合交付安排.md",
+      "sha256": "7daad655b2d0ef6e94364c81e349db6115d3747c0f1de656ae7e4faea7b54909",
+      "bytes": 15643,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/伙伴能力核实与联合交付安排.md",
+      "current_path": "knowledge-source/current/场景正文/伙伴能力核实与联合交付安排.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/会议决定、行动与落实跟进.md",
+      "sha256": "3469fabc9fa47b511f2b16eebabfa102d79d6563acaf03a25a8a261dec4bd58d",
+      "bytes": 15961,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/会议决定、行动与落实跟进.md",
+      "current_path": "knowledge-source/current/场景正文/会议决定、行动与落实跟进.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/会议必要性、会前材料与候选排期.md",
+      "sha256": "042f59d0507cfd60e2367207b664c8ab18de3e73c1f637f60eb4c19f3d5b1ebf",
+      "bytes": 8797,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/会议必要性、会前材料与候选排期.md",
+      "current_path": "knowledge-source/current/场景正文/会议必要性、会前材料与候选排期.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/公开分享、交流活动与企业后续衔接.md",
+      "sha256": "aae4569607407f9e42d7767faedfa5099fa3100bfa333fcc49a99a81d22e1535",
+      "bytes": 18834,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/公开分享、交流活动与企业后续衔接.md",
+      "current_path": "knowledge-source/current/场景正文/公开分享、交流活动与企业后续衔接.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/内容事实源、商业主张与素材权利校核.md",
+      "sha256": "86bef55a61d2b99604d6cb3796446d8fd92a9020f7da37f2fed54edf085b629a",
+      "bytes": 9447,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/内容事实源、商业主张与素材权利校核.md",
+      "current_path": "knowledge-source/current/场景正文/内容事实源、商业主张与素材权利校核.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/内容反馈、实验结果与观点复核.md",
+      "sha256": "218c56a917edbacdae054ff8a1510bfaec1831d0ece6f96a282fa52d229a06fa",
+      "bytes": 8304,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/内容反馈、实验结果与观点复核.md",
+      "current_path": "knowledge-source/current/场景正文/内容反馈、实验结果与观点复核.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/内容资产归档、授权再利用与到期处理.md",
+      "sha256": "9904682ce1a885661f2d34c2c0550884b20483dbe31601ea7aef525b38318d62",
+      "bytes": 7780,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/内容资产归档、授权再利用与到期处理.md",
+      "current_path": "knowledge-source/current/场景正文/内容资产归档、授权再利用与到期处理.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/内部制度、业务知识问答与人工转接.md",
+      "sha256": "6853e4bdb0a9670404d249c5595756f07cc061906d7ed8c9be987fa8171eca3b",
+      "bytes": 27383,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/内部制度、业务知识问答与人工转接.md",
+      "current_path": "knowledge-source/current/场景正文/内部制度、业务知识问答与人工转接.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/内部教练、同伴复用与方法推广.md",
+      "sha256": "057b226e37c36226223e3ffe297cf8c772336587969c7425c458dbadbc8d3cb9",
+      "bytes": 7346,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/内部教练、同伴复用与方法推广.md",
+      "current_path": "knowledge-source/current/场景正文/内部教练、同伴复用与方法推广.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/决策结果复盘与经营假设更新.md",
+      "sha256": "2b811c500f1527ac40531ed14a3cea33048b88aa8d238ab4b4db8fe982d60db3",
+      "bytes": 11849,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/决策结果复盘与经营假设更新.md",
+      "current_path": "knowledge-source/current/场景正文/决策结果复盘与经营假设更新.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/创意方向、脚本与多模态制作准备.md",
+      "sha256": "3f1c26d95b4a43a4bfa83b1a0424d4441963d51b11c075fef42f8dbfa7896ea1",
+      "bytes": 7950,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/创意方向、脚本与多模态制作准备.md",
+      "current_path": "knowledge-source/current/场景正文/创意方向、脚本与多模态制作准备.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/发布准备、分发排期与公开更正.md",
+      "sha256": "79e509829e26d4abc783ec25d0d748011f39f65ea11fe0bab7e6a6b3d23d08aa",
+      "bytes": 7437,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/发布准备、分发排期与公开更正.md",
+      "current_path": "knowledge-source/current/场景正文/发布准备、分发排期与公开更正.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/受托资金资产、用途授权与受益人权益核对.md",
+      "sha256": "86eb3d45d8a0b6d4a4feab6d5284547cc27996a1c3ba9a3ab7e225a1561ae35e",
+      "bytes": 6579,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/受托资金资产、用途授权与受益人权益核对.md",
+      "current_path": "knowledge-source/current/场景正文/受托资金资产、用途授权与受益人权益核对.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/周期工作报告与经营情况说明.md",
+      "sha256": "2bae660c69bb510a62957138a595bc43ac0e7ee031c8e1ff18d54875e9f5e137",
+      "bytes": 18438,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/周期工作报告与经营情况说明.md",
+      "current_path": "knowledge-source/current/场景正文/周期工作报告与经营情况说明.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/培训环境准备、现场实施与故障应对.md",
+      "sha256": "563116bb3c37abda6803323a36d3c21349fb09807f1610b42918439de57347ae",
+      "bytes": 8577,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/培训环境准备、现场实施与故障应对.md",
+      "current_path": "knowledge-source/current/场景正文/培训环境准备、现场实施与故障应对.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/培训需求、受众分层与课程范围设计.md",
+      "sha256": "b939e0e803104e2c1a5ab72b25bc322bc5f7e328273c9e2659081df0e9a22042",
+      "bytes": 10585,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/培训需求、受众分层与课程范围设计.md",
+      "current_path": "knowledge-source/current/场景正文/培训需求、受众分层与课程范围设计.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/多模态制作、后期与版本协同.md",
+      "sha256": "5142d0891dd8a43752af56a427dad8064288a8ea632fd021b6700ff816311dfe",
+      "bytes": 7278,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/多模态制作、后期与版本协同.md",
+      "current_path": "knowledge-source/current/场景正文/多模态制作、后期与版本协同.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/多渠道、多语言与无障碍内容适配.md",
+      "sha256": "01ab20cecdc1f57dc068860e727337f2dd8104b1e04538687a84209df6cd8ac4",
+      "bytes": 8672,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/多渠道、多语言与无障碍内容适配.md",
+      "current_path": "knowledge-source/current/场景正文/多渠道、多语言与无障碍内容适配.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/多版本文档比对与改动影响检查.md",
+      "sha256": "f2bf2f147b419dd7ab72e444b2f85d9b2f9707bbb9052dcc85004ea2dd8f3d4d",
+      "bytes": 10556,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/多版本文档比对与改动影响检查.md",
+      "current_path": "knowledge-source/current/场景正文/多版本文档比对与改动影响检查.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/定价、收费方式与服务经济性重评.md",
+      "sha256": "0a724881997d53bc7c507e462743c957286a8504d920aab900eb5c8457205d5e",
+      "bytes": 17867,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/定价、收费方式与服务经济性重评.md",
+      "current_path": "knowledge-source/current/场景正文/定价、收费方式与服务经济性重评.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/客户初次沟通与改造机会澄清.md",
+      "sha256": "3ff925eeb537de24ddcc1899b145b322b871b90d1b8e94b873d365464e52e2e4",
+      "bytes": 27787,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/客户初次沟通与改造机会澄清.md",
+      "current_path": "knowledge-source/current/场景正文/客户初次沟通与改造机会澄清.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/客户支付异常、退款拒付与渠道结算核验.md",
+      "sha256": "7c4732788aeb1592e1f890e02959d0df218e9adf24f601ce7264050437fc23f2",
+      "bytes": 8424,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/客户支付异常、退款拒付与渠道结算核验.md",
+      "current_path": "knowledge-source/current/场景正文/客户支付异常、退款拒付与渠道结算核验.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/客户方案、服务范围与报价准备.md",
+      "sha256": "e5d05c0ee909e4d730e3e40dd7d5548bb5d104c784be79bc38daa4d2a0f7f6f6",
+      "bytes": 59372,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/客户方案、服务范围与报价准备.md",
+      "current_path": "knowledge-source/current/场景正文/客户方案、服务范围与报价准备.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/客户旅程摩擦与新增机会辨认.md",
+      "sha256": "eba6e73543025da3c097aefd3f7d958b8fd84917b1b81c27129ad71a1adf7bf0",
+      "bytes": 14276,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/客户旅程摩擦与新增机会辨认.md",
+      "current_path": "knowledge-source/current/场景正文/客户旅程摩擦与新增机会辨认.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/客户购买任务与产品服务组合重构.md",
+      "sha256": "c52e0da8e6ced8885d571609e553a114cc6a0aaaecfe2d5f8e2e3e04ebc427d9",
+      "bytes": 34071,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/客户购买任务与产品服务组合重构.md",
+      "current_path": "knowledge-source/current/场景正文/客户购买任务与产品服务组合重构.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/岗位任务陪练、变式训练与反馈.md",
+      "sha256": "cbd7f46cef8136e43fe5ababda89906a7bb34fb69d0e2c09865d07bf1c647423",
+      "bytes": 7974,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/岗位任务陪练、变式训练与反馈.md",
+      "current_path": "knowledge-source/current/场景正文/岗位任务陪练、变式训练与反馈.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/岗位采用障碍与经理支持改进.md",
+      "sha256": "b9cfd5fb8dfdc8f0688e9feba2410d3de76ee139cbc70c6415d3c6d2cd8d0464",
+      "bytes": 7888,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/岗位采用障碍与经理支持改进.md",
+      "current_path": "knowledge-source/current/场景正文/岗位采用障碍与经理支持改进.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/工作日总览、收件箱优先级与待回复安排.md",
+      "sha256": "418338af10cf00b741fe90f55084b358eeec8154e2626903c9037d8a657c5d0f",
+      "bytes": 12355,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/工作日总览、收件箱优先级与待回复安排.md",
+      "current_path": "knowledge-source/current/场景正文/工作日总览、收件箱优先级与待回复安排.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/工作簿公式、关联与受控修改验证.md",
+      "sha256": "59ad93a911479dc32b6e5df2770fd92fb38fcd65f12a8b796f96ce1212f9a29d",
+      "bytes": 9126,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/工作簿公式、关联与受控修改验证.md",
+      "current_path": "knowledge-source/current/场景正文/工作簿公式、关联与受控修改验证.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/应收跟进、争议处理与到账确认.md",
+      "sha256": "dc3ecedcf3d40d1fe2646686883e50fc59ecccbc0e8c3ac769a61af062e7b2ea",
+      "bytes": 32127,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/应收跟进、争议处理与到账确认.md",
+      "current_path": "knowledge-source/current/场景正文/应收跟进、争议处理与到账确认.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/成熟内容局部修订与作者表达保护.md",
+      "sha256": "a852a0771d14a162d89198199bd682081f43060400d6fa3a4f60535a32295990",
+      "bytes": 8710,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/成熟内容局部修订与作者表达保护.md",
+      "current_path": "knowledge-source/current/场景正文/成熟内容局部修订与作者表达保护.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/战略假设、竞争变化与情景推演.md",
+      "sha256": "3e52b74264df13c1bcd94ef1a6e215aa1a729d907800385dc2c0f07029397b79",
+      "bytes": 19342,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/战略假设、竞争变化与情景推演.md",
+      "current_path": "knowledge-source/current/场景正文/战略假设、竞争变化与情景推演.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/投资与改进项目组合取舍.md",
+      "sha256": "9cdfa82faffa6feac7a71bb06f6983ed6ad70931f27f0231e08cf894d9fdbe21",
+      "bytes": 19899,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/投资与改进项目组合取舍.md",
+      "current_path": "knowledge-source/current/场景正文/投资与改进项目组合取舍.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/持续顾问、有限维护与服务范围复审.md",
+      "sha256": "aa4995b6e643b84f807dd50d4531f4caa14f8b23884a7b5184cd1987b9da3186",
+      "bytes": 38686,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/持续顾问、有限维护与服务范围复审.md",
+      "current_path": "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/授权计费、版税分成与收益结算核对.md",
+      "sha256": "77e3d9a82fee02ba61da8972fc00b6d31be10193fac94b61c6a0775d7267aa2d",
+      "bytes": 5648,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/授权计费、版税分成与收益结算核对.md",
+      "current_path": "knowledge-source/current/场景正文/授权计费、版税分成与收益结算核对.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/改进价值、总负担与收益归属核验.md",
+      "sha256": "86ac3ba2764db33fa26f4d1d52920cf7f4d58a29f5dbdb933a87a213d8435f89",
+      "bytes": 19125,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/改进价值、总负担与收益归属核验.md",
+      "current_path": "knowledge-source/current/场景正文/改进价值、总负担与收益归属核验.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/教案、练习与完整教学材料制作.md",
+      "sha256": "d9af79784c5b78360a53659c95f4eb2ebbee8cc94893d71c51d57517ff4b3874",
+      "bytes": 9574,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/教案、练习与完整教学材料制作.md",
+      "current_path": "knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/文件盘点、命名整理与受控归档.md",
+      "sha256": "982bf7896c997782863f7691d4ecaf6e4b737d71b1a2e742bdf685aed3cde9bc",
+      "bytes": 12570,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/文件盘点、命名整理与受控归档.md",
+      "current_path": "knowledge-source/current/场景正文/文件盘点、命名整理与受控归档.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/文章、口播与专业表达初稿制作.md",
+      "sha256": "a195c0d06d19e4122862b7ff1da46c00919929d42293c7a60b61d5f27dfd6738",
+      "bytes": 9497,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/文章、口播与专业表达初稿制作.md",
+      "current_path": "knowledge-source/current/场景正文/文章、口播与专业表达初稿制作.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/新市场与新服务的小范围验证.md",
+      "sha256": "8d7fb15d766dae27b164c20c690fd27fb97610b61c306b8299f3861b28aa910f",
+      "bytes": 11046,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/新市场与新服务的小范围验证.md",
+      "current_path": "knowledge-source/current/场景正文/新市场与新服务的小范围验证.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/服务承诺前的能力、投入与排期核对.md",
+      "sha256": "906abbc62c009ed6778145a48f9359088eebc0401554cef1f1216cd5248d1777",
+      "bytes": 26231,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/服务承诺前的能力、投入与排期核对.md",
+      "current_path": "knowledge-source/current/场景正文/服务承诺前的能力、投入与排期核对.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/服务终止、客户接管与剩余责任移交.md",
+      "sha256": "c5bf4209831d229a4dfe13fe557607115018c62a9981523bd9924d3c96a8d278",
+      "bytes": 26279,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/服务终止、客户接管与剩余责任移交.md",
+      "current_path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/期间关账协调.md",
+      "sha256": "b2a6ade745e4f6a2f76d6b7bbf94ade28dcf61065728e256354c429e24706229",
+      "bytes": 12146,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/期间关账协调.md",
+      "current_path": "knowledge-source/current/场景正文/期间关账协调.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/材料脱敏、对外共享与用途核验.md",
+      "sha256": "541b5ec73c126cb0a29c92ae630d95f0432cabacae0f6a94b80ab4466c63f4ef",
+      "bytes": 10295,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/材料脱敏、对外共享与用途核验.md",
+      "current_path": "knowledge-source/current/场景正文/材料脱敏、对外共享与用途核验.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/条件化观点、机制与跨案例判断形成.md",
+      "sha256": "bcef9949ed95fc9563513f03a213b0aa709fd21fd92efee0a16be7bccfe969eb",
+      "bytes": 8298,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/条件化观点、机制与跨案例判断形成.md",
+      "current_path": "knowledge-source/current/场景正文/条件化观点、机制与跨案例判断形成.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/独立任务能力评价与复训决定.md",
+      "sha256": "6591d3797634e02f4390f95575ef757368c76e0b1a864d93e74a196c31082a71",
+      "bytes": 10010,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/独立任务能力评价与复训决定.md",
+      "current_path": "knowledge-source/current/场景正文/独立任务能力评价与复训决定.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/现金流预测、收付款安排与资金限制辨认.md",
+      "sha256": "fffefd11b9aaddec214bf40a7c9f6b25912454ec2cf62dbc8578003d4530b629",
+      "bytes": 11185,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/现金流预测、收付款安排与资金限制辨认.md",
+      "current_path": "knowledge-source/current/场景正文/现金流预测、收付款安排与资金限制辨认.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/目标、举措与跨部门依赖安排.md",
+      "sha256": "521fff7c082cf38645f57847b0530088dae80aa676a46b4be6436b933bad64a4",
+      "bytes": 15257,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/目标、举措与跨部门依赖安排.md",
+      "current_path": "knowledge-source/current/场景正文/目标、举措与跨部门依赖安排.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/研究信源、事实核查与证据综合.md",
+      "sha256": "6f6b98bd67256126a24cb4397b833f31749b46d7c3039242fc86596641ddcdd4",
+      "bytes": 9644,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/研究信源、事实核查与证据综合.md",
+      "current_path": "knowledge-source/current/场景正文/研究信源、事实核查与证据综合.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/社区举报、内容分诊与申诉衔接.md",
+      "sha256": "a85faef8b016b3a44b41fe09a7b1aed149b9bbe28933a6cd27542ae5ca4c3121",
+      "bytes": 7682,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/社区举报、内容分诊与申诉衔接.md",
+      "current_path": "knowledge-source/current/场景正文/社区举报、内容分诊与申诉衔接.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/税务、审计与正式报告证据准备.md",
+      "sha256": "1d49a7180f3287766f13f84b372cc6fb79eb05072aa6af5f434dd7f0b5ca88ac",
+      "bytes": 12005,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/税务、审计与正式报告证据准备.md",
+      "current_path": "knowledge-source/current/场景正文/税务、审计与正式报告证据准备.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/组织合作与会员共性需求服务设计.md",
+      "sha256": "728c7513de48d0d4eb3d9fa87e6c233f8ef7f7859ed9dfea030aac138212cbed",
+      "bytes": 49636,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/组织合作与会员共性需求服务设计.md",
+      "current_path": "knowledge-source/current/场景正文/组织合作与会员共性需求服务设计.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/经营危机信号与现金保全安排.md",
+      "sha256": "096116ce5f5ba0a82d2a0d1e3df6e7969acf02afc300030aeeb2a8a450d915ef",
+      "bytes": 11137,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/经营危机信号与现金保全安排.md",
+      "current_path": "knowledge-source/current/场景正文/经营危机信号与现金保全安排.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/经营变化信号与管理简报.md",
+      "sha256": "4dc25f0e4c2d2768d26e52ea107a98a3fb3f8489d2e243e80831a5299a7c8c24",
+      "bytes": 19960,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/经营变化信号与管理简报.md",
+      "current_path": "knowledge-source/current/场景正文/经营变化信号与管理简报.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/经营异常辨认与改进行动选择.md",
+      "sha256": "a993912159a76c1a38fa2dd42c3609b0895716420cbbd3c8e16544c7ccfb35ff",
+      "bytes": 12406,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/经营异常辨认与改进行动选择.md",
+      "current_path": "knowledge-source/current/场景正文/经营异常辨认与改进行动选择.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/经营方案比较与决策备忘.md",
+      "sha256": "10d00f56d2bf5a6a9b64a74a22bd82faa1ed8def5d255511f90fb67e0c80c69e",
+      "bytes": 24013,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/经营方案比较与决策备忘.md",
+      "current_path": "knowledge-source/current/场景正文/经营方案比较与决策备忘.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/自建、采购、合作与原方式的选择.md",
+      "sha256": "0ad286e951018fea481f3b500ccc1f4daee1e0458af5ff8bcbd78cbb9f8fa79c",
+      "bytes": 17648,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/自建、采购、合作与原方式的选择.md",
+      "current_path": "knowledge-source/current/场景正文/自建、采购、合作与原方式的选择.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/融资需求、债务条件与筹资方案准备.md",
+      "sha256": "3b90cc24994570ee526268c408e1670c2fe3f791e8b88c2c30ad4cc841067763",
+      "bytes": 9141,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/融资需求、债务条件与筹资方案准备.md",
+      "current_path": "knowledge-source/current/场景正文/融资需求、债务条件与筹资方案准备.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/行政事项受理、协作与结果交接.md",
+      "sha256": "f287e5817ec38c6e823abb02230d53359ec03f3f8028accad318b87641a6acbd",
+      "bytes": 31088,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/行政事项受理、协作与结果交接.md",
+      "current_path": "knowledge-source/current/场景正文/行政事项受理、协作与结果交接.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/表格数据清洗、联接与业务分析.md",
+      "sha256": "20aa258bc37e9ec17b87e57a0f05e32a389009f37d9e7188842f66d585f7e6ed",
+      "bytes": 16729,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/表格数据清洗、联接与业务分析.md",
+      "current_path": "knowledge-source/current/场景正文/表格数据清洗、联接与业务分析.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/计费事件、账单与开票材料核对.md",
+      "sha256": "b56bdb7360f70614bf4b9df0a646a74bcdc84a986cc063846f3285fc6ac90bde",
+      "bytes": 11767,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/计费事件、账单与开票材料核对.md",
+      "current_path": "knowledge-source/current/场景正文/计费事件、账单与开票材料核对.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/记录核对与差异调查.md",
+      "sha256": "c28f7d1bc2de9be1c7cedf25cc188602d6e43f1bee9657a6d5670b0e50eff8da",
+      "bytes": 28925,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/记录核对与差异调查.md",
+      "current_path": "knowledge-source/current/场景正文/记录核对与差异调查.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/课程内容更新、案例替换与教学质量复核.md",
+      "sha256": "4cfb098a7c6993f4a693abb330a36d15eddaed345f2381b896142646362a368a",
+      "bytes": 7328,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/课程内容更新、案例替换与教学质量复核.md",
+      "current_path": "knowledge-source/current/场景正文/课程内容更新、案例替换与教学质量复核.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/费用报销、垫款与政策例外预审.md",
+      "sha256": "e26192d81300dcb6ea7ef6327a334915b62d7cf831443b01d1698d1c140f4581",
+      "bytes": 10815,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/费用报销、垫款与政策例外预审.md",
+      "current_path": "knowledge-source/current/场景正文/费用报销、垫款与政策例外预审.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/跨岗位工作重分工与复核容量安排.md",
+      "sha256": "539c93aec344bd42d11c9f1527a831af53ebf9919e6557314de318dffe8b8d97",
+      "bytes": 25284,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/跨岗位工作重分工与复核容量安排.md",
+      "current_path": "knowledge-source/current/场景正文/跨岗位工作重分工与复核容量安排.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/选题、受众问题与研究范围确定.md",
+      "sha256": "2e3bab43fffa3d96641a6d9e77fbacd6ff045168d929e58c976192079ff501aa",
+      "bytes": 9211,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/选题、受众问题与研究范围确定.md",
+      "current_path": "knowledge-source/current/场景正文/选题、受众问题与研究范围确定.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/重复交付经验转为可复用服务产品.md",
+      "sha256": "bfbfbf8c55494c242a0f32763427269511f00b5d0219cb4b1c702c104ff00f8d",
+      "bytes": 27286,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/重复交付经验转为可复用服务产品.md",
+      "current_path": "knowledge-source/current/场景正文/重复交付经验转为可复用服务产品.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/重要邮件、消息回复与关键通知准备.md",
+      "sha256": "92fd32982a8520724e5f56e75a8b6c2924f49b512100ac2abfc3c232abe8b497",
+      "bytes": 14238,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/重要邮件、消息回复与关键通知准备.md",
+      "current_path": "knowledge-source/current/场景正文/重要邮件、消息回复与关键通知准备.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/限定业务验证与是否继续的判断.md",
+      "sha256": "ec0d8032f73c659eff6f4bcb24ca7d572f9931a1fc594f6bea7c800769b9cf43",
+      "bytes": 37407,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/限定业务验证与是否继续的判断.md",
+      "current_path": "knowledge-source/current/场景正文/限定业务验证与是否继续的判断.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/预收、储值与客户剩余权益核对.md",
+      "sha256": "1b85f315148eef4b1bb7e58d40d6ad91db4f1140dc5060942d3b61a1d28c2456",
+      "bytes": 6784,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/预收、储值与客户剩余权益核对.md",
+      "current_path": "knowledge-source/current/场景正文/预收、储值与客户剩余权益核对.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "场景正文/预算、项目成本与滚动预测准备.md",
+      "sha256": "a441e28afc8aec3ec4aca9a41816c54e1db0c0d69e91224173c11246aae828ae",
+      "bytes": 8811,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/预算、项目成本与滚动预测准备.md",
+      "current_path": "knowledge-source/current/场景正文/预算、项目成本与滚动预测准备.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/价值、实验、成本与项目组合.md",
+      "sha256": "f090b688fe8941b322bde6f4f9244b31661cdd203ac9d84013169c6ae658527f",
+      "bytes": 64877,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/价值、实验、成本与项目组合.md",
+      "current_path": "knowledge-source/current/培训与专业详解/价值、实验、成本与项目组合.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/任务规格、上下文与修订方法.md",
+      "sha256": "b13156f4efd6b4d875d25747793f4e224416abab999360dd96368078c980b673",
+      "bytes": 118554,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/任务规格、上下文与修订方法.md",
+      "current_path": "knowledge-source/current/培训与专业详解/任务规格、上下文与修订方法.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/培训产品、商业范围与联合交付.md",
+      "sha256": "592d8c15a0e20ebf5d9c8acbe5784fc74b60f63bcada577eeb40bc39d0f52834",
+      "bytes": 17586,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/培训产品、商业范围与联合交付.md",
+      "current_path": "knowledge-source/current/培训与专业详解/培训产品、商业范围与联合交付.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/培训定位、课程范围与分层裁剪.md",
+      "sha256": "1fe6fc7ff0c11ab32cecaf1f26a91e6621cd5e95d2e13c17a263886e186f5e17",
+      "bytes": 84416,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/培训定位、课程范围与分层裁剪.md",
+      "current_path": "knowledge-source/current/培训与专业详解/培训定位、课程范围与分层裁剪.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/岗位能力、评价、采用与组织学习.md",
+      "sha256": "9af976ae5c2980d126046921f02a2203683b175fc76f100322c939e400edb366",
+      "bytes": 61587,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/岗位能力、评价、采用与组织学习.md",
+      "current_path": "knowledge-source/current/培训与专业详解/岗位能力、评价、采用与组织学习.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/工具组合与可重复工作方法.md",
+      "sha256": "ad999794b8be358ab951a57c5a50ba5d37145896e34588e4e719c384eaed92ed",
+      "bytes": 37035,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/工具组合与可重复工作方法.md",
+      "current_path": "knowledge-source/current/培训与专业详解/工具组合与可重复工作方法.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/持续运行、事故、接管与退出.md",
+      "sha256": "7d12b048c1b86b6d0f36e343e55c14d94094a5c4ef743cf36271d38921437270",
+      "bytes": 15563,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/持续运行、事故、接管与退出.md",
+      "current_path": "knowledge-source/current/培训与专业详解/持续运行、事故、接管与退出.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/教案、示范、练习与现场交付.md",
+      "sha256": "5917bfe0e96e9eb1695ab71438c1b6ffa282ac6703f30fd330cb91b910a4afb0",
+      "bytes": 108129,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/教案、示范、练习与现场交付.md",
+      "current_path": "knowledge-source/current/培训与专业详解/教案、示范、练习与现场交付.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/文件成果、计算、核对与受控修改.md",
+      "sha256": "7b452e58b1eeece059fe2c0adb384c93c20e73cbc9df7e54e25796f8de17d9a1",
+      "bytes": 11889,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/文件成果、计算、核对与受控修改.md",
+      "current_path": "knowledge-source/current/培训与专业详解/文件成果、计算、核对与受控修改.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/权限、风险、人工确认与动作控制.md",
+      "sha256": "a092c873e20ce92aa998d9dca2f3de5696566b14b47c08ce0ecbc3418284eb3f",
+      "bytes": 29962,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/权限、风险、人工确认与动作控制.md",
+      "current_path": "knowledge-source/current/培训与专业详解/权限、风险、人工确认与动作控制.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/模型认知、概念与人机协作.md",
+      "sha256": "74db4f951c4fe69efcb64abcee6c549f96153d3fc0cb9c453ed1b4c9b971ee2d",
+      "bytes": 52123,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/模型认知、概念与人机协作.md",
+      "current_path": "knowledge-source/current/培训与专业详解/模型认知、概念与人机协作.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/流程全景、分类坐标与组合判断.md",
+      "sha256": "16800958eac84bb22a8974408b52c32d5a0ea9061563b7461b5e57d950606a94",
+      "bytes": 51045,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/流程全景、分类坐标与组合判断.md",
+      "current_path": "knowledge-source/current/培训与专业详解/流程全景、分类坐标与组合判断.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/行业、组织、产业链与课包适配.md",
+      "sha256": "86800f40d9d8020fd6d26b5dd95efb4baf1619fc14db36f2360fa79aa1131774",
+      "bytes": 333174,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/行业、组织、产业链与课包适配.md",
+      "current_path": "knowledge-source/current/培训与专业详解/行业、组织、产业链与课包适配.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/证据阅读、研究表达与反例方法.md",
+      "sha256": "946ba8ebb81979a763dcfb7aa42dc825920eb06777f0139d03efae87b3660b0d",
+      "bytes": 45003,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/证据阅读、研究表达与反例方法.md",
+      "current_path": "knowledge-source/current/培训与专业详解/证据阅读、研究表达与反例方法.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/资料、语义、版本与知识维护.md",
+      "sha256": "59de5abf8345e13a299b9a255f8a45839b90d10e45805722e6de1fc57e50ae08",
+      "bytes": 34419,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/资料、语义、版本与知识维护.md",
+      "current_path": "knowledge-source/current/培训与专业详解/资料、语义、版本与知识维护.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "培训与专业详解/问题发现、路线比较与验证准入.md",
+      "sha256": "055a5d74870c9c2f5c3f792ec93e5da26234636e4e828ab1d90806c4ee55dd81",
+      "bytes": 71125,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/问题发现、路线比较与验证准入.md",
+      "current_path": "knowledge-source/current/培训与专业详解/问题发现、路线比较与验证准入.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "本批22张培训与内容场景卡_完整连续阅读.md",
+      "sha256": "9e875c047631b905124d8282e55481b96649306901afaf816d7eb9d909d91cb9",
+      "bytes": 187904,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/本批22张培训与内容场景卡_完整连续阅读.md",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架与培训详解_完整连续阅读.md",
+      "sha256": "09aca3d68c64283f96a3279945645761e9555ab72ddc2a543a865622cbb06b02",
+      "bytes": 3940024,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架与培训详解_完整连续阅读.md",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/AI时代的企业判断：变化传导、经营取舍与收益保留.md",
+      "sha256": "ae316da42464360c95dffb6e9b81167050153ae5c2522536376cc787d7d4f6f7",
+      "bytes": 37039,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/AI时代的企业判断：变化传导、经营取舍与收益保留.md",
+      "current_path": "knowledge-source/current/框架正文/AI时代的企业判断：变化传导、经营取舍与收益保留.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/业务补强、证据研究与知识使用.md",
+      "sha256": "f0512817087fa44917f81a39fd76026e77b7bb2a46f30f6babf9f6826d816563",
+      "bytes": 62444,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/业务补强、证据研究与知识使用.md",
+      "current_path": "knowledge-source/current/框架正文/业务补强、证据研究与知识使用.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/中小微企业、工作入口与行业条件适配.md",
+      "sha256": "a284cdd9ec62207aa32f6082181dc4e68e03c2e54ceb5ff5d0a371d657677546",
+      "bytes": 337103,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/中小微企业、工作入口与行业条件适配.md",
+      "current_path": "knowledge-source/current/框架正文/中小微企业、工作入口与行业条件适配.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/交付模块、培训归属与完成程度.md",
+      "sha256": "a35c010da85a873a62b0517173482e1f2d27e8b2da0df30ddf634fcdc449fc70",
+      "bytes": 24386,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/交付模块、培训归属与完成程度.md",
+      "current_path": "knowledge-source/current/框架正文/交付模块、培训归属与完成程度.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/价值机制、价值验证与收益归属.md",
+      "sha256": "51a3b86ae6070641e8063ed1740ce9041b2b07b7edd01ee9bfe04a7c04e0cbe8",
+      "bytes": 19773,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/价值机制、价值验证与收益归属.md",
+      "current_path": "knowledge-source/current/框架正文/价值机制、价值验证与收益归属.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/企业Web应用与专业交付材料.md",
+      "sha256": "ee567e6d2aa8d8b9ee2384d541a5fcfecded1d1dbd483cee372b6d3707dce6aa",
+      "bytes": 24687,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/企业Web应用与专业交付材料.md",
+      "current_path": "knowledge-source/current/框架正文/企业Web应用与专业交付材料.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/企业自愿联系、资料授权与合作边界.md",
+      "sha256": "f411c9c4adcfa5172a5545c77ecc20e8c3259df7bd724d383cd8cf750019289b",
+      "bytes": 16017,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/企业自愿联系、资料授权与合作边界.md",
+      "current_path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/使用者的模型认知与人机协作框架.md",
+      "sha256": "5f5778a1618f85ba994ad99a7281b337421dc82e292385a3d8625c3258a8be92",
+      "bytes": 59232,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/使用者的模型认知与人机协作框架.md",
+      "current_path": "knowledge-source/current/框架正文/使用者的模型认知与人机协作框架.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/免费投入、客户价值与服务经济性.md",
+      "sha256": "dd4ded7480f4379620118be74b8586cf3f65018cb6e142bdaa5b59fab579261a",
+      "bytes": 13901,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/免费投入、客户价值与服务经济性.md",
+      "current_path": "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/公共活动设计与完整执行工具.md",
+      "sha256": "1c799c78030ae38c16ecb5e39b776f3d31f9c4e843eeaaef65b5d8336110ef22",
+      "bytes": 9903,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/公共活动设计与完整执行工具.md",
+      "current_path": "knowledge-source/current/框架正文/公共活动设计与完整执行工具.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/内容对话、研究组织与局部改稿.md",
+      "sha256": "1ae21376037381616e4097b887f83c58773d50164c6a60ca406fba367462d693",
+      "bytes": 23215,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/内容对话、研究组织与局部改稿.md",
+      "current_path": "knowledge-source/current/框架正文/内容对话、研究组织与局部改稿.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/决策、政策与条件化决策产品.md",
+      "sha256": "d2a5ed329493a61b883dd9e5cc0e5f96635dce0755ba96bcc98261e86b157a19",
+      "bytes": 8943,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/决策、政策与条件化决策产品.md",
+      "current_path": "knowledge-source/current/框架正文/决策、政策与条件化决策产品.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/双视角培训定位、学习目标与课程裁剪.md",
+      "sha256": "9527d014c22cbf5cff4e637b787b6f0626354c3e978538613c1b7b481b3b3c72",
+      "bytes": 13311,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/双视角培训定位、学习目标与课程裁剪.md",
+      "current_path": "knowledge-source/current/框架正文/双视角培训定位、学习目标与课程裁剪.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/合作定位与组织关系经营.md",
+      "sha256": "9f85ece94543173f04ed1b04c53644381cc003651c471a7af614e5ff3f594a2a",
+      "bytes": 27855,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/合作定位与组织关系经营.md",
+      "current_path": "knowledge-source/current/框架正文/合作定位与组织关系经营.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/团队能力、证据与可承诺范围.md",
+      "sha256": "72a2609f563f6feee3827b1b717019b16064c1941eaefe730e5e59620196c8b0",
+      "bytes": 17329,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/团队能力、证据与可承诺范围.md",
+      "current_path": "knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/培训评价、岗位迁移与经理支持.md",
+      "sha256": "b0c6b8a99f4d519b5a554c4a55ae12c4f3138df77c66819c60b2d499c75c38a2",
+      "bytes": 22702,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/培训评价、岗位迁移与经理支持.md",
+      "current_path": "knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/培训需求适配、教学原型与内容分层.md",
+      "sha256": "e2998d6fec133e935ebe3be068811922626ecedcd3c4abca92a09130817909ab",
+      "bytes": 28620,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/培训需求适配、教学原型与内容分层.md",
+      "current_path": "knowledge-source/current/框架正文/培训需求适配、教学原型与内容分层.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/客户材料：从诊断证据到方案、案例与工作卡.md",
+      "sha256": "2c1e421449b4f1bb686fc82d6ec28e1b4dfaaaa6c386bb1cc9fa442486388b80",
+      "bytes": 29928,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/客户材料：从诊断证据到方案、案例与工作卡.md",
+      "current_path": "knowledge-source/current/框架正文/客户材料：从诊断证据到方案、案例与工作卡.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "sha256": "98e64af07de0185909b71d1bd873c727e991d43a589a52e894c1562d8e8a8ca1",
+      "bytes": 35434,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "current_path": "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/客户问题澄清与条件化参考.md",
+      "sha256": "1216a5ead53a6631fa9eea393289c0fba236aba611dadb0cedb7cf731ba44e32",
+      "bytes": 21770,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/客户问题澄清与条件化参考.md",
+      "current_path": "knowledge-source/current/框架正文/客户问题澄清与条件化参考.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/岗位采用、知识迁移与工作负担.md",
+      "sha256": "f2b1a6a4dd55c0136aa7822a7d7b93ee27d28bed1098a928925f61be6b868a85",
+      "bytes": 67471,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/岗位采用、知识迁移与工作负担.md",
+      "current_path": "knowledge-source/current/框架正文/岗位采用、知识迁移与工作负担.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/工作包、成熟度与参考交付物.md",
+      "sha256": "2b5dfa84e23631ce6fc04c402bb6cd321fd3ce6fb4d3beefb76fea10e1b5972f",
+      "bytes": 23741,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/工作包、成熟度与参考交付物.md",
+      "current_path": "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/工作簿计算与受控修改验证.md",
+      "sha256": "04270473f64b7007924f438acc02dab4ccfbf585310fc30c28676328b4e62b62",
+      "bytes": 2647,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/工作簿计算与受控修改验证.md",
+      "current_path": "knowledge-source/current/框架正文/工作簿计算与受控修改验证.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/技术机制与Agent运行边界.md",
+      "sha256": "621502e0f26908f69d8bb2ae6b244f7862516a12e112496eb3c30fafbfe0fc81",
+      "bytes": 9616,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/技术机制与Agent运行边界.md",
+      "current_path": "knowledge-source/current/框架正文/技术机制与Agent运行边界.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/教学证据、迁移评价与长期更新.md",
+      "sha256": "f9b75c5a5fa870afc1edcbb9474703c4569c4e4db0f6503b77681e42123e9f6f",
+      "bytes": 35426,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/教学证据、迁移评价与长期更新.md",
+      "current_path": "knowledge-source/current/框架正文/教学证据、迁移评价与长期更新.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/数据、业务语义与规则工程.md",
+      "sha256": "e2512b11ecb701d73f9907fb378639a2c068b8092cf78757994b4e7e71650b80",
+      "bytes": 51763,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/数据、业务语义与规则工程.md",
+      "current_path": "knowledge-source/current/框架正文/数据、业务语义与规则工程.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/旧系统接入、工作流与受控动作.md",
+      "sha256": "b1241da69e37c1f7f357b2994a0961702af34a68c74ac7d484ff46872cf7ed16",
+      "bytes": 41629,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/旧系统接入、工作流与受控动作.md",
+      "current_path": "knowledge-source/current/框架正文/旧系统接入、工作流与受控动作.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/最低充分路线与工作包裁剪.md",
+      "sha256": "b1d384100f3b25d7a3b9fe6c2cd00dacbd34f1671d37ae281e50cf70d4d06a88",
+      "bytes": 65999,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/最低充分路线与工作包裁剪.md",
+      "current_path": "knowledge-source/current/框架正文/最低充分路线与工作包裁剪.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/服务验证、生产边界与例外.md",
+      "sha256": "e96e9bb3fd7e9458c554122723051c667750a044c90309c3204ef90740d2f9b5",
+      "bytes": 28702,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/服务验证、生产边界与例外.md",
+      "current_path": "knowledge-source/current/框架正文/服务验证、生产边界与例外.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/知识权威、适用冲突与版本更正.md",
+      "sha256": "f8378d75a09a1914c3cadfdb194382654a60898b726f1982c5b8b0d6c71eabcf",
+      "bytes": 38802,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/知识权威、适用冲突与版本更正.md",
+      "current_path": "knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/知识系统的检索、证据组织与查询路由.md",
+      "sha256": "7777bd2cdf10fb847c30dd30ee4853e00124db93c161ac632ea4317e4873f98e",
+      "bytes": 45475,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/知识系统的检索、证据组织与查询路由.md",
+      "current_path": "knowledge-source/current/框架正文/知识系统的检索、证据组织与查询路由.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/短期价值、长期积累与待观察.md",
+      "sha256": "018912c4583ab473a50f958e9e45fe4fff406584eca547df04ecdb95ca405569",
+      "bytes": 10842,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/短期价值、长期积累与待观察.md",
+      "current_path": "knowledge-source/current/框架正文/短期价值、长期积累与待观察.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/管理者的经营判断与组织学习框架.md",
+      "sha256": "e7795e181fc6e65fbaaf2281092eadbec1bbbf8e4bb2ae1c9313a723a242d6c3",
+      "bytes": 41913,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/管理者的经营判断与组织学习框架.md",
+      "current_path": "knowledge-source/current/框架正文/管理者的经营判断与组织学习框架.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/经营架构中的利益、责任与组织安排.md",
+      "sha256": "b9018f09d1a6f42592688af9967a8dab12b54b404fb04aa44355e705a4f0ea4d",
+      "bytes": 22170,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/经营架构中的利益、责任与组织安排.md",
+      "current_path": "knowledge-source/current/框架正文/经营架构中的利益、责任与组织安排.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/经营记录、业务语义与分域权威.md",
+      "sha256": "666700f616f3eedb352f6c606ae79957fefa16020b9a95e6e92ea3daaf7b0310",
+      "bytes": 10434,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/经营记录、业务语义与分域权威.md",
+      "current_path": "knowledge-source/current/框架正文/经营记录、业务语义与分域权威.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/经营问题、能力闭环与判断入口.md",
+      "sha256": "4258de817be8d547a1a0a69ca0e9678446ebaf6cf832bfc6042ff50121ab2d2e",
+      "bytes": 21006,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/经营问题、能力闭环与判断入口.md",
+      "current_path": "knowledge-source/current/框架正文/经营问题、能力闭环与判断入口.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/经营问题辨认、行业差异与跨部门协作.md",
+      "sha256": "4cd7bd0556dcc1b54142e0a993e246ebca63a7f92250a2810a339a75985caf64",
+      "bytes": 1260643,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/经营问题辨认、行业差异与跨部门协作.md",
+      "current_path": "knowledge-source/current/框架正文/经营问题辨认、行业差异与跨部门协作.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/结构性价值差与问题识别.md",
+      "sha256": "3f00a731e39630e52f472d637d5761801caa7855c50da6160263bb7233157ab6",
+      "bytes": 8060,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/结构性价值差与问题识别.md",
+      "current_path": "knowledge-source/current/框架正文/结构性价值差与问题识别.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/训战单元、教学形式与教案工具.md",
+      "sha256": "622fab0030bc327956ad6d2e1538c88e6fc39f74eec085a6862dfe2a56673661",
+      "bytes": 34753,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/训战单元、教学形式与教案工具.md",
+      "current_path": "knowledge-source/current/框架正文/训战单元、教学形式与教案工具.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/质量、成本、容量与持续运行.md",
+      "sha256": "a488a1630ffc95015488a34d0ef520747eea1edc830fb8a595d6765311090640",
+      "bytes": 40901,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/质量、成本、容量与持续运行.md",
+      "current_path": "knowledge-source/current/框架正文/质量、成本、容量与持续运行.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/运营复盘、成长与退出.md",
+      "sha256": "575d4d1cec230f4ee525de09dffa07034a2d2eff9afa40072de8729b3538d4ba",
+      "bytes": 22834,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/运营复盘、成长与退出.md",
+      "current_path": "knowledge-source/current/框架正文/运营复盘、成长与退出.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/长期内容战略与条件化规律.md",
+      "sha256": "4c17103937a1fe75b474ba16aca98c3982fba423a8f9ee7923c9c3240d955b8b",
+      "bytes": 57006,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/长期内容战略与条件化规律.md",
+      "current_path": "knowledge-source/current/框架正文/长期内容战略与条件化规律.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/项目组合、投入证据与持续价值.md",
+      "sha256": "bb169806ca0474965d6c82e66a28d57fab199708559ad7c0723796899c6c5fa9",
+      "bytes": 10441,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/项目组合、投入证据与持续价值.md",
+      "current_path": "knowledge-source/current/框架正文/项目组合、投入证据与持续价值.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "框架正文/风险分级、生产就绪与架构评审.md",
+      "sha256": "23a8c3251c4135dbb4feb17d6c9ef3efed814e140fe409f84260f469297972b8",
+      "bytes": 13001,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/风险分级、生产就绪与架构评审.md",
+      "current_path": "knowledge-source/current/框架正文/风险分级、生产就绪与架构评审.md"
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "编校记录/W3_内容复核修订.json",
+      "sha256": "98eaa114ed3466fb6434994aa54b728e2e1bdf28a39031cecbe2968a6ec8316b",
+      "bytes": 9855,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/W3_内容复核修订.json",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "编校记录/W3_培训原段读取范围.json",
+      "sha256": "8c7369b6e5e9936648390a9321e0ffa236e6dafedca2d3517b34f9e41ad53f80",
+      "bytes": 53899,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/W3_培训原段读取范围.json",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "编校记录/W3_外部定点核查.json",
+      "sha256": "344f99999f748e40f8bb9e185f8d7a675709233c5503fe0951a4fc762feb2548",
+      "bytes": 1984,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/W3_外部定点核查.json",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "编校记录/W3_文件与内容核对.json",
+      "sha256": "34da4b06c4c80dc97089ca2618fce15e8fab4c1e32a192c613b1901db712f72d",
+      "bytes": 12397,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/W3_文件与内容核对.json",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "编校记录/W3_旧标题定点修订.json",
+      "sha256": "b8e3b2eabe9ba0d82d7597f9626dab86d2579ee9430e568a83de63b0edd8dda0",
+      "bytes": 12535,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/W3_旧标题定点修订.json",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "编校记录/W3_本版文件清单.json",
+      "sha256": "70dd13982057e3e8d1e1ced16fe7f069306dce0e728f6edb4a440983a6cc61ca",
+      "bytes": 30930,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/W3_本版文件清单.json",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "编校记录/W3_算例与保护项核对.json",
+      "sha256": "84c0d377a0d0aa0713bcdedfe124e370d1ae1655fd6e18dec9f5ea5cbd11f2cd",
+      "bytes": 17597,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/W3_算例与保护项核对.json",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "编校记录/W3_逐卡承接.json",
+      "sha256": "1bde3a4fa313916824c7cb1e095075c798f19d0de050d5859cd2741cd5971083",
+      "bytes": 49447,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/W3_逐卡承接.json",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "编校记录/W3_逐卡核查与实际范围.md",
+      "sha256": "ed4b08d986d5ef98e96362e34a4b137e5a8c1f88be0d2ea8926e9a2a23897d88",
+      "bytes": 15767,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/W3_逐卡核查与实际范围.md",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "编校记录/历史交付说明/上一版55张阅读说明.md",
+      "sha256": "4008647a4d198921494746aece6e6f942671f1b4aa6f9feed1aa02506c84ece6",
+      "bytes": 2733,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/历史交付说明/上一版55张阅读说明.md",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "编校记录/文件清单.json",
+      "sha256": "429862d6a613083ade675496c587818f2c62286babca2586e23df20181ca051c",
+      "bytes": 48132,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/文件清单.json",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "编校记录/来源承接与内容核对.json",
+      "sha256": "ce57f81f59670e6e5909f283468a15ae765014bedceaf9ee66cac6fb7d8ccfff",
+      "bytes": 1901106,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/来源承接与内容核对.json",
+      "current_path": null
+    },
+    {
+      "source_pack": "企业AI知识_累计77张场景与框架_独立正文_20260921",
+      "source_relative_path": "编校记录/校验与范围说明.md",
+      "sha256": "b5e5c47500879012107f368c7ebcd5f6befe7809f0999faee72a98df334b0839",
+      "bytes": 11178,
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/校验与范围说明.md",
+      "current_path": null
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "00_阅读与名单.md",
+      "sha256": "86b37663f4d5304d1eb2a132c7934343315db7b16c443396a707f0bdb461a43e",
+      "bytes": 14221,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/00_阅读与名单.md",
+      "current_path": null
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "01_编校与检查说明.md",
+      "sha256": "dc65a558a106945324b735e3b6c5e3bffb38cfaec658ff01cc3a4c5e1f276f26",
+      "bytes": 5332,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/01_编校与检查说明.md",
+      "current_path": null
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/业务中断后的手工接续、补记与恢复核对.md",
+      "sha256": "246e36b0d28805a1765bd8ffd29284c2dd71c73e973a7d6ff105b9fe9f5284c9",
+      "bytes": 8052,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/业务中断后的手工接续、补记与恢复核对.md",
+      "current_path": "knowledge-source/current/场景正文/业务中断后的手工接续、补记与恢复核对.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/业务关闭、合同资产数据退出与相关方沟通.md",
+      "sha256": "baac8a2d5167b9e3486fc140a9f60dc91cc42f7fb70ea451f87008470f574bfe",
+      "bytes": 9659,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/业务关闭、合同资产数据退出与相关方沟通.md",
+      "current_path": "knowledge-source/current/场景正文/业务关闭、合同资产数据退出与相关方沟通.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/业务风险识别、监控线索与优先处置.md",
+      "sha256": "cc004c76f36ce18fc4e2760bb234f7561003eca5aabc709728e6c52b99f2436d",
+      "bytes": 11502,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/业务风险识别、监控线索与优先处置.md",
+      "current_path": "knowledge-source/current/场景正文/业务风险识别、监控线索与优先处置.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/事故复盘、控制再验证与停用决定准备.md",
+      "sha256": "2e9106fae80f4c6c6ac464144211395d96058c38d57f9f80bd697b7c42fc201e",
+      "bytes": 7433,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/事故复盘、控制再验证与停用决定准备.md",
+      "current_path": "knowledge-source/current/场景正文/事故复盘、控制再验证与停用决定准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/交付证明、货损争议与索赔材料准备.md",
+      "sha256": "5b0b8f5e87a1f9025438a70f3a92831792c7cbb7469c2a5ef0aa202f35661657",
+      "bytes": 7786,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/交付证明、货损争议与索赔材料准备.md",
+      "current_path": "knowledge-source/current/场景正文/交付证明、货损争议与索赔材料准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/交付验收、跨部门接收与项目收尾.md",
+      "sha256": "845ce62ba58ef647a73796e2881f470c61e85bd7944e123ec5eae3f3a7ec7733",
+      "bytes": 11252,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/交付验收、跨部门接收与项目收尾.md",
+      "current_path": "knowledge-source/current/场景正文/交付验收、跨部门接收与项目收尾.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/产品上市、发布一致性与存量服务安排.md",
+      "sha256": "e64910682559e751eec207280d673b969cb327b08a87bd8bee7302668bd26bf9",
+      "bytes": 12987,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/产品上市、发布一致性与存量服务安排.md",
+      "current_path": "knowledge-source/current/场景正文/产品上市、发布一致性与存量服务安排.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/产品服务答复、解释与客户自助支持.md",
+      "sha256": "1e4210c2fa6e2b18d309749642d18c65d7ce84f765ed493e4d874b7c471d97e8",
+      "bytes": 23428,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/产品服务答复、解释与客户自助支持.md",
+      "current_path": "knowledge-source/current/场景正文/产品服务答复、解释与客户自助支持.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/产品概念、原型与实验结果分析.md",
+      "sha256": "3bffd48f74ff3a9de98a1d4dc680729fe10508499cac0af89527971c458319bc",
+      "bytes": 7731,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/产品概念、原型与实验结果分析.md",
+      "current_path": "knowledge-source/current/场景正文/产品概念、原型与实验结果分析.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/产品需求、客户洞察与研发优先级准备.md",
+      "sha256": "54697cde42058edaa3a6a40489b273c3754f6bd86bd3971abb999e459a51a63d",
+      "bytes": 11359,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/产品需求、客户洞察与研发优先级准备.md",
+      "current_path": "knowledge-source/current/场景正文/产品需求、客户洞察与研发优先级准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/人力需求、岗位任务与任职要求准备.md",
+      "sha256": "a538c9510dfac3b1d163eec6ecd39e381b35b7506901b5d7da1861eba4a45078",
+      "bytes": 10548,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/人力需求、岗位任务与任职要求准备.md",
+      "current_path": "knowledge-source/current/场景正文/人力需求、岗位任务与任职要求准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/人员与机器账号的权限复核和生命周期处置.md",
+      "sha256": "2057fca725d0f8db2f362a9545234c57fbbb1a9ba9283f04852b51443a7ac511",
+      "bytes": 13168,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/人员与机器账号的权限复核和生命周期处置.md",
+      "current_path": "knowledge-source/current/场景正文/人员与机器账号的权限复核和生命周期处置.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/企业设立、主体变更与开业迁址协作.md",
+      "sha256": "2ad8416127fd733401db82edc2f824d35baaaaa657e33647ae6dabeb81341c54",
+      "bytes": 7453,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/企业设立、主体变更与开业迁址协作.md",
+      "current_path": "knowledge-source/current/场景正文/企业设立、主体变更与开业迁址协作.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/供应中断、替代来源与外包接续协调.md",
+      "sha256": "3e7030dfcb4b9be38c861358b2fd8bb1bd7ba8177ea7e32b35adf206ac23c003",
+      "bytes": 8060,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/供应中断、替代来源与外包接续协调.md",
+      "current_path": "knowledge-source/current/场景正文/供应中断、替代来源与外包接续协调.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/供应商发现、资格核实与试供准备.md",
+      "sha256": "9c85fd92ccf57a143e68519261c6f2fe62c7bcd85474106df86a04a7b4d3454b",
+      "bytes": 11078,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/供应商发现、资格核实与试供准备.md",
+      "current_path": "knowledge-source/current/场景正文/供应商发现、资格核实与试供准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/保险理赔材料、案件分诊与补件协同.md",
+      "sha256": "ae99cf8d60f18d4e716a518c2856a2bb57b18593af7ace0b22a9dcb9ae69631f",
+      "bytes": 8092,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/保险理赔材料、案件分诊与补件协同.md",
+      "current_path": "knowledge-source/current/场景正文/保险理赔材料、案件分诊与补件协同.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/候选人材料、结构化面试与录用证据准备.md",
+      "sha256": "8d5f835082e5cc637bd13fade976b23b22b884d19d20915685848e9d6d92bc3a",
+      "bytes": 13931,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/候选人材料、结构化面试与录用证据准备.md",
+      "current_path": "knowledge-source/current/场景正文/候选人材料、结构化面试与录用证据准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/入职与调岗的首次工作就绪核验.md",
+      "sha256": "5c3c670c00d6c4aed9832abacb15cd8ca74f3b71df70a2837ac0e8f3c5df094f",
+      "bytes": 15296,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/入职与调岗的首次工作就绪核验.md",
+      "current_path": "knowledge-source/current/场景正文/入职与调岗的首次工作就绪核验.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/医疗行政资料与非诊疗沟通辅助.md",
+      "sha256": "3e0a0d99e05133e593ec9d48e0d0c6ea48fe5c2a6d00467972878e55032c7bd1",
+      "bytes": 11714,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/医疗行政资料与非诊疗沟通辅助.md",
+      "current_path": "knowledge-source/current/场景正文/医疗行政资料与非诊疗沟通辅助.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/厨房排程、出餐与服务异常协同.md",
+      "sha256": "c654c5ba65e4fcf9eada7471bf38281dba9fb554bd388a1bea2b00c584f43657",
+      "bytes": 5507,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/厨房排程、出餐与服务异常协同.md",
+      "current_path": "knowledge-source/current/场景正文/厨房排程、出餐与服务异常协同.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/可承诺供给、产能与交期准备.md",
+      "sha256": "19d0e90ebe601b9f34258f93958f95055f2ac7614964a9f663516bb15ba3ebd8",
+      "bytes": 10696,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/可承诺供给、产能与交期准备.md",
+      "current_path": "knowledge-source/current/场景正文/可承诺供给、产能与交期准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/可持续、环境与社会责任报告证据整理.md",
+      "sha256": "15dabdaf0840aacdceb4bea4d616d595294174bd5b4c01adf97774431ee4ab73",
+      "bytes": 7924,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/可持续、环境与社会责任报告证据整理.md",
+      "current_path": "knowledge-source/current/场景正文/可持续、环境与社会责任报告证据整理.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/合同条款核对、履约义务与争议准备.md",
+      "sha256": "1152e6a5ceb13bfe5264c25eac257eb597b40ad8d4a37cf88f281dae8073aefd",
+      "bytes": 16085,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/合同条款核对、履约义务与争议准备.md",
+      "current_path": "knowledge-source/current/场景正文/合同条款核对、履约义务与争议准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/合规检查、认证与监管应答材料组织.md",
+      "sha256": "4157ed885f3aa3a56504f68113edc49aab4dfeb06c5b7dd84f5b080eba90d1c8",
+      "bytes": 7543,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/合规检查、认证与监管应答材料组织.md",
+      "current_path": "knowledge-source/current/场景正文/合规检查、认证与监管应答材料组织.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/员工体验、组织调查与群体问题分析.md",
+      "sha256": "5fa0b487ec31576fdceea73cf7ddedd21e29b7aea4cfab43d71c2a1dd50d36fc",
+      "bytes": 6539,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/员工体验、组织调查与群体问题分析.md",
+      "current_path": "knowledge-source/current/场景正文/员工体验、组织调查与群体问题分析.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/员工投诉、申诉与保护措施协同.md",
+      "sha256": "5bac9da203c307d93726177cfcc114e2b58428171fde31a89e5ec09ac318adc2",
+      "bytes": 6906,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/员工投诉、申诉与保护措施协同.md",
+      "current_path": "knowledge-source/current/场景正文/员工投诉、申诉与保护措施协同.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/商机跟进、停滞辨认与增购准备.md",
+      "sha256": "6683e33b69ea21dbf9c74cbf622276b8bd34fea7d432e363b330fb32c79eac36",
+      "bytes": 12339,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/商机跟进、停滞辨认与增购准备.md",
+      "current_path": "knowledge-source/current/场景正文/商机跟进、停滞辨认与增购准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/备份范围、保留与可恢复准备核查.md",
+      "sha256": "2459b4c90e2308693366e2e5e09b379a79b9109ecdb580710116a65f2dc37bc9",
+      "bytes": 6835,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/备份范围、保留与可恢复准备核查.md",
+      "current_path": "knowledge-source/current/场景正文/备份范围、保留与可恢复准备核查.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/复杂客诉、故障诊断与跨部门协同.md",
+      "sha256": "b9aba9d12624a773949df3d5f53983f00210e1ef5dab81096d1e43b80232e29a",
+      "bytes": 14239,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/复杂客诉、故障诊断与跨部门协同.md",
+      "current_path": "knowledge-source/current/场景正文/复杂客诉、故障诊断与跨部门协同.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/客户使用健康、价值回顾与改进安排.md",
+      "sha256": "b93788a0eaeb6146584de21ffd3eae260f03f7ec2d13d3b82c0ab260c9656057",
+      "bytes": 10471,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/客户使用健康、价值回顾与改进安排.md",
+      "current_path": "knowledge-source/current/场景正文/客户使用健康、价值回顾与改进安排.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/客户入驻、实施启动与首次有效使用.md",
+      "sha256": "9d6cf8483cd6cb1b35dd7b014611eca3d4a747015c167be89427388008f84c4e",
+      "bytes": 8923,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/客户入驻、实施启动与首次有效使用.md",
+      "current_path": "knowledge-source/current/场景正文/客户入驻、实施启动与首次有效使用.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/客户公开研究、拜访与会谈准备.md",
+      "sha256": "c49f272b67f7a3ffdef6ee34865ef8aad86168be61e27802b5149ec3aa2b1b2f",
+      "bytes": 10603,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/客户公开研究、拜访与会谈准备.md",
+      "current_path": "knowledge-source/current/场景正文/客户公开研究、拜访与会谈准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/客户反馈、重复问题与产品改进线索整理.md",
+      "sha256": "3aec1f402a1ee3745028b579f1bec96b6622f999ce6b27b21d1e1082af262c69",
+      "bytes": 16229,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/客户反馈、重复问题与产品改进线索整理.md",
+      "current_path": "knowledge-source/current/场景正文/客户反馈、重复问题与产品改进线索整理.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/客户尽调、身份与合规审查材料准备.md",
+      "sha256": "9fc375b882f3bed0402c8cb942c35de65b2931bf70b0914d945b32b5facd410c",
+      "bytes": 7502,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/客户尽调、身份与合规审查材料准备.md",
+      "current_path": "knowledge-source/current/场景正文/客户尽调、身份与合规审查材料准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/客户问题受理、身份核对与分诊升级.md",
+      "sha256": "a376eb0cc3732b5f169e60f8ef4f008c2bc11a61d4e7992548200e97db66b527",
+      "bytes": 16526,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/客户问题受理、身份核对与分诊升级.md",
+      "current_path": "knowledge-source/current/场景正文/客户问题受理、身份核对与分诊升级.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/客户需求适配与销售方案准备.md",
+      "sha256": "5b383b3dbac96c043c46119b02d6bd9a3fb6be602c6b4b23fd55031b7282b2fa",
+      "bytes": 8110,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/客户需求适配与销售方案准备.md",
+      "current_path": "knowledge-source/current/场景正文/客户需求适配与销售方案准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/巡检、状态异常与维修需求辨认.md",
+      "sha256": "ef7440a0bfd606347a4ebab8db77564843c3f254f517ee76133469688fb922f7",
+      "bytes": 12775,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/巡检、状态异常与维修需求辨认.md",
+      "current_path": "knowledge-source/current/场景正文/巡检、状态异常与维修需求辨认.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/库存结构、补货与呆滞处置准备.md",
+      "sha256": "659a2ee15b99437b202e095d0d4e4ce6ff0ea964a86288bc6554ad1fca929a3d",
+      "bytes": 9508,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/库存结构、补货与呆滞处置准备.md",
+      "current_path": "knowledge-source/current/场景正文/库存结构、补货与呆滞处置准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/库存账实差异与仓储过程调查.md",
+      "sha256": "20de954ddfdbcb097cc4c325e7b42e598e1b8eb624c548a74bc09385924ed0f2",
+      "bytes": 10310,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/库存账实差异与仓储过程调查.md",
+      "current_path": "knowledge-source/current/场景正文/库存账实差异与仓储过程调查.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/恢复演练与恢复结果验证.md",
+      "sha256": "1a30d6ae21e94c157433e7c19458094ec1ac85c3d1711ad73bf5b50094b3341d",
+      "bytes": 6713,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/恢复演练与恢复结果验证.md",
+      "current_path": "knowledge-source/current/场景正文/恢复演练与恢复结果验证.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/批次追溯、召回范围与执行核验.md",
+      "sha256": "5c176d386e0999e7a484e7e2f68e8bf1def6b1ec00a9124463a2268bee1b0d77",
+      "bytes": 11779,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/批次追溯、召回范围与执行核验.md",
+      "current_path": "knowledge-source/current/场景正文/批次追溯、召回范围与执行核验.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/投标取舍、RFP响应与提交前核对.md",
+      "sha256": "947b9b8568762916f180fc2611e901e0d1d0c2e177458752cc2e5cbdadba8318",
+      "bytes": 14408,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/投标取舍、RFP响应与提交前核对.md",
+      "current_path": "knowledge-source/current/场景正文/投标取舍、RFP响应与提交前核对.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/报价、折扣与商业条款预审.md",
+      "sha256": "df8f00cc22724e16d92caa10891f9968ec7ed9c6a498834295c06203de2a9e23",
+      "bytes": 10295,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/报价、折扣与商业条款预审.md",
+      "current_path": "knowledge-source/current/场景正文/报价、折扣与商业条款预审.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/招生、教务与学习服务行政支持.md",
+      "sha256": "1cba25e58fe00e74d0d67dfabf75fc23771d79a102d7ba2c52e61eb055df92d0",
+      "bytes": 6996,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/招生、教务与学习服务行政支持.md",
+      "current_path": "knowledge-source/current/场景正文/招生、教务与学习服务行政支持.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/政策与公共服务咨询、材料指引与转接.md",
+      "sha256": "ab3c2fbb377d4b747a972df9779ac5322b8c04f4019059880a08992ac3cf7f08",
+      "bytes": 6612,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/政策与公共服务咨询、材料指引与转接.md",
+      "current_path": "knowledge-source/current/场景正文/政策与公共服务咨询、材料指引与转接.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/政策法规变化、义务识别与业务影响准备.md",
+      "sha256": "04115c18af8b1436b226262e09ab72af4331b1e3a5861b4edf043def217547e7",
+      "bytes": 14515,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/政策法规变化、义务识别与业务影响准备.md",
+      "current_path": "knowledge-source/current/场景正文/政策法规变化、义务识别与业务影响准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/数据目录、业务口径与责任定位.md",
+      "sha256": "6b0228ea816830522ce7999b2e31206df9695cc90c4288933ff117724aa56e45",
+      "bytes": 12112,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/数据目录、业务口径与责任定位.md",
+      "current_path": "knowledge-source/current/场景正文/数据目录、业务口径与责任定位.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/数据质量、业务规则与异常修复设计.md",
+      "sha256": "f34cdbe752fd534e11f6c86484b829bc43c40c7521f5208f25177b7409f13ebd",
+      "bytes": 9477,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/数据质量、业务规则与异常修复设计.md",
+      "current_path": "knowledge-source/current/场景正文/数据质量、业务规则与异常修复设计.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/整改安排、控制测试与关闭确认.md",
+      "sha256": "44287c16a74099c64002496b3b03a72432c45b096695af5980133553d169b294",
+      "bytes": 11435,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/整改安排、控制测试与关闭确认.md",
+      "current_path": "knowledge-source/current/场景正文/整改安排、控制测试与关闭确认.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/旧系统与连接器的最小接入、权限和状态核对.md",
+      "sha256": "d4e7a2b06094b17be1b1c99404547771e93057a17dbbf80e142aa2355cd21212",
+      "bytes": 11364,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/旧系统与连接器的最小接入、权限和状态核对.md",
+      "current_path": "knowledge-source/current/场景正文/旧系统与连接器的最小接入、权限和状态核对.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/材料损耗、废弃物与能源负担改善.md",
+      "sha256": "2955e4357a54b73737db210b3dbc94c3a85c21d7bcf074d8cd148a24b58756b0",
+      "bytes": 8573,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/材料损耗、废弃物与能源负担改善.md",
+      "current_path": "knowledge-source/current/场景正文/材料损耗、废弃物与能源负担改善.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/检验资料、缺陷识别与放行复核准备.md",
+      "sha256": "51feeb16bd37ce8166110ce83079c3b203059968b4e7d872216ee064f30c68a4",
+      "bytes": 7112,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/检验资料、缺陷识别与放行复核准备.md",
+      "current_path": "knowledge-source/current/场景正文/检验资料、缺陷识别与放行复核准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/照护与个人服务的需求记录、交接和异常转介.md",
+      "sha256": "9009b59a2d17e29953b22a3e47ac72285e6fd47fe0f8020620ec7105c84ded4c",
+      "bytes": 6793,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/照护与个人服务的需求记录、交接和异常转介.md",
+      "current_path": "knowledge-source/current/场景正文/照护与个人服务的需求记录、交接和异常转介.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/现场作业资料、故障检查与安全升级支持.md",
+      "sha256": "8f398e6df3a54c4d66f150dc26d30f0cbec8aa8030b69082216a78b10c7421a2",
+      "bytes": 16612,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/现场作业资料、故障检查与安全升级支持.md",
+      "current_path": "knowledge-source/current/场景正文/现场作业资料、故障检查与安全升级支持.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/生产变更、发布与回滚准备验证.md",
+      "sha256": "5d1ba9d1334af78616f2d5286c493018fafb71177f9aab89f1da9cf3f3a8623f",
+      "bytes": 8188,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/生产变更、发布与回滚准备验证.md",
+      "current_path": "knowledge-source/current/场景正文/生产变更、发布与回滚准备验证.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/生产排程、瓶颈与插单调整.md",
+      "sha256": "945f424ed475d47f4658ea46421ca404c4f8c85214cdcb8a8fa6e4356e4b2bcc",
+      "bytes": 13441,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/生产排程、瓶颈与插单调整.md",
+      "current_path": "knowledge-source/current/场景正文/生产排程、瓶颈与插单调整.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/生产班次、设备状态与未完事项交接.md",
+      "sha256": "a57f206ffdd97db1dbfcf4fbe18ecdb390b7792ec119aa20cba992f6b941d746",
+      "bytes": 11070,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/生产班次、设备状态与未完事项交接.md",
+      "current_path": "knowledge-source/current/场景正文/生产班次、设备状态与未完事项交接.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/用工排班、技能覆盖与工作负荷安排.md",
+      "sha256": "81bdf78d286d6eb17ed08e2a8fe4f42e2fef1f1a2070e199b4e935c78074db9e",
+      "bytes": 12806,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/用工排班、技能覆盖与工作负荷安排.md",
+      "current_path": "knowledge-source/current/场景正文/用工排班、技能覆盖与工作负荷安排.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/知识产权线索、权属与组合运营准备.md",
+      "sha256": "281c98ce404864761d4edcbaa98d52b05db91a8d3d92e98bf27ebb48c102efe1",
+      "bytes": 7303,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/知识产权线索、权属与组合运营准备.md",
+      "current_path": "knowledge-source/current/场景正文/知识产权线索、权属与组合运营准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/知识回答质量定位与有针对性的修复.md",
+      "sha256": "2f0a95116b280bddbc280c403ed83aa08b6ef1bbf3ffd715e87169c36b7997c1",
+      "bytes": 12025,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/知识回答质量定位与有针对性的修复.md",
+      "current_path": "knowledge-source/current/场景正文/知识回答质量定位与有针对性的修复.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/知识材料整理、发布范围与可读性检查.md",
+      "sha256": "7d7b33ae7f205f703eefac139b4f083b41740be3e7e366d47ec249a899c84768",
+      "bytes": 8477,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/知识材料整理、发布范围与可读性检查.md",
+      "current_path": "knowledge-source/current/场景正文/知识材料整理、发布范围与可读性检查.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "sha256": "6c42e8f1eaa69bb62de7acb60c911c57fec647ccde3d55c2fe0c182fb836110f",
+      "bytes": 8268,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "current_path": "knowledge-source/current/场景正文/知识源同步、漏事件发现与补偿核对.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "sha256": "fd10f8307977c5fb264918d4ef9aac5d6e4aa3b01aa673fd286d995dc0ca0d71",
+      "bytes": 12199,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "current_path": "knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/知识过期、冲突与业务影响更新.md",
+      "sha256": "e832232cb2b4177f9b429d0d3d296ee4735ab797dbc90dd8f00cf57e528d5d21",
+      "bytes": 11725,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/知识过期、冲突与业务影响更新.md",
+      "current_path": "knowledge-source/current/场景正文/知识过期、冲突与业务影响更新.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/社区与公共利益相关方的事实沟通和诉求协同.md",
+      "sha256": "3ec2c9b65b0d347a5b6b489bdffa5595342d6a53781f789faa211bff7a4dd399",
+      "bytes": 7371,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/社区与公共利益相关方的事实沟通和诉求协同.md",
+      "current_path": "knowledge-source/current/场景正文/社区与公共利益相关方的事实沟通和诉求协同.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/离职、轮岗与关键岗位知识交接.md",
+      "sha256": "cf24f4b2cf5ca6d3ab0a5e847510af32c667769f4ade8d93ca10a37639344ab7",
+      "bytes": 9336,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/离职、轮岗与关键岗位知识交接.md",
+      "current_path": "knowledge-source/current/场景正文/离职、轮岗与关键岗位知识交接.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/线索资格、去重与跟进优先级判断.md",
+      "sha256": "4107f0a9aa401d9f1accf50adaa14e6ff56488f761976933e7448527071a679c",
+      "bytes": 11531,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/线索资格、去重与跟进优先级判断.md",
+      "current_path": "knowledge-source/current/场景正文/线索资格、去重与跟进优先级判断.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/经销商、渠道伙伴与客户归属协同.md",
+      "sha256": "0acb2d08a2da4ddf22633067114a5d3ba2a05252307b00067c716c8a7cf8fb2d",
+      "bytes": 11016,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/经销商、渠道伙伴与客户归属协同.md",
+      "current_path": "knowledge-source/current/场景正文/经销商、渠道伙伴与客户归属协同.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/绩效事实、反馈与成长讨论准备.md",
+      "sha256": "60b4c715e568a8477474a0ad8aade8a097ebe76824c00a261cb036882277a50b",
+      "bytes": 11054,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/绩效事实、反馈与成长讨论准备.md",
+      "current_path": "knowledge-source/current/场景正文/绩效事实、反馈与成长讨论准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/续约、扩展、降级与客户退出准备.md",
+      "sha256": "6982f78999766c8c642b845017e028fa0b83e574e846b972bc900525708cdce9",
+      "bytes": 14284,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/续约、扩展、降级与客户退出准备.md",
+      "current_path": "knowledge-source/current/场景正文/续约、扩展、降级与客户退出准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/考勤、薪酬与员工权益材料核对.md",
+      "sha256": "abc6f147aaffd1713b6b02fbf9da578137183e6a204eb3075101c0bf5c940069",
+      "bytes": 6897,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/考勤、薪酬与员工权益材料核对.md",
+      "current_path": "knowledge-source/current/场景正文/考勤、薪酬与员工权益材料核对.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/补助、项目资助与资格申请材料组织.md",
+      "sha256": "6218d14e630ba94c2447bb52402448f701a4a4de2aa51f1954fbb9a96f19a34d",
+      "bytes": 7284,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/补助、项目资助与资格申请材料组织.md",
+      "current_path": "knowledge-source/current/场景正文/补助、项目资助与资格申请材料组织.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/订单变更、取消与履约异常协同.md",
+      "sha256": "5bf841c9279ab36abcb7b3a093db33ffb1a8259b9a2a4e98a8e4360e0bb96602",
+      "bytes": 11044,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/订单变更、取消与履约异常协同.md",
+      "current_path": "knowledge-source/current/场景正文/订单变更、取消与履约异常协同.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/订单采集、要素核对与确认准备.md",
+      "sha256": "1dc7167d98914d12348f6bd9b1e2f9b37c19ec703dbc674e8261cb5dac81ade6",
+      "bytes": 8987,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/订单采集、要素核对与确认准备.md",
+      "current_path": "knowledge-source/current/场景正文/订单采集、要素核对与确认准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/许可、资格与合同权利的取得使用核查.md",
+      "sha256": "d3733771b1d0fb49c722746c24bbf6a935786ebe7b9a04c071bedb88665416eb",
+      "bytes": 9253,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/许可、资格与合同权利的取得使用核查.md",
+      "current_path": "knowledge-source/current/场景正文/许可、资格与合同权利的取得使用核查.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/许可续期、替代与退出谈判准备.md",
+      "sha256": "4f22bdbdf1a71768544a690f99dc283e79a57de76f9a02f97d223a8be5a4d8ec",
+      "bytes": 7013,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/许可续期、替代与退出谈判准备.md",
+      "current_path": "knowledge-source/current/场景正文/许可续期、替代与退出谈判准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/设备维护判断、工单与备件协同.md",
+      "sha256": "2d1d1f8e3c41c9dbb592ac6b94013863f20c72d15c92a748dddc314a7babc0de",
+      "bytes": 13455,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/设备维护判断、工单与备件协同.md",
+      "current_path": "knowledge-source/current/场景正文/设备维护判断、工单与备件协同.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/证书、域名与关键端点续期核验.md",
+      "sha256": "a658d6ccd6f61d850ae4e9cecef3981c1694d84cb3197b2fc7335e1eda638d3a",
+      "bytes": 6420,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/证书、域名与关键端点续期核验.md",
+      "current_path": "knowledge-source/current/场景正文/证书、域名与关键端点续期核验.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/询价、供应方案与全周期成本比较.md",
+      "sha256": "22a087a609ffae8df6565bc1c991bfb9212595e368d83570d26cdce407a6f5aa",
+      "bytes": 13431,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/询价、供应方案与全周期成本比较.md",
+      "current_path": "knowledge-source/current/场景正文/询价、供应方案与全周期成本比较.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/调查材料、证据时间线与争议事实整理.md",
+      "sha256": "558c1a20cb7b2b83149df9e3e89c64846d6eb50812409049a444bccecf08023c",
+      "bytes": 14323,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/调查材料、证据时间线与争议事实整理.md",
+      "current_path": "knowledge-source/current/场景正文/调查材料、证据时间线与争议事实整理.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/质量偏差、根因调查与纠正预防措施.md",
+      "sha256": "ee99dc53a50b49d5058a0a7e14fdf6b095152c24bd571d9a72f82e97dceaa816",
+      "bytes": 10895,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/质量偏差、根因调查与纠正预防措施.md",
+      "current_path": "knowledge-source/current/场景正文/质量偏差、根因调查与纠正预防措施.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/贸易单证、商品归类与许可材料一致性准备.md",
+      "sha256": "89dd967b3b55808b935f29b3ab50a88ce620a22051b43862bbfce7041b1eafb7",
+      "bytes": 12332,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/贸易单证、商品归类与许可材料一致性准备.md",
+      "current_path": "knowledge-source/current/场景正文/贸易单证、商品归类与许可材料一致性准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/资产利用、维修更新与资本支出比较.md",
+      "sha256": "720812e5cf489dc031f092b9f72cd46c41ace734bad66700f2ecaa2ae8e6e34c",
+      "bytes": 7155,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/资产利用、维修更新与资本支出比较.md",
+      "current_path": "knowledge-source/current/场景正文/资产利用、维修更新与资本支出比较.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/资产处置、残值与剩余责任交接.md",
+      "sha256": "991eab3ee96d2ee394581858ab2730b62ac07265973c78898d534fefdf6066cc",
+      "bytes": 7663,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/资产处置、残值与剩余责任交接.md",
+      "current_path": "knowledge-source/current/场景正文/资产处置、残值与剩余责任交接.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/资产建档、技术资料与责任对应.md",
+      "sha256": "c95a4d8608d4c43f7657d1bcba1c377312cc9428153bc33fdcd42b052899f88a",
+      "bytes": 8544,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/资产建档、技术资料与责任对应.md",
+      "current_path": "knowledge-source/current/场景正文/资产建档、技术资料与责任对应.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/跨境收付汇、汇率与退税材料协同.md",
+      "sha256": "5da52dfa734d7a31f2e7eabb50f030b24c0b06f62ed7e399a8ce5b1e47ba4fb2",
+      "bytes": 6254,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/跨境收付汇、汇率与退税材料协同.md",
+      "current_path": "knowledge-source/current/场景正文/跨境收付汇、汇率与退税材料协同.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/跨境询盘、客户与交易条件初筛.md",
+      "sha256": "d5e67b87ecfdf0da82252263fcdcebceee31b7baff1be6c0cb23980f6c112d8f",
+      "bytes": 8972,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/跨境询盘、客户与交易条件初筛.md",
+      "current_path": "knowledge-source/current/场景正文/跨境询盘、客户与交易条件初筛.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/软件需求澄清、代码辅助与测试修订.md",
+      "sha256": "9db25acbd6a97cc8dc7dd6ebd865c96265c9793b352adf34f6d46c3814d0c6dd",
+      "bytes": 7237,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/软件需求澄清、代码辅助与测试修订.md",
+      "current_path": "knowledge-source/current/场景正文/软件需求澄清、代码辅助与测试修订.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/运行事件辨认、响应与受控恢复.md",
+      "sha256": "b54f14ebb553261d25b25728ebca8b8fd1b3395d574555e7ddd6692cbbbdb551",
+      "bytes": 11857,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/运行事件辨认、响应与受控恢复.md",
+      "current_path": "knowledge-source/current/场景正文/运行事件辨认、响应与受控恢复.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/运行容量、成本异常与服务降级取舍.md",
+      "sha256": "25b47b98be99943aeed63c16058063e97dd844920adfffbbc5ecb43f28f83cce",
+      "bytes": 8824,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/运行容量、成本异常与服务降级取舍.md",
+      "current_path": "knowledge-source/current/场景正文/运行容量、成本异常与服务降级取舍.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/运输、装载、派工与服务路线安排.md",
+      "sha256": "663fe111029e57bc38307716283c3e8f12d2938ea5ef9a254664cf3af97c64b9",
+      "bytes": 11760,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/运输、装载、派工与服务路线安排.md",
+      "current_path": "knowledge-source/current/场景正文/运输、装载、派工与服务路线安排.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/退货、保修、退款与补偿处理准备.md",
+      "sha256": "765d25e570f9569c4ec4b1591636d81b6aaa050f07cf31029b053b6b21e40525",
+      "bytes": 7645,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/退货、保修、退款与补偿处理准备.md",
+      "current_path": "knowledge-source/current/场景正文/退货、保修、退款与补偿处理准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/通关、运输延误与跨境索赔协同.md",
+      "sha256": "a0acfdab50e574f048c6ba49e3c8d79e2c666d1c767f827cfff36d4ad7925f43",
+      "bytes": 5685,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/通关、运输延误与跨境索赔协同.md",
+      "current_path": "knowledge-source/current/场景正文/通关、运输延误与跨境索赔协同.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/配方、过敏原与操作变更核对.md",
+      "sha256": "3290eb190516d185f2b2bb23d6c383056efccad5dc6e2ced95575df77a02a2b9",
+      "bytes": 6438,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/配方、过敏原与操作变更核对.md",
+      "current_path": "knowledge-source/current/场景正文/配方、过敏原与操作变更核对.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/采购支出异常与控制线索核查.md",
+      "sha256": "d57d7991c662bb633218488aecc6c6110941ccaa339c487a59ea9e13d12327c3",
+      "bytes": 8194,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/采购支出异常与控制线索核查.md",
+      "current_path": "knowledge-source/current/场景正文/采购支出异常与控制线索核查.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/采购收货、发票与付款条件预审.md",
+      "sha256": "af670679e99e2d4caad7fbe0b4a0ec50382807443e72a935b543597ff5de14a9",
+      "bytes": 15802,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/采购收货、发票与付款条件预审.md",
+      "current_path": "knowledge-source/current/场景正文/采购收货、发票与付款条件预审.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/采购需求、规格与预算协同.md",
+      "sha256": "61fde87287ba0d2da41c77add5dd6bd1eafd3fed12c6c60f1400533709b522f4",
+      "bytes": 11871,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/采购需求、规格与预算协同.md",
+      "current_path": "knowledge-source/current/场景正文/采购需求、规格与预算协同.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "sha256": "9358a064fa9311e199fe33b0f3b6947c8a6e94f6ba59722a47e351903992e2a1",
+      "bytes": 11244,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "current_path": "knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/金融产品适配、风险披露与销售复核准备.md",
+      "sha256": "1aecee0c9c234f0ce6fbc46fd8bc06f5429b51f604a3d85e371e1e936207b37b",
+      "bytes": 6047,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/金融产品适配、风险披露与销售复核准备.md",
+      "current_path": "knowledge-source/current/场景正文/金融产品适配、风险披露与销售复核准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/销售沟通整理、客户记录与交接.md",
+      "sha256": "897bb808d349281314866a2d7d1f0244fdd44b899f44a246e67d9290960cb01a",
+      "bytes": 13700,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/销售沟通整理、客户记录与交接.md",
+      "current_path": "knowledge-source/current/场景正文/销售沟通整理、客户记录与交接.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/门店商品、陈列与本地需求改进.md",
+      "sha256": "7b16e67f4784786c9d03c268d518bbf4ecfea6b4eb095e53f5f091e65fe47750",
+      "bytes": 8753,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/门店商品、陈列与本地需求改进.md",
+      "current_path": "knowledge-source/current/场景正文/门店商品、陈列与本地需求改进.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/门店闭店、现金与未完事项交接.md",
+      "sha256": "b025e934ca6c4212c102e1399738fcb29c57d20b775d32b38b482cffdc7a1bdf",
+      "bytes": 5750,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/门店闭店、现金与未完事项交接.md",
+      "current_path": "knowledge-source/current/场景正文/门店闭店、现金与未完事项交接.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/需求规格、设计变更与工程评审准备.md",
+      "sha256": "ee3e482d99ea91accbede5d8e75cd2a658ae3d8fae807965d8e5efe95758dc35",
+      "bytes": 9473,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/需求规格、设计变更与工程评审准备.md",
+      "current_path": "knowledge-source/current/场景正文/需求规格、设计变更与工程评审准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/需求预测与产销供给计划准备.md",
+      "sha256": "cc3e72277e69ad45c69dc6b9b1c1cafd9697c2b1ffca0b8916dfd58afbb1ac46",
+      "bytes": 9466,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/需求预测与产销供给计划准备.md",
+      "current_path": "knowledge-source/current/场景正文/需求预测与产销供给计划准备.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/项目变更、签认与合同义务衔接.md",
+      "sha256": "21a1c8af155899403236c6ca03d82c505997b031bdb9cd2e34e3cd62d6e8f2ad",
+      "bytes": 10118,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/项目变更、签认与合同义务衔接.md",
+      "current_path": "knowledge-source/current/场景正文/项目变更、签认与合同义务衔接.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/项目范围、工作量与资源计划.md",
+      "sha256": "230a3a7a9906f7415bdc595c64a917a1191a9b22bf741f41479cb0777edd3855",
+      "bytes": 8181,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/项目范围、工作量与资源计划.md",
+      "current_path": "knowledge-source/current/场景正文/项目范围、工作量与资源计划.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/项目进度、完工成本与风险跟踪.md",
+      "sha256": "86cb21e1b479abff4dbcadef4280de985d84be2c80751a48908c41f21690166b",
+      "bytes": 14811,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/项目进度、完工成本与风险跟踪.md",
+      "current_path": "knowledge-source/current/场景正文/项目进度、完工成本与风险跟踪.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/食品原料采购收货、批次与质量交接.md",
+      "sha256": "c54cc86b53981b301f53c3564510ea4bbbf7f71583c30cb4403fe682f920296f",
+      "bytes": 11759,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/食品原料采购收货、批次与质量交接.md",
+      "current_path": "knowledge-source/current/场景正文/食品原料采购收货、批次与质量交接.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "场景正文/餐饮需求、菜单与产量计划.md",
+      "sha256": "01dfd83bff9b2b042be3291cb2f135c699aebedf3f6cd88817835633e5c3b09b",
+      "bytes": 6953,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/餐饮需求、菜单与产量计划.md",
+      "current_path": "knowledge-source/current/场景正文/餐饮需求、菜单与产量计划.md"
+    },
+    {
+      "source_pack": "剩余109张场景卡_完整正文与本轮校验",
+      "source_relative_path": "文件清单.json",
+      "sha256": "73238b00dcba57aab6bb3e59cf51ef47bb14dba87f3f72e40cd7f9e0594fe21f",
+      "bytes": 20313,
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/文件清单.json",
+      "current_path": null
+    }
+  ]
+}

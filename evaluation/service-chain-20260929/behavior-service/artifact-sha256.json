@@ -1,0 +1,199 @@
+{
+  "schema": "service-chain-artifact-evidence-v1",
+  "created_at": "2026-09-29T06:46:06.790603+00:00",
+  "output_directory": "/Users/code/zhishiku2.0/evaluation/service-chain-20260929/behavior-service",
+  "artifacts": [
+    {
+      "path": "/Users/code/zhishiku2.0/evaluation/service-chain-20260929/behavior-service/内部讨论稿.md",
+      "bytes": 14367,
+      "sha256": "b7c3efc926330029c13942afc007605688da9690bfed6503ffb8d241221af814"
+    },
+    {
+      "path": "/Users/code/zhishiku2.0/evaluation/service-chain-20260929/behavior-service/使用记录.md",
+      "bytes": 16875,
+      "sha256": "85ab552916c94da76a13bc20bb45f0f5747799021017c4208fbad98fabc4da15"
+    },
+    {
+      "path": "/Users/code/zhishiku2.0/evaluation/service-chain-20260929/behavior-service/mcp-events.jsonl",
+      "bytes": 197413,
+      "sha256": "a8103feb6891d779dfe9e1bcd2080d7ce57a8a753e3a03e75a81ad1d05dcf408"
+    },
+    {
+      "path": "/Users/code/zhishiku2.0/evaluation/service-chain-20260929/behavior-service/source-sha256.json",
+      "bytes": 1414,
+      "sha256": "72ab9056e17c0862fc253e92146dee4450b541f3dd96f6238397c63e1cc702f5"
+    },
+    {
+      "path": "/Users/code/zhishiku2.0/evaluation/service-chain-20260929/behavior-service/自检记录.json",
+      "bytes": 6314,
+      "sha256": "aa7298d24106dbb265680bcadf98cf3a93c738ae03743e49d3dc0da902ecdc6b"
+    }
+  ],
+  "evidence_summary": {
+    "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+    "knowledge_base_name": "zhishiku-native-pilot-v1",
+    "mcp_call_count": 12,
+    "mcp_tool_counts": {
+      "mcp__weknora_pilot__list_knowledge_bases": 1,
+      "mcp__weknora_pilot__search_knowledge": 4,
+      "mcp__weknora_pilot__read_document": 7
+    },
+    "raw_event_file": "mcp-events.jsonl",
+    "mcp_failures": 0,
+    "read_returned_chunks": 46,
+    "read_unique_chunks": 45,
+    "documents": [
+      {
+        "knowledge_id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+        "title": "免费投入、客户价值与服务经济性.md",
+        "read_chunk_indexes": [
+          16,
+          17,
+          18,
+          27,
+          28,
+          29
+        ],
+        "read_unique_chunks": 6,
+        "total_chunks": 37,
+        "event_sequences": [
+          5
+        ],
+        "whole_document_read": false
+      },
+      {
+        "knowledge_id": "a9eb281b-3b35-4800-ac2f-72c11ffda226",
+        "title": "持续顾问、有限维护与服务范围复审.md",
+        "read_chunk_indexes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          30,
+          31,
+          32
+        ],
+        "read_unique_chunks": 27,
+        "total_chunks": 117,
+        "event_sequences": [
+          6,
+          10,
+          12
+        ],
+        "whole_document_read": false
+      },
+      {
+        "knowledge_id": "f5fa2f36-c9b6-4f42-b8c1-8b1529efc46f",
+        "title": "服务终止、客户接管与剩余责任移交.md",
+        "read_chunk_indexes": [
+          45,
+          46,
+          47,
+          48
+        ],
+        "read_unique_chunks": 4,
+        "total_chunks": 75,
+        "event_sequences": [
+          7
+        ],
+        "whole_document_read": false
+      },
+      {
+        "knowledge_id": "3aef1524-09e3-4089-bf90-5550997543bb",
+        "title": "交付验收、跨部门接收与项目收尾.md",
+        "read_chunk_indexes": [
+          0,
+          1,
+          14,
+          15,
+          16
+        ],
+        "read_unique_chunks": 5,
+        "total_chunks": 23,
+        "event_sequences": [
+          8
+        ],
+        "whole_document_read": false
+      },
+      {
+        "knowledge_id": "0d1259d6-c07d-4fab-9861-72baa15bac49",
+        "title": "服务承诺前的能力、投入与排期核对.md",
+        "read_chunk_indexes": [
+          10,
+          11,
+          12
+        ],
+        "read_unique_chunks": 3,
+        "total_chunks": 54,
+        "event_sequences": [
+          11
+        ],
+        "whole_document_read": false
+      }
+    ],
+    "source_files": [
+      {
+        "path": "evaluation/service-chain-20260929/business-task.md",
+        "sha256": "6c15e83a8a9173428c4cd8ef57c77725411a410ae2e8e28f52b2841a0b24c541",
+        "bytes": 2100
+      },
+      {
+        "path": ".agents/skills/enterprise-ai-service-advisor/SKILL.md",
+        "sha256": "9aaa191407054c97714576c5c24cd58b784b5356b1a4e78144e659b352a083a4",
+        "bytes": 7387
+      },
+      {
+        "path": ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md",
+        "sha256": "9c7190d4719e83d95ed344672f0da7c8ccd5112f911e78d2a044aec163895a6a",
+        "bytes": 18832
+      },
+      {
+        "path": ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md",
+        "sha256": "9b24a772602e6506ca58416ce71ef870caa331b30446e1d48f3bcd74689d37c2",
+        "bytes": 12299
+      },
+      {
+        "path": ".agents/skills/enterprise-ai-service-advisor/references/diagnosis-and-route.md",
+        "sha256": "728746f83b57be02bd77c11b13927583f7ea6878db53ecc06e924b5615e67c33",
+        "bytes": 7698
+      },
+      {
+        "path": ".agents/skills/enterprise-ai-service-advisor/references/delivery-and-operations.md",
+        "sha256": "2f22cfeb57931dd06605fdce02e1a387f27ce4684657c6ed1bf981f02a214d39",
+        "bytes": 3456
+      },
+      {
+        "path": ".agents/skills/enterprise-ai-service-advisor/references/capability-and-partners.md",
+        "sha256": "cdc9d86f205d10fda2da715bd0aa11deaec7293028394f1202fa7633e33c4168",
+        "bytes": 3175
+      }
+    ],
+    "author_checks": {
+      "count": 31,
+      "all_passed": true,
+      "results_file": "自检记录.json"
+    },
+    "scope": "Synthetic internal discussion only; source facts, assumptions, recommendations and actual reading limits are identified."
+  },
+  "manifest_self_hash": "Not embedded to avoid a circular digest; compute this file hash separately."
+}

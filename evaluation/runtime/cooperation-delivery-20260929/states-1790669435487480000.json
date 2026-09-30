@@ -1,0 +1,1063 @@
+{
+  "total": 48,
+  "ready": true,
+  "documents": [
+    {
+      "id": "a1558ad5-febe-4fb4-a0d8-747118d660ee",
+      "title": "服务验证、生产边界与例外.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/服务验证、生产边界与例外.md",
+        "source_sha256": "ca0730465357c4fa9a193b665337a7566dff6a387025ac7868cb85589a29cc96"
+      }
+    },
+    {
+      "id": "96f90877-4377-4ae7-93e5-ca1fbf6d7bf6",
+      "title": "工作包、成熟度与参考交付物.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+        "source_sha256": "1a14faa7a4816c5a92fe16aa6d1a612b63b2e518111ae6bd1d54c3544a01b179"
+      }
+    },
+    {
+      "id": "4a998d59-15ed-4125-b4e5-eac83f8d1c70",
+      "title": "客户讨论稿、双方动作与完整填写例.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+        "source_sha256": "b79b2a9792332e9317bcbef7a333b679770f151d265b71257fc51c48632c8cc4"
+      }
+    },
+    {
+      "id": "13987a5e-3f4a-4b17-bee8-c8efff801f9f",
+      "title": "合作定位与组织关系经营.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/合作定位与组织关系经营.md",
+        "source_sha256": "8a0d4ba0485ac4c1256c2ef3274ebab9d46abba8c3a7bd73efc46590447cf8d1"
+      }
+    },
+    {
+      "id": "e79406f5-ed90-46b5-bc75-75025c0977a5",
+      "title": "公共活动设计与完整执行工具.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/公共活动设计与完整执行工具.md",
+        "source_sha256": "00ea3eb81ea24f82df48c632e291b8e335cc76cda4b218af7336f0d817786a7b"
+      }
+    },
+    {
+      "id": "6ab3c430-e733-4649-9899-b2ea8a296d96",
+      "title": "企业自愿联系、资料授权与合作边界.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+        "source_sha256": "4a96224771c01551d0506b93d79d2b01e4b216f90064a9d94d85916c5e5f9e8b"
+      }
+    },
+    {
+      "id": "f5fa2f36-c9b6-4f42-b8c1-8b1529efc46f",
+      "title": "服务终止、客户接管与剩余责任移交.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/服务终止、客户接管与剩余责任移交.md",
+        "source_sha256": "897983af7ab1d5b631fa982a9d4b2ddaa853864bdcbf62008b909065565800c7"
+      }
+    },
+    {
+      "id": "a9eb281b-3b35-4800-ac2f-72c11ffda226",
+      "title": "持续顾问、有限维护与服务范围复审.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md",
+        "source_sha256": "ea420fbbdb9bfc9e22d5dfbf0b51cd107ae16a275760cd3d77df2dd49f73cf63"
+      }
+    },
+    {
+      "id": "17cf5d7e-2046-46f4-b7bf-f53f565f538a",
+      "title": "伙伴能力核实与联合交付安排.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/伙伴能力核实与联合交付安排.md",
+        "source_sha256": "6d12860375ccafb6c63aede5522bb9469c8814bc16e3c6553795c37cb3e45cf3"
+      }
+    },
+    {
+      "id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+      "title": "免费投入、客户价值与服务经济性.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md",
+        "source_sha256": "694e3fe377686d7628d3a4837e4f25207699066bc3f4cafbb144db129aaa0f10"
+      }
+    },
+    {
+      "id": "b7c766d5-7cfc-4f76-8008-d2be57e77147",
+      "title": "团队能力、证据与可承诺范围.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/团队能力、证据与可承诺范围.md",
+        "source_sha256": "340c85adcf6bd67bb476d132d37a89f0f30cbae8fccee83698a94be255ff7543"
+      }
+    },
+    {
+      "id": "7530d14f-1cfe-42c7-8c60-4d5782e29184",
+      "title": "客户初次沟通与改造机会澄清.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/客户初次沟通与改造机会澄清.md",
+        "source_sha256": "2f87cc2f926a8bcef17fd1fcddc7256b3daf5fbf21c1692d883435a04cf50c18"
+      }
+    },
+    {
+      "id": "0d1259d6-c07d-4fab-9861-72baa15bac49",
+      "title": "服务承诺前的能力、投入与排期核对.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/服务承诺前的能力、投入与排期核对.md",
+        "source_sha256": "52257dff56d198a98216b44ea655eb8165446744c3511794bcf2903400b55b96"
+      }
+    },
+    {
+      "id": "9f766c68-2f8f-455e-b33a-80a9b3cf3c40",
+      "title": "文章、口播与专业表达初稿制作.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/文章、口播与专业表达初稿制作.md",
+        "source_sha256": "907ac7ab06d2243f0a2a59f6bde542f1808ce2ee45031128b9099ff85b2addde"
+      }
+    },
+    {
+      "id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+      "title": "知识权威、适用冲突与版本更正.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md",
+        "source_sha256": "fce34809b97e855884ca09441b716e96dc06087ae3b1ae85020214553dfa6ab3"
+      }
+    },
+    {
+      "id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+      "title": "培训评价、岗位迁移与经理支持.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md",
+        "source_sha256": "14af2e1d41ba83aac7df02aec0ab02f4a12d2a43f5fe50dc299c66e12c08664c"
+      }
+    },
+    {
+      "id": "5a81b4f4-2632-4299-bcd4-8e76795d33e2",
+      "title": "经营记录、业务语义与分域权威.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/经营记录、业务语义与分域权威.md",
+        "source_sha256": "d5c7221ab2515d1a22eabd3bdb2538689975ca8f60e45c6222748f3acb185139"
+      }
+    },
+    {
+      "id": "15badfc0-008c-44a3-9c42-5d7aacd298d0",
+      "title": "重复与定时任务的受控运行、异常和恢复.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+        "source_sha256": "777e731666ac045b47d5c9374cdd141e53d7092185ba172e1ce25a29394311e9"
+      }
+    },
+    {
+      "id": "bb6ad48c-b45f-4bec-8f51-cf2657eafab2",
+      "title": "知识访问变更、撤权删除与派生传播核验.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+        "source_sha256": "325bea6a77235c207a2e6f6f3f8cc1fd26afbd0514f6384f4c177a7cde0ead39"
+      }
+    },
+    {
+      "id": "a4b5ba85-d673-4e8c-adc6-030662836ee7",
+      "title": "知识源同步、漏事件发现与补偿核对.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/知识源同步、漏事件发现与补偿核对.md",
+        "source_sha256": "def4a468f27bce238815f4f4f8bf8543aaaf229910e2dd43f344a499533545f0"
+      }
+    },
+    {
+      "id": "7fc14f85-0472-4440-b06b-36c4c9b9df58",
+      "title": "改进价值、总负担与收益归属核验.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/改进价值、总负担与收益归属核验.md",
+        "source_sha256": "97db9d1a72caf0278f79d6a3b1ce75fa743768b053cb77934d80addd1922fea9"
+      }
+    },
+    {
+      "id": "ffb7c5d2-7741-4e25-a83d-4f08e5f68392",
+      "title": "研究信源、事实核查与证据综合.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/研究信源、事实核查与证据综合.md",
+        "source_sha256": "6f6b98bd67256126a24cb4397b833f31749b46d7c3039242fc86596641ddcdd4"
+      }
+    },
+    {
+      "id": "2d1f5a3a-bc10-40b4-85a2-64a0874cadbe",
+      "title": "独立任务能力评价与复训决定.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/独立任务能力评价与复训决定.md",
+        "source_sha256": "1d01686b5a771348354be5cb1c7b4eae0f8e0cc950f44d553a7fabf5ce38c085"
+      }
+    },
+    {
+      "id": "9d51ce17-0f71-4259-a9f4-e1508884cb52",
+      "title": "教案、练习与完整教学材料制作.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md",
+        "source_sha256": "e65097f4564f82d8eb397b9e98ecd2c43617d762b2c144453efd42bbe3e242e8"
+      }
+    },
+    {
+      "id": "1de8894f-e853-43d8-a4f4-68954af2df40",
+      "title": "内容反馈、实验结果与观点复核.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/内容反馈、实验结果与观点复核.md",
+        "source_sha256": "218c56a917edbacdae054ff8a1510bfaec1831d0ece6f96a282fa52d229a06fa"
+      }
+    },
+    {
+      "id": "1f6b9f0b-0633-47d5-a864-75ea8b1a96c3",
+      "title": "创意方向、脚本与多模态制作准备.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/创意方向、脚本与多模态制作准备.md",
+        "source_sha256": "3f1c26d95b4a43a4bfa83b1a0424d4441963d51b11c075fef42f8dbfa7896ea1"
+      }
+    },
+    {
+      "id": "be1206e5-538a-428c-b60d-bfc030f10af9",
+      "title": "条件化观点、机制与跨案例判断形成.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/条件化观点、机制与跨案例判断形成.md",
+        "source_sha256": "bcef9949ed95fc9563513f03a213b0aa709fd21fd92efee0a16be7bccfe969eb"
+      }
+    },
+    {
+      "id": "882b726d-a6ca-41d3-a3f8-59330c75a090",
+      "title": "选题、受众问题与研究范围确定.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/选题、受众问题与研究范围确定.md",
+        "source_sha256": "2e3bab43fffa3d96641a6d9e77fbacd6ff045168d929e58c976192079ff501aa"
+      }
+    },
+    {
+      "id": "b0733c0e-2458-496a-a2ee-e4a1bca4d0c1",
+      "title": "岗位任务陪练、变式训练与反馈.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/岗位任务陪练、变式训练与反馈.md",
+        "source_sha256": "cbd7f46cef8136e43fe5ababda89906a7bb34fb69d0e2c09865d07bf1c647423"
+      }
+    },
+    {
+      "id": "c53ded64-1a82-4cc4-8b16-f8896850c2ee",
+      "title": "培训环境准备、现场实施与故障应对.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/培训环境准备、现场实施与故障应对.md",
+        "source_sha256": "563116bb3c37abda6803323a36d3c21349fb09807f1610b42918439de57347ae"
+      }
+    },
+    {
+      "id": "0cf30fde-88f7-4bcf-9adc-471ced50f1aa",
+      "title": "培训需求、受众分层与课程范围设计.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/培训需求、受众分层与课程范围设计.md",
+        "source_sha256": "b939e0e803104e2c1a5ab72b25bc322bc5f7e328273c9e2659081df0e9a22042"
+      }
+    },
+    {
+      "id": "c27b765a-d730-41f4-b74e-db993981e5b7",
+      "title": "AI辅助环节接入原业务与上线交接.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/AI辅助环节接入原业务与上线交接.md",
+        "source_sha256": "4ee40ce1f360234cf101b99a2e8a6c3dc924a4240323634f14d52ac3e2f0ee6e"
+      }
+    },
+    {
+      "id": "0a5e2a05-0f13-499a-bac0-b3634a8b9fdd",
+      "title": "客户需求适配与销售方案准备.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/客户需求适配与销售方案准备.md",
+        "source_sha256": "7675a2a844102687be1c12a3dbc44a57d20bcc489bb2f2627848ab9ca656a40e"
+      }
+    },
+    {
+      "id": "4676514a-c101-40cc-9cfe-ea31920d7c8f",
+      "title": "知识过期、冲突与业务影响更新.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/知识过期、冲突与业务影响更新.md",
+        "source_sha256": "8f42c75f2e10a3ef7a6de636155fb347ae0f8c392df0fd0720040e43e49cb106"
+      }
+    },
+    {
+      "id": "d214e8dc-8141-42a7-9808-cd0c4a1c583d",
+      "title": "知识回答质量定位与有针对性的修复.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/知识回答质量定位与有针对性的修复.md",
+        "source_sha256": "e40c94eabc49e011236627f905b85af50e6ebc64dce6a5c692a69c57471e2318"
+      }
+    },
+    {
+      "id": "3aef1524-09e3-4089-bf90-5550997543bb",
+      "title": "交付验收、跨部门接收与项目收尾.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/交付验收、跨部门接收与项目收尾.md",
+        "source_sha256": "80d2c006390353c47230a5fc8289e586f6ab9cd496762e04a30ef65b02bcb73d"
+      }
+    },
+    {
+      "id": "fc6c4697-f315-4bd8-8f28-654bdac9d9e2",
+      "title": "订单变更、取消与履约异常协同.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/订单变更、取消与履约异常协同.md",
+        "source_sha256": "f6e8ead89d3282718d5f9a9750995f0e43fbf3b126bc01ded264ab1de16f56ba"
+      }
+    },
+    {
+      "id": "369cbf15-280f-4600-acbc-b524864a5cc8",
+      "title": "内容对话、研究组织与局部改稿.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/内容对话、研究组织与局部改稿.md",
+        "source_sha256": "c9ae01e95e7fac0b5b617949b30b38b958c42eab0bf4db8f6e5a930af652af96"
+      }
+    },
+    {
+      "id": "a9920c90-d524-4596-b5f2-e9e741e6f717",
+      "title": "内容事实源、商业主张与素材权利校核.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/内容事实源、商业主张与素材权利校核.md",
+        "source_sha256": "af8697365e5a18a652589b11ada54ad0e6493412e25ebf882d4312b63afb8dd2"
+      }
+    },
+    {
+      "id": "f61d9a06-c496-4b89-9ebf-888b39b941d7",
+      "title": "成熟内容局部修订与作者表达保护.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/成熟内容局部修订与作者表达保护.md",
+        "source_sha256": "e0874f797b3e2c06bb12281b6e9e6a1f63da9a1c6a6b1e638cfb043e0583c989"
+      }
+    },
+    {
+      "id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+      "title": "教案、示范、练习与现场交付.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/培训与专业详解/教案、示范、练习与现场交付.md",
+        "source_sha256": "c9ff7bb7b23428ba7204f2f1a0d8fc2edd5c87db556c3bc3d10e2c5b6a89bba9"
+      }
+    },
+    {
+      "id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+      "title": "培训需求适配、教学原型与内容分层.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/培训需求适配、教学原型与内容分层.md",
+        "source_sha256": "dfd1d009b870a20c542b27128e15fb4ceba93a0d0b52ba059b2dc6deb2772c3b"
+      }
+    },
+    {
+      "id": "f6eb352a-d929-4362-b20d-e2a7fd796acd",
+      "title": "最低充分路线与工作包裁剪.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/最低充分路线与工作包裁剪.md",
+        "source_sha256": "961cddb8b22ca0daf66f9094cf3ec06508806886c68976d6476e3a9d9ee3b329"
+      }
+    },
+    {
+      "id": "dd73d42b-6205-413a-95e7-b25cfb17aa26",
+      "title": "客户方案、服务范围与报价准备.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/客户方案、服务范围与报价准备.md",
+        "source_sha256": "9ff7db374435d5c40fc91b53ac4112e8a269f68e2f1c3fca76c8677e6f8a8702"
+      }
+    },
+    {
+      "id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+      "title": "经营问题辨认、行业差异与跨部门协作.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/经营问题辨认、行业差异与跨部门协作.md",
+        "source_sha256": "3ac98bca1c7554312b2c9ccb093c551d740910bb49f63fce4bacea0ce5139527"
+      }
+    },
+    {
+      "id": "fbe577d5-6f62-4be3-b01b-feff2e7c867c",
+      "title": "客户问题澄清与条件化参考.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/框架正文/客户问题澄清与条件化参考.md",
+        "source_sha256": "911e37375f059b89f4808729fa73eeedc7c5baedd609031a279c2283412f6282"
+      }
+    },
+    {
+      "id": "19d577d0-6843-4771-9157-10a7a93aec3e",
+      "title": "期间关账协调.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/期间关账协调.md",
+        "source_sha256": "580785279b3acd2a18ed17f37b1f8b9aef784dafbe3975cc5a95c03a381c164f"
+      }
+    },
+    {
+      "id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+      "title": "记录核对与差异调查.md",
+      "parse_status": "completed",
+      "enable_status": "enabled",
+      "summary_status": "none",
+      "pending_subtasks_count": 0,
+      "error_message": "",
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/记录核对与差异调查.md",
+        "source_sha256": "75a41909f5d79403c4d139c3244c5fb51e49844c7a67db1c09e12c76e345bdb4"
+      }
+    }
+  ],
+  "checked_at_epoch": 1790669435.487479
+}

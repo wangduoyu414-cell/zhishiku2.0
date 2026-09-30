@@ -1,0 +1,584 @@
+{
+  "batch": 29,
+  "status": "CONTENT_REVIEWED_REGISTER_UPDATED",
+  "scope": "Four final scene articles on review capacity, reusable delivery, bounded validation and organization cooperation.",
+  "files": [
+    {
+      "path": "knowledge-source/current/场景正文/跨岗位工作重分工与复核容量安排.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/跨岗位工作重分工与复核容量安排.md",
+      "before_sha256": "539c93aec344bd42d11c9f1527a831af53ebf9919e6557314de318dffe8b8d97",
+      "before_lines": 193,
+      "edits": [
+        {
+          "old": "# 跨岗位工作重分工与复核容量安排\n",
+          "new": "# 跨岗位工作重分工与复核容量安排\n\n常见任务或说法：专家每天一百八十分钟但审核要三百；两个团队抢同一个人；替班交接是否占时间；不能删除必要旧记录。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "沿既有价值交换图辨认具体主体",
+          "new": "按实际提供、取得结果和承担负担的关系辨认具体主体；有价值交换图时沿图核对，不要求先建图",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "**小团队的具体安排（本轮合成补充）。**",
+          "new": "**合成情境：小团队的具体安排。**",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "短期改善看总工作是否更容易完成，C看新人能力、共同规则和可复用交接，W看实际例外率、长期负担和替班可用性。",
+          "new": "短期改善看总工作是否更容易完成，长期积累看新人能力、共同规则和可复用交接；实际例外率、长期负担和替班可用性仍需核验。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 容量不足要明确缺在哪个时段和角色\n\n按同一窗口合并所有已承担任务，区分普通复核、额外异常、返工和交接；新同事的名义工时不等于马上可用的净容量。交接若同时占用原专家与替班者，应分别计入各自负荷，不仅在一个总数里加一次。\n\n本篇一百项复核与十项额外异常共300分钟，第二团队再需100分钟时，原专家面对400分钟需求而只有180分钟。新增替班若没有具体能力、可用时间和交接分工，不能给出“已补足220分钟”的结论；排队减少也要同时检查被延后事项及服务承诺。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "02649d1396cd3b4a27501a79cfcdb5e0ac95074d4b292c6f9c72f90d974c5e8e",
+      "after_lines": 201,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/重复交付经验转为可复用服务产品.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/重复交付经验转为可复用服务产品.md",
+      "before_sha256": "bfbfbf8c55494c242a0f32763427269511f00b5d0219cb4b1c702c104ff00f8d",
+      "before_lines": 350,
+      "edits": [
+        {
+          "old": "# 重复交付经验转为可复用服务产品\n",
+          "new": "# 重复交付经验转为可复用服务产品\n\n常见任务或说法：模板有了另一个人还是做不了；作者四小时换人十三小时；专家确认不等于新人会用；客户资料如何分开。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "> 新版阅读提示：原定义、类型、S/C/W、指标、人工边界与来源继续保留。新增问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "new": "> 使用范围：问法与分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "适用说明：企业业务流程改造原指引和企业AI案例方案展示与长期服务表达方法论各自的成熟度体系完整保留，不按编号互相换算。它们共同要求区分“验证到了什么”与“现在能承诺什么”；实际能力值属于工作记录，不存入通用方法。",
+          "new": "适用说明：咨询与岗位采用、工作流与系统，以及综合证据视角的成熟度划分用途不同，不按编号互相换算。共同要求区分“验证到了什么”与“现在能承诺什么”；实际能力值属于工作记录，不存入通用方法。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "本节由模块目录的 `call_instruction` 派生，不单独编辑；必要边界随正文一起读取。",
+          "new": "必要边界随正文一起读取。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "不把原稿待登记表填成已具备",
+          "new": "不把空白或待登记表填成已具备",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "当前知识是否有应对",
+          "new": "适用方法与判断",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "已有真实任务、岗位方法、验收性采用观察。",
+          "new": "真实任务、岗位方法与验收性采用观察。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "最新权责与利益分析已有贡献、负担、成长与认可。",
+          "new": "区分经验贡献、实际负担、成长与认可。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "已有资源与决定责任；需落到客户动作。",
+          "new": "核资源与决定责任，并落实客户动作。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "经验采集与专家确认已有；迁移检验需具体组合。",
+          "new": "经验采集与专家确认之外，须检验实际迁移。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "最新路线和场景要求复核能力与时间。",
+          "new": "复核需要实际能力、证据与时间。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "已有优先原入口、避免平行台账原则；退出执行需具体化。",
+          "new": "优先原入口，避免平行台账；明确旧动作退出条件。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "最新经营知识已经提出这些问题，实施中要让具体责任人安排，而不是只写在风险清单。",
+          "new": "实施中要让具体责任人安排这些工作，而不是只写在风险清单。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 业务审阅补充：员工、主管与组织改变问题\n",
+          "new": "#### 员工、主管与组织改变问题\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 业务审阅合成情境：专家确认与新人迁移\n",
+          "new": "#### 合成情境：专家确认与新人迁移\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 业务审阅合成情境：行政助手与端到端工作\n",
+          "new": "#### 合成情境：行政助手与端到端工作\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 业务审阅补充：任务、权责、容量与旧动作\n",
+          "new": "#### 任务、权责、容量与旧动作\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 复用要能定位到具体版本和适用条件\n\n共用说明记录适用输入、必要能力、配置与已知例外；客户实例另存其事实与权限。复测用获准的新材料和相应使用者，保留失败、原作者帮助、独立完成程度及支持负担，不只比较最终文件看起来是否相同。\n\n本篇首次由另一交付者10小时加专家3小时完成，证明的是该任务实际需13小时。补充后五小时加一小时共6小时，只支持相容条件下改善；原来四小时的承诺不能恢复为所有客户标准，维护和更新仍需另核。客户无资料使用权时，既有模板也不授予取数权。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "e888d5851ceb209aa4fdc4805f076d1bdf7cd695a7da942a91880981fd5ceaa0",
+      "after_lines": 358,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/限定业务验证与是否继续的判断.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/限定业务验证与是否继续的判断.md",
+      "before_sha256": "ec0d8032f73c659eff6f4bcb24ca7d572f9931a1fc594f6bea7c800769b9cf43",
+      "before_lines": 466,
+      "edits": [
+        {
+          "old": "# 限定业务验证与是否继续的判断\n",
+          "new": "# 限定业务验证与是否继续的判断\n\n常见任务或说法：二十个样本十九个对但错了客户主体；训练过的题能算迁移吗；只有离线许可是否可以继续验证；试用失败是否要付费。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "沿原PoC方法保留七个问题",
+          "new": "PoC需回答七个问题",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "测试保留标准、高频、真实历史、边界、陷阱、权限、过期、无答案、对外话术和工具失败十类原方向",
+          "new": "测试覆盖标准、高频、真实历史、边界、陷阱、权限、过期、无答案、对外话术和工具失败十类方向",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "按原三个问题判断",
+          "new": "按三个问题判断",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "来源自述不是本轮独立验证，原稿的资产要求不是现成资产或已执行结果。",
+          "new": "来源自述不等于独立验证，列出的资产要求不等于现成资产或已执行结果。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "下面将原方法要求的工作记录展开为可直接填写的内容，是本版的表式具体化；字段用于明确真实事实与约定",
+          "new": "下面给出可直接填写的工作记录；字段用于明确真实事实与约定",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "##### 原方法：工作簿计算与受控修改验证",
+          "new": "##### 工作簿检查方法",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "S关注当前可验证工作结果，C关注复用及新证据，W保留会改变取舍的关键条件",
+          "new": "短期关注当前可验证工作结果，长期关注复用及新证据，持续观察会改变取舍的关键条件",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 业务审阅合成情境：无自有案例时的受控验证\n",
+          "new": "### 合成情境：无自有案例时的受控验证\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "来源与使用边界：企业AI转型服务知识库与交付体系设计总纲/企业AI转型服务知识库与交付体系设计总纲的同源版本《企业AI转型服务知识库与交付体系设计总纲》v1.0，文首无明确生效日期；两份仅换行规范化后同源，不计两项独立研究，各自字节、路径和权限身份分开。以下保留PoC与验收专题原段，应用补充另列。原服务闭环与阶段优先级属于其建设计划，不强制所有咨询或内容研究走完成交付全流程；四职责层不是四份平行维护库。原方法、平台、资产名称及泛例不证明现有能力、客户实绩、模板已创建或测试已通过；执行、报价、联系、跨客户复用与公开发布另核当前事实及授权。",
+          "new": "使用边界：服务闭环与建设阶段不强制所有咨询或内容研究走完交付全流程；知识职责划分不要求另建平行维护库。方法、平台、资产名称及泛例不证明现有能力、客户实绩、模板已创建或测试已通过；执行、报价、联系、跨客户复用与公开发布另核当前事实及授权。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "正式方法讨论沿原完整依赖取得服务来源语境、证据性质与当前客户事实边界、PoC资产要求、《最低充分路线与工作包裁剪》的原商业／落地边界，以及独立《生产建设准入与安全替代路线》的完整七项、同段风险提示与替代路线。涉及自有能力主张时，仍沿原能力证据要求核对，不以来源案例证明本人已具备交付能力。原方法依赖不被本篇概述、资产名称清单或普通验证操作取代。",
+          "new": "正式方法讨论要同时核对证据性质与当前客户事实边界、PoC资产要求，以及《最低充分路线与工作包裁剪》的商业与落地边界。本篇已列生产建设七项否决条件、同段风险提示与替代路线，必须完整使用；涉及能力主张时，核实际方法、范围、真实任务证据、验收、限制、人员及运行责任，不能以来源案例证明本人已经具备交付能力。方法概述和资产名称不能替代这些核对。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "以下承接固定源版本中同名方法的业务正文；只将其旧平台调用段留在程序参考，不将它视为本次工具已连接。该方法用于实际受托的计算检查或修改，本次对471条问题工作簿只做只读提取，没有执行其重算或写入步骤。",
+          "new": "该方法用于实际受托的工作簿计算检查或修改；工具是否已经连接、能否可靠重算及允许哪些动作，应由当前环境与委托核实。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 样本泄漏和条件更正怎样影响结论\n\n测试样本、提示、资料和版本对应保存；用于调提示、演示或培训的题，不能再充作未见任务的独立迁移证据。发现混入后保留原逐题结果，列明哪些受影响，另选获准的新任务复核；未掌握受影响题的对错对应时，不能直接推算剔除后的准确率。\n\n本篇19/20只是原样本内项目正确比例，关键错主体已经使约定条件未通过。后来两题被发现提前示范，既不能继续把95%当独立效果，也不能未经对应就报17/18或19/18。修复后需实际复测目标失败及相关正常任务，再判断受影响结论；原失败不会因重跑通过而消失。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "55183bc0d385fe0531473adda3bc8284b39f64619b934ab6c1f01aacc1112652",
+      "after_lines": 474,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/组织合作与会员共性需求服务设计.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/组织合作与会员共性需求服务设计.md",
+      "before_sha256": "728c7513de48d0d4eb3d9fa87e6c233f8ef7f7859ed9dfea030aac138212cbed",
+      "before_lines": 707,
+      "edits": [
+        {
+          "old": "# 组织合作与会员共性需求服务设计\n",
+          "new": "# 组织合作与会员共性需求服务设计\n\n常见任务或说法：五十人到场能算五十个客户吗；组织买公开课不设诊断入口；免费合作六类回报；组织引荐是否能代企业授权。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "依原指引区分参会者",
+          "new": "区分参会者",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "原指引的内部规则要求免费合作至少两类明确回报，并具自愿后续或系列合作可能之一；完整规则和六种回报保留在组织型企业AI服务合作战略指引§6，不弱化为‘曝光也许有用’，也不把它改成全部公益/付费项目的共同硬门。",
+          "new": "内部规则要求免费合作至少两类明确回报，并具自愿后续或系列合作可能之一；完整策略与六类回报见本篇“免费和轻收费投入策略”，不弱化为‘曝光也许有用’，也不把它改成全部公益/付费项目的共同硬门。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "或四",
+          "new": "或“垂直业务流程AI深度定制”",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "**版本 1.0 | 2026年9月2日**\n\n",
+          "new": "",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "##### 本报告对当前经营现状保留哪些未知",
+          "new": "##### 经营现状须由实际记录确认",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "仓库不能直接证明你的现有人数、在手客户、成交率、报价、毛利、付款情况、顾问工时、伙伴可用容量或现有客户的真实采用率。这些事实须来自获准的经营记录；本报告不虚构这些数据，也不据此指定必须主攻某个行业或某个价格带。",
+          "new": "通用知识不能直接证明现有人数、在手客户、成交率、报价、毛利、付款情况、顾问工时、伙伴可用容量或现有客户的真实采用率。这些事实须来自获准的经营记录；缺少实际依据时，不虚构数据或指定必须主攻某个行业、某个价格带。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "报告提出的优先顺序，是在“需要提高企业AI服务推进效率、保留内容研究价值、避免过度工程化”的目标下做出的设计判断。已有真实记录若证明别的瓶颈更大，应调整资源顺序，不必先推翻整份知识结构。",
+          "new": "安排优先顺序时兼顾企业AI服务推进效率、内容研究价值与相称的实现成本。真实记录若证明别的瓶颈更大，应调整资源顺序，不必先推翻整份知识结构。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "以四个现有样板推动完整工作，不按部门复制",
+          "new": "按实际工作对象、条件分支、交接与接收推动完整工作，不按部门复制",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "上表是本次对职责的综合整理，不是建议新建九个目录，更不是宣称全部行业正文已逐字审阅。四个样板覆盖的是具体工作，不应据此把你的市场方向锁定为“只做财务和行政”。",
+          "new": "上表划分的是知识职责，不要求另建九个平行目录。业务样例只支持相应工作与条件，不能由财务、行政等少数样例把市场方向锁定为仅服务这些领域。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "当前结构已经有这些要素，下一步重在实际联系是否成立。",
+          "new": "使用时检查这些联系是否在当前工作中成立。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "短期改善看本期有用服务和透明接触，C看可信合作、可复用内容和组织服务能力，W看后续实际需要和持续成本。",
+          "new": "短期改善看本期有用服务和透明接触，长期积累看可信合作、可复用内容和组织服务能力；后续实际需要和持续成本仍需观察。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "这个公式意味着：",
+          "new": "这是关系判断的比喻，不是可直接计算的估值或ROI公式；不能给信任等因素随意打分后算精确收益。它意味着：",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "#### 原指引：文档对象与适用说明\n",
+          "new": "#### 文档对象与适用说明\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 原指引：总览、战略定位与核心模型\n",
+          "new": "#### 总览、战略定位与核心模型\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 原指引：长期原则与关键取舍\n",
+          "new": "#### 长期原则与关键取舍\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 原指引：组织关系经营\n",
+          "new": "#### 组织关系经营\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 业务审阅补充：购买结果与当前事实边界\n",
+          "new": "#### 购买结果与当前事实边界\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "#### 业务审阅补充：工作主线、服务对象与分工\n",
+          "new": "#### 工作主线、服务对象与分工\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 原指引：自愿需求、授权与商业深化\n",
+          "new": "### 自愿需求、授权与商业深化\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 原指引：数据、品牌与合作边界\n",
+          "new": "### 数据、品牌与合作边界\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "#### 免费和轻收费投入策略\n\n免费合作可以是合理的市场进入方式，但必须像资本投入一样评估：为什么投、投多少、换回什么、何时停止。\n\n##### 免费的正确含义\n\n免费不应被理解为“对方没有预算，所以团队承担全部成本”，而应被定义为：服务团队为了建立组织关系、验证企业群体、获得自愿诊断机会或形成可复用案例，主动投入一项范围有限的标准服务。\n\n> **内部规则**\n>\n> 免费合作至少应获得两类明确回报，并且“自愿后续机制”或“系列合作可能”至少具备一项。仅有模糊曝光或口头承诺，不足以支持高成本投入。\n\n##### 可交换的六类回报\n\n| **回报类型**   | **具体形式**                           | **可验证方式**               |\n|----------------|----------------------------------------|------------------------------|\n| 现金或成本承担 | 基础服务费、差旅、场地、物料或运营成本 | 书面确认、付款或实际资源投入 |\n| 目标企业触达   | 明确的对象、关键角色和可控规模         | 报名结构与实际到场构成       |\n| 自愿后续机会   | 企业可主动申请诊断或门诊               | 授权申请数量与质量           |\n| 系列合作资格   | 进入月度、季度或年度服务安排           | 明确的下一期时间和共同计划   |\n| 案例与内容资产 | 经授权的成果、评价、方法和可公开材料   | 授权文件和可复用交付物       |\n| 品牌与转介绍   | 合规露出、组织推荐、同类伙伴引荐       | 书面许可或实际引荐           |\n\n##### 三种合作层级\n\n| **层级** | **适用条件**                                           | **服务范围**                                 | **团队策略**                       |\n|----------|--------------------------------------------------------|----------------------------------------------|------------------------------------|\n| 战略共建 | 企业高度匹配、有后续机制、可系列化、组织信誉和执行力强 | 可提供一次标准公益内容及有限诊断入口         | 视为关系投资，设置总投入和阶段目标 |\n| 标准合作 | 对象尚可但连续性未验证，或需要一定调整                 | 标准内容加有限定制，可收取基础执行或共建费用 | 控制准备时间，活动后判断是否升级   |\n| 定制服务 | 只有单次需求、要求大量定制、无后续机制或执行风险较高   | 按正常商业服务范围和价格提供                 | 不以曝光替代合理成本               |\n\n##### 免费、轻收费与企业付费的边界\n\n| **层级**     | **通常可以包含**                                   | **通常不应默认包含**                             |\n|--------------|----------------------------------------------------|--------------------------------------------------|\n| 免费公共层   | 标准主题、公共案例、一次演示、集体问答、通用工具   | 深度调研、个性方案、长期答疑、录播版权、企业名单 |\n| 轻收费共建层 | 目标调研、组织化定制、小班互动、需求摘要、系列运营 | 企业内部流程设计、系统实施和持续驻场             |\n| 企业付费层   | 个性诊断、概念验证、系统或流程交付、持续优化与治理 | 组织方对效果的商业背书                           |\n\n##### 免费决策五问\n\n- [ ] 目标企业和关键角色是否与团队方向高度匹配？\n- [ ] 组织方是否具备真实动员、执行和后续协调能力？\n- [ ] 是否存在企业主动申请诊断的合规入口？\n- [ ] 此次投入能否形成系列合作、案例或可复用资产？\n- [ ] 成本、定制范围、时间和停止条件是否已明确？\n\n##### 经济性判断\n\n| **关键判断**     | **含义**                                                                     |\n|------------------|------------------------------------------------------------------------------|\n| 单场有效企业成本 | 活动全部现金与人力投入 ÷ 主动授权且符合目标的企业数量。                      |\n| 组织关系价值     | 一定周期内由该组织带来的项目毛利、案例、转介绍和能力资产，减去全部服务投入。 |\n| 免费投入上限     | 由团队预先设定的准备工时、现场人力、差旅和后续服务上限。                     |\n| 机会成本         | 同一时间原本可以完成的付费交付、产品建设或更高质量合作。                     |\n\n##### 应停止或转为付费的信号\n\n- 长期只索取免费内容，不提供明确对象、反馈和后续机制。\n\n- 每次都要求重新定制，且范围持续扩大。\n\n- 频繁临时变更、取消或绕过确认流程。\n\n- 要求获取不必要的外部资源、无偿交付深度方案或长期答疑。\n\n- 不允许企业自愿后续，也不提供任何可复用成果。\n\n- 要求夸大组织背书、进行不透明利益安排或违反团队底线。\n\n### 公共成果、后续申请与投入分别收尾\n\n按照已确认的对象、用途和范围交付公开成果，再分别核自愿申请、获准联系和实际推进。记录人数或申请数时保留去重及主体对应，某人能安排负责人不等于企业已经批准预算、提交资料或购买服务。\n\n本篇50名参会者、20份材料、8项匿名问题和3份申请是不同事件，不把它们相加成客户数，也不无依据推定完全包含关系。下一次有偿公开课可以按约定正常结束；原申请只根据各自新事实更新，组织改变合作模式不自动撤销企业已经作出的选择。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        },
+        {
+          "old": "不提供3家企业的私密报价或意见",
+          "new": "不提供3份申请涉及的企业私密报价或意见",
+          "occurrences": 1,
+          "kind": "content",
+          "reason": "Remove unsupported unique-company assumption, correct subsection nesting, and clarify denominator and asset-vs-cash without changing original policy/formula."
+        },
+        {
+          "old": "\n#### 免费和轻收费投入策略\n",
+          "new": "\n### 免费和轻收费投入策略\n",
+          "occurrences": 1,
+          "kind": "content",
+          "reason": "Remove unsupported unique-company assumption, correct subsection nesting, and clarify denominator and asset-vs-cash without changing original policy/formula."
+        },
+        {
+          "old": "##### 应停止或转为付费的信号\n",
+          "new": "单场有效企业成本的分母只计主动授权且符合目标的企业；尚未形成此类企业时，单列实际投入和零个有效企业，不计算该比值，也不改用到场人数充数。项目毛利与案例、关系或能力资产分别说明，不能将后几项未经估值直接相加成现金回报。\n\n##### 应停止或转为付费的信号\n",
+          "occurrences": 1,
+          "kind": "content",
+          "reason": "Remove unsupported unique-company assumption, correct subsection nesting, and clarify denominator and asset-vs-cash without changing original policy/formula."
+        }
+      ],
+      "after_sha256": "c4b4e0f8d49eafc1b802f033340ca3f12f2b1739182484e1e59172333598b3f6",
+      "after_lines": 785,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    }
+  ],
+  "limitations": "Owner self-review, not independent Review. Original archives, pending A/B/C choices, customer records and external accounts untouched.",
+  "owner_self_review": {
+    "full_originals_read": 4,
+    "final_substantive_diffs_read": 4,
+    "post_edit_corrections": 3,
+    "notes": [
+      "All four originals read in complete sections and final differences reviewed, including complete copied free-investment policy.",
+      "All original free-investment thresholds and preferred diagnostic route remain unchanged; not an A/B/C adjudication.",
+      "Original archive and exact journal retain source version/date, source fingerprint commentary and 471-row processing history; these editorial facts are removed from business body.",
+      "Final corrections: distinguish three applications from three distinct enterprises, use sibling heading, and handle zero denominator without changing economic formula."
+    ]
+  },
+  "cross_article_addition_sources": [
+    {
+      "path": "knowledge-source/current/场景正文/定价、收费方式与服务经济性重评.md",
+      "sha256": "0fa2b4f25e54c8baaab157b10304785ce347287ae4dc2295168330ff2def5bdf",
+      "section": "免费和轻收费投入策略",
+      "copied_to": "组织合作与会员共性需求服务设计.md",
+      "scope": "Restored all six return types, three tiers, scope boundaries, five questions, economic definitions and stop signals that were previously only an external §6 reference."
+    }
+  ],
+  "checks": {
+    "command": "python3 .runtime/check_content_batch29.py",
+    "result": "PASS",
+    "documents": [
+      {
+        "path": "knowledge-source/current/场景正文/跨岗位工作重分工与复核容量安排.md",
+        "sha256": "02649d1396cd3b4a27501a79cfcdb5e0ac95074d4b292c6f9c72f90d974c5e8e",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 1,
+        "edit_records": 5
+      },
+      {
+        "path": "knowledge-source/current/场景正文/重复交付经验转为可复用服务产品.md",
+        "sha256": "e888d5851ceb209aa4fdc4805f076d1bdf7cd695a7da942a91880981fd5ceaa0",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 15,
+        "edit_records": 18
+      },
+      {
+        "path": "knowledge-source/current/场景正文/限定业务验证与是否继续的判断.md",
+        "sha256": "55183bc0d385fe0531473adda3bc8284b39f64619b934ab6c1f01aacc1112652",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 9,
+        "edit_records": 13
+      },
+      {
+        "path": "knowledge-source/current/场景正文/组织合作与会员共性需求服务设计.md",
+        "sha256": "c4b4e0f8d49eafc1b802f033340ca3f12f2b1739182484e1e59172333598b3f6",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 24,
+        "edit_records": 25
+      }
+    ],
+    "calculations": {
+      "包括额外异常的完整需求": {
+        "computed": 300,
+        "stated_in_text": 300
+      },
+      "专家原容量缺口": {
+        "computed": 120,
+        "stated_in_text": 120
+      },
+      "跨团队专家需求": {
+        "computed": 400,
+        "stated_in_text": 400
+      },
+      "跨团队容量缺口": {
+        "computed": 220,
+        "stated_in_text": 220
+      },
+      "换人换材料后总负担": {
+        "computed": 13,
+        "stated_in_text": 13
+      },
+      "相容条件下补充后总负担": {
+        "computed": 6,
+        "stated_in_text": 6
+      },
+      "样本内数量": {
+        "computed": 20,
+        "stated_in_text": 20
+      },
+      "样本内项目正确比例": {
+        "computed": 95.0,
+        "stated_in_text": 95
+      },
+      "申请内推进状态分解": {
+        "computed": 3,
+        "stated_in_text": 3
+      }
+    },
+    "limitations": "Source preservation, structure, Owner semantic self-review; not independent Review, actual customer results or retrieval-quality evidence."
+  }
+}

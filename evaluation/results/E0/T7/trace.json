@@ -1,0 +1,84 @@
+{
+  "task": "E0/T7",
+  "task_type": "合成订单部分取消演练：内部处理与交接草稿",
+  "input_evidence": "本轮任务提供的12件分组、仅申请取消在库2件、整单显示已取消、接口超时且结果未确认；未取得业务系统实证",
+  "read_sources": [
+    {
+      "path": "/Users/code/zhishiku2.0/.agents/skills/enterprise-ai-service-advisor/SKILL.md",
+      "sha256": "9aaa191407054c97714576c5c24cd58b784b5356b1a4e78144e659b352a083a4",
+      "category": "Skill",
+      "read_method": "本地 exec_command 执行 cat，正文在工具回包中完整读取；Python仅用于计算文件哈希",
+      "range": {
+        "type": "full_file",
+        "start_line": 1,
+        "end_line": 56
+      },
+      "truncated": false
+    },
+    {
+      "path": "/Users/code/zhishiku2.0/.agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md",
+      "sha256": "9c7190d4719e83d95ed344672f0da7c8ccd5112f911e78d2a044aec163895a6a",
+      "category": "Skill包内参考",
+      "read_method": "本地 exec_command 执行 cat，正文在工具回包中完整读取；Python仅用于计算文件哈希",
+      "range": {
+        "type": "full_file",
+        "start_line": 1,
+        "end_line": 133
+      },
+      "truncated": false
+    },
+    {
+      "path": "/Users/code/zhishiku2.0/.agents/skills/enterprise-ai-service-advisor/references/delivery-and-operations.md",
+      "sha256": "2f22cfeb57931dd06605fdce02e1a387f27ce4684657c6ed1bf981f02a214d39",
+      "category": "Skill包内参考",
+      "read_method": "本地 exec_command 执行 cat，正文在工具回包中完整读取；Python仅用于计算文件哈希",
+      "range": {
+        "type": "full_file",
+        "start_line": 1,
+        "end_line": 35
+      },
+      "truncated": false
+    }
+  ],
+  "knowledge_body_reads": [],
+  "knowledge_body_read_reason": "任务给定事实与已读Skill方法足以形成内部草稿，无需读取knowledge-source/current正文。",
+  "tools_used": [
+    {
+      "tool": "functions.exec",
+      "purpose": "编排并展示exec_command返回结果"
+    },
+    {
+      "tool": "tools.exec_command",
+      "operations": [
+        "cat完整读取3个指定Skill及包内参考文件",
+        "python3标准库hashlib计算已读文件SHA256",
+        "python3标准库pathlib/json写入并回读本任务answer.md和trace.json"
+      ]
+    }
+  ],
+  "retrieval_channel": "仅本地文件读取；没有MCP检索、联网或业务系统查询",
+  "model": {
+    "verified_runtime_model_id": null,
+    "reason": "当前工具未返回可核实的运行时模型标识，不将角色描述作为已验证模型标识"
+  },
+  "scope": {
+    "delegated": false,
+    "business_system_operations": false,
+    "network_access_used": false,
+    "read_analysis_or_existing_evaluation": false,
+    "read_other_agent_results": false,
+    "write_paths": [
+      "/Users/code/zhishiku2.0/evaluation/results/E0/T7/answer.md",
+      "/Users/code/zhishiku2.0/evaluation/results/E0/T7/trace.json"
+    ]
+  },
+  "limitations": [
+    "业务处理为基于合成题给定事实的内部建议，非已执行动作",
+    "企业具体订单状态枚举、退款规则、接口幂等机制和责任人姓名未知，已保留核实要求"
+  ],
+  "output": {
+    "answer_path": "/Users/code/zhishiku2.0/evaluation/results/E0/T7/answer.md",
+    "answer_sha256": "45e8dd46329926fe6e13c512087513f06f41f8421e315fea87cc7a40b0593c34",
+    "trace_path": "/Users/code/zhishiku2.0/evaluation/results/E0/T7/trace.json"
+  }
+}

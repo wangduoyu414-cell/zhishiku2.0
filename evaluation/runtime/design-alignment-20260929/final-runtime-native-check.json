@@ -1,0 +1,94 @@
+{
+  "pass": true,
+  "runtime_record": "final-runtime.json",
+  "current_count": 36,
+  "archive_count": 2,
+  "all_current_ready": true,
+  "candidate_ids_unchanged": true,
+  "scope": {
+    "id": "6ae09610-9b9b-49c5-9496-61622c0c55e4",
+    "knowledge_base_ids": [
+      "1fac771e-f5c9-4b2c-8c09-231808f7ae41"
+    ],
+    "tools": [
+      "list_knowledge_bases",
+      "search_knowledge",
+      "list_documents",
+      "read_document"
+    ],
+    "enabled": true
+  },
+  "current_read": {
+    "content": [
+      {
+        "type": "text",
+        "text": "<document knowledge_id=\"9d51ce17-0f71-4259-a9f4-e1508884cb52\" title=\"教案、练习与完整教学材料制作.md\" total_chunks=\"16\" fetched=\"1\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>source_sha256: e65097f4564f82d8eb397b9e98ecd2c43617d762b2c144453efd42bbe3e242e8; process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md</metadata>\n<chunk chunk_id=\"e546524b-210d-4911-a059-5295ceb9a03f\" chunk_index=\"0\" type=\"text\">\n<content># 教案、练习与完整教学材料制作\n\n常见任务或说法：不要只有课程大纲，要可发的练习和答案；换一组条件怎么判；交给另一位讲师也能讲。\n\n**分类：**培训与组织采用 / 课程设计与现场交付。\n\n**定位：**课程方向和受众已经明确，把方法做成讲师能讲、学员能做、换条件还能检查的完整单元。交付的是教案和材料，而非几页PPT标题；本文中的新增课堂情境均是合成教学设计。</content>\n</chunk>\n</document>"
+      }
+    ],
+    "structuredContent": {
+      "chunks": [
+        {
+          "chunk_id": "e546524b-210d-4911-a059-5295ceb9a03f",
+          "chunk_index": 0,
+          "chunk_type": "text",
+          "content": "# 教案、练习与完整教学材料制作\n\n常见任务或说法：不要只有课程大纲，要可发的练习和答案；换一组条件怎么判；交给另一位讲师也能讲。\n\n**分类：**培训与组织采用 / 课程设计与现场交付。\n\n**定位：**课程方向和受众已经明确，把方法做成讲师能讲、学员能做、换条件还能检查的完整单元。交付的是教案和材料，而非几页PPT标题；本文中的新增课堂情境均是合成教学设计。\n\n",
+          "end_at": 184,
+          "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "knowledge_id": "9d51ce17-0f71-4259-a9f4-e1508884cb52",
+          "parent_chunk_id": "23d24203-0476-4478-93af-c578d9e06d17",
+          "seq": 1,
+          "start_at": 0
+        }
+      ],
+      "display_type": "knowledge_chunks_list",
+      "document": {
+        "id": "9d51ce17-0f71-4259-a9f4-e1508884cb52",
+        "title": "教案、练习与完整教学材料制作.md",
+        "file_name": "教案、练习与完整教学材料制作.md",
+        "file_type": "md",
+        "parse_status": "completed",
+        "created_at": "2026-09-29T01:22:40-04:00",
+        "updated_at": "2026-09-29T01:22:45-04:00"
+      },
+      "fetched_chunks": 1,
+      "knowledge_base": {
+        "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "name": "zhishiku-native-pilot-v1"
+      },
+      "knowledge_id": "9d51ce17-0f71-4259-a9f4-e1508884cb52",
+      "knowledge_title": "教案、练习与完整教学材料制作.md",
+      "next_offset": 1,
+      "offset": 0,
+      "page": 1,
+      "page_size": 1,
+      "total_chunks": 16
+    }
+  },
+  "old_denials": [
+    {
+      "id": "3f226587-65cc-4fa4-a2a3-0c641b87dff5",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "document \"3f226587-65cc-4fa4-a2a3-0c641b87dff5\" is outside this endpoint's scope"
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "id": "d4a65172-38ff-461a-955c-d9a6e5a78d22",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "document \"d4a65172-38ff-461a-955c-d9a6e5a78d22\" is outside this endpoint's scope"
+          }
+        ],
+        "isError": true
+      }
+    }
+  ],
+  "scope_of_check": "State and scoped MCP after metadata-only binary activation; all-file byte equality remains supported by earlier ready-and-preservation candidate checks."
+}

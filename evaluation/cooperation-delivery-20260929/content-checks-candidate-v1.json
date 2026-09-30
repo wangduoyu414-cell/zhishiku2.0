@@ -1,0 +1,143 @@
+{
+  "pass": true,
+  "command": "python3 .runtime/check_cooperation_delivery_content.py candidate-v1.json",
+  "candidate": "candidate-v1.json",
+  "recorded_edits": 63,
+  "documents": [
+    {
+      "path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+      "sha256": "4a96224771c01551d0506b93d79d2b01e4b216f90064a9d94d85916c5e5f9e8b",
+      "original_unchanged": true,
+      "all_edits_replayed": true,
+      "old_tables": 9,
+      "current_tables": 9,
+      "table_columns_consistent": true,
+      "original_numeric_tokens_preserved": true,
+      "local_links_resolve": true,
+      "lines": 229
+    },
+    {
+      "path": "knowledge-source/current/框架正文/公共活动设计与完整执行工具.md",
+      "sha256": "00ea3eb81ea24f82df48c632e291b8e335cc76cda4b218af7336f0d817786a7b",
+      "original_unchanged": true,
+      "all_edits_replayed": true,
+      "old_tables": 8,
+      "current_tables": 8,
+      "table_columns_consistent": true,
+      "original_numeric_tokens_preserved": true,
+      "local_links_resolve": true,
+      "lines": 150
+    },
+    {
+      "path": "knowledge-source/current/框架正文/合作定位与组织关系经营.md",
+      "sha256": "8a0d4ba0485ac4c1256c2ef3274ebab9d46abba8c3a7bd73efc46590447cf8d1",
+      "original_unchanged": true,
+      "all_edits_replayed": true,
+      "old_tables": 12,
+      "current_tables": 12,
+      "table_columns_consistent": true,
+      "original_numeric_tokens_preserved": true,
+      "local_links_resolve": true,
+      "lines": 414
+    },
+    {
+      "path": "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "sha256": "b79b2a9792332e9317bcbef7a333b679770f151d265b71257fc51c48632c8cc4",
+      "original_unchanged": true,
+      "all_edits_replayed": true,
+      "old_tables": 23,
+      "current_tables": 23,
+      "table_columns_consistent": true,
+      "original_numeric_tokens_preserved": true,
+      "local_links_resolve": true,
+      "lines": 610
+    },
+    {
+      "path": "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+      "sha256": "1a14faa7a4816c5a92fe16aa6d1a612b63b2e518111ae6bd1d54c3544a01b179",
+      "original_unchanged": true,
+      "all_edits_replayed": true,
+      "old_tables": 20,
+      "current_tables": 24,
+      "table_columns_consistent": true,
+      "original_numeric_tokens_preserved": true,
+      "local_links_resolve": true,
+      "lines": 372
+    },
+    {
+      "path": "knowledge-source/current/框架正文/服务验证、生产边界与例外.md",
+      "sha256": "ca0730465357c4fa9a193b665337a7566dff6a387025ac7868cb85589a29cc96",
+      "original_unchanged": true,
+      "all_edits_replayed": true,
+      "old_tables": 9,
+      "current_tables": 9,
+      "table_columns_consistent": true,
+      "original_numeric_tokens_preserved": true,
+      "local_links_resolve": true,
+      "lines": 362
+    }
+  ],
+  "restored_sources": [
+    {
+      "path": "knowledge-source/current/框架正文/结构性价值差与问题识别.md",
+      "block_sha256": "188a5431a572c373c1dffa47f52eb53332944dfa9208898dac70876b89d15b2f",
+      "verbatim_original_block_present": true
+    },
+    {
+      "path": "knowledge-source/current/框架正文/经营问题、能力闭环与判断入口.md",
+      "block_sha256": "fe28d47ab89d06d0f59c801313bb4a9c17e2e778d8a9af2edbc62dd8a832d8cb",
+      "verbatim_original_block_present": true
+    },
+    {
+      "path": "knowledge-source/current/框架正文/经营记录、业务语义与分域权威.md",
+      "block_sha256": "ce926a8b0054477a4eaa8f400bcae370d255c3e9d9beb00695f512e5b5fd1569",
+      "verbatim_original_block_present": true
+    },
+    {
+      "path": "knowledge-source/current/框架正文/风险分级、生产就绪与架构评审.md",
+      "block_sha256": "fc7fc7ba80ec99fa8bd356872c29b747b1743be37e083a6a6aca63fc4c61841f",
+      "verbatim_original_block_present": true
+    }
+  ],
+  "arithmetic": [
+    {
+      "name": "activity_content_proportion",
+      "actual": 100,
+      "expected": 100
+    },
+    {
+      "name": "proposal_weight_sum",
+      "weights": [
+        10,
+        12,
+        12,
+        10,
+        8,
+        12,
+        12,
+        8,
+        8,
+        5,
+        3
+      ],
+      "actual": 100,
+      "expected": 100
+    },
+    {
+      "name": "12_people_exceed_X10",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "12_people_fit_Y14_capacity_only",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "15_people_exceed_Y14",
+      "actual": true,
+      "expected": true
+    }
+  ],
+  "limits": "Recorded changes, original bytes, table shape, numbers and local references checked. Semantic preservation is assessed separately; no current legal/rule adoption or real customer outcome asserted."
+}

@@ -1,0 +1,492 @@
+{
+  "batch": 25,
+  "status": "CONTENT_REVIEWED_REGISTER_UPDATED",
+  "scope": "Six daily work, communications, files, spreadsheets, administration and internal knowledge articles.",
+  "files": [
+    {
+      "path": "knowledge-source/current/场景正文/工作日总览、收件箱优先级与待回复安排.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/工作日总览、收件箱优先级与待回复安排.md",
+      "before_sha256": "418338af10cf00b741fe90f55084b358eeec8154e2626903c9037d8a657c5d0f",
+      "before_lines": 147,
+      "edits": [
+        {
+          "old": "# 工作日总览、收件箱优先级与待回复安排\n",
+          "new": "# 工作日总览、收件箱优先级与待回复安排\n\n常见任务或说法：未读很多但今天该做什么；急件挤掉报价准备；日历空却没时间；任务完成对方还没拿到。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "若当前用户明确要深度研究，例如本次任务，展开完整分析是合理的；不能把所有长答都当成流程过重。",
+          "new": "若当前用户明确要深度研究，展开完整分析是合理的；不能把所有长答都当成流程过重。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "新增任务会挤掉什么必须说清，而不是把两项都承诺今天完成。",
+          "new": "新增任务会挤掉什么必须说清，而不是把两项都承诺今天完成。若急件与原任务存在依赖，先核它是否改变原任务输入或可交付结果；不把同一份准备时间分配给互相冲突的两项承诺。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "缺少某个渠道意味着覆盖不全，不意味着该渠道没有待办。",
+          "new": "缺少某个渠道意味着覆盖不全，不意味着该渠道没有待办。总览标明实际覆盖范围与截至时点；后续收到新回复时更新对应事项，不能把早晨快照当全天实时状态。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 总览中的等待项怎样变成下一动作\n\n等待他方时写清待取得的具体输入、负责接口、已有约定与触发再次核对的事件。本人已完成准备但对方未接收，应处理交接；本人尚未完成则保留自己的动作，不能都归成“等对方”。\n\n合成例中，11:00规格确认影响15:00报价后，两项需要联动安排：先核技术输入及确认者，再看报价能否按原条件交付。时间冲突需要有权者取舍，不能靠自动排序制造额外容量。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        },
+        {
+          "old": "以下为业务审阅中的建议或合成推演，不是当前客户已发生的事实。",
+          "new": "以下为方法建议或合成推演，不是当前客户已发生的事实。",
+          "occurrences": 1,
+          "reason": "Remove review-history phrasing or an immediately duplicated method heading; preserve all substantive method content.",
+          "kind": "editorial_history"
+        }
+      ],
+      "after_sha256": "65e990c90043feed8f52cc2b747b59e14a9e234f4abccf00af2dde650216860f",
+      "after_lines": 155,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/重要邮件、消息回复与关键通知准备.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/重要邮件、消息回复与关键通知准备.md",
+      "before_sha256": "92fd32982a8520724e5f56e75a8b6c2924f49b512100ac2abfc3c232abe8b497",
+      "before_lines": 172,
+      "edits": [
+        {
+          "old": "# 重要邮件、消息回复与关键通知准备\n",
+          "new": "# 重要邮件、消息回复与关键通知准备\n\n常见任务或说法：客户希望周五安装但停机窗口没确认；技术能做算承诺了吗；附件权限不对；预算变化后回复怎么改。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "只更新技术排期事实，仍不能写双方安装已约定。",
+          "new": "只更新技术排期事实，仍不能写双方安装已约定。草稿、附件、日程建议中引用该日期的句子一起核，不把客户希望、技术可用和双方已确认压成同一个“确定日期”。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "已发出的错误需要更正沟通，不只改本地文件。",
+          "new": "已发出的错误需要更正沟通，不只改本地文件。更正应指明原消息或版本、改变的事实与受影响动作；准备好更正稿仍不表示已经发送或对方已经接受。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 同一事实在多个版本里要一致\n\n金额、日期、范围和承诺强度一旦变化，定位主题、正文、表格、附件和后续话术中的同一事实，逐项修订受影响内容。已经成立且未改变的事实保留；外部已发送版本仍保留其身份，不能因本地覆盖就视为对方已获更正。\n\n本篇门店练习的服务包只收一次，混搭估算在预算内不自动成为推荐。沟通稿应说明业务适配与待确认条件，不能把计算可行写成已经批准购买，或把希望安装日写成实施承诺。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "5d9dd496989fd9abb2fa256037fdf26078e314e57a890a2fca7ed02203d1b788",
+      "after_lines": 180,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/文件盘点、命名整理与受控归档.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/文件盘点、命名整理与受控归档.md",
+      "before_sha256": "982bf7896c997782863f7691d4ecaf6e4b737d71b1a2e742bdf685aed3cde9bc",
+      "before_lines": 163,
+      "edits": [
+        {
+          "old": "# 文件盘点、命名整理与受控归档\n",
+          "new": "# 文件盘点、命名整理与受控归档\n\n常见任务或说法：同名不同内容；文件哈希相同能否删除；复制后原件被改；改名导致相对链接断了；纸质原件找不到。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "本篇承接原稿中来源、业务语义、版本和证据纪律。",
+          "new": "",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "本轮动作来自当前授权",
+          "new": "实际动作来自当前授权",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "财政部、国家档案局《会计档案管理办法》要求",
+          "new": "财政部、国家档案局[《会计档案管理办法》](https://www.mof.gov.cn/zcsjtsgb/gztsgb/201512/t20151211_3578376.htm)第五、十六至十九及二十八条要求",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "遇到重名不覆盖；先在副本验证最小批，再扩。",
+          "new": "遇到重名不覆盖；先在副本验证最小批，再扩。核对复制前后内容身份时保留原路径与业务用途映射；如果清单生成后文件已变化，重新核该对象再继续，不沿用旧预览覆盖新内容。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 一份归档结果怎样验收\n\n从整理后的入口实际打开代表性文件、附件和引用，核内容、可读性、权限、业务身份与未取得的原件。数量对上只是一项检查：同字节副本仍可能承担不同凭据用途，能打开一个文件也不证明整套关联完好。\n\n源文件在复制后改变时，记录复制所据版本与新增差异；只回退本次获准范围内的变化，不反向覆盖作者编辑。归档与删除分别处理，保留已经成功和仍未处理的对象，避免恢复时整批重复执行。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "a8d569ade5505a1bf0f9e263628408cd1fd8dd18413acba2e65b3cee3b052be4",
+      "after_lines": 171,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/表格数据清洗、联接与业务分析.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/表格数据清洗、联接与业务分析.md",
+      "before_sha256": "20aa258bc37e9ec17b87e57a0f05e32a389009f37d9e7188842f66d585f7e6ed",
+      "before_lines": 210,
+      "edits": [
+        {
+          "old": "# 表格数据清洗、联接与业务分析\n",
+          "new": "# 表格数据清洗、联接与业务分析\n\n常见任务或说法：订单表一连接总额就翻倍；同号不同金额；累计退款重复导出；空白和零；原始行怎么追到报表。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "#### 原方法：工作簿计算与受控修改验证",
+          "new": "#### 工作簿计算与受控修改验证",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "以下承接固定源版本中同名方法的业务正文；只将其旧平台调用段留在程序参考，不将它视为本次工具已连接。该方法用于实际受托的计算检查或修改，本次对471条问题工作簿只做只读提取，没有执行其重算或写入步骤。",
+          "new": "以下方法用于实际受托的计算检查或修改，按当前可用工具与许可执行。只读提取不证明已经重算或写入，也不证明任何平台已经连接。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 沿双视角原合成订单演练",
+          "new": "### 合成订单演练",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "本轮变式：O003",
+          "new": "条件变式：O003",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "先核键的唯一性和一对一、一对多、多对多关系。",
+          "new": "先核键的唯一性和一对一、一对多、多对多关系，同时核连接类型、空键和未匹配行的处理。不能为让结果整齐而默认丢掉未匹配订单，也不能把空键相同视为同一客户。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 一对多连接的金额应留在正确粒度\n\n合成核验例：一笔订单金额100元，含两条明细，另有三次服务记录。仅按订单号把明细与服务表互连，会得到2×3＝6行；若每行都重复订单金额，汇总会变成600元，不能据此认定实际订单增加。应按分析目的保持订单、明细和服务各自粒度，或先在可解释的粒度汇总后连接。\n\n核对时保留连接前后的对象数、关系、未匹配和重复来源。不能用简单去重删掉真实明细来凑回100元，也不能把“不同金额求和”当解决办法；同样金额的不同订单仍是不同对象。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        },
+        {
+          "old": "#### 工作簿计算与受控修改验证\n\n",
+          "new": "",
+          "occurrences": 1,
+          "reason": "Remove review-history phrasing or an immediately duplicated method heading; preserve all substantive method content.",
+          "kind": "editorial_history"
+        }
+      ],
+      "after_sha256": "4efd3fd18f86054fd3fbe12d5c46ed418c44c112db9ee63bc37ad0d44c60dcdf",
+      "after_lines": 216,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/行政事项受理、协作与结果交接.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/行政事项受理、协作与结果交接.md",
+      "before_sha256": "f287e5817ec38c6e823abb02230d53359ec03f3f8028accad318b87641a6acbd",
+      "before_lines": 248,
+      "edits": [
+        {
+          "old": "# 行政事项受理、协作与结果交接\n",
+          "new": "# 行政事项受理、协作与结果交接\n\n常见任务或说法：行政回复快但事项办不成；培训人数超过房间容量；已转发却没人接手；少做一张重复台账。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "### 本轮补充：相同“行政申请”下的不同实质限制",
+          "new": "### 相同“行政申请”下的不同实质限制",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 业务审阅完整合成样例：摘要、能力转译、双方动作与退回修订",
+          "new": "### 完整合成样例：摘要、能力转译、双方动作与退回修订",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 本轮补充：从容量候选到真正安排",
+          "new": "### 从容量候选到真正安排",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "沿业务审阅的合成例：12人内部培训",
+          "new": "合成例：12人内部培训",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "本轮文档没有发生真实预订。",
+          "new": "该示例不代表发生了真实预订。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "这个实例证明的仅是报告中的方法表达可以处理该合成分支。",
+          "new": "这个实例仅展示处理该合成分支的方法。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "暂时保留用于核验的双轨，并约定何时解除。",
+          "new": "暂时保留用于核验的双轨，并约定何时解除。明确两边谁是权威记录、差异由谁处理，核验通过且接收方能够接续后按既有许可结束重复抄录，不让过渡方式自动变成长期双份工作。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 跨部门接续应沿同一事项保留变化\n\n将原请求、已确认条件、资源候选、真实预订、通知与接收分别对应到同一事项。退回、改派或人数变化时只更新受影响部分，原先的有效材料继续使用；生成新的记录不能使原未完责任消失。\n\n本篇12人改为15人的合成条件要同时改变场地候选和引用该候选的安排说明。若随后取得新的可用确认并按流程实际预订，记录真实完成状态，既不提前宣布办成，也不把已完成事项永远留在待确认。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        },
+        {
+          "old": "以下为业务审阅中的建议或合成推演，不是当前客户已发生的事实。",
+          "new": "以下为方法建议或合成推演，不是当前客户已发生的事实。",
+          "occurrences": 2,
+          "reason": "Remove review-history phrasing or an immediately duplicated method heading; preserve all substantive method content.",
+          "kind": "editorial_history"
+        }
+      ],
+      "after_sha256": "f3cc5d2292232c85f4e832e6adef68591b511fab31b001bfe25cde4c250b4713",
+      "after_lines": 256,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/内部制度、业务知识问答与人工转接.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/内部制度、业务知识问答与人工转接.md",
+      "before_sha256": "6853e4bdb0a9670404d249c5595756f07cc061906d7ed8c9be987fa8171eca3b",
+      "before_lines": 392,
+      "edits": [
+        {
+          "old": "# 内部制度、业务知识问答与人工转接\n",
+          "new": "# 内部制度、业务知识问答与人工转接\n\n常见任务或说法：制度搜不到能否说没有规定；旧制度是否适用旧期间；通用报销材料和个人审批状态；片段漏掉经批准后。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "本篇承接原稿中来源、业务语义、版本和证据纪律。",
+          "new": "",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "本轮动作来自当前授权",
+          "new": "实际动作来自当前授权",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "> 适用差异：原成熟度描述使用“统一本体”，而语义方法要求“各领域本地权威、最小共享语义”，两种表述有需要说明的张力。本次不悄悄统一成新规则，也不将其解释为必须新建全企业数据库。“统一本体”容易被理解成所有部门只能采用同一份数据定义；分域权威则允许各领域保留自己的有效记录，以明确标识和关系形成必要共享。两种表述的规范强度尚未统一，不能据此擅自合并企业全部数据或改变各领域的确认权。",
+          "new": "> 适用差异：“统一本体”与“各领域本地权威、最小共享语义”不能混作同一要求。前者容易被理解成所有部门只能采用同一份数据定义；后者允许各领域保留自己的有效记录，以明确标识和关系形成必要共享。两种表述的规范强度不同，统一到何种程度仍需在具体方案中明确；不能据此擅自合并企业全部数据、强制新建全企业数据库或改变各领域的确认权。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "### 经营记录与语义架构：企业元模型、分域权威与联邦视图\n",
+          "new": "### 经营记录与语义架构：企业元模型、分域权威与联邦视图\n\n以下内容用于来源、业务语义和跨系统记录需要进一步解释的工作。一次制度问答可用上面的查证与转接方法完成，不要求先建设事件数据库、全企业元模型或联邦查询系统；只选会改变当前判断的内容。\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 从检索命中到可用答复\n\n先看命中资料是否属于本次对象、期间和用途，再展开支持结论的条件、例外、表格与后文。答案需要引用具体依据；找到相似段落只是取到候选，不是已经确认适用。关键条件未读全时继续按可用位置读取，不能只引用排名第一的摘要。\n\n没有目标结果时，可补充业务环节或改用已知标题定位；已找到但结论错误时，分辨版本、读取范围、解释、当前事实和权限哪一处有问题。补查得到依据后修正对应结论，原未命中仍是检索问题；不能靠增加同义文章掩盖没有读全或把规则套错对象。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "a3430eeaea169778a970cf73df1d95f432e56619e7b7dcb1ec5bb2d67fe13dfc",
+      "after_lines": 402,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    }
+  ],
+  "limitations": "Owner self-review, not independent Review. Original archives, pending A/B/C choices, customer records and external accounts untouched.",
+  "owner_self_review": {
+    "full_originals_read": 6,
+    "final_substantive_diffs_read": 6,
+    "post_edit_corrections": 3,
+    "notes": "Preserved all original business tables and examples; full originals include the recovered output-truncation spans. Removed the historical 471-item extraction claim from business text only; exact claim remains in journal and archive. Architectural scope tension remains explicit, not resolved by editorial choice."
+  },
+  "source_verification": [
+    {
+      "url": "https://www.mof.gov.cn/zcsjtsgb/gztsgb/201512/t20151211_3578376.htm",
+      "title": "财政部：会计档案管理办法",
+      "verified_date": "2026-09-29",
+      "scope": "Original archive-management paragraph checked against articles 5, 16-19 and 28; citation added. No destruction or record operations performed."
+    }
+  ],
+  "checks": {
+    "command": "python3 .runtime/check_content_batch25.py",
+    "result": "PASS",
+    "documents": [
+      {
+        "path": "knowledge-source/current/场景正文/工作日总览、收件箱优先级与待回复安排.md",
+        "sha256": "65e990c90043feed8f52cc2b747b59e14a9e234f4abccf00af2dde650216860f",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 2,
+        "edit_records": 6
+      },
+      {
+        "path": "knowledge-source/current/场景正文/重要邮件、消息回复与关键通知准备.md",
+        "sha256": "5d9dd496989fd9abb2fa256037fdf26078e314e57a890a2fca7ed02203d1b788",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 3,
+        "edit_records": 4
+      },
+      {
+        "path": "knowledge-source/current/场景正文/文件盘点、命名整理与受控归档.md",
+        "sha256": "a8d569ade5505a1bf0f9e263628408cd1fd8dd18413acba2e65b3cee3b052be4",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 1,
+        "edit_records": 6
+      },
+      {
+        "path": "knowledge-source/current/场景正文/表格数据清洗、联接与业务分析.md",
+        "sha256": "4efd3fd18f86054fd3fbe12d5c46ed418c44c112db9ee63bc37ad0d44c60dcdf",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 2,
+        "edit_records": 8
+      },
+      {
+        "path": "knowledge-source/current/场景正文/行政事项受理、协作与结果交接.md",
+        "sha256": "f3cc5d2292232c85f4e832e6adef68591b511fab31b001bfe25cde4c250b4713",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 5,
+        "edit_records": 10
+      },
+      {
+        "path": "knowledge-source/current/场景正文/内部制度、业务知识问答与人工转接.md",
+        "sha256": "a3430eeaea169778a970cf73df1d95f432e56619e7b7dcb1ec5bb2d67fe13dfc",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 4,
+        "edit_records": 6
+      }
+    ],
+    "calculations": {
+      "6台A型只收一次服务包": {
+        "computed": 56000,
+        "stated_in_text": 56000
+      },
+      "5台A型＋1台B型只收一次服务包": {
+        "computed": 59000,
+        "stated_in_text": 59000
+      },
+      "4台A型＋2台B型只收一次服务包": {
+        "computed": 62000,
+        "stated_in_text": 62000
+      },
+      "6台B型只收一次服务包": {
+        "computed": 74000,
+        "stated_in_text": 74000
+      },
+      "完全重复订单去重笔数": {
+        "computed": 5,
+        "stated_in_text": 5
+      },
+      "去重订单额": {
+        "computed": 66000,
+        "stated_in_text": 66000
+      },
+      "累计退款仅计一次": {
+        "computed": 14000,
+        "stated_in_text": 14000
+      },
+      "本练习净订单额": {
+        "computed": 52000,
+        "stated_in_text": 52000
+      },
+      "O003局部变式": {
+        "computed": 53000,
+        "stated_in_text": 53000
+      },
+      "明细服务多对多连接行数": {
+        "computed": 6,
+        "stated_in_text": 6
+      },
+      "重复订单金额的错误汇总": {
+        "computed": 600,
+        "stated_in_text": 600
+      },
+      "人数变化使原容量候选失效": {
+        "original_people": 12,
+        "capacities": [
+          10,
+          14
+        ],
+        "changed_people": 15,
+        "original_y_candidate": true,
+        "changed_no_candidate": true,
+        "booking_proven": false
+      }
+    },
+    "limitations": "Source preservation, structure, Owner semantic self-review; not independent Review, actual customer results or retrieval-quality evidence."
+  }
+}

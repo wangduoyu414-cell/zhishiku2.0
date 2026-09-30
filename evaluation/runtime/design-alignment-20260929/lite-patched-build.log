@@ -1,0 +1,11 @@
+>> Skipping frontend (SKIP_FRONTEND=1)
+export EDITION=lite; \
+	eval "$(./scripts/get_version.sh env)"; \
+	LDFLAGS="$(./scripts/get_version.sh ldflags) -X 'google.golang.org/protobuf/reflect/protoregistry.conflictPolicy=warn'"; \
+	CGO_ENABLED=1 \
+	CGO_CFLAGS="-Wno-deprecated-declarations" \
+	CGO_LDFLAGS="$(if [ "$(uname)" = 'Darwin' ]; then echo '-Wl,-no_warn_duplicate_libraries'; fi)" \
+	go build -tags "sqlite_fts5" -ldflags="-w -s $LDFLAGS" -o WeKnora-lite ./cmd/server
+# github.com/shoenig/go-m1cpu
+../go-mod/github.com/shoenig/go-m1cpu@v0.1.6/cpu.go:75:17: warning: variable length array folded to constant array as an extension [-Wgnu-folding-constant]
+../go-mod/github.com/shoenig/go-m1cpu@v0.1.6/cpu.go:77:16: warning: variable length array folded to constant array as an extension [-Wgnu-folding-constant]

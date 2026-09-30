@@ -1,0 +1,292 @@
+{
+  "task_id": "D2_training",
+  "phase": "correction",
+  "context_mode": "explicit_prior_input_and_answer_replay_in_fresh_process",
+  "exit_code": 0,
+  "answer_sha256": "9edd62d2ab7f536b2540584f8ac9893346a012e328d5fc392cf01817f25a8ba4",
+  "answer_matches_run": true,
+  "skills_read_from_trace": [
+    "enterprise-ai-service-advisor"
+  ],
+  "commands_for_review": [
+    {
+      "command": "/bin/zsh -lc 'cat .agents/skills/enterprise-ai-service-advisor/SKILL.md'",
+      "exit_code": 0
+    },
+    {
+      "command": "/bin/zsh -lc 'cat .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md .agents/skills/enterprise-ai-service-advisor/references/training-and-adoption.md .agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md'",
+      "exit_code": 0
+    }
+  ],
+  "mcp_calls": [
+    {
+      "server": "weknora_pilot",
+      "tool": "list_knowledge_bases",
+      "arguments": {},
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {},
+      "chunk_ids": [],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "list_documents",
+      "arguments": {
+        "knowledge_base_id": "zhishiku-native-pilot-v1",
+        "keyword": "教案、示范",
+        "page": 1,
+        "page_size": 20
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {},
+      "chunk_ids": [],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "list_documents",
+      "arguments": {
+        "knowledge_base_id": "zhishiku-native-pilot-v1",
+        "keyword": "培训需求适配",
+        "page": 1,
+        "page_size": 20
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {},
+      "chunk_ids": [],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+        "offset": 0,
+        "limit": 6
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+        "knowledge_title": "教案、示范、练习与现场交付.md",
+        "offset": 0,
+        "next_offset": 6,
+        "fetched_chunks": 6,
+        "total_chunks": 356
+      },
+      "chunk_ids": [
+        "68fb4612-b83a-45af-be70-c694f006a96c",
+        "3e910323-a844-456c-bd28-108039ec88bd",
+        "c12c0883-b014-4ce3-9f66-c1d9b89012d9",
+        "96fafa5a-dab4-49da-8cce-22568e5efa16",
+        "c1917795-578f-4594-b3f2-c9d159b3fcea",
+        "6b29073a-d0db-4c72-a9f3-3cf1f0ca1700"
+      ],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+        "offset": 0,
+        "limit": 6
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+        "knowledge_title": "培训需求适配、教学原型与内容分层.md",
+        "offset": 0,
+        "next_offset": 6,
+        "fetched_chunks": 6,
+        "total_chunks": 52
+      },
+      "chunk_ids": [
+        "b0f316da-02dd-41ed-9b4a-fa1127d5215c",
+        "aa078e54-6912-4526-9875-fe1094db7285",
+        "7a3ad718-d2e1-4c40-b2ad-c809fc64f5e4",
+        "4caff0dc-ab1f-40f6-bda3-3586e533e293",
+        "6f21cd37-c55e-485e-9a5c-29957ec5ffda",
+        "c72c99f3-d40b-401a-8df5-84095a50caeb"
+      ],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+        "query": "独立短课"
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+        "knowledge_title": "教案、示范、练习与现场交付.md",
+        "fetched_chunks": 14,
+        "total_chunks": 356,
+        "truncated": false
+      },
+      "chunk_ids": [
+        "68fb4612-b83a-45af-be70-c694f006a96c",
+        "3e910323-a844-456c-bd28-108039ec88bd",
+        "84607327-ba0e-4975-8645-2a23d0f2926f",
+        "a7f7a2dc-d076-4cf4-8d76-1be61a746c31",
+        "90bfbb9f-301b-46b8-b4ac-194a31c7e578",
+        "10c428c5-540b-4392-a2c0-8669a0c5a2c1",
+        "cde5082a-e091-45ab-b60d-5fe73ec7b4b7",
+        "3117ddb2-a54a-43c4-971b-4d4257242a45",
+        "78e899b0-e3d9-4191-ba21-4e1cfa4fedbf",
+        "3b43f059-d921-4cda-83a7-f8c2f00a6a82",
+        "a5443926-0f68-4cc1-b82e-3b8fa6024231",
+        "464c6df3-c4e1-4fcc-aa74-757ec6339bb8",
+        "49041178-f8d0-4946-8aad-e7ee574335e2",
+        "d2a9bca8-0783-4943-aeb1-68e3cf300bc8"
+      ],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+        "offset": 6,
+        "limit": 18
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+        "knowledge_title": "培训需求适配、教学原型与内容分层.md",
+        "offset": 6,
+        "next_offset": 24,
+        "fetched_chunks": 18,
+        "total_chunks": 52
+      },
+      "chunk_ids": [
+        "179da364-0839-4dd6-b33f-bab36cab5526",
+        "e6a66d77-f800-41c2-986e-e3ebac6906d8",
+        "d5d98687-d0b3-4a2d-b313-109e6ad474c2",
+        "c2995484-6d76-4564-a0fa-af8807c26327",
+        "031c900c-3c91-4b6b-80b6-9dc767a57f1b",
+        "a20aa666-f3b4-4178-8c6d-aed84a1b1a4f",
+        "efc5cfe1-750e-4c5e-a764-870ca1e9e0ad",
+        "8f73cd27-f973-4672-b038-cddc21f50e5b",
+        "ecbd2dfe-244f-42e1-ac9d-15863f8dfb8f",
+        "0471e7d5-16d2-47a3-8b1a-c258e9a0b3b8",
+        "a346c481-6790-40d5-a4c5-018aa09fc4ea",
+        "edb7f8ea-a098-4c3c-91eb-1dfe9aa10098",
+        "419ec642-9dd2-4540-9e06-8de77ce4551c",
+        "ecde031f-4741-4dd6-8454-079a3d73eb49",
+        "ceef2b23-6960-44ab-ac4b-9488e15e468d",
+        "8634c4b9-5fba-4c40-a5e2-99569af19ed8",
+        "11f10b3c-3c6b-4b6c-b861-9919075f8802",
+        "21939c37-df7e-4ea6-a89c-b5f0b990c202"
+      ],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+        "query": "评价"
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+        "knowledge_title": "培训需求适配、教学原型与内容分层.md",
+        "fetched_chunks": 5,
+        "total_chunks": 52,
+        "truncated": false
+      },
+      "chunk_ids": [
+        "b0f316da-02dd-41ed-9b4a-fa1127d5215c",
+        "aa078e54-6912-4526-9875-fe1094db7285",
+        "bf73a821-a487-4e2e-bc55-ef6b0700e0bb",
+        "ab58411e-62f2-4eb6-84f2-57db9b641a8b",
+        "2fb3858b-9677-406e-a9e8-3581aafafbd1"
+      ],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+        "query": "满意度"
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+        "knowledge_title": "教案、示范、练习与现场交付.md",
+        "fetched_chunks": 6,
+        "total_chunks": 356,
+        "truncated": false
+      },
+      "chunk_ids": [
+        "b8c8c669-cd9e-4dda-bacb-e3e392720e83",
+        "f81da160-3ba9-4bf9-b22d-acbbedc7f5af",
+        "74a38685-ff02-48a2-ba26-1464fe103f12",
+        "1f03fd6c-bc9e-418b-ab9d-975e01d67364",
+        "2ba93f24-bbc8-455b-a0ac-ee03a0d1268b",
+        "eeb101a2-10a6-4ad7-b7b4-1dd000e3f11e"
+      ],
+      "search_titles": []
+    },
+    {
+      "server": "weknora_pilot",
+      "tool": "read_document",
+      "arguments": {
+        "knowledge_id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+        "query": "纸面"
+      },
+      "status": "completed",
+      "error": null,
+      "is_error": null,
+      "structured": {
+        "knowledge_id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+        "knowledge_title": "培训需求适配、教学原型与内容分层.md",
+        "fetched_chunks": 8,
+        "total_chunks": 52,
+        "truncated": false
+      },
+      "chunk_ids": [
+        "ab58411e-62f2-4eb6-84f2-57db9b641a8b",
+        "2fb3858b-9677-406e-a9e8-3581aafafbd1",
+        "4dc634d0-ce1b-4425-8c55-964036c7254c",
+        "70d50c68-f47b-4ca6-a56a-9b346fca1656",
+        "e509b677-c4a8-41f3-a119-8208519cacda",
+        "5ed47181-0dc3-4d3e-90cd-f4b2be678168",
+        "8f75c9ff-fa71-4aea-b047-78e35603bc34",
+        "3cafa728-1456-44a1-8728-17984dc118da"
+      ],
+      "search_titles": []
+    }
+  ],
+  "errors": [],
+  "usage": {
+    "input_tokens": 470820,
+    "cached_input_tokens": 395264,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 13176,
+    "reasoning_output_tokens": 5899
+  },
+  "wall_seconds": 449.7873579999999,
+  "scope": "Mechanical evidence only. Business quality and source coverage need semantic review. The actual invocation path is CLI; current App tool access was checked separately."
+}

@@ -1,0 +1,14 @@
+{
+  "date": "2026-09-22",
+  "host": "codex-cli 0.155.1",
+  "adapter_sha256": "a0cee469d5e3a25ef3738ad31eeaf7304ad3ba38913423402e1785faaf33a67d",
+  "config_sha256": "9f6701864a5479854e17dac069d09201071e52eb6a23cbbd00e5ab5675424d0c",
+  "host_call": "PASS list_knowledge_bases exactly once, native content and structured_content visible",
+  "runtime_no_proxy_override": false,
+  "raw_evidence": "evaluation/runtime/codex-mcp-smoke-final.jsonl",
+  "limitations": [
+    "Not evidence of current desktop-session hot reload",
+    "No model inference, indexing, pagination or semantic retrieval quality demonstrated",
+    "Knowledge-content read-only; normal endpoint last-used/rate-limit state still updates"
+  ]
+}

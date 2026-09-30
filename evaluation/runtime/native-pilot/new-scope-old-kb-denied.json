@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": 10,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "knowledge base \"e1e1c09c-db11-45ac-87a8-5a2631013d23\" was not found or is outside this endpoint's scope; call list_knowledge_bases to see what is available"
+      }
+    ],
+    "isError": true
+  }
+}

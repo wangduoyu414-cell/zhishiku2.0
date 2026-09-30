@@ -1,0 +1,153 @@
+{
+  "calls": 36,
+  "nonempty_calls": 36,
+  "tool_error_calls": 0,
+  "backend_combined_search_failure_count": 0,
+  "fusion_counts": [
+    {
+      "vector": 150,
+      "keyword": 0
+    },
+    {
+      "vector": 0,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 0
+    },
+    {
+      "vector": 0,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 0
+    },
+    {
+      "vector": 0,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 0
+    },
+    {
+      "vector": 0,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 0
+    },
+    {
+      "vector": 0,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 0
+    },
+    {
+      "vector": 0,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 0
+    },
+    {
+      "vector": 0,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 0
+    },
+    {
+      "vector": 0,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 0
+    },
+    {
+      "vector": 0,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 0
+    },
+    {
+      "vector": 0,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 0
+    },
+    {
+      "vector": 0,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 0
+    },
+    {
+      "vector": 0,
+      "keyword": 150
+    },
+    {
+      "vector": 150,
+      "keyword": 150
+    }
+  ],
+  "meaning": "Execution evidence for 12 fixed tasks x 3 modes; not a recall-accuracy score, held-out study, or proof each result is suitable."
+}

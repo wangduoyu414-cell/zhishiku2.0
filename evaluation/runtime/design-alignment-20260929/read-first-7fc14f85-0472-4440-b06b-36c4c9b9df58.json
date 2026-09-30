@@ -1,0 +1,46 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "<document knowledge_id=\"7fc14f85-0472-4440-b06b-36c4c9b9df58\" title=\"改进价值、总负担与收益归属核验.md\" total_chunks=\"29\" fetched=\"1\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>source_path: knowledge-source/current/场景正文/改进价值、总负担与收益归属核验.md; source_sha256: 97db9d1a72caf0278f79d6a3b1ce75fa743768b053cb77934d80addd1922fea9; process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]</metadata>\n<chunk chunk_id=\"3c36cacd-5c0b-451b-abe1-22635a410bda\" chunk_index=\"0\" type=\"text\">\n<content># 改进价值、总负担与收益归属核验\n\n**分类：**企业经营与价值判断 / 改善评价与工作组织。\n\n**定位：**项目受益人与管理者要判断改变到底带来什么、谁实际获得。\n\n**范围：**不是服务方报价核算；合同接受与财务兑现分别确认。\n\n## 一、这项工作是什么\n\n本卡核验一项已经发生或拟验证的改进到底改变什么、谁获得结果、谁承担新增负担。对象是同范围的业务改变，不是工具自带收益，也不是服务方报价核算。\n\n先写清主张：技术更准确、任务更快、流程等待减少、管理可见性提高、财务贡献增加或形成战略选择。不同主张需要不同证据。合同验收、用户采用和价值兑现可以相连，但不能互相代替；不产生直接现金的可靠信息、服务质量和学习成果也可以独立成立。</content>\n</chunk>\n</document>"
+    }
+  ],
+  "structuredContent": {
+    "chunks": [
+      {
+        "chunk_id": "3c36cacd-5c0b-451b-abe1-22635a410bda",
+        "chunk_index": 0,
+        "chunk_type": "text",
+        "content": "# 改进价值、总负担与收益归属核验\n\n**分类：**企业经营与价值判断 / 改善评价与工作组织。\n\n**定位：**项目受益人与管理者要判断改变到底带来什么、谁实际获得。\n\n**范围：**不是服务方报价核算；合同接受与财务兑现分别确认。\n\n## 一、这项工作是什么\n\n本卡核验一项已经发生或拟验证的改进到底改变什么、谁获得结果、谁承担新增负担。对象是同范围的业务改变，不是工具自带收益，也不是服务方报价核算。\n\n先写清主张：技术更准确、任务更快、流程等待减少、管理可见性提高、财务贡献增加或形成战略选择。不同主张需要不同证据。合同验收、用户采用和价值兑现可以相连，但不能互相代替；不产生直接现金的可靠信息、服务质量和学习成果也可以独立成立。\n\n",
+        "end_at": 321,
+        "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "knowledge_id": "7fc14f85-0472-4440-b06b-36c4c9b9df58",
+        "parent_chunk_id": "bb4b0db9-d76f-4a14-940e-9189047f72a7",
+        "seq": 1,
+        "start_at": 0
+      }
+    ],
+    "display_type": "knowledge_chunks_list",
+    "document": {
+      "id": "7fc14f85-0472-4440-b06b-36c4c9b9df58",
+      "title": "改进价值、总负担与收益归属核验.md",
+      "file_name": "改进价值、总负担与收益归属核验.md",
+      "file_type": "md",
+      "parse_status": "completed",
+      "created_at": "2026-09-29T01:22:40-04:00",
+      "updated_at": "2026-09-29T01:23:09-04:00"
+    },
+    "fetched_chunks": 1,
+    "knowledge_base": {
+      "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "name": "zhishiku-native-pilot-v1"
+    },
+    "knowledge_id": "7fc14f85-0472-4440-b06b-36c4c9b9df58",
+    "knowledge_title": "改进价值、总负担与收益归属核验.md",
+    "next_offset": 1,
+    "offset": 0,
+    "page": 1,
+    "page_size": 1,
+    "total_chunks": 29
+  }
+}

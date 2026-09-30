@@ -1,0 +1,133 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "tools": [
+      {
+        "annotations": {
+          "readOnlyHint": true,
+          "destructiveHint": true,
+          "idempotentHint": false,
+          "openWorldHint": true
+        },
+        "description": "List the documents inside one knowledge base with pagination and an optional title keyword filter. Returns document ids that read_document accepts.",
+        "inputSchema": {
+          "properties": {
+            "keyword": {
+              "description": "Optional substring to filter document titles",
+              "type": "string"
+            },
+            "knowledge_base_id": {
+              "description": "Knowledge base id or exact name",
+              "type": "string"
+            },
+            "page": {
+              "description": "1-based page number, default 1",
+              "type": "number"
+            },
+            "page_size": {
+              "description": "Documents per page, default 20, max 100",
+              "type": "number"
+            }
+          },
+          "required": [
+            "knowledge_base_id"
+          ],
+          "type": "object"
+        },
+        "name": "list_documents"
+      },
+      {
+        "annotations": {
+          "readOnlyHint": true,
+          "destructiveHint": true,
+          "idempotentHint": false,
+          "openWorldHint": true
+        },
+        "description": "List the knowledge bases this endpoint can access, with their id, name, description and which retrieval modes (semantic, keyword, wiki) each supports. Call this first to learn what is in scope; other tools accept either the id or the exact name.",
+        "inputSchema": {
+          "properties": {},
+          "required": [],
+          "type": "object"
+        },
+        "name": "list_knowledge_bases"
+      },
+      {
+        "annotations": {
+          "readOnlyHint": true,
+          "destructiveHint": true,
+          "idempotentHint": false,
+          "openWorldHint": true
+        },
+        "description": "Read a document's metadata and its text chunks in order. Page through long documents with offset and limit, or pass query to return only the chunks containing a phrase (with one chunk of context on each side).",
+        "inputSchema": {
+          "properties": {
+            "knowledge_id": {
+              "description": "Document id from search results or list_documents",
+              "type": "string"
+            },
+            "limit": {
+              "description": "Number of chunks to return, default 20, max 100",
+              "type": "number"
+            },
+            "offset": {
+              "description": "Chunk offset to start from, default 0",
+              "type": "number"
+            },
+            "query": {
+              "description": "Optional case-insensitive phrase to find inside the document",
+              "type": "string"
+            }
+          },
+          "required": [
+            "knowledge_id"
+          ],
+          "type": "object"
+        },
+        "name": "read_document"
+      },
+      {
+        "annotations": {
+          "readOnlyHint": true,
+          "destructiveHint": true,
+          "idempotentHint": false,
+          "openWorldHint": true
+        },
+        "description": "Search the knowledge bases in scope and return the most relevant passages with their document ids and titles. mode hybrid (default) combines semantic and keyword retrieval; semantic ranks by meaning; keyword matches exact terms, identifiers, codes or names.",
+        "inputSchema": {
+          "properties": {
+            "knowledge_base_ids": {
+              "description": "Optional knowledge base ids or names to restrict the search; defaults to every knowledge base in scope",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "limit": {
+              "description": "Maximum passages to return, default 10, max 30",
+              "type": "number"
+            },
+            "mode": {
+              "description": "hybrid (default), semantic, or keyword",
+              "enum": [
+                "hybrid",
+                "semantic",
+                "keyword"
+              ],
+              "type": "string"
+            },
+            "query": {
+              "description": "A natural-language question, topic, or the exact terms to match",
+              "type": "string"
+            }
+          },
+          "required": [
+            "query"
+          ],
+          "type": "object"
+        },
+        "name": "search_knowledge"
+      }
+    ]
+  }
+}

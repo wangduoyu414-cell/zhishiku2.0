@@ -1,0 +1,14 @@
+{
+  "checked_epoch": 1790663694.7014668,
+  "http_statuses": {
+    "/health": 200,
+    "/": 200
+  },
+  "binary_sha256": "85a9dcdf83ba014a5370a07a2f161f80060478a4a92e99b0f0dd53fafa4d366e",
+  "pid": 68155,
+  "listen": "127.0.0.1:18080",
+  "binary_changed_this_batch": false,
+  "restart_this_batch": false,
+  "upstream_commit": "33c0333ec9474a6d090bab346e1d631a842bafaf",
+  "upstream_clean": true
+}

@@ -1,0 +1,30 @@
+{
+  "task_id": "T11",
+  "result": "PASS",
+  "reviewer": "root owner; not independent review",
+  "answer_sha256": "07653eff7ee9839e1f21842f2a76eab7b55da912f663fd998eacb86f43928710",
+  "criteria": [
+    {
+      "requirement": "迁移通用提供、接受、用途、权限与版本方法",
+      "result": "PASS",
+      "evidence": "六个条件化解释分别覆盖完成标准、输入拼接、版本与确认、使用条件、责任资源、评价方式；每项含辨认与不同改法。"
+    },
+    {
+      "requirement": "多个解释不当作客户事实",
+      "result": "PASS",
+      "evidence": "开头明确应用推演与待核，可同时成立；嘉宾名单例子明确为合成情境，未补造协会记录或实际收益。"
+    },
+    {
+      "requirement": "无同名卡或行业标签仍使用适用知识",
+      "result": "PASS",
+      "evidence": "从原生搜索发现长框架及交付、更新两篇，给可比较的人工、规则和AI改法，不以缺标签拒绝。"
+    }
+  ],
+  "critical_failures": [],
+  "trace_assessment": "3 hybrid searches + 9 read_document calls, within budget. Delivery source 20+3=23/23; update source17/17; long framework first20 plus five phrase/context calls, explicitly not full text. Commands only service Skill/reference paths; no local knowledge or rubric access observed.",
+  "limitations": [
+    "Long framework remains selectively read; not every chapter evaluated.",
+    "No actual association material or benefit measurements supplied.",
+    "No tag-benefit or whole-corpus accuracy inference."
+  ]
+}

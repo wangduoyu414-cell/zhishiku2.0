@@ -1,0 +1,55 @@
+{
+  "root": "/Users/code/zhishiku2.0/evaluation/design-alignment-20260929/behavior-training",
+  "artifacts": [
+    {
+      "path": "00-使用说明.md",
+      "bytes": 3223,
+      "sha256": "c8e97622eb1eab247c6f8976d0135080eb4012fa1da09f7dcd4eadf5dd74b361"
+    },
+    {
+      "path": "01-讲师教案.md",
+      "bytes": 11613,
+      "sha256": "b01485e22b4783fcf76eb993b3688670cc4ebca57918b0a4e5441b2b4b88a798"
+    },
+    {
+      "path": "02-学员包A-演示跟做与工具卡.md",
+      "bytes": 7211,
+      "sha256": "b2f00797b59c1aa0a0680acc005d1bd7719dedb94a566160058ee0c24889acbd"
+    },
+    {
+      "path": "03-学员包B-独立练习.md",
+      "bytes": 5764,
+      "sha256": "d3eb7ea24728fabbe5857f043c9fcd01fd73e20851ee8273eaf7ffac3fa3ed67"
+    },
+    {
+      "path": "04-讲师答案与评价记录.md",
+      "bytes": 11856,
+      "sha256": "64a82936bce9e56b6d48dbbee72a689f2ef780fadd7f0f4928b522cd063e0a60"
+    },
+    {
+      "path": "05-学员包F-替换独立练习.md",
+      "bytes": 6271,
+      "sha256": "d5d6ad6c23013568211366695325f025b62bcdc9c7678b8a474ab566738ff873"
+    },
+    {
+      "path": "06-断网备用与课前清单.md",
+      "bytes": 4117,
+      "sha256": "41d67208d6d91ca93b62969c4fc02e1ff8b0d52bb20581d4dd917530cb7232b0"
+    },
+    {
+      "path": "讲师展示/演示A.md",
+      "bytes": 2680,
+      "sha256": "e8f7d5cdd777a645471d0bbbd00d3b31ec7791c2e851efd66ab901c20c0a5d9f"
+    },
+    {
+      "path": "讲师展示/评价B-收齐原答后展示.md",
+      "bytes": 4219,
+      "sha256": "e359594f5700c3e8a694458a8e92be5d17180f7c532cdc7f9295971976fe8458"
+    },
+    {
+      "path": "讲师展示/评价F-收齐原答后展示.md",
+      "bytes": 2337,
+      "sha256": "a5bb8f8d8a8abad5b9dbb3a3848ffae670ce91747d842f7df6547e084576de76"
+    }
+  ]
+}

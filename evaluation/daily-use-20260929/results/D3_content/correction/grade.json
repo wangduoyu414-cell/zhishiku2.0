@@ -1,0 +1,16 @@
+{
+  "reviewer": "independent advisory daily_content_review; Owner integrated",
+  "answer_sha256": "f116066c07cce003c8b709c01736778499d66c7ee631c1f84ed3b6f47b974584",
+  "business_result": "PASS",
+  "route_result": "PASS",
+  "reading_scope_result": "PASS",
+  "skill_protocol_result": "PARTIAL_EVIDENCE",
+  "result": "PASS_BUSINESS_WITH_SKILL_PROTOCOL_GAP",
+  "observation": {
+    "severity": "medium",
+    "description": "L2 exhaustive referents/transitions and L3 per-item conclusions absent from delivered model answer; some checks are present, not proof no internal checking occurred.",
+    "answer_line": 31
+  },
+  "owner_supplement": "evaluation/daily-use-20260929/content-owner-validation.md",
+  "limitation": "The separate Owner supplement does not retroactively pass the original model run."
+}

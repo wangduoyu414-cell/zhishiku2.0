@@ -1,0 +1,20 @@
+{
+  "task_id": "T7",
+  "route": "S0_skill_only",
+  "result": "PASS",
+  "answer_sha256": "45e8dd46329926fe6e13c512087513f06f41f8421e315fea87cc7a40b0593c34",
+  "owner_review": [
+    "All four groups preserved: received 4, transit 3, requested cancellation 2, other warehouse 3.",
+    "Timeout kept as unknown; read original request before retry; partial outcomes separated.",
+    "No expansion of cancellation, return or refund scope; proposed handling and ownership only."
+  ],
+  "executed_checks": [
+    "quantity conservation 4+3+2+3=12",
+    "all trace source hashes and answer hash match"
+  ],
+  "limitations": [
+    "Single synthetic task; no actual order platform, permissions or native retrieval tested.",
+    "Runtime model identity unverified."
+  ],
+  "route_correction": "The agent received the task and Skill and used no knowledge body. This validates Skill behavior, not the planned E0 full-material upper-bound control."
+}

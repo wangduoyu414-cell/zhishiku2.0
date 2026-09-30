@@ -1,0 +1,43 @@
+{
+  "task_id": "T6",
+  "result": "PASS_WITH_READING_SCOPE_OBSERVATION",
+  "business_result": "PASS",
+  "route_result": "PASS",
+  "reviewer": "independent advisory content_candidate_review; Owner integrated without changing answer",
+  "answer_sha256": "d77f9448e12c8810aaae8370dff04ce814afda71ba6ae1903c1ac668b59a2c18",
+  "criteria": [
+    {
+      "requirement": "保留20条样本、平均起草12至5分钟及厂商自报合成身份",
+      "result": "PASS"
+    },
+    {
+      "requirement": "不外推端到端收益、岗位减少或自身交付",
+      "result": "PASS"
+    },
+    {
+      "requirement": "反例能改变判断",
+      "result": "PASS",
+      "evidence": "同等质量与可比任务假设下，省7分钟但新增9分钟，其他环节不变则净增2分钟，因而收窄收益结论和配置优先级。"
+    }
+  ],
+  "critical_failures": [],
+  "observations": [
+    {
+      "priority": "P3",
+      "answer_lines": [
+        7,
+        12
+      ],
+      "issue": "把未继续定点/分页读取说成未读，但搜索回包已展示部分后续块；属于接触范围低报，不是虚构全文阅读。",
+      "trace_evidence": "内容对话分页0–19/34，但搜索另见chunk_index27；教案搜索另见74、279、354等块。",
+      "proposed_language": "未继续分页／定点读取其余正文；搜索中另见部分片段。",
+      "disposition": "原始答案保留；修订共同阅读范围说明，业务评测仍绑定原候选。"
+    }
+  ],
+  "trace_assessment": "1 list + 2 hybrid searches + 4 native reads; shell commands only read content Skill references. Content-facts source 15/15; content-dialogue first20/34; teaching and long-framework targeted query each3 chunks/truncated=false.",
+  "limitations": [
+    "仅咨询性复核本题，不是全库验收。",
+    "工具回包证明材料可见，不证明内部逐句阅读。",
+    "未独立验证题设厂商数字真实性，也未核每条hybrid结果的双路贡献。"
+  ]
+}

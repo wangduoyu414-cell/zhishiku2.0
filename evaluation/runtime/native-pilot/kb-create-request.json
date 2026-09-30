@@ -1,0 +1,58 @@
+{
+  "name": "zhishiku-native-pilot-v1",
+  "type": "document",
+  "description": "本机已审校正文的原生检索试验；非全库迁移完成",
+  "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+  "summary_model_id": "",
+  "chunking_config": {
+    "chunk_size": 1024,
+    "chunk_overlap": 120,
+    "child_chunk_size": 384,
+    "parent_chunk_size": 4096,
+    "enable_parent_child": true,
+    "strategy": "heading",
+    "separators": [
+      "\n\n",
+      "\n",
+      "。",
+      ".",
+      " "
+    ],
+    "parser_engine_rules": [
+      {
+        "file_types": [
+          "md",
+          "markdown"
+        ],
+        "engine": "simple"
+      }
+    ]
+  },
+  "storage_provider_config": {
+    "provider": "local"
+  },
+  "indexing_strategy": {
+    "vector_enabled": true,
+    "keyword_enabled": true,
+    "wiki_enabled": false,
+    "graph_enabled": false
+  },
+  "vlm_config": {
+    "enabled": false
+  },
+  "asr_config": {
+    "enabled": false
+  },
+  "extract_config": {
+    "enabled": false
+  },
+  "question_generation_config": {
+    "enabled": false
+  },
+  "auto_tag_config": {
+    "enabled": false
+  },
+  "profile_config": {
+    "enabled": false
+  }
+}

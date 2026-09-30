@@ -1,0 +1,847 @@
+{
+  "status": "COMPLETE_LOCAL_NATIVE_AND_TARGETED_CONSUMPTION",
+  "scope": "Restore source requirement strength and separate method scope from execution agreement; not a fresh full-corpus semantic review.",
+  "files": [
+    {
+      "path": "knowledge-source/current/培训与专业详解/证据阅读、研究表达与反例方法.md",
+      "before_sha256": "c2fee709507e978b908a8eca73860503fa243a678a687d4c3a5ffbd9f458ca95",
+      "after_sha256": "0a7198ac17482f36678f62c92331d80537ee3a544426f19f07ed3f91343cc9f8",
+      "before_lines": 620,
+      "after_lines": 622,
+      "archive_path": "evaluation/normative-restoration-20260929/before.json",
+      "archive_key": "knowledge-source/current/培训与专业详解/证据阅读、研究表达与反例方法.md",
+      "edits": [
+        {
+          "old": "对于承诺完整入门训练与后续迁移的课程，以下是可带走结果的检查清单；独立认知课、专题课与局部辅导按已约定目标裁剪，不强制同时交付机会地图、试点和客户负责人：",
+          "new": "下列最低成果用于包含岗位训练、场景选择与后续迁移设计的完整入门培训。设计方案时即可按这些要求安排；独立认知课、专题课和局部辅导另定学习目标，不将局部完成宣称为完整项目完成。\n\n初次培训的成功，不是客户记住多少术语，也不是现场生成一份漂亮文档，而是至少形成以下可带走结果：",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "初次培训的成功，不是客户记住多少术语，也不是现场生成一份漂亮文档，而是至少形成以下可带走结果：",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/证据阅读、研究表达与反例方法.md"
+        },
+        {
+          "old": "若评价脱离AI的能力，安排无AI任务；若评价人机协作能力，可使用允许的工具与知识，换新材料并由学员独立完成关键判断、解释和迁移，不能由讲师代做。",
+          "new": "必须安排撤掉 AI 的独立任务、解释和迁移。可另设使用规定工具和知识的人机协作任务，换用等价新材料，由学员自己完成关键判断、解释和迁移。两种能力分别记录；协作任务不能替代这里要求的AI-off任务，讲师不得代做。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "必须安排撤掉 AI 的独立任务、解释和迁移。",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/证据阅读、研究表达与反例方法.md"
+        },
+        {
+          "old": "在已包含试点设计的课程中，把课堂成果转成可验证的候选试点；其他课程在其约定范围内完成。",
+          "new": "把课堂成果转成可验证的候选试点。候选试点可以在方案设计阶段形成，其提出不等于已经批准实施。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": null,
+          "original_path": null
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/长期内容战略与条件化规律.md",
+      "before_sha256": "f66372f7953a82bd8b77789a7ccbcf5c71717a8ab28b372f21687a2fcb91691f",
+      "after_sha256": "f0bfa457a80c5c08b29f6946bf7921ca94be7fa516a1aa53765a505e1f9d5b32",
+      "before_lines": 735,
+      "after_lines": 737,
+      "archive_path": "evaluation/normative-restoration-20260929/before.json",
+      "archive_key": "knowledge-source/current/框架正文/长期内容战略与条件化规律.md",
+      "edits": [
+        {
+          "old": "对于承诺完整入门训练与后续迁移的课程，以下是可带走结果的检查清单；独立认知课、专题课与局部辅导按已约定目标裁剪，不强制同时交付机会地图、试点和客户负责人：",
+          "new": "下列最低成果用于包含岗位训练、场景选择与后续迁移设计的完整入门培训。设计方案时即可按这些要求安排；独立认知课、专题课和局部辅导另定学习目标，不将局部完成宣称为完整项目完成。\n\n初次培训的成功，不是客户记住多少术语，也不是现场生成一份漂亮文档，而是至少形成以下可带走结果：",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "初次培训的成功，不是客户记住多少术语，也不是现场生成一份漂亮文档，而是至少形成以下可带走结果：",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/长期内容战略与条件化规律.md"
+        },
+        {
+          "old": "若评价脱离AI的能力，安排无AI任务；若评价人机协作能力，可使用允许的工具与知识，换新材料并由学员独立完成关键判断、解释和迁移，不能由讲师代做。",
+          "new": "必须安排撤掉 AI 的独立任务、解释和迁移。可另设使用规定工具和知识的人机协作任务，换用等价新材料，由学员自己完成关键判断、解释和迁移。两种能力分别记录；协作任务不能替代这里要求的AI-off任务，讲师不得代做。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "必须安排撤掉 AI 的独立任务、解释和迁移。",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/长期内容战略与条件化规律.md"
+        },
+        {
+          "old": "在已包含试点设计的课程中，把课堂成果转成可验证的候选试点；其他课程在其约定范围内完成。",
+          "new": "把课堂成果转成可验证的候选试点。候选试点可以在方案设计阶段形成，其提出不等于已经批准实施。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": null,
+          "original_path": null
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/培训与专业详解/任务规格、上下文与修订方法.md",
+      "before_sha256": "698dacc5c6387431b2a384ac28213ddc0112b7b32d9c1076058fbe112d4cfa41",
+      "after_sha256": "fff68c58bdeb0e2dab32806d438f798269b28bc1a18970416ddad262c548f0e1",
+      "before_lines": 1852,
+      "after_lines": 1854,
+      "archive_path": "evaluation/normative-restoration-20260929/before.json",
+      "archive_key": "knowledge-source/current/培训与专业详解/任务规格、上下文与修订方法.md",
+      "edits": [
+        {
+          "old": "复杂成果可按以下八项检查完整性；简单答复和局部改稿按实际需要表达，不强制输出八层报告：",
+          "new": "八层合同用于组织企业工作成果；“优先”保留选择余地，简单答复和局部改稿按实际任务表达，无须机械输出八个标题。\n\n企业成果优先采用八层结构，而不是直接输出一段结论：",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "企业成果优先采用八层结构，而不是直接输出一段结论：",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/任务规格、上下文与修订方法.md"
+        },
+        {
+          "old": "先列目标、冲突目标、不可妥协项、权威事实、假设、偏好和未知。比较维持现状、低投入和高投入三个参考方向；不可行或被排除的方向说明原因，不为凑三个方案编造可行性；",
+          "new": "先列目标、冲突目标、不可妥协项、权威事实、假设、偏好和未知。至少提供维持现状、低投入和高投入三个方案；不可行或被排除的方案仍写清条件和排除原因，不为凑数编造可行性；",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "先列目标、冲突目标、不可妥协项、权威事实、假设、偏好和未知。至少提供维持现状、低投入和高投入三个方案；",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/任务规格、上下文与修订方法.md"
+        },
+        {
+          "old": "按目标评估真实胜任：无AI能力采用撤掉AI的任务；人机协作能力允许规定工具，使用新材料并由学员独立完成关键判断。",
+          "new": "加入撤掉 AI 的独立任务，评估真实胜任。人机协作能力另用规定工具和新材料评价，由学员独立完成关键判断，两种结果分别记录。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "加入撤掉 AI 的独立任务，评估真实胜任。",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/任务规格、上下文与修订方法.md"
+        },
+        {
+          "old": "答案、评分和按能力目标选择的独立任务（评价无AI能力时不使用AI）",
+          "new": "答案、评分和无AI独立任务",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "答案、评分和无AI独立任务",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/任务规格、上下文与修订方法.md"
+        },
+        {
+          "old": "前测、课堂练习、后测、按目标选择的无AI任务或允许工具的独立任务，以及范围内的主管观察和复测",
+          "new": "前测、课堂练习、后测、无AI任务、主管观察和复测",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "前测、课堂练习、后测、无AI任务、主管观察和复测",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/任务规格、上下文与修订方法.md"
+        },
+        {
+          "old": "有AI成果、按评价目标选择的AI-off成果或使用规定工具的独立成果、错误诊断、反思、评分和复训建议。",
+          "new": "有 AI 成果、AI-off 成果、错误诊断、反思、评分和复训建议。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "有 AI 成果、AI-off 成果、错误诊断、反思、评分和复训建议。",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/任务规格、上下文与修订方法.md"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/培训与专业详解/行业、组织、产业链与课包适配.md",
+      "before_sha256": "3f4ff63c1cfa887497025e19f788c587e250097151a5ad1aa7a0ba2afa1471b0",
+      "after_sha256": "0cf99434c4bda68ed103d27c8a4c5f47d3654871461339823cd013b80ae78bfa",
+      "before_lines": 3999,
+      "after_lines": 4001,
+      "archive_path": "evaluation/normative-restoration-20260929/before.json",
+      "archive_key": "knowledge-source/current/培训与专业详解/行业、组织、产业链与课包适配.md",
+      "edits": [
+        {
+          "old": "**已约定30天岗位迁移时的成果**",
+          "new": "**首30天必须留下**",
+          "occurrences": 15,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "**首30天必须留下**",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/行业、组织、产业链与课包适配.md"
+        },
+        {
+          "old": "若已约定转入验证，可选择一个30天参考动作（期限依任务和观察窗口调整）：",
+          "new": "确定一个30天验证动作：",
+          "occurrences": 12,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "确定一个30天验证动作：",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/行业、组织、产业链与课包适配.md"
+        },
+        {
+          "old": "| 已约定的30天试点参考 |",
+          "new": "| 30 天最小试点 |",
+          "occurrences": 16,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "| 30 天最小试点 |",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/行业、组织、产业链与课包适配.md"
+        },
+        {
+          "old": "**约定试点后的参考安排**：以30天为参考窗口：",
+          "new": "**第一期试点建议**：30天",
+          "occurrences": 17,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "**第一期试点建议**：30天",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/行业、组织、产业链与课包适配.md"
+        },
+        {
+          "old": "- 有岗位迁移或试点意向时形成30天试点建议、业务Owner和验收人；课程不自动承诺试点；",
+          "new": "- 30天试点建议、业务Owner和验收人；",
+          "occurrences": 12,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "- 30天试点建议、业务Owner和验收人；",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/行业、组织、产业链与课包适配.md"
+        },
+        {
+          "old": "真实客户仍需依据其组织、系统和行业重新裁剪。",
+          "new": "真实客户仍需依据其组织、系统和行业重新裁剪。\n\n以下部门与行业课包包含岗位迁移和试点设计：“首30天必须留下”“30天最小试点”以及收尾验证动作是选用相应方法时的要求，第一期试点建议保留30天节奏。尚未签约时也可据此设计方案、明确负责人角色与待补条件；提出建议不等于客户已批准实施。独立短课可另定范围，但不能省去完整课包的要求后仍宣称完成该课包。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": null,
+          "original_path": null
+        },
+        {
+          "old": "阶段四按学习目标区分人机协作与无AI基础能力测评，不强制每种培训都考两套",
+          "new": "阶段四设计有AI与无AI双轨测评",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "阶段四设计有AI与无AI双轨测评",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/行业、组织、产业链与课包适配.md"
+        },
+        {
+          "old": "按目标选择无AI基础能力复测或规定工具下的新任务迁移测评，并由主管/教师观察真实任务",
+          "new": "加入无AI复测和主管/教师真实任务观察",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "加入无AI复测和主管/教师真实任务观察",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/行业、组织、产业链与课包适配.md"
+        },
+        {
+          "old": "入职闭环、按目标设置的AI-off基础能力或人机协作考核、Champion计划",
+          "new": "入职闭环、AI-off考核、Champion计划",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "入职闭环、AI-off考核、Champion计划",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/行业、组织、产业链与课包适配.md"
+        },
+        {
+          "old": "并按目标选择AI-on人机协作与AI-off无AI基础能力评估，使用等价新题而非记忆原题",
+          "new": "并以AI-on/AI-off双任务评估，使用等价新材料而非记忆原题，两种能力分别记录",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "并以AI-on/AI-off双任务评估",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/行业、组织、产业链与课包适配.md"
+        },
+        {
+          "old": "按目标设置的AI-on/AI-off任务、能力与采用报告",
+          "new": "AI-on/AI-off双任务、能力与采用报告",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "AI-on/AI-off双任务、能力与采用报告",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/行业、组织、产业链与课包适配.md"
+        },
+        {
+          "old": "| 必交成果 | 按目标分别收集AI-on协作成果或AI-off无AI基础能力成果；错误诊断；等价新材料的迁移任务；个人改进计划；部门能力分布。两种能力不混算。 |",
+          "new": "| 必交成果 | AI-on 成果；AI-off 成果；错误诊断；迁移任务；个人改进计划；部门能力分布。 |",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "| 必交成果 | AI-on 成果；AI-off 成果；错误诊断；迁移任务；个人改进计划；部门能力分布。 |",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/行业、组织、产业链与课包适配.md"
+        },
+        {
+          "old": "| 必交成果 | AI-on 成果；AI-off 成果；错误诊断；迁移任务；个人改进计划；部门能力分布。 |",
+          "new": "| 必交成果 | AI-on 成果；AI-off 成果；错误诊断；迁移任务；个人改进计划；部门能力分布。迁移任务使用等价新材料，两种能力分别记录。 |",
+          "occurrences": 1,
+          "reason": "保留双成果必交要求，同时保留前轮新增的独立材料和分别计分说明。",
+          "original_norm": null,
+          "original_path": null
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/中小微企业、工作入口与行业条件适配.md",
+      "before_sha256": "fcf1347823b72419eda3eed6914fe6534311ce3160b9ce0d6f5d635bdfe692df",
+      "after_sha256": "9a28162d91bfe7fd54ec45d5cb0cc832bad62a53d589d7bcad226441bee3a629",
+      "before_lines": 4033,
+      "after_lines": 4035,
+      "archive_path": "evaluation/normative-restoration-20260929/before.json",
+      "archive_key": "knowledge-source/current/框架正文/中小微企业、工作入口与行业条件适配.md",
+      "edits": [
+        {
+          "old": "**已约定30天岗位迁移时的成果**",
+          "new": "**首30天必须留下**",
+          "occurrences": 15,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "**首30天必须留下**",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/中小微企业、工作入口与行业条件适配.md"
+        },
+        {
+          "old": "若已约定转入验证，可选择一个30天参考动作（期限依任务和观察窗口调整）：",
+          "new": "确定一个30天验证动作：",
+          "occurrences": 12,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "确定一个30天验证动作：",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/中小微企业、工作入口与行业条件适配.md"
+        },
+        {
+          "old": "| 已约定的30天试点参考 |",
+          "new": "| 30 天最小试点 |",
+          "occurrences": 16,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "| 30 天最小试点 |",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/中小微企业、工作入口与行业条件适配.md"
+        },
+        {
+          "old": "**约定试点后的参考安排**：以30天为参考窗口：",
+          "new": "**第一期试点建议**：30天",
+          "occurrences": 17,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "**第一期试点建议**：30天",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/中小微企业、工作入口与行业条件适配.md"
+        },
+        {
+          "old": "- 有岗位迁移或试点意向时形成30天试点建议、业务Owner和验收人；课程不自动承诺试点；",
+          "new": "- 30天试点建议、业务Owner和验收人；",
+          "occurrences": 12,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "- 30天试点建议、业务Owner和验收人；",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/中小微企业、工作入口与行业条件适配.md"
+        },
+        {
+          "old": "真实客户仍需依据其组织、系统和行业重新裁剪。",
+          "new": "真实客户仍需依据其组织、系统和行业重新裁剪。\n\n以下部门与行业课包包含岗位迁移和试点设计：“首30天必须留下”“30天最小试点”以及收尾验证动作是选用相应方法时的要求，第一期试点建议保留30天节奏。尚未签约时也可据此设计方案、明确负责人角色与待补条件；提出建议不等于客户已批准实施。独立短课可另定范围，但不能省去完整课包的要求后仍宣称完成该课包。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": null,
+          "original_path": null
+        },
+        {
+          "old": "阶段四按学习目标区分人机协作与无AI基础能力测评，不强制每种培训都考两套",
+          "new": "阶段四设计有AI与无AI双轨测评",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "阶段四设计有AI与无AI双轨测评",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/中小微企业、工作入口与行业条件适配.md"
+        },
+        {
+          "old": "按目标选择无AI基础能力复测或规定工具下的新任务迁移测评，并由主管/教师观察真实任务",
+          "new": "加入无AI复测和主管/教师真实任务观察",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "加入无AI复测和主管/教师真实任务观察",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/中小微企业、工作入口与行业条件适配.md"
+        },
+        {
+          "old": "入职闭环、按目标设置的AI-off基础能力或人机协作考核、Champion计划",
+          "new": "入职闭环、AI-off考核、Champion计划",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "入职闭环、AI-off考核、Champion计划",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/中小微企业、工作入口与行业条件适配.md"
+        },
+        {
+          "old": "并按目标选择AI-on人机协作与AI-off无AI基础能力评估，使用等价新题而非记忆原题",
+          "new": "并以AI-on/AI-off双任务评估，使用等价新材料而非记忆原题，两种能力分别记录",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "并以AI-on/AI-off双任务评估",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/中小微企业、工作入口与行业条件适配.md"
+        },
+        {
+          "old": "按目标设置的AI-on/AI-off任务、能力与采用报告",
+          "new": "AI-on/AI-off双任务、能力与采用报告",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "AI-on/AI-off双任务、能力与采用报告",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/中小微企业、工作入口与行业条件适配.md"
+        },
+        {
+          "old": "| 必交成果 | 按目标分别收集AI-on协作成果或AI-off无AI基础能力成果；错误诊断；等价新材料的迁移任务；个人改进计划；部门能力分布。两种能力不混算。 |",
+          "new": "| 必交成果 | AI-on 成果；AI-off 成果；错误诊断；迁移任务；个人改进计划；部门能力分布。 |",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "| 必交成果 | AI-on 成果；AI-off 成果；错误诊断；迁移任务；个人改进计划；部门能力分布。 |",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/中小微企业、工作入口与行业条件适配.md"
+        },
+        {
+          "old": "| 必交成果 | AI-on 成果；AI-off 成果；错误诊断；迁移任务；个人改进计划；部门能力分布。 |",
+          "new": "| 必交成果 | AI-on 成果；AI-off 成果；错误诊断；迁移任务；个人改进计划；部门能力分布。迁移任务使用等价新材料，两种能力分别记录。 |",
+          "occurrences": 1,
+          "reason": "保留双成果必交要求，同时保留前轮新增的独立材料和分别计分说明。",
+          "original_norm": null,
+          "original_path": null
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/培训与专业详解/培训产品、商业范围与联合交付.md",
+      "before_sha256": "ef7c18019e34aa49cfbd0600f05b4d11b3bf2037f2a6b39128ff2356740b12ff",
+      "after_sha256": "f3bb2ba7828acd829debdfa19597bd74fcf173e43228ee8be8c39a042d29178d",
+      "before_lines": 323,
+      "after_lines": 325,
+      "archive_path": "evaluation/normative-restoration-20260929/before.json",
+      "archive_key": "knowledge-source/current/培训与专业详解/培训产品、商业范围与联合交付.md",
+      "edits": [
+        {
+          "old": "企业培训应按所购买的结果组织。完整训练与采用支持产品至少交付四类结果：共同语言、真实任务能力、场景候选与边界、下一步试点决定；该决定可以是不进入试点。只有课件、签到和满意度，没有岗位成果、责任人和下一动作，不构成这一完整训练交付。独立认知课则按其约定学习目标验收，不能为凑四类结果凭空承诺岗位迁移或实施。",
+          "new": "本节定义包含岗位训练、场景选择与采用支持的完整培训产品，可直接用于售前设计。独立认知课另按其学习目标验收，不将局部交付称为完整培训。\n\n企业客户购买的不是一组AI知识点，而是一次降低不确定性的组织动作。培训产品至少要交付四类结果：共同语言、真实任务能力、场景候选与边界、下一步试点决定。只有课件、签到和满意度，没有岗位成果、责任人和下一动作，不构成完整企业培训交付。下一步试点决定也可以是暂缓或不进入试点；作出决定不等于承诺实施。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "企业客户购买的不是一组AI知识点，而是一次降低不确定性的组织动作。培训产品至少要交付四类结果：共同语言、真实任务能力、场景候选与边界、下一步试点决定。只有课件、签到和满意度，没有岗位成果、责任人和下一动作，不构成完整企业培训交付。",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/培训产品、商业范围与联合交付.md"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/培训与专业详解/岗位能力、评价、采用与组织学习.md",
+      "before_sha256": "181e9c784a1c4323a792d981ed0fc005b75cfdeaaad86d78d756b67c93a37d31",
+      "after_sha256": "608c83d306b577551a4f30c36c8a4a37f670fab01cfa41c2454f2b86e4511fbc",
+      "before_lines": 1105,
+      "after_lines": 1107,
+      "archive_path": "evaluation/normative-restoration-20260929/before.json",
+      "archive_key": "knowledge-source/current/培训与专业详解/岗位能力、评价、采用与组织学习.md",
+      "edits": [
+        {
+          "old": "完整岗位训战的结业不以“听完四阶段”判定，可按以下证据包验收；独立认知、专题与局部辅导只要求其范围内的成果，不要求人人完成全部八项：",
+          "new": "以下八项是完整岗位训战的结业最低证据，可用于课程设计及验收。独立认知课、专题课与局部辅导另定成果范围，不能据其完成情况宣称达到本结业标准。\n\n结业不以“听完四阶段”判定。每名学员至少提交：",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "结业不以“听完四阶段”判定。每名学员至少提交：",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/岗位能力、评价、采用与组织学习.md"
+        },
+        {
+          "old": "| 按目标选择的独立任务 | 简单解释 | 必须；无AI能力用AI-off，人机协作用规定工具 | 教练他人 | 复核决策前提 |",
+          "new": "| AI-off独立任务 | 简单解释 | 必须 | 教练他人 | 复核决策前提 |",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "| AI-off独立任务 | 简单解释 | 必须 | 教练他人 | 复核决策前提 |",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/岗位能力、评价、采用与组织学习.md"
+        },
+        {
+          "old": "6. 一项按目标选择的独立任务：无AI能力用AI-off，人机协作能力可用规定工具；",
+          "new": "6. 一项AI-off独立任务；",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "6. 一项AI-off独立任务；",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/岗位能力、评价、采用与组织学习.md"
+        },
+        {
+          "old": "5. 第三周做独立任务，检查判断和迁移；若目标包含无AI能力或人工接管，再设置AI-off。",
+          "new": "5. 第三周做AI-off独立任务，检查判断和迁移。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "5. 第三周做AI-off独立任务，检查判断和迁移。",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/岗位能力、评价、采用与组织学习.md"
+        },
+        {
+          "old": "本节及后面的48小时、7天、30/60/90天安排，适用于约定了岗位迁移、试点或上线支持的完整项目。按真实任务周期、风险与合同范围选用，日期到达不等于允许扩围；已约定的支持不能因课程结束取消，单次认知课也不自动附带长期服务。",
+          "new": "本节及后面的48小时、7天、30/60/90天安排，用于设计和交付包含岗位迁移、试点或上线支持的完整项目，方案阶段即可安排并明确条件。实施时落实真实任务周期、风险和服务范围，日期到达不等于允许扩围；已约定的支持不能因课程结束取消，单次认知课也不自动附带长期服务。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": null,
+          "original_path": null
+        },
+        {
+          "old": "下文AI-off练习用于前一种目标，不代替后一种。",
+          "new": "下文AI-off练习用于前一种目标，不代替后一种。完整岗位训战的双任务和结业证据须分别取得两种结果，不能用协作成绩替代必需的AI-off证据。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": null,
+          "original_path": null
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/岗位采用、知识迁移与工作负担.md",
+      "before_sha256": "179d15cd40c3f0617c54fb7b23241f0c302c03c4b518bd2723a8a661aae0a459",
+      "after_sha256": "bba716d05781734902cd5c0e7390e9cd30a2dae121ad87461e28a363f7fe5d11",
+      "before_lines": 1160,
+      "after_lines": 1162,
+      "archive_path": "evaluation/normative-restoration-20260929/before.json",
+      "archive_key": "knowledge-source/current/框架正文/岗位采用、知识迁移与工作负担.md",
+      "edits": [
+        {
+          "old": "完整岗位训战的结业不以“听完四阶段”判定，可按以下证据包验收；独立认知、专题与局部辅导只要求其范围内的成果，不要求人人完成全部八项：",
+          "new": "以下八项是完整岗位训战的结业最低证据，可用于课程设计及验收。独立认知课、专题课与局部辅导另定成果范围，不能据其完成情况宣称达到本结业标准。\n\n结业不以“听完四阶段”判定。每名学员至少提交：",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "结业不以“听完四阶段”判定。每名学员至少提交：",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/岗位采用、知识迁移与工作负担.md"
+        },
+        {
+          "old": "| 按目标选择的独立任务 | 简单解释 | 必须；无AI能力用AI-off，人机协作用规定工具 | 教练他人 | 复核决策前提 |",
+          "new": "| AI-off独立任务 | 简单解释 | 必须 | 教练他人 | 复核决策前提 |",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "| AI-off独立任务 | 简单解释 | 必须 | 教练他人 | 复核决策前提 |",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/岗位采用、知识迁移与工作负担.md"
+        },
+        {
+          "old": "6. 一项按目标选择的独立任务：无AI能力用AI-off，人机协作能力可用规定工具；",
+          "new": "6. 一项AI-off独立任务；",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "6. 一项AI-off独立任务；",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/岗位采用、知识迁移与工作负担.md"
+        },
+        {
+          "old": "5. 第三周做独立任务，检查判断和迁移；若目标包含无AI能力或人工接管，再设置AI-off。",
+          "new": "5. 第三周做AI-off独立任务，检查判断和迁移。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "5. 第三周做AI-off独立任务，检查判断和迁移。",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/岗位采用、知识迁移与工作负担.md"
+        },
+        {
+          "old": "本节及后面的48小时、7天、30/60/90天安排，适用于约定了岗位迁移、试点或上线支持的完整项目。按真实任务周期、风险与合同范围选用，日期到达不等于允许扩围；已约定的支持不能因课程结束取消，单次认知课也不自动附带长期服务。",
+          "new": "本节及后面的48小时、7天、30/60/90天安排，用于设计和交付包含岗位迁移、试点或上线支持的完整项目，方案阶段即可安排并明确条件。实施时落实真实任务周期、风险和服务范围，日期到达不等于允许扩围；已约定的支持不能因课程结束取消，单次认知课也不自动附带长期服务。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": null,
+          "original_path": null
+        },
+        {
+          "old": "下文AI-off练习用于前一种目标，不代替后一种。",
+          "new": "下文AI-off练习用于前一种目标，不代替后一种。完整岗位训战的双任务和结业证据须分别取得两种结果，不能用协作成绩替代必需的AI-off证据。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": null,
+          "original_path": null
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/场景正文/检验资料、缺陷识别与放行复核准备.md",
+      "before_sha256": "87ba29ce11416ddda3b6d1fb88d31dfb39e7e049ac184986661f114543212dbd",
+      "after_sha256": "a342c09e8dca6855b49ad6818bccbffe63bdf2a89cea8ae490601b180d142ff4",
+      "before_lines": 148,
+      "after_lines": 148,
+      "archive_path": "evaluation/normative-restoration-20260929/before.json",
+      "archive_key": "knowledge-source/current/场景正文/检验资料、缺陷识别与放行复核准备.md",
+      "edits": [
+        {
+          "old": "按缺陷类别、严重程度和实际使用条件分别列正常样本误报、缺陷漏检和人工复判结果，先核参考判定由谁依据什么标准形成。总体准确率的分母是全部样本，某类缺陷漏检比例的分母是该类真实缺陷样本，不能混用；该类样本未知时保留未知，不从“一件漏检”猜出漏检率。",
+          "new": "按缺陷类别、严重程度和实际使用条件分别列正常样本误报、缺陷漏检和人工复判结果，先核参考判定由谁依据什么标准形成。总体准确率的分母是全部样本，某类缺陷漏检比例的分母是该类真实缺陷样本，不能混用；该类样本未知时保留未知，不从“一件漏检”猜出漏检率。单列严重漏检，不能被大量正常样本抵消。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "单列严重漏检，不能被大量正常样本抵消。",
+          "original_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/检验资料、缺陷识别与放行复核准备.md"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/培训与专业详解/资料、语义、版本与知识维护.md",
+      "before_sha256": "28396baf0071630f28cab515edad85cf134c79ebde737f52c91f5c64c229f461",
+      "after_sha256": "75336e6e30c7c6d256d5643c820428d0f0a73acc127b399f003f266d612369f8",
+      "before_lines": 677,
+      "after_lines": 681,
+      "archive_path": "evaluation/normative-restoration-20260929/before.json",
+      "archive_key": "knowledge-source/current/培训与专业详解/资料、语义、版本与知识维护.md",
+      "edits": [
+        {
+          "old": "包含岗位训练与迁移支持的完整授课项目，至少检查下列条件；独立认知课和局部修订按所承诺的学习结果选用，不自动增加四阶段课程或训后服务：",
+          "new": "下列发布门对应完整四阶段授课项目，设计和排课时即可使用。独立认知课或局部修订按其范围确定发布条件，未通过必要条件不能以“已经检查”代替通过。\n\n每次正式授课版至少通过：",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "每次正式授课版至少通过：",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/资料、语义、版本与知识维护.md"
+        },
+        {
+          "old": "服务方内部能力建设可以参考下列框架与工具；清单提供方法线索，具体版本、维护状态、成本和适配性在选用时验证，不要求客户统一安装：",
+          "new": "选用下列框架与工具时，核对具体版本、维护状态、成本和适配性；不要求客户统一安装。\n\n服务方内部能力建设可优先复用成熟框架，而不是自创全部术语：",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "服务方内部能力建设可优先复用成熟框架，而不是自创全部术语：",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/资料、语义、版本与知识维护.md"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/数据、业务语义与规则工程.md",
+      "before_sha256": "1352c0a6b22c0b0d5cdca9b7474a164ab193e947e5cc5abdcda0f3228eff9ec2",
+      "after_sha256": "d7171a7e904900427cfbd2c312a328bcba46add8bd092fdb87cb34900432bf7e",
+      "before_lines": 890,
+      "after_lines": 894,
+      "archive_path": "evaluation/normative-restoration-20260929/before.json",
+      "archive_key": "knowledge-source/current/框架正文/数据、业务语义与规则工程.md",
+      "edits": [
+        {
+          "old": "包含岗位训练与迁移支持的完整授课项目，至少检查下列条件；独立认知课和局部修订按所承诺的学习结果选用，不自动增加四阶段课程或训后服务：",
+          "new": "下列发布门对应完整四阶段授课项目，设计和排课时即可使用。独立认知课或局部修订按其范围确定发布条件，未通过必要条件不能以“已经检查”代替通过。\n\n每次正式授课版至少通过：",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "每次正式授课版至少通过：",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/数据、业务语义与规则工程.md"
+        },
+        {
+          "old": "服务方内部能力建设可以参考下列框架与工具；清单提供方法线索，具体版本、维护状态、成本和适配性在选用时验证，不要求客户统一安装：",
+          "new": "选用下列框架与工具时，核对具体版本、维护状态、成本和适配性；不要求客户统一安装。\n\n服务方内部能力建设可优先复用成熟框架，而不是自创全部术语：",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "服务方内部能力建设可优先复用成熟框架，而不是自创全部术语：",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/数据、业务语义与规则工程.md"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/培训与专业详解/培训定位、课程范围与分层裁剪.md",
+      "before_sha256": "d9736099f6c2d3b9a6ab17f89af72f6c369a25b74922113e7052287a221ef529",
+      "after_sha256": "509121070247df5f95bc93cee1e7f9ea8ce3bb70b81fe94cc38d353aa447d705",
+      "before_lines": 1268,
+      "after_lines": 1272,
+      "archive_path": "evaluation/normative-restoration-20260929/before.json",
+      "archive_key": "knowledge-source/current/培训与专业详解/培训定位、课程范围与分层裁剪.md",
+      "edits": [
+        {
+          "old": "下表规定这一完整项目配置：访谈6—10次、1+2+1+1案例组合、实践比例与训后支持。购买该配置时须兑现；另行裁剪的独立课程明确其范围，不自动承担同样动作，也不冒称达到本配置。",
+          "new": "下表规定这一完整项目配置：访谈6—10次、1+2+1+1案例组合、实践比例与训后支持。设计阶段即可使用这些最低标准，采用该配置时须兑现；独立课程另定范围，不把其局部交付冒称为达到本配置。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": null,
+          "original_path": null
+        },
+        {
+          "old": "以下迁移安排适用于已约定持续岗位采用的完整项目；独立公开课或非迁移课程按其目标完成，不能承诺未购买的支持。",
+          "new": "以下纪律用于设计和交付包含持续岗位采用的完整项目，迁移安排可在方案阶段提出。实施前落实支持范围和双方责任；独立公开课或非迁移课程按其目标完成，不据此附加长期服务。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": null,
+          "original_path": null
+        },
+        {
+          "old": "完整项目按范围完成后，至少应形成：",
+          "new": "培训结束时，至少应形成：",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "培训结束时，至少应形成：",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/培训定位、课程范围与分层裁剪.md"
+        },
+        {
+          "old": "上表是不同产品的完整议程参考。以场景选择为目标的2小时版本要留出初筛与下一步责任；独立认知课、专题课或局部辅导按其目标选择四阶段内容，不要求都产出试点。",
+          "new": "本段“所有版本”指上表的企业入门培训系列。独立认知课、专题课或局部辅导另设目标与范围，不宣称完成这套入门闭环。\n\n所有版本都应保留四阶段，只是深度不同。即使只有 2 小时，也不能只讲阶段一和工具演示；至少要留出场景初筛和下一步责任确认。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "所有版本都应保留四阶段，只是深度不同。即使只有 2 小时，也不能只讲阶段一和工具演示；至少要留出场景初筛和下一步责任确认。",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/培训定位、课程范围与分层裁剪.md"
+        },
+        {
+          "old": "课程设计复用四阶段框架，再按购买结果、触发事件、角色、流程、数据、风险和工具环境选择内容。完整岗位迁移项目覆盖其必要环节；独立短课和局部辅导按目标裁剪，无须从零重写或强行扩为完整项目。",
+          "new": "以下组装方法用于完整企业初次培训计划，设计时即可提出迁移安排。独立短课或局部辅导另设范围与成果，不以未购后续服务为由删去完整方法中的设计环节。\n\n一份企业初次AI培训计划既不能完全通用，也不能为每个客户从零重写。正确做法是保持四阶段主干不变，再根据触发事件、角色、流程、数据、风险和工具环境选择模块、案例、练习和课后动作。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "一份企业初次AI培训计划既不能完全通用，也不能为每个客户从零重写。正确做法是保持四阶段主干不变，再根据触发事件、角色、流程、数据、风险和工具环境选择模块、案例、练习和课后动作。",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/培训定位、课程范围与分层裁剪.md"
+        },
+        {
+          "old": "+ 已约定的30天迁移和试点路由",
+          "new": "+ 30天迁移和试点路由",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "+ 30天迁移和试点路由",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/培训定位、课程范围与分层裁剪.md"
+        },
+        {
+          "old": "> **4.** 已约定岗位迁移的完整项目，课堂结束不是项目结束；至少设计30天迁移，重点项目设计90天闭环。独立课程按其约定结束。",
+          "new": "> **4.** 课堂结束不是项目结束；至少设计30天迁移，重点项目设计90天闭环。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "> **4.** 课堂结束不是项目结束；至少设计30天迁移，重点项目设计90天闭环。",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/培训定位、课程范围与分层裁剪.md"
+        },
+        {
+          "old": "- 在已约定迁移支持的项目中，把培训连接到30/60/90天的组织采用、证据积累与试点决策。",
+          "new": "- 把一次培训转化为30/60/90天的组织采用、证据积累与试点决策。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "- 把一次培训转化为30/60/90天的组织采用、证据积累与试点决策。",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/培训定位、课程范围与分层裁剪.md"
+        },
+        {
+          "old": "按购买结果选定的核心（共同语言+安全+场景方法+工具基本功+案例验收）",
+          "new": "固定核心（共同语言+安全+场景方法+工具基本功+案例验收）",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "固定核心（共同语言+安全+场景方法+工具基本功+案例验收）",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/培训定位、课程范围与分层裁剪.md"
+        },
+        {
+          "old": "4. 按购买结果选定四阶段内容，选择部门和行业模块；",
+          "new": "4. 保留四阶段固定核心，选择部门和行业模块；",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "4. 保留四阶段固定核心，选择部门和行业模块；",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/培训定位、课程范围与分层裁剪.md"
+        },
+        {
+          "old": "以无AI基础能力或故障接管为目标时，训练营每周可保留一次AI-off独立任务；评价人机协作能力时使用规定工具和新材料，要求学员自行判断、核验和解释。两种能力分别记录。",
+          "new": "训练营每周都保留一次 AI-off 独立任务，避免把工具依赖误当成能力提升。人机协作能力另外使用规定工具和等价新材料评价，要求学员自行判断、核验和解释；两种能力分别记录。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "训练营每周都保留一次 AI-off 独立任务，避免把工具依赖误当成能力提升。",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/培训定位、课程范围与分层裁剪.md"
+        },
+        {
+          "old": "| 一线员工占比高 | 任务卡、工具实操、复核、按目标选AI-off或使用规定工具的独立任务，以及主管反馈 |",
+          "new": "| 一线员工占比高 | 任务卡、工具实操、复核、AI-off和主管反馈 |",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "| 一线员工占比高 | 任务卡、工具实操、复核、AI-off和主管反馈 |",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/培训定位、课程范围与分层裁剪.md"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/培训与专业详解/价值、实验、成本与项目组合.md",
+      "before_sha256": "fe7972d71e88663a486a1c06a7145b38eae6611c6fbebd8b96316be217491067",
+      "after_sha256": "1e576bf61197392e8ff5ed9da0d8c65ff3caca39dbd0eae36d024440f311c336",
+      "before_lines": 1116,
+      "after_lines": 1116,
+      "archive_path": "evaluation/normative-restoration-20260929/before.json",
+      "archive_key": "knowledge-source/current/培训与专业详解/价值、实验、成本与项目组合.md",
+      "edits": [
+        {
+          "old": "对照原流程；若测脱离AI的能力再设AI-off任务",
+          "new": "对照原流程和AI-off任务",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "对照原流程和AI-off任务",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/价值、实验、成本与项目组合.md"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/培训与专业详解/流程全景、分类坐标与组合判断.md",
+      "before_sha256": "ab795cd8f3bea22c7dfce7cbcfe9ecfb2a786d9372b0915c4808f8d9b782fb32",
+      "after_sha256": "4d6787cf64cbba9f227647162872aa42adeac67e1a2fafb0ca9b252af7e91f73",
+      "before_lines": 725,
+      "after_lines": 727,
+      "archive_path": "evaluation/normative-restoration-20260929/before.json",
+      "archive_key": "knowledge-source/current/培训与专业详解/流程全景、分类坐标与组合判断.md",
+      "edits": [
+        {
+          "old": "E --> F[按所购范围验收或进入约定30/60/90天迁移支持]",
+          "new": "E --> F[真实任务与30/60/90天]",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": "E --> F[真实任务与30/60/90天]",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/流程全景、分类坐标与组合判断.md"
+        },
+        {
+          "old": "### 统一结构图\n",
+          "new": "### 统一结构图\n\n下图描述完整培训与岗位迁移的方法，设计方案时即可安排30/60/90天工作及其条件，实施前落实服务范围与双方责任。独立短课另定目标，不以完成局部课程宣称完成整条链路。\n",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": null,
+          "original_path": null
+        },
+        {
+          "old": "迁：在已约定岗位迁移时明确一周内真实任务、经理验收和复用资产；独立课说明自助应用边界",
+          "new": "迁：明确一周内真实任务、经理验收和复用资产",
+          "occurrences": 1,
+          "reason": "与上方完整迁移方法一致，恢复设计环节而非以事先约定为前提；独立短课边界由该节范围说明保留。",
+          "original_norm": "迁：明确一周内真实任务、经理验收和复用资产",
+          "original_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/培训与专业详解/流程全景、分类坐标与组合判断.md"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md",
+      "before_sha256": "a2fcb17c861196b1cb4b3a3bd0ca7e6474d77d7bfd9914837374910715ae4c71",
+      "after_sha256": "60109d55a1ed82be1cc57d2d78162eb23c8c2d26bcf4368a4bd17e19c2f72bdf",
+      "before_lines": 310,
+      "after_lines": 310,
+      "archive_path": "evaluation/normative-restoration-20260929/before.json",
+      "archive_key": "knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md",
+      "edits": [
+        {
+          "old": "以下时点用于已约定迁移支持的完整项目，不自动变成独立短课的售后责任；其他范围按真实工作机会和约定安排。",
+          "new": "以下时点用于设计和交付包含岗位迁移支持的完整项目，方案阶段即可安排经理动作并确认可用时间；它们不自动变成独立短课的售后责任。采用本完整方法时落实相应动作，实施范围另行明确。",
+          "occurrences": 1,
+          "reason": "恢复原文要求，另列方法范围，不以事先购买或约定为使用方法的前提。",
+          "original_norm": null,
+          "original_path": null
+        }
+      ]
+    }
+  ],
+  "scan": {
+    "prior_edit_records_scanned": 2386,
+    "current_candidate_groups": 64,
+    "corrected_groups": [
+      3,
+      4,
+      12,
+      13,
+      16,
+      17,
+      18,
+      27,
+      42,
+      43,
+      50,
+      51,
+      55,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "kept_groups": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      15,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      52,
+      53,
+      54,
+      56,
+      63
+    ],
+    "kept_reasons": "Other candidates preserve the binding condition while adding definitions/evidence, remove editorial history, or retain unresolved source distinctions. Formal industry classification still requires human resolution; high-risk action controls remain mandatory. No source-history wrapper or obsolete product assertion restored."
+  },
+  "checks": {
+    "exact_replay": true,
+    "original_norms_located": true,
+    "headings_unchanged": true,
+    "image_references_unchanged": true
+  },
+  "limitations": [
+    "Owner correction and self-review, not independent Review.",
+    "Source and current copies remain separate; source method requirements do not by themselves authorize customer actions.",
+    "Synthetic consumption tests to follow; no claim of user adoption or full retrieval accuracy."
+  ],
+  "owner_self_review": {
+    "unique_replacement_pairs_reviewed": 49,
+    "finding": "Source requirements restored; complete-method scope kept separate. Added evidence details, independent short-course goals, non-automatic customer execution and differing ability measures preserved. No new commercial rule selected.",
+    "preflight_failure": "Initial in-memory preparation stopped because a diagram had a later wording revision. No content or snapshot had been written. Current diagram and source were read before using its actual replacement text.",
+    "independent_review": false
+  },
+  "native_evidence": "evaluation/runtime/normative-restoration-20260929/state.json",
+  "consumption_checks": "evaluation/normative-restoration-20260929/checks.json"
+}

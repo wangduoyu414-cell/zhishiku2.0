@@ -1,0 +1,283 @@
+{
+  "pass": true,
+  "command": "python3 .runtime/check_cooperation_final.py",
+  "reviewed": 87,
+  "pending": 159,
+  "only_six_review_rows_changed": [
+    "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+    "knowledge-source/current/框架正文/公共活动设计与完整执行工具.md",
+    "knowledge-source/current/框架正文/合作定位与组织关系经营.md",
+    "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+    "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+    "knowledge-source/current/框架正文/服务验证、生产边界与例外.md"
+  ],
+  "current_native": 48,
+  "historical_documents": 3,
+  "current_manifest": "evaluation/corpora/native-48-20260929-retention-fix/manifest.json",
+  "manifest_sha256": "ce21b6d563065ddf6731bc194447388789df7f033dfb3599a9036cf1b2743b42",
+  "skills_unchanged": 22,
+  "runs": 21,
+  "old20_runs_unchanged": true,
+  "raw_input_files": 276,
+  "source_pngs": 9,
+  "image_references": 14,
+  "verified_local_doc_links": 49,
+  "links": [
+    {
+      "source": "analysis/content-batch-09.md",
+      "target": "../evaluation/cooperation-delivery-20260929/inputs.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/content-batch-09.md",
+      "target": "../evaluation/cooperation-delivery-20260929/candidate.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/content-batch-09.md",
+      "target": "../evaluation/cooperation-delivery-20260929/owner-edits-two.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/content-batch-09.md",
+      "target": "../evaluation/cooperation-delivery-20260929/owner-edits-remaining.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/content-batch-09.md",
+      "target": "../evaluation/cooperation-delivery-20260929/owner-edits-followup.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/content-batch-09.md",
+      "target": "../evaluation/cooperation-delivery-20260929/content-checks-candidate-v1.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/content-batch-09.md",
+      "target": "../evaluation/cooperation-delivery-20260929/content-checks-retention-v2.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/content-batch-09.md",
+      "target": "../evaluation/cooperation-delivery-20260929/review-evidence.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora合作与交付框架审校验收_20260929.md",
+      "target": "content-batch-09.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora合作与交付框架审校验收_20260929.md",
+      "target": "../evaluation/corpora/native-48-20260929-retention-fix/manifest.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora合作与交付框架审校验收_20260929.md",
+      "target": "../evaluation/runtime/cooperation-delivery-retention-20260929/ready-and-preservation.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora合作与交付框架审校验收_20260929.md",
+      "target": "../evaluation/runtime/cooperation-delivery-retention-20260929/native-followup-checks.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora合作与交付框架审校验收_20260929.md",
+      "target": "../evaluation/corpora/native-48-20260929/manifest.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora合作与交付框架审校验收_20260929.md",
+      "target": "../evaluation/runtime/cooperation-delivery-20260929/native-checks.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora合作与交付框架审校验收_20260929.md",
+      "target": "../evaluation/runtime/cooperation-delivery-20260929/mcp-Q2-hybrid-followup.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora合作与交付框架审校验收_20260929.md",
+      "target": "../evaluation/cooperation-delivery-20260929/behavior-service/活动方案.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora合作与交付框架审校验收_20260929.md",
+      "target": "../evaluation/cooperation-delivery-20260929/behavior-service/双方动作卡与短话术.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora合作与交付框架审校验收_20260929.md",
+      "target": "../evaluation/cooperation-delivery-20260929/owner-business-grade.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora合作与交付框架审校验收_20260929.md",
+      "target": "../evaluation/cooperation-delivery-20260929/behavior-service/使用记录.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora合作与交付框架审校验收_20260929.md",
+      "target": "../evaluation/runtime/cooperation-delivery-retention-20260929/business-context-preservation.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora合作与交付框架审校验收_20260929.md",
+      "target": "WeKnora设计目标对齐与内容更新_20260929.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora合作与交付框架审校验收_20260929.md",
+      "target": "../evaluation/cooperation-delivery-20260929/check-attempts.json",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora日常使用说明.md",
+      "target": "WeKnora合作与交付框架审校验收_20260929.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora日常使用说明.md",
+      "target": "WeKnora服务业务链审校与原生验收_20260929.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora日常使用说明.md",
+      "target": "WeKnora设计目标对齐与内容更新_20260929.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora日常使用说明.md",
+      "target": "WeKnora增量与日常使用验收_20260929.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora日常使用说明.md",
+      "target": "../tools/weknora-lite-patches/README.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora本机运行准备.md",
+      "target": "WeKnora合作与交付框架审校验收_20260929.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora本机运行准备.md",
+      "target": "WeKnora设计目标对齐与内容更新_20260929.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora本机运行准备.md",
+      "target": "../tools/weknora-lite-patches/README.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora本机运行准备.md",
+      "target": "WeKnora增量与日常使用验收_20260929.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora本机运行准备.md",
+      "target": "WeKnora原生检索首轮实测_20260922.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora本机运行准备.md",
+      "target": "ollama-local-preparation.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora下一步完整执行计划与目标校验_20260922.md",
+      "target": "/Users/code/zhishiku2.0/analysis/WeKnora知识重建与检索协作_交叉评估共识_20260922.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora下一步完整执行计划与目标校验_20260922.md",
+      "target": "实施进度.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora下一步完整执行计划与目标校验_20260922.md",
+      "target": "WeKnora合作与交付框架审校验收_20260929.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora下一步完整执行计划与目标校验_20260922.md",
+      "target": "/Users/zj/Downloads/企业AI知识_累计77张场景与框架_独立正文_20260921/",
+      "kind": "directory"
+    },
+    {
+      "source": "analysis/WeKnora下一步完整执行计划与目标校验_20260922.md",
+      "target": "/Users/zj/Downloads/剩余109张场景卡_完整正文与本轮校验/",
+      "kind": "directory"
+    },
+    {
+      "source": "analysis/WeKnora下一步完整执行计划与目标校验_20260922.md",
+      "target": "/Users/zj/Downloads/企业AI知识_累计77张场景与框架_独立正文_20260921/编校记录/校验与范围说明.md:89",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora下一步完整执行计划与目标校验_20260922.md",
+      "target": "/Users/zj/Downloads/剩余109张场景卡_完整正文与本轮校验/01_编校与检查说明.md:25",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora下一步完整执行计划与目标校验_20260922.md",
+      "target": "/Users/code/zhishiku2.0/WeKnora/internal/mcpserver/tools_retrieve.go:31",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora下一步完整执行计划与目标校验_20260922.md",
+      "target": "/Users/code/zhishiku2.0/WeKnora/internal/agent/tools/read_document.go:295",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora下一步完整执行计划与目标校验_20260922.md",
+      "target": "/Users/code/zhishiku2.0/WeKnora/internal/agent/tools/read_document.go:401",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora下一步完整执行计划与目标校验_20260922.md",
+      "target": "/Users/code/zhishiku2.0/WeKnora/internal/application/repository/knowledge.go:1112",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/WeKnora下一步完整执行计划与目标校验_20260922.md",
+      "target": "/Users/code/zhishiku2.0/WeKnora/internal/mcpserver/scope.go:15",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/实施进度.md",
+      "target": "content-batch-09.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/实施进度.md",
+      "target": "WeKnora合作与交付框架审校验收_20260929.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/实施进度.md",
+      "target": "WeKnora日常使用说明.md",
+      "kind": "file"
+    },
+    {
+      "source": "analysis/实施进度.md",
+      "target": "WeKnora设计目标对齐与内容更新_20260929.md",
+      "kind": "file"
+    }
+  ],
+  "upstream_clean_commit": "33c0333ec9474a6d090bab346e1d631a842bafaf",
+  "preexisting_deletions": 153,
+  "pid": 68155,
+  "listener": "COMMAND     PID USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME\nWeKnora-l 68155   zj    8u  IPv4 0x81bc8c81e4723de1      0t0  TCP 127.0.0.1:18080 (LISTEN)\n",
+  "http": {
+    "/health": 200,
+    "/": 200
+  },
+  "binary_sha256": "85a9dcdf83ba014a5370a07a2f161f80060478a4a92e99b0f0dd53fafa4d366e",
+  "business_artifacts_unchanged": true,
+  "limitations": "Current runtime/artifacts only; no full semantic completeness, tag uplift, sustained uptime or real-customer outcome claim."
+}

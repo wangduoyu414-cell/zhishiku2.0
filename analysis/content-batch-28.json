@@ -1,0 +1,526 @@
+{
+  "batch": 28,
+  "status": "CONTENT_REVIEWED_REGISTER_UPDATED",
+  "scope": "Six pricing, customer-journey, product mix, project portfolio, market validation and make-buy-partner articles.",
+  "files": [
+    {
+      "path": "knowledge-source/current/场景正文/定价、收费方式与服务经济性重评.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/定价、收费方式与服务经济性重评.md",
+      "before_sha256": "0a724881997d53bc7c507e462743c957286a8504d920aab900eb5c8457205d5e",
+      "before_lines": 207,
+      "edits": [
+        {
+          "old": "# 定价、收费方式与服务经济性重评\n",
+          "new": "# 定价、收费方式与服务经济性重评\n\n常见任务或说法：调用便宜但人工复核很贵；内部时薪不等于现金支出；一次服务是否该收月费；免费合作投入与可核回报。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "### 原指引：免费和轻收费投入策略",
+          "new": "### 免费和轻收费的范围与回报",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "短期改善看当前服务经济性和接收，C看可复用准备是否真降后续负担，W看支付意愿、例外尾部与持续需求。",
+          "new": "短期改善看当前服务经济性和接收，长期积累看可复用准备是否真降后续负担；支付意愿、例外尾部与持续需求仍需核验。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 价格、范围与成本口径要一起变化\n\n内部人力估值用于比较资源负担，应保留工时、单价及是否另含现金费用的口径。同一份人力已计入项目工资或伙伴费用时，不能再当新增现金重复扣除；也不能因为不是新增付款就把真实容量与机会成本视为零。\n\n本篇每单1,000元的合成例，五小时准备复核和两小时支持分别计入，标准准备只有经验证确实少两小时且质量、支持及其他条件成立，才形成该口径300元改善。贡献转正不证明所有经营成本已覆盖，也不能为不需要持续服务的客户制造订阅义务。该算例不直接产生价格批准。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "0fa2b4f25e54c8baaab157b10304785ce347287ae4dc2295168330ff2def5bdf",
+      "after_lines": 215,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/客户旅程摩擦与新增机会辨认.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/客户旅程摩擦与新增机会辨认.md",
+      "before_sha256": "eba6e73543025da3c097aefd3f7d958b8fd84917b1b81c27129ad71a1adf7bf0",
+      "before_lines": 193,
+      "edits": [
+        {
+          "old": "# 客户旅程摩擦与新增机会辨认\n",
+          "new": "# 客户旅程摩擦与新增机会辨认\n\n常见任务或说法：订单变多退货也变多；沉默和线下客户遗漏；表单提交没人接；已有服务很好但客户需要一次解释。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "本轮借鉴的完整用户问题与跨渠道研究见本轮一手资料核对E3；它是外部设计方法参考，不是中国企业应自动采用的公共服务制度。",
+          "new": "完整用户任务与跨渠道研究可帮助发现遗漏，但借鉴设计方法不等于中国企业应自动采用其他地区的公共服务制度；具体权利、责任与专业要求仍按实际适用条件处理。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "**正向机会对照（本轮合成补充）。**",
+          "new": "**合成对照：顺畅服务中的新需要。**",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "短期改善看完成工作和减少摩擦，C看真实客户语言、渠道与产品学习，W看新增需求、因果和长期支持。",
+          "new": "短期改善看完成工作和减少摩擦，长期积累看真实客户语言、渠道与产品学习；新增需求、因果和长期支持仍需观察。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 同一旅程先对齐对象与观察窗口\n\n访问、咨询、订单、付款、退货、最终可用结果是不同事件，先核能否按获准标识对应。重复访问不等于不同客户，多个渠道接触也不当然是新增需求；退款与投诉常晚于下单，应说明观察是否成熟。\n\n本篇两组均100次访问，扣除同类退货后都是9单，这只支持在给定窗口与该类退货范围内的比较。仍需检查未到退货期、其他原因退货及支持成本；不能把九单直接命名为最终满意客户，也不把线下协助需求看成低价值。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "bcf1b2f541032107ff2c9b50df9e8f3ac659bc8f0556cfe1db0b14572c58e1be",
+      "after_lines": 201,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/客户购买任务与产品服务组合重构.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/客户购买任务与产品服务组合重构.md",
+      "before_sha256": "c52e0da8e6ced8885d571609e553a114cc6a0aaaecfe2d5f8e2e3e04ebc427d9",
+      "before_lines": 419,
+      "edits": [
+        {
+          "old": "# 客户购买任务与产品服务组合重构\n",
+          "new": "# 客户购买任务与产品服务组合重构\n\n常见任务或说法：客户自己写初稿后只买复核；新套餐收入是不是新增；培训是否重复计费；三四模块到底是什么。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "这些是本轮具体化的选项",
+          "new": "这些是供比较的设计选项",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "> 新版阅读提示：原定义、类型、S/C/W、指标、人工边界与来源继续保留。新增问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "new": "> 使用范围：问法和分支用于内部分析；初访不要求备齐验证材料，不按场景名认定客户事实、不按固定问题数量判断完整性。",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "适用说明：原文按主要验收对象划分交付模块。",
+          "new": "适用说明：按主要验收对象划分交付模块。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "、四组合",
+          "new": "、“垂直业务流程AI深度定制”组合",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "和四对同一核心流程",
+          "new": "和“垂直业务流程AI深度定制”对同一核心流程",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "、四默认包含",
+          "new": "、“垂直业务流程AI深度定制”默认包含",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "、三、四",
+          "new": "、“现有体系AI工作流改造”、“垂直业务流程AI深度定制”",
+          "occurrences": 3,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "或四",
+          "new": "或“垂直业务流程AI深度定制”",
+          "occurrences": 2,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "适用说明：企业业务流程改造原指引和企业AI案例方案展示与长期服务表达方法论各自的成熟度体系完整保留，不按编号互相换算。它们共同要求区分“验证到了什么”与“现在能承诺什么”；实际能力值属于工作记录，不存入通用方法。",
+          "new": "适用说明：咨询与岗位采用、工作流与系统，以及下列综合证据视角的成熟度划分用途不同，不按编号互相换算。共同要求区分“验证到了什么”与“现在能承诺什么”；实际能力值属于工作记录，不存入通用方法。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "本节由模块目录的 `call_instruction` 派生，不单独编辑；必要边界随正文一起读取。",
+          "new": "必要边界随正文一起读取。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "不把原稿待登记表填成已具备",
+          "new": "不把空白或待登记表填成已具备",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "短期改善看当期完成与合理贡献，C看可复用能力和客户学习，W看购买、更新、专业承担及需求变动。",
+          "new": "短期改善看当期完成与合理贡献，长期积累看可复用能力和客户学习；购买、更新、专业承担及需求变动仍需观察。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 把原购买、迁移与新需求放在同一比较里\n\n先用同一批客户、期间和服务范围列原购买与新组合；原本会继续购买、原本会流失和真正新增三类不能混在一起。留存与新收入可以分别分析，但同一客户同一结果不能被完整计两遍。\n\n本篇十单中的六单改买复核时，初始成本400元得到单笔500元贡献；实测成本变700元后只余200元。需更新组合测算与输入要求，再核接受、报价和责任；重新命名套餐不会恢复原贡献，也不因收入减少就自动否定能挽留真实需求的组合。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        },
+        {
+          "old": "三四模块到底是什么",
+          "new": "岗位培训与上线培训如何区分",
+          "occurrences": 1,
+          "reason": "Use an actual customer task rather than an editorial-numbering defect as the retrieval alias.",
+          "kind": "navigation"
+        }
+      ],
+      "after_sha256": "dbce6a8ce92a6e81930d85234b25c84426dc7104f32f3600288854a23277bcdd",
+      "after_lines": 427,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/投资与改进项目组合取舍.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/投资与改进项目组合取舍.md",
+      "before_sha256": "9cdfa82faffa6feac7a71bb06f6983ed6ad70931f27f0231e08cf894d9fdbe21",
+      "before_lines": 201,
+      "edits": [
+        {
+          "old": "# 投资与改进项目组合取舍\n",
+          "new": "# 投资与改进项目组合取舍\n\n常见任务或说法：钱够但共享专家不够；项目许可费漏算；一个故障点影响全部项目；同一节省算了三次。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "共用组件建设成本记清分摊口径，不在每个项目忽略或重复扣除。",
+          "new": "共用组件建设成本记清分摊口径，不在每个项目忽略或重复扣除。已发生、不可回收的建设支出与下一笔投入分开；停止一个使用项目不意味着共享支出全部消失，也不应由剩余项目再次计为新增建设。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 组合可行还要检查时序和替代安排\n\n同一期合计未超预算与专家工时，只是已列资源的必要条件。再核付款先后、任务依赖、现场窗口及共享人员能否在需要时到位；多个项目共用同一前置许可时，要按实际收费和使用范围核一次或多次，不能凭名称猜分摊。\n\n本篇C增加两万元许可费后，B加C用满十万元上限，并未获得应对其他未知支出的余量。许可未获准时只作条件方案，不能先开工；放弃C也不抹去已经发生或不可取消的其他责任。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "2dd8f5a15647f37138289ecd01dd00e13d80298286b2f0904ea4cf4b17db57b9",
+      "after_lines": 209,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/新市场与新服务的小范围验证.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/新市场与新服务的小范围验证.md",
+      "before_sha256": "8d7fb15d766dae27b164c20c690fd27fb97610b61c306b8299f3861b28aa910f",
+      "before_lines": 134,
+      "edits": [
+        {
+          "old": "# 新市场与新服务的小范围验证\n",
+          "new": "# 新市场与新服务的小范围验证\n\n常见任务或说法：八家五家感兴趣是不是成交率；愿付一千等于付款了吗；一次复核是否证明订阅需求；小试范围越来越大。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "三类资产不要求固定预算比例",
+          "new": "价值捕获类、基础能力类和战略转型类三类资产，分别关注可验证的近期经营改善、能被使用的共享能力和新服务或经营边界，不要求固定预算比例",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "更新为一次服务的有限支付证据，不称订阅需求成立。",
+          "new": "更新为一次服务的有限付费意愿证据；愿支付尚不等于已签约、已付款或已接受结果，不称订阅需求成立。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "短期价值是当前有用结果与可接受小投入，C是可复用方法和需求理解，W是规模需求、价格、交付和持续性。",
+          "new": "短期价值是当前有用结果与可接受小投入，长期积累是可复用方法和需求理解；规模需求、价格、交付和持续性仍需核验。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 每个验证结论只推进已有证据支持的一步\n\n访谈兴趣、同意提供限定材料、接收样例、确认购买、付款、使用及复购分别留依据。人数不自动构成同一漏斗：应先确认这些对象是否包含、观察是否结束、材料和购买范围是否相同；来源未明确时不计算逐层转化率。\n\n本篇八家中的五家表达兴趣，可以说明样本内兴趣比例，不能称市场成交率。一家愿付1,000元仅支持一次复核的付费意愿；后续若实际付费，再核所购买范围和接受情况，不把一次确认升级成每月续费。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "64001ab85562e350449c02a5beddc4cd588470e21655c721f2326508a3bd0526",
+      "after_lines": 142,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/自建、采购、合作与原方式的选择.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/自建、采购、合作与原方式的选择.md",
+      "before_sha256": "0ad286e951018fea481f3b500ccc1f4daee1e0458af5ff8bcbd78cbb9f8fa79c",
+      "before_lines": 204,
+      "edits": [
+        {
+          "old": "# 自建、采购、合作与原方式的选择\n",
+          "new": "# 自建、采购、合作与原方式的选择\n\n常见任务或说法：有开源项目是否就能交付；便宜报价漏了到场费用；不能换原系统如何辅助；本地部署谁维护。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "短期改善看当前任务净改善，C看可复用配置和内部能力，W看未确认集成、更新和退出。",
+          "new": "短期改善看当前任务净改善，长期积累看可复用配置和内部能力；未确认集成、更新和退出仍需核验。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "\n### Shadow AI治理与替代路径\n",
+          "new": "\n### Shadow AI治理与替代路径\n\nShadow AI在此指员工未经组织认可而使用个人账号或外部AI处理工作资料的情况；先核实际用途、资料范围与既有授权，不能从一个工具名称推断已经发生泄露或认定具体人员违规。\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 验证接管与离开时是否仍能完成工作\n\n选择路线时，用获准的代表材料检查输入、输出、必要配置和导出能否被接收者使用；有文件下载按钮不证明关系、附件、版本和权限信息都能迁出。明确许可、接口、人员与支持范围，不能用源码可见代替这些证据。\n\n本篇新增每月两次到场后，原年度计算仍可作为已列项目的基线，但不是完整成本结论。分别核到场费用、时间、接合及替代人，先看是否已有费用包含，避免漏计或重复；若原系统必须保留，比较满足这一条件的组合，不把用户目标改成迁移平台。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "60d91fa6c2a8000076f59a15c638b40dc27b9fdad0c145eb5dddc1be73b34a8c",
+      "after_lines": 214,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    }
+  ],
+  "limitations": "Owner self-review, not independent Review. Original archives, pending A/B/C choices, customer records and external accounts untouched.",
+  "owner_self_review": {
+    "full_originals_read": 6,
+    "final_substantive_diffs_read": 6,
+    "post_edit_corrections": 1,
+    "notes": [
+      "All originals read, including recovered lines 249–392 of product mix after aggregated display truncation. All final differences read; corrected one alias to remove editorial numbering language.",
+      "Original free-investment thresholds and six customization conditions retained; no business policy adjudication.",
+      "Resolved bare module numbers from their explicit names in the same document, preserved all table rows and scope boundaries.",
+      "Changed willingness-to-pay wording to intention, preserving case facts; numeric examples checked separately."
+    ]
+  },
+  "execution_notes": [
+    {
+      "phase": "edit-precondition",
+      "result": "FAIL before writes",
+      "reason": "Unanchored ### heading also matched within ####; expected one occurrence, got two.",
+      "recovery": "Verified all six current hashes still equal original and journal absent; anchored heading at newline, then single informed rerun passed."
+    }
+  ],
+  "checks": {
+    "command": "python3 .runtime/check_content_batch28.py",
+    "result": "PASS",
+    "documents": [
+      {
+        "path": "knowledge-source/current/场景正文/定价、收费方式与服务经济性重评.md",
+        "sha256": "0fa2b4f25e54c8baaab157b10304785ce347287ae4dc2295168330ff2def5bdf",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 10,
+        "edit_records": 4
+      },
+      {
+        "path": "knowledge-source/current/场景正文/客户旅程摩擦与新增机会辨认.md",
+        "sha256": "bcf1b2f541032107ff2c9b50df9e8f3ac659bc8f0556cfe1db0b14572c58e1be",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 3,
+        "edit_records": 5
+      },
+      {
+        "path": "knowledge-source/current/场景正文/客户购买任务与产品服务组合重构.md",
+        "sha256": "dbce6a8ce92a6e81930d85234b25c84426dc7104f32f3600288854a23277bcdd",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 15,
+        "edit_records": 15
+      },
+      {
+        "path": "knowledge-source/current/场景正文/投资与改进项目组合取舍.md",
+        "sha256": "2dd8f5a15647f37138289ecd01dd00e13d80298286b2f0904ea4cf4b17db57b9",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 5,
+        "edit_records": 3
+      },
+      {
+        "path": "knowledge-source/current/场景正文/新市场与新服务的小范围验证.md",
+        "sha256": "64001ab85562e350449c02a5beddc4cd588470e21655c721f2326508a3bd0526",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 4,
+        "edit_records": 5
+      },
+      {
+        "path": "knowledge-source/current/场景正文/自建、采购、合作与原方式的选择.md",
+        "sha256": "60d91fa6c2a8000076f59a15c638b40dc27b9fdad0c145eb5dddc1be73b34a8c",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 3,
+        "edit_records": 4
+      }
+    ],
+    "calculations": {
+      "准备复核内部估值": {
+        "computed": 750,
+        "stated_in_text": 750
+      },
+      "支持内部估值": {
+        "computed": 300,
+        "stated_in_text": 300
+      },
+      "改善前该口径贡献": {
+        "computed": -100,
+        "stated_in_text": -100
+      },
+      "改善后准备复核估值": {
+        "computed": 450,
+        "stated_in_text": 450
+      },
+      "改善后该口径贡献": {
+        "computed": 200,
+        "stated_in_text": 200
+      },
+      "同口径贡献变化": {
+        "computed": 300,
+        "stated_in_text": 300
+      },
+      "原窗口扣该类退货后订单": {
+        "computed": 9,
+        "stated_in_text": 9
+      },
+      "新窗口扣该类退货后订单": {
+        "computed": 9,
+        "stated_in_text": 9
+      },
+      "新增同类退货": {
+        "computed": 4,
+        "stated_in_text": 4
+      },
+      "原每单贡献": {
+        "computed": 800,
+        "stated_in_text": 800
+      },
+      "原组合贡献": {
+        "computed": 8000,
+        "stated_in_text": 8000
+      },
+      "新复核每单贡献": {
+        "computed": 500,
+        "stated_in_text": 500
+      },
+      "初始迁移组合贡献": {
+        "computed": 6200,
+        "stated_in_text": 6200
+      },
+      "同一基线下贡献减少": {
+        "computed": 1800,
+        "stated_in_text": 1800
+      },
+      "实测复核负担后贡献": {
+        "computed": 200,
+        "stated_in_text": 200
+      },
+      "修订组合贡献": {
+        "computed": 4400,
+        "stated_in_text": 4400
+      },
+      "AB费用": {
+        "computed": 11,
+        "stated_in_text": 11
+      },
+      "AB工时": {
+        "computed": 24,
+        "stated_in_text": 24
+      },
+      "AC费用": {
+        "computed": 9,
+        "stated_in_text": 9
+      },
+      "AC工时": {
+        "computed": 18,
+        "stated_in_text": 18
+      },
+      "BC费用": {
+        "computed": 8,
+        "stated_in_text": 8
+      },
+      "BC工时": {
+        "computed": 18,
+        "stated_in_text": 18
+      },
+      "许可新增后AC费用": {
+        "computed": 11,
+        "stated_in_text": 11
+      },
+      "许可新增后BC费用": {
+        "computed": 10,
+        "stated_in_text": 10
+      },
+      "仅样本内兴趣比例": {
+        "computed": 62.5,
+        "stated_in_text": 62.5
+      },
+      "原方式已列年度成本": {
+        "computed": 34000,
+        "stated_in_text": 34000
+      },
+      "成熟配置已列年度成本": {
+        "computed": 39600,
+        "stated_in_text": 39600
+      },
+      "自建已列年度成本": {
+        "computed": 68000,
+        "stated_in_text": 68000
+      }
+    },
+    "limitations": "Source preservation, structure, Owner semantic self-review; not independent Review, actual customer results or retrieval-quality evidence."
+  }
+}

@@ -1,0 +1,1241 @@
+{
+  "files": [
+    {
+      "path": "00_阅读说明.md",
+      "bytes": 2733,
+      "sha256": "4008647a4d198921494746aece6e6f942671f1b4aa6f9feed1aa02506c84ece6"
+    },
+    {
+      "path": "55张场景卡_完整连续阅读.md",
+      "bytes": 1026351,
+      "sha256": "6483eb8fb68b1063c11bb40a4bfc0103d656ebea24762872884e20ece522f31d"
+    },
+    {
+      "path": "图示/图示1.png",
+      "bytes": 130220,
+      "sha256": "2a8097eee66c818102de141b307bdd4e92076f254d998f0f8c6c00dd49aa8c22"
+    },
+    {
+      "path": "图示/图示2.png",
+      "bytes": 119803,
+      "sha256": "eeb87dee1e4914afd859a3a8f003aa32983033efb9d7c614b9f284f0b5666f67"
+    },
+    {
+      "path": "图示/图示3.png",
+      "bytes": 164537,
+      "sha256": "b6639d267b437f10490bac4caacbddab1309455759dd306c9e318883c8ad745e"
+    },
+    {
+      "path": "图示/图示4.png",
+      "bytes": 126502,
+      "sha256": "455a8ca9cc094e7a67cddc0cc2430f0a0d55c81fa094fe8e5eef5596634aaace"
+    },
+    {
+      "path": "图示/图示5.png",
+      "bytes": 118738,
+      "sha256": "fb528953275aad33ad115c495f737dd6a7446b14152ea6c15c9b8de9c909c98f"
+    },
+    {
+      "path": "图示/图示6.png",
+      "bytes": 87381,
+      "sha256": "77f07d3be747c6b240d128a9d736f08693144b88d2507c7404d98836f0111282"
+    },
+    {
+      "path": "图示/图示7.png",
+      "bytes": 124323,
+      "sha256": "465e248857f9b835e101fc98f5906ef5c690cbcd90ce09ad840096862cca9989"
+    },
+    {
+      "path": "图示/图示8.png",
+      "bytes": 140694,
+      "sha256": "b8dec690d91b9f216561e55db8f69e7c08cdc8379f0323e4af572d24a8441a65"
+    },
+    {
+      "path": "图示/图示9.png",
+      "bytes": 117121,
+      "sha256": "db5a0905224e3bd81e0e47b57e6945075ba14a0bc0e95be2f0eb011fadbdecfd"
+    },
+    {
+      "path": "场景正文/AI辅助环节接入原业务与上线交接.md",
+      "bytes": 18325,
+      "sha256": "e2bcba07959b4ed9734d6e68598fccccff797243ffc752f0c472c550a18279ed"
+    },
+    {
+      "path": "场景正文/业务文档与多受众材料起草.md",
+      "bytes": 20938,
+      "sha256": "634def8954bb7f11c248f595ebdf0b583f5abe5df6924cc7cdb4d27381027482"
+    },
+    {
+      "path": "场景正文/业务连续性、共同依赖与应急接续设计.md",
+      "bytes": 12145,
+      "sha256": "ee2fb9d188ee237ebba669300d126c545856c2c10f0e4750433dc4c4f7905bf4"
+    },
+    {
+      "path": "场景正文/业务重组、保留与退出方案比较.md",
+      "bytes": 12092,
+      "sha256": "1a3eaead4737b62847d00020b3d21c04837c566a5a1ab65ecb5259a4a7280983"
+    },
+    {
+      "path": "场景正文/交易分类、凭证与会计处理准备.md",
+      "bytes": 10919,
+      "sha256": "82588e3ac9c9418ae487068447721d020c5c3b9edb6b616511492bc2333bcc6f"
+    },
+    {
+      "path": "场景正文/伙伴能力核实与联合交付安排.md",
+      "bytes": 15440,
+      "sha256": "befba10a8416f392257f3d9e2bd03b5daaddc303b1902224b2430aaa2bef36b3"
+    },
+    {
+      "path": "场景正文/会议决定、行动与落实跟进.md",
+      "bytes": 15961,
+      "sha256": "3469fabc9fa47b511f2b16eebabfa102d79d6563acaf03a25a8a261dec4bd58d"
+    },
+    {
+      "path": "场景正文/会议必要性、会前材料与候选排期.md",
+      "bytes": 8797,
+      "sha256": "042f59d0507cfd60e2367207b664c8ab18de3e73c1f637f60eb4c19f3d5b1ebf"
+    },
+    {
+      "path": "场景正文/公开分享、交流活动与企业后续衔接.md",
+      "bytes": 18733,
+      "sha256": "148a100e22e04a49b5c577bc9e1b6f4859be82a34a1bd9d55ce2374d31bf7e59"
+    },
+    {
+      "path": "场景正文/内部制度、业务知识问答与人工转接.md",
+      "bytes": 27383,
+      "sha256": "6853e4bdb0a9670404d249c5595756f07cc061906d7ed8c9be987fa8171eca3b"
+    },
+    {
+      "path": "场景正文/决策结果复盘与经营假设更新.md",
+      "bytes": 11849,
+      "sha256": "2b811c500f1527ac40531ed14a3cea33048b88aa8d238ab4b4db8fe982d60db3"
+    },
+    {
+      "path": "场景正文/受托资金资产、用途授权与受益人权益核对.md",
+      "bytes": 6579,
+      "sha256": "86eb3d45d8a0b6d4a4feab6d5284547cc27996a1c3ba9a3ab7e225a1561ae35e"
+    },
+    {
+      "path": "场景正文/周期工作报告与经营情况说明.md",
+      "bytes": 18438,
+      "sha256": "2bae660c69bb510a62957138a595bc43ac0e7ee031c8e1ff18d54875e9f5e137"
+    },
+    {
+      "path": "场景正文/多版本文档比对与改动影响检查.md",
+      "bytes": 10556,
+      "sha256": "f2bf2f147b419dd7ab72e444b2f85d9b2f9707bbb9052dcc85004ea2dd8f3d4d"
+    },
+    {
+      "path": "场景正文/定价、收费方式与服务经济性重评.md",
+      "bytes": 17560,
+      "sha256": "e3dad604bf7537dee459dba8bde1abd49f0cdde153ee0b03f37655d1d1836cc6"
+    },
+    {
+      "path": "场景正文/客户初次沟通与改造机会澄清.md",
+      "bytes": 27787,
+      "sha256": "3ff925eeb537de24ddcc1899b145b322b871b90d1b8e94b873d365464e52e2e4"
+    },
+    {
+      "path": "场景正文/客户支付异常、退款拒付与渠道结算核验.md",
+      "bytes": 8424,
+      "sha256": "7c4732788aeb1592e1f890e02959d0df218e9adf24f601ce7264050437fc23f2"
+    },
+    {
+      "path": "场景正文/客户方案、服务范围与报价准备.md",
+      "bytes": 59372,
+      "sha256": "e5d05c0ee909e4d730e3e40dd7d5548bb5d104c784be79bc38daa4d2a0f7f6f6"
+    },
+    {
+      "path": "场景正文/客户旅程摩擦与新增机会辨认.md",
+      "bytes": 14176,
+      "sha256": "16ee90f28fffa79a65bd109ffd7a3126379171bd3433e50715c30c1a29b64866"
+    },
+    {
+      "path": "场景正文/客户购买任务与产品服务组合重构.md",
+      "bytes": 33974,
+      "sha256": "d35684e45ffddc783d034dfd17da8fd1d66bd33a9c048c6e3f3a785e5cff51e1"
+    },
+    {
+      "path": "场景正文/工作日总览、收件箱优先级与待回复安排.md",
+      "bytes": 12355,
+      "sha256": "418338af10cf00b741fe90f55084b358eeec8154e2626903c9037d8a657c5d0f"
+    },
+    {
+      "path": "场景正文/工作簿公式、关联与受控修改验证.md",
+      "bytes": 9126,
+      "sha256": "59ad93a911479dc32b6e5df2770fd92fb38fcd65f12a8b796f96ce1212f9a29d"
+    },
+    {
+      "path": "场景正文/应收跟进、争议处理与到账确认.md",
+      "bytes": 32127,
+      "sha256": "dc3ecedcf3d40d1fe2646686883e50fc59ecccbc0e8c3ac769a61af062e7b2ea"
+    },
+    {
+      "path": "场景正文/战略假设、竞争变化与情景推演.md",
+      "bytes": 19144,
+      "sha256": "742aee9b774b14096915ef3042553963f34a935d78347dbf693c225ecb32c057"
+    },
+    {
+      "path": "场景正文/投资与改进项目组合取舍.md",
+      "bytes": 19805,
+      "sha256": "60b14d48aab337ba6f5cb4d856695aea681df923de749fe7b4504d47a46f72dc"
+    },
+    {
+      "path": "场景正文/持续顾问、有限维护与服务范围复审.md",
+      "bytes": 38589,
+      "sha256": "59e4e9d2bf9d9575788e87547ad1d2038936956d6f8fc59965a0b0d1b71d0c62"
+    },
+    {
+      "path": "场景正文/授权计费、版税分成与收益结算核对.md",
+      "bytes": 5648,
+      "sha256": "77e3d9a82fee02ba61da8972fc00b6d31be10193fac94b61c6a0775d7267aa2d"
+    },
+    {
+      "path": "场景正文/改进价值、总负担与收益归属核验.md",
+      "bytes": 19125,
+      "sha256": "86ac3ba2764db33fa26f4d1d52920cf7f4d58a29f5dbdb933a87a213d8435f89"
+    },
+    {
+      "path": "场景正文/文件盘点、命名整理与受控归档.md",
+      "bytes": 12570,
+      "sha256": "982bf7896c997782863f7691d4ecaf6e4b737d71b1a2e742bdf685aed3cde9bc"
+    },
+    {
+      "path": "场景正文/新市场与新服务的小范围验证.md",
+      "bytes": 10949,
+      "sha256": "9c282c81068dabd79127e4da11cc03a07cb5a78ddfe8fd29054ff9c704b8bf21"
+    },
+    {
+      "path": "场景正文/服务承诺前的能力、投入与排期核对.md",
+      "bytes": 26128,
+      "sha256": "2c68a9d98d515f4e9702f759ecaf9e51098548bfac346f47bf3b773b25066f96"
+    },
+    {
+      "path": "场景正文/服务终止、客户接管与剩余责任移交.md",
+      "bytes": 26279,
+      "sha256": "c5bf4209831d229a4dfe13fe557607115018c62a9981523bd9924d3c96a8d278"
+    },
+    {
+      "path": "场景正文/期间关账协调.md",
+      "bytes": 12146,
+      "sha256": "b2a6ade745e4f6a2f76d6b7bbf94ade28dcf61065728e256354c429e24706229"
+    },
+    {
+      "path": "场景正文/材料脱敏、对外共享与用途核验.md",
+      "bytes": 10295,
+      "sha256": "541b5ec73c126cb0a29c92ae630d95f0432cabacae0f6a94b80ab4466c63f4ef"
+    },
+    {
+      "path": "场景正文/现金流预测、收付款安排与资金限制辨认.md",
+      "bytes": 11185,
+      "sha256": "fffefd11b9aaddec214bf40a7c9f6b25912454ec2cf62dbc8578003d4530b629"
+    },
+    {
+      "path": "场景正文/目标、举措与跨部门依赖安排.md",
+      "bytes": 15257,
+      "sha256": "521fff7c082cf38645f57847b0530088dae80aa676a46b4be6436b933bad64a4"
+    },
+    {
+      "path": "场景正文/税务、审计与正式报告证据准备.md",
+      "bytes": 12005,
+      "sha256": "1d49a7180f3287766f13f84b372cc6fb79eb05072aa6af5f434dd7f0b5ca88ac"
+    },
+    {
+      "path": "场景正文/组织合作与会员共性需求服务设计.md",
+      "bytes": 49636,
+      "sha256": "728c7513de48d0d4eb3d9fa87e6c233f8ef7f7859ed9dfea030aac138212cbed"
+    },
+    {
+      "path": "场景正文/经营危机信号与现金保全安排.md",
+      "bytes": 11137,
+      "sha256": "096116ce5f5ba0a82d2a0d1e3df6e7969acf02afc300030aeeb2a8a450d915ef"
+    },
+    {
+      "path": "场景正文/经营变化信号与管理简报.md",
+      "bytes": 19960,
+      "sha256": "4dc25f0e4c2d2768d26e52ea107a98a3fb3f8489d2e243e80831a5299a7c8c24"
+    },
+    {
+      "path": "场景正文/经营异常辨认与改进行动选择.md",
+      "bytes": 12406,
+      "sha256": "a993912159a76c1a38fa2dd42c3609b0895716420cbbd3c8e16544c7ccfb35ff"
+    },
+    {
+      "path": "场景正文/经营方案比较与决策备忘.md",
+      "bytes": 23916,
+      "sha256": "f025d9ff310465359581dd5a910758d983576c0f09bf298c525079d4f2f34f77"
+    },
+    {
+      "path": "场景正文/自建、采购、合作与原方式的选择.md",
+      "bytes": 17648,
+      "sha256": "0ad286e951018fea481f3b500ccc1f4daee1e0458af5ff8bcbd78cbb9f8fa79c"
+    },
+    {
+      "path": "场景正文/融资需求、债务条件与筹资方案准备.md",
+      "bytes": 9141,
+      "sha256": "3b90cc24994570ee526268c408e1670c2fe3f791e8b88c2c30ad4cc841067763"
+    },
+    {
+      "path": "场景正文/行政事项受理、协作与结果交接.md",
+      "bytes": 31088,
+      "sha256": "f287e5817ec38c6e823abb02230d53359ec03f3f8028accad318b87641a6acbd"
+    },
+    {
+      "path": "场景正文/表格数据清洗、联接与业务分析.md",
+      "bytes": 16729,
+      "sha256": "20aa258bc37e9ec17b87e57a0f05e32a389009f37d9e7188842f66d585f7e6ed"
+    },
+    {
+      "path": "场景正文/计费事件、账单与开票材料核对.md",
+      "bytes": 11767,
+      "sha256": "b56bdb7360f70614bf4b9df0a646a74bcdc84a986cc063846f3285fc6ac90bde"
+    },
+    {
+      "path": "场景正文/记录核对与差异调查.md",
+      "bytes": 28925,
+      "sha256": "c28f7d1bc2de9be1c7cedf25cc188602d6e43f1bee9657a6d5670b0e50eff8da"
+    },
+    {
+      "path": "场景正文/费用报销、垫款与政策例外预审.md",
+      "bytes": 10815,
+      "sha256": "e26192d81300dcb6ea7ef6327a334915b62d7cf831443b01d1698d1c140f4581"
+    },
+    {
+      "path": "场景正文/跨岗位工作重分工与复核容量安排.md",
+      "bytes": 25284,
+      "sha256": "539c93aec344bd42d11c9f1527a831af53ebf9919e6557314de318dffe8b8d97"
+    },
+    {
+      "path": "场景正文/重复交付经验转为可复用服务产品.md",
+      "bytes": 26507,
+      "sha256": "1bb0359694a06cb720f6b745a48ea5c8741c0f94b541f93bc5582b51c495be14"
+    },
+    {
+      "path": "场景正文/重要邮件、消息回复与关键通知准备.md",
+      "bytes": 14238,
+      "sha256": "92fd32982a8520724e5f56e75a8b6c2924f49b512100ac2abfc3c232abe8b497"
+    },
+    {
+      "path": "场景正文/限定业务验证与是否继续的判断.md",
+      "bytes": 37407,
+      "sha256": "ec0d8032f73c659eff6f4bcb24ca7d572f9931a1fc594f6bea7c800769b9cf43"
+    },
+    {
+      "path": "场景正文/预收、储值与客户剩余权益核对.md",
+      "bytes": 6784,
+      "sha256": "1b85f315148eef4b1bb7e58d40d6ad91db4f1140dc5060942d3b61a1d28c2456"
+    },
+    {
+      "path": "场景正文/预算、项目成本与滚动预测准备.md",
+      "bytes": 8811,
+      "sha256": "a441e28afc8aec3ec4aca9a41816c54e1db0c0d69e91224173c11246aae828ae"
+    },
+    {
+      "path": "培训与专业详解/价值、实验、成本与项目组合.md",
+      "bytes": 64877,
+      "sha256": "f090b688fe8941b322bde6f4f9244b31661cdd203ac9d84013169c6ae658527f"
+    },
+    {
+      "path": "培训与专业详解/任务规格、上下文与修订方法.md",
+      "bytes": 118554,
+      "sha256": "b13156f4efd6b4d875d25747793f4e224416abab999360dd96368078c980b673"
+    },
+    {
+      "path": "培训与专业详解/培训产品、商业范围与联合交付.md",
+      "bytes": 17586,
+      "sha256": "592d8c15a0e20ebf5d9c8acbe5784fc74b60f63bcada577eeb40bc39d0f52834"
+    },
+    {
+      "path": "培训与专业详解/培训定位、课程范围与分层裁剪.md",
+      "bytes": 84416,
+      "sha256": "1fe6fc7ff0c11ab32cecaf1f26a91e6621cd5e95d2e13c17a263886e186f5e17"
+    },
+    {
+      "path": "培训与专业详解/岗位能力、评价、采用与组织学习.md",
+      "bytes": 61587,
+      "sha256": "9af976ae5c2980d126046921f02a2203683b175fc76f100322c939e400edb366"
+    },
+    {
+      "path": "培训与专业详解/工具组合与可重复工作方法.md",
+      "bytes": 37035,
+      "sha256": "ad999794b8be358ab951a57c5a50ba5d37145896e34588e4e719c384eaed92ed"
+    },
+    {
+      "path": "培训与专业详解/持续运行、事故、接管与退出.md",
+      "bytes": 15563,
+      "sha256": "7d12b048c1b86b6d0f36e343e55c14d94094a5c4ef743cf36271d38921437270"
+    },
+    {
+      "path": "培训与专业详解/教案、示范、练习与现场交付.md",
+      "bytes": 108129,
+      "sha256": "5917bfe0e96e9eb1695ab71438c1b6ffa282ac6703f30fd330cb91b910a4afb0"
+    },
+    {
+      "path": "培训与专业详解/文件成果、计算、核对与受控修改.md",
+      "bytes": 11889,
+      "sha256": "7b452e58b1eeece059fe2c0adb384c93c20e73cbc9df7e54e25796f8de17d9a1"
+    },
+    {
+      "path": "培训与专业详解/权限、风险、人工确认与动作控制.md",
+      "bytes": 29962,
+      "sha256": "a092c873e20ce92aa998d9dca2f3de5696566b14b47c08ce0ecbc3418284eb3f"
+    },
+    {
+      "path": "培训与专业详解/模型认知、概念与人机协作.md",
+      "bytes": 52123,
+      "sha256": "74db4f951c4fe69efcb64abcee6c549f96153d3fc0cb9c453ed1b4c9b971ee2d"
+    },
+    {
+      "path": "培训与专业详解/流程全景、分类坐标与组合判断.md",
+      "bytes": 51045,
+      "sha256": "16800958eac84bb22a8974408b52c32d5a0ea9061563b7461b5e57d950606a94"
+    },
+    {
+      "path": "培训与专业详解/行业、组织、产业链与课包适配.md",
+      "bytes": 333174,
+      "sha256": "86800f40d9d8020fd6d26b5dd95efb4baf1619fc14db36f2360fa79aa1131774"
+    },
+    {
+      "path": "培训与专业详解/证据阅读、研究表达与反例方法.md",
+      "bytes": 45003,
+      "sha256": "946ba8ebb81979a763dcfb7aa42dc825920eb06777f0139d03efae87b3660b0d"
+    },
+    {
+      "path": "培训与专业详解/资料、语义、版本与知识维护.md",
+      "bytes": 34419,
+      "sha256": "59de5abf8345e13a299b9a255f8a45839b90d10e45805722e6de1fc57e50ae08"
+    },
+    {
+      "path": "培训与专业详解/问题发现、路线比较与验证准入.md",
+      "bytes": 71125,
+      "sha256": "055a5d74870c9c2f5c3f792ec93e5da26234636e4e828ab1d90806c4ee55dd81"
+    },
+    {
+      "path": "框架与培训详解_完整连续阅读.md",
+      "bytes": 3940024,
+      "sha256": "09aca3d68c64283f96a3279945645761e9555ab72ddc2a543a865622cbb06b02"
+    },
+    {
+      "path": "框架正文/AI时代的企业判断：变化传导、经营取舍与收益保留.md",
+      "bytes": 37039,
+      "sha256": "ae316da42464360c95dffb6e9b81167050153ae5c2522536376cc787d7d4f6f7"
+    },
+    {
+      "path": "框架正文/业务补强、证据研究与知识使用.md",
+      "bytes": 62444,
+      "sha256": "f0512817087fa44917f81a39fd76026e77b7bb2a46f30f6babf9f6826d816563"
+    },
+    {
+      "path": "框架正文/中小微企业、工作入口与行业条件适配.md",
+      "bytes": 337103,
+      "sha256": "a284cdd9ec62207aa32f6082181dc4e68e03c2e54ceb5ff5d0a371d657677546"
+    },
+    {
+      "path": "框架正文/交付模块、培训归属与完成程度.md",
+      "bytes": 24386,
+      "sha256": "a35c010da85a873a62b0517173482e1f2d27e8b2da0df30ddf634fcdc449fc70"
+    },
+    {
+      "path": "框架正文/价值机制、价值验证与收益归属.md",
+      "bytes": 19773,
+      "sha256": "51a3b86ae6070641e8063ed1740ce9041b2b07b7edd01ee9bfe04a7c04e0cbe8"
+    },
+    {
+      "path": "框架正文/企业Web应用与专业交付材料.md",
+      "bytes": 24687,
+      "sha256": "ee567e6d2aa8d8b9ee2384d541a5fcfecded1d1dbd483cee372b6d3707dce6aa"
+    },
+    {
+      "path": "框架正文/企业自愿联系、资料授权与合作边界.md",
+      "bytes": 16017,
+      "sha256": "f411c9c4adcfa5172a5545c77ecc20e8c3259df7bd724d383cd8cf750019289b"
+    },
+    {
+      "path": "框架正文/使用者的模型认知与人机协作框架.md",
+      "bytes": 59232,
+      "sha256": "5f5778a1618f85ba994ad99a7281b337421dc82e292385a3d8625c3258a8be92"
+    },
+    {
+      "path": "框架正文/免费投入、客户价值与服务经济性.md",
+      "bytes": 13901,
+      "sha256": "dd4ded7480f4379620118be74b8586cf3f65018cb6e142bdaa5b59fab579261a"
+    },
+    {
+      "path": "框架正文/公共活动设计与完整执行工具.md",
+      "bytes": 9903,
+      "sha256": "1c799c78030ae38c16ecb5e39b776f3d31f9c4e843eeaaef65b5d8336110ef22"
+    },
+    {
+      "path": "框架正文/内容对话、研究组织与局部改稿.md",
+      "bytes": 23215,
+      "sha256": "1ae21376037381616e4097b887f83c58773d50164c6a60ca406fba367462d693"
+    },
+    {
+      "path": "框架正文/决策、政策与条件化决策产品.md",
+      "bytes": 8943,
+      "sha256": "d2a5ed329493a61b883dd9e5cc0e5f96635dce0755ba96bcc98261e86b157a19"
+    },
+    {
+      "path": "框架正文/双视角培训定位、学习目标与课程裁剪.md",
+      "bytes": 13311,
+      "sha256": "9527d014c22cbf5cff4e637b787b6f0626354c3e978538613c1b7b481b3b3c72"
+    },
+    {
+      "path": "框架正文/合作定位与组织关系经营.md",
+      "bytes": 27855,
+      "sha256": "9f85ece94543173f04ed1b04c53644381cc003651c471a7af614e5ff3f594a2a"
+    },
+    {
+      "path": "框架正文/团队能力、证据与可承诺范围.md",
+      "bytes": 17329,
+      "sha256": "72a2609f563f6feee3827b1b717019b16064c1941eaefe730e5e59620196c8b0"
+    },
+    {
+      "path": "框架正文/培训评价、岗位迁移与经理支持.md",
+      "bytes": 22702,
+      "sha256": "b0c6b8a99f4d519b5a554c4a55ae12c4f3138df77c66819c60b2d499c75c38a2"
+    },
+    {
+      "path": "框架正文/培训需求适配、教学原型与内容分层.md",
+      "bytes": 28620,
+      "sha256": "e2998d6fec133e935ebe3be068811922626ecedcd3c4abca92a09130817909ab"
+    },
+    {
+      "path": "框架正文/客户材料：从诊断证据到方案、案例与工作卡.md",
+      "bytes": 29928,
+      "sha256": "2c1e421449b4f1bb686fc82d6ec28e1b4dfaaaa6c386bb1cc9fa442486388b80"
+    },
+    {
+      "path": "框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "bytes": 35434,
+      "sha256": "98e64af07de0185909b71d1bd873c727e991d43a589a52e894c1562d8e8a8ca1"
+    },
+    {
+      "path": "框架正文/客户问题澄清与条件化参考.md",
+      "bytes": 21770,
+      "sha256": "1216a5ead53a6631fa9eea393289c0fba236aba611dadb0cedb7cf731ba44e32"
+    },
+    {
+      "path": "框架正文/岗位采用、知识迁移与工作负担.md",
+      "bytes": 67471,
+      "sha256": "f2b1a6a4dd55c0136aa7822a7d7b93ee27d28bed1098a928925f61be6b868a85"
+    },
+    {
+      "path": "框架正文/工作包、成熟度与参考交付物.md",
+      "bytes": 23741,
+      "sha256": "2b5dfa84e23631ce6fc04c402bb6cd321fd3ce6fb4d3beefb76fea10e1b5972f"
+    },
+    {
+      "path": "框架正文/工作簿计算与受控修改验证.md",
+      "bytes": 2647,
+      "sha256": "04270473f64b7007924f438acc02dab4ccfbf585310fc30c28676328b4e62b62"
+    },
+    {
+      "path": "框架正文/技术机制与Agent运行边界.md",
+      "bytes": 9616,
+      "sha256": "621502e0f26908f69d8bb2ae6b244f7862516a12e112496eb3c30fafbfe0fc81"
+    },
+    {
+      "path": "框架正文/教学证据、迁移评价与长期更新.md",
+      "bytes": 35426,
+      "sha256": "f9b75c5a5fa870afc1edcbb9474703c4569c4e4db0f6503b77681e42123e9f6f"
+    },
+    {
+      "path": "框架正文/数据、业务语义与规则工程.md",
+      "bytes": 51763,
+      "sha256": "e2512b11ecb701d73f9907fb378639a2c068b8092cf78757994b4e7e71650b80"
+    },
+    {
+      "path": "框架正文/旧系统接入、工作流与受控动作.md",
+      "bytes": 41629,
+      "sha256": "b1241da69e37c1f7f357b2994a0961702af34a68c74ac7d484ff46872cf7ed16"
+    },
+    {
+      "path": "框架正文/最低充分路线与工作包裁剪.md",
+      "bytes": 65999,
+      "sha256": "b1d384100f3b25d7a3b9fe6c2cd00dacbd34f1671d37ae281e50cf70d4d06a88"
+    },
+    {
+      "path": "框架正文/服务验证、生产边界与例外.md",
+      "bytes": 28702,
+      "sha256": "e96e9bb3fd7e9458c554122723051c667750a044c90309c3204ef90740d2f9b5"
+    },
+    {
+      "path": "框架正文/知识权威、适用冲突与版本更正.md",
+      "bytes": 38802,
+      "sha256": "f8378d75a09a1914c3cadfdb194382654a60898b726f1982c5b8b0d6c71eabcf"
+    },
+    {
+      "path": "框架正文/知识系统的检索、证据组织与查询路由.md",
+      "bytes": 45475,
+      "sha256": "7777bd2cdf10fb847c30dd30ee4853e00124db93c161ac632ea4317e4873f98e"
+    },
+    {
+      "path": "框架正文/短期价值、长期积累与待观察.md",
+      "bytes": 10842,
+      "sha256": "018912c4583ab473a50f958e9e45fe4fff406584eca547df04ecdb95ca405569"
+    },
+    {
+      "path": "框架正文/管理者的经营判断与组织学习框架.md",
+      "bytes": 41913,
+      "sha256": "e7795e181fc6e65fbaaf2281092eadbec1bbbf8e4bb2ae1c9313a723a242d6c3"
+    },
+    {
+      "path": "框架正文/经营架构中的利益、责任与组织安排.md",
+      "bytes": 22170,
+      "sha256": "b9018f09d1a6f42592688af9967a8dab12b54b404fb04aa44355e705a4f0ea4d"
+    },
+    {
+      "path": "框架正文/经营记录、业务语义与分域权威.md",
+      "bytes": 10434,
+      "sha256": "666700f616f3eedb352f6c606ae79957fefa16020b9a95e6e92ea3daaf7b0310"
+    },
+    {
+      "path": "框架正文/经营问题、能力闭环与判断入口.md",
+      "bytes": 21006,
+      "sha256": "4258de817be8d547a1a0a69ca0e9678446ebaf6cf832bfc6042ff50121ab2d2e"
+    },
+    {
+      "path": "框架正文/经营问题辨认、行业差异与跨部门协作.md",
+      "bytes": 1260643,
+      "sha256": "4cd7bd0556dcc1b54142e0a993e246ebca63a7f92250a2810a339a75985caf64"
+    },
+    {
+      "path": "框架正文/结构性价值差与问题识别.md",
+      "bytes": 8060,
+      "sha256": "3f00a731e39630e52f472d637d5761801caa7855c50da6160263bb7233157ab6"
+    },
+    {
+      "path": "框架正文/训战单元、教学形式与教案工具.md",
+      "bytes": 34753,
+      "sha256": "622fab0030bc327956ad6d2e1538c88e6fc39f74eec085a6862dfe2a56673661"
+    },
+    {
+      "path": "框架正文/质量、成本、容量与持续运行.md",
+      "bytes": 40901,
+      "sha256": "a488a1630ffc95015488a34d0ef520747eea1edc830fb8a595d6765311090640"
+    },
+    {
+      "path": "框架正文/运营复盘、成长与退出.md",
+      "bytes": 22834,
+      "sha256": "575d4d1cec230f4ee525de09dffa07034a2d2eff9afa40072de8729b3538d4ba"
+    },
+    {
+      "path": "框架正文/长期内容战略与条件化规律.md",
+      "bytes": 57006,
+      "sha256": "4c17103937a1fe75b474ba16aca98c3982fba423a8f9ee7923c9c3240d955b8b"
+    },
+    {
+      "path": "框架正文/项目组合、投入证据与持续价值.md",
+      "bytes": 10441,
+      "sha256": "bb169806ca0474965d6c82e66a28d57fab199708559ad7c0723796899c6c5fa9"
+    },
+    {
+      "path": "框架正文/风险分级、生产就绪与架构评审.md",
+      "bytes": 13001,
+      "sha256": "23a8c3251c4135dbb4feb17d6c9ef3efed814e140fe409f84260f469297972b8"
+    },
+    {
+      "path": "编校记录/来源承接与内容核对.json",
+      "bytes": 1901106,
+      "sha256": "ce57f81f59670e6e5909f283468a15ae765014bedceaf9ee66cac6fb7d8ccfff"
+    },
+    {
+      "path": "编校记录/校验与范围说明.md",
+      "bytes": 11178,
+      "sha256": "b5e5c47500879012107f368c7ebcd5f6befe7809f0999faee72a98df334b0839"
+    }
+  ],
+  "merged_views": [
+    {
+      "file": "55张场景卡_完整连续阅读.md",
+      "articles": 55,
+      "characters": 391920,
+      "sources": [
+        {
+          "file": "场景正文/经营变化信号与管理简报.md",
+          "content_start": 95,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/战略假设、竞争变化与情景推演.md",
+          "content_start": 7666,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/客户购买任务与产品服务组合重构.md",
+          "content_start": 14863,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/目标、举措与跨部门依赖安排.md",
+          "content_start": 27891,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/投资与改进项目组合取舍.md",
+          "content_start": 33450,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/经营异常辨认与改进行动选择.md",
+          "content_start": 40787,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/经营方案比较与决策备忘.md",
+          "content_start": 45392,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/改进价值、总负担与收益归属核验.md",
+          "content_start": 54466,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/决策结果复盘与经营假设更新.md",
+          "content_start": 61524,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/跨岗位工作重分工与复核容量安排.md",
+          "content_start": 65889,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/新市场与新服务的小范围验证.md",
+          "content_start": 75111,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/自建、采购、合作与原方式的选择.md",
+          "content_start": 79135,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/经营危机信号与现金保全安排.md",
+          "content_start": 85705,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/业务重组、保留与退出方案比较.md",
+          "content_start": 89807,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/定价、收费方式与服务经济性重评.md",
+          "content_start": 94140,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/客户旅程摩擦与新增机会辨认.md",
+          "content_start": 101421,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/融资需求、债务条件与筹资方案准备.md",
+          "content_start": 106694,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/业务连续性、共同依赖与应急接续设计.md",
+          "content_start": 110009,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/工作日总览、收件箱优先级与待回复安排.md",
+          "content_start": 114438,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/重要邮件、消息回复与关键通知准备.md",
+          "content_start": 118957,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/会议必要性、会前材料与候选排期.md",
+          "content_start": 124276,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/会议决定、行动与落实跟进.md",
+          "content_start": 127513,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/行政事项受理、协作与结果交接.md",
+          "content_start": 133512,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/业务文档与多受众材料起草.md",
+          "content_start": 144718,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/周期工作报告与经营情况说明.md",
+          "content_start": 152793,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/多版本文档比对与改动影响检查.md",
+          "content_start": 159773,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/表格数据清洗、联接与业务分析.md",
+          "content_start": 163673,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/内部制度、业务知识问答与人工转接.md",
+          "content_start": 170038,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/文件盘点、命名整理与受控归档.md",
+          "content_start": 180458,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/记录核对与差异调查.md",
+          "content_start": 185093,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/期间关账协调.md",
+          "content_start": 195690,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/应收跟进、争议处理与到账确认.md",
+          "content_start": 200127,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/交易分类、凭证与会计处理准备.md",
+          "content_start": 211678,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/费用报销、垫款与政策例外预审.md",
+          "content_start": 215601,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/计费事件、账单与开票材料核对.md",
+          "content_start": 219693,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/预算、项目成本与滚动预测准备.md",
+          "content_start": 224081,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/税务、审计与正式报告证据准备.md",
+          "content_start": 227291,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/现金流预测、收付款安排与资金限制辨认.md",
+          "content_start": 231722,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/预收、储值与客户剩余权益核对.md",
+          "content_start": 235831,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/客户支付异常、退款拒付与渠道结算核验.md",
+          "content_start": 238266,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/授权计费、版税分成与收益结算核对.md",
+          "content_start": 241289,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/受托资金资产、用途授权与受益人权益核对.md",
+          "content_start": 243356,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/组织合作与会员共性需求服务设计.md",
+          "content_start": 245719,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/公开分享、交流活动与企业后续衔接.md",
+          "content_start": 267405,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/客户初次沟通与改造机会澄清.md",
+          "content_start": 275720,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/客户方案、服务范围与报价准备.md",
+          "content_start": 286221,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/伙伴能力核实与联合交付安排.md",
+          "content_start": 310029,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/限定业务验证与是否继续的判断.md",
+          "content_start": 315773,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/AI辅助环节接入原业务与上线交接.md",
+          "content_start": 329640,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/持续顾问、有限维护与服务范围复审.md",
+          "content_start": 336540,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/服务承诺前的能力、投入与排期核对.md",
+          "content_start": 353250,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/服务终止、客户接管与剩余责任移交.md",
+          "content_start": 363911,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/重复交付经验转为可复用服务产品.md",
+          "content_start": 375052,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/工作簿公式、关联与受控修改验证.md",
+          "content_start": 384960,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "场景正文/材料脱敏、对外共享与用途核验.md",
+          "content_start": 388260,
+          "same_body_with_heading_and_image_path_change": true
+        }
+      ]
+    },
+    {
+      "file": "框架与培训详解_完整连续阅读.md",
+      "articles": 60,
+      "characters": 1643211,
+      "sources": [
+        {
+          "file": "框架正文/合作定位与组织关系经营.md",
+          "content_start": 96,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/公共活动设计与完整执行工具.md",
+          "content_start": 12396,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/企业自愿联系、资料授权与合作边界.md",
+          "content_start": 17446,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/客户问题澄清与条件化参考.md",
+          "content_start": 24869,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/最低充分路线与工作包裁剪.md",
+          "content_start": 33486,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/交付模块、培训归属与完成程度.md",
+          "content_start": 58801,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/团队能力、证据与可承诺范围.md",
+          "content_start": 68348,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/客户讨论稿、双方动作与完整填写例.md",
+          "content_start": 75587,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/免费投入、客户价值与服务经济性.md",
+          "content_start": 90230,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/运营复盘、成长与退出.md",
+          "content_start": 96423,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/岗位采用、知识迁移与工作负担.md",
+          "content_start": 107150,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/服务验证、生产边界与例外.md",
+          "content_start": 137124,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/业务补强、证据研究与知识使用.md",
+          "content_start": 147814,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/经营问题、能力闭环与判断入口.md",
+          "content_start": 171137,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/价值机制、价值验证与收益归属.md",
+          "content_start": 179731,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/经营架构中的利益、责任与组织安排.md",
+          "content_start": 187006,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/结构性价值差与问题识别.md",
+          "content_start": 195407,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/经营记录、业务语义与分域权威.md",
+          "content_start": 198459,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/决策、政策与条件化决策产品.md",
+          "content_start": 202388,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/技术机制与Agent运行边界.md",
+          "content_start": 206142,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/风险分级、生产就绪与架构评审.md",
+          "content_start": 210087,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/项目组合、投入证据与持续价值.md",
+          "content_start": 215183,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/工作包、成熟度与参考交付物.md",
+          "content_start": 219033,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/短期价值、长期积累与待观察.md",
+          "content_start": 228927,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/双视角培训定位、学习目标与课程裁剪.md",
+          "content_start": 233144,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/使用者的模型认知与人机协作框架.md",
+          "content_start": 238227,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/管理者的经营判断与组织学习框架.md",
+          "content_start": 259971,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/教学证据、迁移评价与长期更新.md",
+          "content_start": 275451,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/培训需求适配、教学原型与内容分层.md",
+          "content_start": 289189,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/训战单元、教学形式与教案工具.md",
+          "content_start": 300920,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/培训评价、岗位迁移与经理支持.md",
+          "content_start": 314948,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/长期内容战略与条件化规律.md",
+          "content_start": 323954,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/内容对话、研究组织与局部改稿.md",
+          "content_start": 346751,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/AI时代的企业判断：变化传导、经营取舍与收益保留.md",
+          "content_start": 355395,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/客户材料：从诊断证据到方案、案例与工作卡.md",
+          "content_start": 368997,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/数据、业务语义与规则工程.md",
+          "content_start": 381291,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/知识系统的检索、证据组织与查询路由.md",
+          "content_start": 403702,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/旧系统接入、工作流与受控动作.md",
+          "content_start": 423520,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/企业Web应用与专业交付材料.md",
+          "content_start": 441413,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/质量、成本、容量与持续运行.md",
+          "content_start": 451374,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/中小微企业、工作入口与行业条件适配.md",
+          "content_start": 467226,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/经营问题辨认、行业差异与跨部门协作.md",
+          "content_start": 600815,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/知识权威、适用冲突与版本更正.md",
+          "content_start": 1145626,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "框架正文/工作簿计算与受控修改验证.md",
+          "content_start": 1162940,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/价值、实验、成本与项目组合.md",
+          "content_start": 1163884,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/任务规格、上下文与修订方法.md",
+          "content_start": 1191443,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/培训产品、商业范围与联合交付.md",
+          "content_start": 1237411,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/培训定位、课程范围与分层裁剪.md",
+          "content_start": 1244940,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/岗位能力、评价、采用与组织学习.md",
+          "content_start": 1283869,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/工具组合与可重复工作方法.md",
+          "content_start": 1311569,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/持续运行、事故、接管与退出.md",
+          "content_start": 1327529,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/教案、示范、练习与现场交付.md",
+          "content_start": 1334008,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/文件成果、计算、核对与受控修改.md",
+          "content_start": 1383921,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/权限、风险、人工确认与动作控制.md",
+          "content_start": 1388976,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/模型认知、概念与人机协作.md",
+          "content_start": 1402312,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/流程全景、分类坐标与组合判断.md",
+          "content_start": 1425882,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/行业、组织、产业链与课包适配.md",
+          "content_start": 1447096,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/证据阅读、研究表达与反例方法.md",
+          "content_start": 1579068,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/资料、语义、版本与知识维护.md",
+          "content_start": 1597554,
+          "same_body_with_heading_and_image_path_change": true
+        },
+        {
+          "file": "培训与专业详解/问题发现、路线比较与验证准入.md",
+          "content_start": 1613263,
+          "same_body_with_heading_and_image_path_change": true
+        }
+      ]
+    }
+  ],
+  "body_count": 115
+}

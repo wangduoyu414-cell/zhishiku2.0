@@ -1,0 +1,87 @@
+{
+  "tool": "read_document",
+  "arguments": {
+    "knowledge_id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+    "query": "已发生支持和返工",
+    "offset": 0,
+    "limit": 20
+  },
+  "started_epoch": 1790663650.4102411,
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 12,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "<document knowledge_id=\"4fc7abd1-38bb-4388-b574-dd6d231b24af\" title=\"免费投入、客户价值与服务经济性.md\" total_chunks=\"37\" fetched=\"3\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/框架正文/免费投入、客户价值与服务经济性.md; source_sha256: 694e3fe377686d7628d3a4837e4f25207699066bc3f4cafbb144db129aaa0f10</metadata>\n<query>已发生支持和返工</query>\n<chunk chunk_id=\"52c9b4f1-d9e2-48a6-89a2-063d0885638f\" chunk_index=\"28\" type=\"text\" role=\"context_before\">\n<content>不要求每个小任务精细打点，但不能让大头隐身。\n\n```text\n项目贡献（内部管理口径）\n= 同范围服务收入\n  - 可归属的交付与售前人力成本\n  - 伙伴、第三方和其他直接投入\n  - 尚未计入上述项目的约定支持与返工预计负担\n\n项目现金状态另记：\n已收款、尚未收款、已付款、未来承诺与到期安排\n```</content>\n</chunk>\n<match_snippet>... 项目现金状态另记： 已收款、尚未收款、已付款、未来承诺与到期安排 ``` 已发生支持和返工按实际人力、伙伴或直接费用归类一次；未来仍需履行的义务单独估计并标为未发生，不能与已计成本或备用额度重复扣除。 该贡献口径不等于净利润：未分摊的经营费用、税务和其他项目风险仍可能存在。自己的工时也应有合理内部估值，但内部工时成本不等于已经发生现金支出。前瞻性备用额度与实际成本分开，不能重复扣除。 #### 一个仅供说明的经济性算例 **以下全部数字为合成假设，不是你的报价、工资或建议售价；收 ...</match_snippet>\n<chunk chunk_id=\"751a1f86-e3d0-45ae-a34e-5e1bbec1e845\" chunk_index=\"29\" type=\"text\" role=\"match\">\n<content>项目现金状态另记：\n已收款、尚未收款、已付款、未来承诺与到期安排\n```\n\n已发生支持和返工按实际人力、伙伴或直接费用归类一次；未来仍需履行的义务单独估计并标为未发生，不能与已计成本或备用额度重复扣除。\n\n该贡献口径不等于净利润：未分摊的经营费用、税务和其他项目风险仍可能存在。自己的工时也应有合理内部估值，但内部工时成本不等于已经发生现金支出。前瞻性备用额度与实际成本分开，不能重复扣除。\n\n#### 一个仅供说明的经济性算例\n\n**以下全部数字为合成假设，不是你的报价、工资或建议售价；收入与成本按一致的不含税内部管理口径比较。**\n\n假设某项目服务收入为24,000元；原计划80小时、内部综合工时成本180元／小时，第三方直接成本2,000元。原计划贡献为：\n\n```text\n24,000 - 80 × 180 - 2,000 = 7,600元\n```</content>\n</chunk>\n<chunk chunk_id=\"b86cc1b3-9aa9-4f2a-bcf1-a13539a32ae0\" chunk_index=\"30\" type=\"text\" role=\"context_after\">\n<content>```text\n24,000 - 80 × 180 - 2,000 = 7,600元\n```\n\n后来实际计入售前16小时、交付56小时、返工14小时、约定支持12小时，共98小时；直接第三方成本为3,000元：\n\n```text\n24,000 - 98 × 180 - 3,000 = 3,360元\n```\n\n若客户再提出18小时的新需求且没有追加收费，则相同口径贡献只剩：\n\n```text\n24,000 - 116 × 180 - 3,000 = 120元\n```</content>\n</chunk>\n</document>"
+        }
+      ],
+      "structuredContent": {
+        "chunks": [
+          {
+            "chunk_id": "52c9b4f1-d9e2-48a6-89a2-063d0885638f",
+            "chunk_index": 28,
+            "chunk_type": "text",
+            "content": "不要求每个小任务精细打点，但不能让大头隐身。\n\n```text\n项目贡献（内部管理口径）\n= 同范围服务收入\n  - 可归属的交付与售前人力成本\n  - 伙伴、第三方和其他直接投入\n  - 尚未计入上述项目的约定支持与返工预计负担\n\n项目现金状态另记：\n已收款、尚未收款、已付款、未来承诺与到期安排\n```",
+            "end_at": 4671,
+            "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+            "knowledge_id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+            "parent_chunk_id": "0ef0036c-1b32-471a-8767-1df53c12f058",
+            "role": "context_before",
+            "seq": 1,
+            "start_at": 4518
+          },
+          {
+            "chunk_id": "751a1f86-e3d0-45ae-a34e-5e1bbec1e845",
+            "chunk_index": 29,
+            "chunk_type": "text",
+            "content": "项目现金状态另记：\n已收款、尚未收款、已付款、未来承诺与到期安排\n```\n\n已发生支持和返工按实际人力、伙伴或直接费用归类一次；未来仍需履行的义务单独估计并标为未发生，不能与已计成本或备用额度重复扣除。\n\n该贡献口径不等于净利润：未分摊的经营费用、税务和其他项目风险仍可能存在。自己的工时也应有合理内部估值，但内部工时成本不等于已经发生现金支出。前瞻性备用额度与实际成本分开，不能重复扣除。\n\n#### 一个仅供说明的经济性算例\n\n**以下全部数字为合成假设，不是你的报价、工资或建议售价；收入与成本按一致的不含税内部管理口径比较。**\n\n假设某项目服务收入为24,000元；原计划80小时、内部综合工时成本180元／小时，第三方直接成本2,000元。原计划贡献为：\n\n```text\n24,000 - 80 × 180 - 2,000 = 7,600元\n```",
+            "end_at": 5016,
+            "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+            "knowledge_id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+            "match_snippet": "... 项目现金状态另记： 已收款、尚未收款、已付款、未来承诺与到期安排 ``` 已发生支持和返工按实际人力、伙伴或直接费用归类一次；未来仍需履行的义务单独估计并标为未发生，不能与已计成本或备用额度重复扣除。 该贡献口径不等于净利润：未分摊的经营费用、税务和其他项目风险仍可能存在。自己的工时也应有合理内部估值，但内部工时成本不等于已经发生现金支出。前瞻性备用额度与实际成本分开，不能重复扣除。 #### 一个仅供说明的经济性算例 **以下全部数字为合成假设，不是你的报价、工资或建议售价；收 ...",
+            "parent_chunk_id": "0ef0036c-1b32-471a-8767-1df53c12f058",
+            "role": "match",
+            "seq": 2,
+            "start_at": 4635
+          },
+          {
+            "chunk_id": "b86cc1b3-9aa9-4f2a-bcf1-a13539a32ae0",
+            "chunk_index": 30,
+            "chunk_type": "text",
+            "content": "```text\n24,000 - 80 × 180 - 2,000 = 7,600元\n```\n\n后来实际计入售前16小时、交付56小时、返工14小时、约定支持12小时，共98小时；直接第三方成本为3,000元：\n\n```text\n24,000 - 98 × 180 - 3,000 = 3,360元\n```\n\n若客户再提出18小时的新需求且没有追加收费，则相同口径贡献只剩：\n\n```text\n24,000 - 116 × 180 - 3,000 = 120元\n```",
+            "end_at": 5204,
+            "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+            "knowledge_id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+            "parent_chunk_id": "0ef0036c-1b32-471a-8767-1df53c12f058",
+            "role": "context_after",
+            "seq": 3,
+            "start_at": 4970
+          }
+        ],
+        "display_type": "knowledge_chunks_list",
+        "document": {
+          "id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+          "title": "免费投入、客户价值与服务经济性.md",
+          "file_name": "免费投入、客户价值与服务经济性.md",
+          "file_type": "md",
+          "parse_status": "completed",
+          "created_at": "2026-09-29T02:30:06-04:00",
+          "updated_at": "2026-09-29T02:30:32-04:00"
+        },
+        "fetched_chunks": 3,
+        "knowledge_base": {
+          "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+          "name": "zhishiku-native-pilot-v1"
+        },
+        "knowledge_id": "4fc7abd1-38bb-4388-b574-dd6d231b24af",
+        "knowledge_title": "免费投入、客户价值与服务经济性.md",
+        "match_count": 1,
+        "query": "已发生支持和返工",
+        "total_chunks": 37,
+        "truncated": false
+      }
+    }
+  }
+}

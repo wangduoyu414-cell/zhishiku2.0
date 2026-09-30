@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "scope": "Six newly reviewed, qualified cooperation-delivery documents; no replacements.",
+  "files": [
+    {
+      "source_path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+      "snapshot_path": "evaluation/corpora/native-48-20260929/candidate-6/框架正文/企业自愿联系、资料授权与合作边界.md",
+      "sha256": "4a96224771c01551d0506b93d79d2b01e4b216f90064a9d94d85916c5e5f9e8b",
+      "bytes": 18671,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/公共活动设计与完整执行工具.md",
+      "snapshot_path": "evaluation/corpora/native-48-20260929/candidate-6/框架正文/公共活动设计与完整执行工具.md",
+      "sha256": "00ea3eb81ea24f82df48c632e291b8e335cc76cda4b218af7336f0d817786a7b",
+      "bytes": 11959,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/合作定位与组织关系经营.md",
+      "snapshot_path": "evaluation/corpora/native-48-20260929/candidate-6/框架正文/合作定位与组织关系经营.md",
+      "sha256": "8a0d4ba0485ac4c1256c2ef3274ebab9d46abba8c3a7bd73efc46590447cf8d1",
+      "bytes": 31715,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "snapshot_path": "evaluation/corpora/native-48-20260929/candidate-6/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "sha256": "b79b2a9792332e9317bcbef7a333b679770f151d265b71257fc51c48632c8cc4",
+      "bytes": 37204,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+      "snapshot_path": "evaluation/corpora/native-48-20260929/candidate-6/框架正文/工作包、成熟度与参考交付物.md",
+      "sha256": "1a14faa7a4816c5a92fe16aa6d1a612b63b2e518111ae6bd1d54c3544a01b179",
+      "bytes": 34689,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/服务验证、生产边界与例外.md",
+      "snapshot_path": "evaluation/corpora/native-48-20260929/candidate-6/框架正文/服务验证、生产边界与例外.md",
+      "sha256": "ca0730465357c4fa9a193b665337a7566dff6a387025ac7868cb85589a29cc96",
+      "bytes": 30227,
+      "review_status": "full_text_reviewed_with_changes",
+      "use_status": "qualified_with_unresolved_source_or_rule",
+      "existing_discovery_lines": []
+    }
+  ]
+}

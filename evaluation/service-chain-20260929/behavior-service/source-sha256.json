@@ -1,0 +1,37 @@
+[
+  {
+    "path": "evaluation/service-chain-20260929/business-task.md",
+    "sha256": "6c15e83a8a9173428c4cd8ef57c77725411a410ae2e8e28f52b2841a0b24c541",
+    "bytes": 2100
+  },
+  {
+    "path": ".agents/skills/enterprise-ai-service-advisor/SKILL.md",
+    "sha256": "9aaa191407054c97714576c5c24cd58b784b5356b1a4e78144e659b352a083a4",
+    "bytes": 7387
+  },
+  {
+    "path": ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md",
+    "sha256": "9c7190d4719e83d95ed344672f0da7c8ccd5112f911e78d2a044aec163895a6a",
+    "bytes": 18832
+  },
+  {
+    "path": ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md",
+    "sha256": "9b24a772602e6506ca58416ce71ef870caa331b30446e1d48f3bcd74689d37c2",
+    "bytes": 12299
+  },
+  {
+    "path": ".agents/skills/enterprise-ai-service-advisor/references/diagnosis-and-route.md",
+    "sha256": "728746f83b57be02bd77c11b13927583f7ea6878db53ecc06e924b5615e67c33",
+    "bytes": 7698
+  },
+  {
+    "path": ".agents/skills/enterprise-ai-service-advisor/references/delivery-and-operations.md",
+    "sha256": "2f22cfeb57931dd06605fdce02e1a387f27ce4684657c6ed1bf981f02a214d39",
+    "bytes": 3456
+  },
+  {
+    "path": ".agents/skills/enterprise-ai-service-advisor/references/capability-and-partners.md",
+    "sha256": "cdc9d86f205d10fda2da715bd0aa11deaec7293028394f1202fa7633e33c4168",
+    "bytes": 3175
+  }
+]

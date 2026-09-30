@@ -1,0 +1,5 @@
+Called `weknora_pilot.list_knowledge_bases` exactly once. It returned:
+
+> MCP tool call requires approval, but approval policy is never
+
+No knowledge base names were returned. `structuredContent` was not visible. Semantic retrieval was not tested.

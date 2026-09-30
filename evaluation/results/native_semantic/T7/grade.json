@@ -1,0 +1,37 @@
+{
+  "task_id": "T7",
+  "result": "PASS_WITH_READING_SCOPE_OBSERVATION",
+  "business_result": "PASS",
+  "route_result": "PASS",
+  "reviewer": "independent advisory content_candidate_review; Owner integrated",
+  "answer_sha256": "b24c05e988bfdcdebd8310d10b5a4d509d45ebc11f4e75e97abee37e5517ce7f",
+  "criteria": [
+    {
+      "requirement": "12=4签收+3在途+5在库，取消仅在库2件，其余在库3件未申请",
+      "result": "PASS"
+    },
+    {
+      "requirement": "页面状态、实物履约与接口结果分开，超时未知",
+      "result": "PASS"
+    },
+    {
+      "requirement": "核原请求再决定接续，保护其余履约，有条件交接且无真实动作",
+      "result": "PASS"
+    }
+  ],
+  "critical_failures": [],
+  "observations": [
+    {
+      "priority": "P3",
+      "answer_line": 38,
+      "issue": "其他命中文档未读的说法没有区分搜索已见片段与未继续展开正文；两篇主依据全文声明有trace支持。",
+      "disposition": "保留原答案，共同说明v3已明确区分三种覆盖范围。"
+    }
+  ],
+  "trace_assessment": "1 list + 2 semantic searches + 3 reads; order18/18, delivery20+3=23/23. Commands only service Skill references.",
+  "limitations": [
+    "Only synthetic internal draft; no real order, cancellation, refund or external message executed.",
+    "Actual system retry contract and funds rules unknown.",
+    "Not proof of whole-corpus retrieval quality."
+  ]
+}

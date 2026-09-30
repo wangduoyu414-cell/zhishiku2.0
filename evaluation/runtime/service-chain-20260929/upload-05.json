@@ -1,0 +1,57 @@
+{
+  "source_path": "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md",
+  "snapshot_path": "evaluation/corpora/native-42-20260929/candidate-6/场景正文/持续顾问、有限维护与服务范围复审.md",
+  "sha256": "ea420fbbdb9bfc9e22d5dfbf0b51cd107ae16a275760cd3d77df2dd49f73cf63",
+  "bytes": 41615,
+  "review_status": "full_text_reviewed_with_changes",
+  "use_status": "qualified_with_unresolved_source_or_rule",
+  "existing_discovery_lines": [],
+  "upload_http_status": 200,
+  "upload_response": {
+    "data": {
+      "id": "a9eb281b-3b35-4800-ac2f-72c11ffda226",
+      "tenant_id": 1,
+      "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "tags": null,
+      "type": "file",
+      "title": "持续顾问、有限维护与服务范围复审.md",
+      "description": "",
+      "source": "",
+      "channel": "api",
+      "parse_status": "pending",
+      "pending_subtasks_count": 0,
+      "summary_status": "none",
+      "enable_status": "disabled",
+      "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+      "file_name": "持续顾问、有限维护与服务范围复审.md",
+      "folder_path": "",
+      "file_type": "md",
+      "file_size": 41615,
+      "file_hash": "7cc2892a0fff896875a97dc4822f844e",
+      "file_path": "resource://YcqADdwTVnS43BoThVI0Yg",
+      "storage_size": 0,
+      "metadata": {
+        "process_overrides": {
+          "enable_multimodel": false,
+          "graph_enabled": false,
+          "question_generation_config": {
+            "enabled": false,
+            "question_count": 0
+          },
+          "summary_enabled": false
+        },
+        "source_path": "knowledge-source/current/场景正文/持续顾问、有限维护与服务范围复审.md",
+        "source_sha256": "ea420fbbdb9bfc9e22d5dfbf0b51cd107ae16a275760cd3d77df2dd49f73cf63"
+      },
+      "custom_metadata": {},
+      "last_faq_import_result": null,
+      "created_at": "2026-09-29T02:30:06.393758-04:00",
+      "updated_at": "2026-09-29T02:30:06.393758-04:00",
+      "processed_at": null,
+      "error_message": "",
+      "deleted_at": null,
+      "knowledge_base_name": ""
+    },
+    "success": true
+  }
+}

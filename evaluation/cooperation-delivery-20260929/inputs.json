@@ -1,0 +1,65 @@
+{
+  "scope": "Six pending framework documents; frozen before any batch09 content edit.",
+  "files": [
+    {
+      "path": "knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/企业自愿联系、资料授权与合作边界.md",
+      "before_path": "evaluation/cooperation-delivery-20260929/before/knowledge-source/current/框架正文/企业自愿联系、资料授权与合作边界.md",
+      "original_sha256": "f411c9c4adcfa5172a5545c77ecc20e8c3259df7bd724d383cd8cf750019289b",
+      "before_sha256": "f411c9c4adcfa5172a5545c77ecc20e8c3259df7bd724d383cd8cf750019289b",
+      "bytes": 16017,
+      "lines": 221,
+      "current_equals_original": true
+    },
+    {
+      "path": "knowledge-source/current/框架正文/公共活动设计与完整执行工具.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/公共活动设计与完整执行工具.md",
+      "before_path": "evaluation/cooperation-delivery-20260929/before/knowledge-source/current/框架正文/公共活动设计与完整执行工具.md",
+      "original_sha256": "1c799c78030ae38c16ecb5e39b776f3d31f9c4e843eeaaef65b5d8336110ef22",
+      "before_sha256": "1c799c78030ae38c16ecb5e39b776f3d31f9c4e843eeaaef65b5d8336110ef22",
+      "bytes": 9903,
+      "lines": 138,
+      "current_equals_original": true
+    },
+    {
+      "path": "knowledge-source/current/框架正文/合作定位与组织关系经营.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/合作定位与组织关系经营.md",
+      "before_path": "evaluation/cooperation-delivery-20260929/before/knowledge-source/current/框架正文/合作定位与组织关系经营.md",
+      "original_sha256": "9f85ece94543173f04ed1b04c53644381cc003651c471a7af614e5ff3f594a2a",
+      "before_sha256": "9f85ece94543173f04ed1b04c53644381cc003651c471a7af614e5ff3f594a2a",
+      "bytes": 27855,
+      "lines": 398,
+      "current_equals_original": true
+    },
+    {
+      "path": "knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "before_path": "evaluation/cooperation-delivery-20260929/before/knowledge-source/current/框架正文/客户讨论稿、双方动作与完整填写例.md",
+      "original_sha256": "98e64af07de0185909b71d1bd873c727e991d43a589a52e894c1562d8e8a8ca1",
+      "before_sha256": "98e64af07de0185909b71d1bd873c727e991d43a589a52e894c1562d8e8a8ca1",
+      "bytes": 35434,
+      "lines": 596,
+      "current_equals_original": true
+    },
+    {
+      "path": "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/工作包、成熟度与参考交付物.md",
+      "before_path": "evaluation/cooperation-delivery-20260929/before/knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+      "original_sha256": "2b5dfa84e23631ce6fc04c402bb6cd321fd3ce6fb4d3beefb76fea10e1b5972f",
+      "before_sha256": "2b5dfa84e23631ce6fc04c402bb6cd321fd3ce6fb4d3beefb76fea10e1b5972f",
+      "bytes": 23741,
+      "lines": 296,
+      "current_equals_original": true
+    },
+    {
+      "path": "knowledge-source/current/框架正文/服务验证、生产边界与例外.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/框架正文/服务验证、生产边界与例外.md",
+      "before_path": "evaluation/cooperation-delivery-20260929/before/knowledge-source/current/框架正文/服务验证、生产边界与例外.md",
+      "original_sha256": "e96e9bb3fd7e9458c554122723051c667750a044c90309c3204ef90740d2f9b5",
+      "before_sha256": "e96e9bb3fd7e9458c554122723051c667750a044c90309c3204ef90740d2f9b5",
+      "bytes": 28702,
+      "lines": 356,
+      "current_equals_original": true
+    }
+  ]
+}

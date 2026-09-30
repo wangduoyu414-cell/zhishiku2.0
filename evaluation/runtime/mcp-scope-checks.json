@@ -1,0 +1,64 @@
+{
+  "scope_list": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"knowledge_bases\": [\n    {\n      \"id\": \"e1e1c09c-db11-45ac-87a8-5a2631013d23\",\n      \"name\": \"zhishiku-pilot-20260922\",\n      \"description\": \"Local reviewed-knowledge pilot; not a complete or professionally approved knowledge corpus.\",\n      \"type\": \"document\",\n      \"capabilities\": [\n        \"semantic\",\n        \"keyword\"\n      ]\n    }\n  ],\n  \"total\": 1\n}"
+        }
+      ],
+      "structuredContent": {
+        "knowledge_bases": [
+          {
+            "id": "e1e1c09c-db11-45ac-87a8-5a2631013d23",
+            "name": "zhishiku-pilot-20260922",
+            "description": "Local reviewed-knowledge pilot; not a complete or professionally approved knowledge corpus.",
+            "type": "document",
+            "capabilities": [
+              "semantic",
+              "keyword"
+            ]
+          }
+        ],
+        "total": 1
+      }
+    }
+  },
+  "list_documents": {
+    "jsonrpc": "2.0",
+    "id": 4,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "knowledge base \"19a56d14-0b04-45b5-8126-b284e8abd28c\" was not found or is outside this endpoint's scope; call list_knowledge_bases to see what is available"
+        }
+      ],
+      "isError": true
+    }
+  },
+  "search_knowledge": {
+    "jsonrpc": "2.0",
+    "id": 5,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "knowledge base \"19a56d14-0b04-45b5-8126-b284e8abd28c\" was not found or is outside this endpoint's scope; call list_knowledge_bases to see what is available"
+        }
+      ],
+      "isError": true
+    }
+  },
+  "create_document": {
+    "jsonrpc": "2.0",
+    "id": 6,
+    "error": {
+      "code": -32602,
+      "message": "tool 'create_document' not found: tool not found"
+    }
+  },
+  "invalid_token_status": 401
+}

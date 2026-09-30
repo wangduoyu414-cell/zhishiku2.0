@@ -1,0 +1,506 @@
+{
+  "batch": 26,
+  "status": "CONTENT_REVIEWED_REGISTER_UPDATED",
+  "scope": "Six community handling, formal evidence, sustainability, public impacts, cash stress and restructuring articles.",
+  "files": [
+    {
+      "path": "knowledge-source/current/场景正文/社区举报、内容分诊与申诉衔接.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/社区举报、内容分诊与申诉衔接.md",
+      "before_sha256": "a85faef8b016b3a44b41fe09a7b1aed149b9bbe28933a6cd27542ae5ca4c3121",
+      "before_lines": 82,
+      "edits": [
+        {
+          "old": "# 社区举报、内容分诊与申诉衔接\n",
+          "new": "# 社区举报、内容分诊与申诉衔接\n\n常见任务或说法：三十条举报是不是三十次违规；引用辱骂和直接攻击如何区分；页面消失后还需不需要申诉；拼接图认错账号。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "中国《网络暴力信息治理规定》自2024年8月1日起施行",
+          "new": "中国[《网络暴力信息治理规定》](https://www.cac.gov.cn/2024-06/14/c_1720043894161555.htm)自2024年8月1日起施行",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "规定也区分依法检举揭发、舆论监督等情形。",
+          "new": "其第二条明确境内适用范围，第三十三条将依法检举揭发他人违法犯罪、依法实施舆论监督排除在本规定适用范围外。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "将原话、举报者解释、机器分类、审核结论分别保存，避免分类标签倒灌成事实。",
+          "new": "将原话、举报者解释、机器分类、审核结论分别保存，避免分类标签倒灌成事实。保留对象与账号对应、采集时点和可见范围；转述截图与原始内容不混同，多份相同截图也不自动变成独立证据。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 更正处置要跟到实际恢复\n\n用原决定所依赖的事实、规则、账号和权限范围核新证据改变了什么。确认误处置后，按有权决定更正相应标签、限制与通知，并核应恢复的功能是否实际恢复；只发一句“申诉通过”不证明用户已经能够使用。\n\n原合成例中，拼接图纠正了账号归属后，应更新针对原账号的判断，同时另处理伪造与继续传播线索。保全原错误及更正依据不意味着公开保留受害者地址，隐私保护与可审查性分别落实。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "18b375d2647a963812fb35cb6c063d4e8b15e7d04015c84bd81bbed7f3c087cb",
+      "after_lines": 90,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/税务、审计与正式报告证据准备.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/税务、审计与正式报告证据准备.md",
+      "before_sha256": "1d49a7180f3287766f13f84b372cc6fb79eb05072aa6af5f434dd7f0b5ca88ac",
+      "before_lines": 122,
+      "edits": [
+        {
+          "old": "# 税务、审计与正式报告证据准备\n",
+          "new": "# 税务、审计与正式报告证据准备\n\n常见任务或说法：签约额混入未签意向；真实发票是否足够；前期更正不能覆盖旧报告；抽样没发现问题是否整体没风险。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "财政部、国家档案局《会计档案管理办法》要求",
+          "new": "财政部、国家档案局[《会计档案管理办法》](https://www.mof.gov.cn/zcsjtsgb/gztsgb/201512/t20151211_3578376.htm)第五、十六至十九及二十八条要求",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "短期改善看材料可回查与重复准备减少，C看事实在源头可持续形成，W保留专业结论与未覆盖范围。",
+          "new": "短期改善看材料可回查与重复准备减少，长期积累看事实在源头可持续形成；专业结论与未覆盖范围仍需相应核验。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "按已知调整建立勾稽，不以“领导已看过”跳过核对。",
+          "new": "按已知调整建立勾稽，保留原始数、调整项、正负方向、依据和对应范围，不以“领导已看过”跳过核对。金额对平也不证明分类、期间或主体正确，不能以一笔无解释调整把差异抹平。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 一项报告主张如何交给专业接收者\n\n将主张的主体、期间、口径与原记录、调整依据、复算结果、限制及接收者连起来。可以在内部清楚列不同口径的对照，但对外正式表述按有权确认的范围使用；未取得证据不能写成不存在该项义务。\n\n本篇已签60万元、意向20万元的合成例，应保持两类身份。后来其中10万元出现争议终止通知，保留原合同、通知及效力待判，分别准备受影响表述；不能悄悄减成50，也不能继续将60描述为无争议已实现收入。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "de94ba5d75c0a430109b21c65e965825027325405be86eaa6a963ce53802031d",
+      "after_lines": 130,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/可持续、环境与社会责任报告证据整理.md",
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/可持续、环境与社会责任报告证据整理.md",
+      "before_sha256": "15dabdaf0840aacdceb4bea4d616d595294174bd5b4c01adf97774431ee4ab73",
+      "before_lines": 148,
+      "edits": [
+        {
+          "old": "# 可持续、环境与社会责任报告证据整理\n",
+          "new": "# 可持续、环境与社会责任报告证据整理\n\n常见任务或说法：企业能耗下降但工序外包；供应商说绿色；缺数据填零吗；旧仪表读错是否算本期节能。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "reason": "编写历史留记录，正文保留合成身份和适用限制。",
+          "kind": "editorial"
+        },
+        {
+          "old": "以下情境来自课程设计材料，用于讲解和演练，不证明当前用户已经交付这些项目。",
+          "new": "以下为教学与演练情境，不证明当前用户已经交付这些项目。",
+          "occurrences": 1,
+          "reason": "移出来源编排说明，保留教学用途和非实绩边界。",
+          "kind": "editorial"
+        },
+        {
+          "old": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 对外承诺绿色、来源或用工责任，却不能验证 |\n| 可能后果 | 客户审核失败、失信和争议 |\n| 需要核实 | 声明对应的可核验底层数据 |\n| 适用范围 | 有人员、场地、物料或相关责任的企业 |\n| 责任与协作 | 安全环保／运营／人力资源；安全、环保、设施、生产、人力、采购 |\n| 失效机制 | 事实与证据缺口 |\n| 责任与协作 | 安全环保／运营／人力资源 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n| 表现或触发 | 投标、融资、营销和客户问卷 |\n| 可能后果 | 失信、争议与交易机会损失 |\n| 需要核实 | 声明可验证性；第三方数据依据 |\n| 适用范围 | 有实体作业、场所或相关供应链义务的企业 |\n| 责任与协作 | 安全、环保、设施、生产、人力、采购 |\n| 证据性质 | 分析推导；外部资料支持领域或机制，非逐条发生率 |\n",
+          "new": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 对外承诺绿色、来源或用工责任，却不能验证 |\n| 可能后果 | 客户审核失败、失信和争议 |\n| 需要核实 | 声明对应的可核验底层数据 |\n| 适用范围 | 有人员、场地、物料或相关责任的企业 |\n| 责任与协作 | 安全环保／运营／人力资源；安全、环保、设施、生产、人力、采购 |\n| 失效机制 | 事实与证据缺口 |\n| 责任与协作 | 安全环保／运营／人力资源 |\n| 表现或触发 | 投标、融资、营销和客户问卷 |\n| 可能后果 | 失信、争议与交易机会损失 |\n| 需要核实 | 声明可验证性；第三方数据依据 |\n| 适用范围 | 有实体作业、场所或相关供应链义务的企业 |\n| 责任与协作 | 安全、环保、设施、生产、人力、采购 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n",
+          "occurrences": 1,
+          "reason": "原业务表格行及顺序全保留；泛泛来源支持说法留精确记录，保留分析与未核状态。",
+          "kind": "evidence_status_cleanup"
+        },
+        {
+          "old": "同时说明业务转移，不直接称减排。",
+          "new": "同时说明业务转移、组织与核算边界变化，按可比业务范围、期间和活动量重看指标，不直接称减排。外包使本企业直接计量下降，不自动证明整体消耗下降或效率提升。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "核对象、方法与可验证资料。",
+          "new": "核其所指主体、产品或工序、期间、方法、边界与可验证资料，保留自报、实测、估计和审核的不同身份。某一环节的证据不能自动支持整条供应链、全部产品或无限期间的绿色主张。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "明确口径与归属，避免同一份结果在同一汇总中重复。",
+          "new": "明确报告口径、组织边界、结果归属及项目关系，避免同一份结果在同一汇总中重复。不同主体按各自适用口径披露不必然等于错误重复，是否可合计须先核汇总范围与方法。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "缺失与零分别记录，估算须标方法与限制。",
+          "new": "缺失与真实零分别记录；估算保留方法、输入、因子版本、适用范围和限制，不能用行业平均冒充现场实测。新增实测后核受影响期间和指标，保留原估算及更正依据。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 范围、测量与真实改善分别解释\n\n本篇合成例的一百降到七十，支持本企业直接计量少了三十单位。转出工序以前消耗三十，不能直接补成外包方本期实际消耗；整体结果仍要核外包后的实际活动和相应边界，更不能由能耗下降直接推出排放同幅下降。\n\n旧仪表发现偏差时，记录更正影响哪个期间、哪组比较以及更正依据。测量修正、业务量变化、边界调整与真实操作改善分别解释，避免把补齐数据写成新增经营成效。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        },
+        {
+          "old": "支持本企业直接计量少了三十单位",
+          "new": "在原计量口径下支持本企业直接计量少了三十单位",
+          "occurrences": 1,
+          "reason": "Bind the original observed difference to the original measurement basis, before the later meter correction.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "94b2db554ec633b227e3bdfdd933521da385e3ce1bd48b8f3a2fe42a30f336fd",
+      "after_lines": 155,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/社区与公共利益相关方的事实沟通和诉求协同.md",
+      "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/场景正文/社区与公共利益相关方的事实沟通和诉求协同.md",
+      "before_sha256": "3ec2c9b65b0d347a5b6b489bdffa5595342d6a53781f789faa211bff7a4dd399",
+      "before_lines": 122,
+      "edits": [
+        {
+          "old": "# 社区与公共利益相关方的事实沟通和诉求协同\n",
+          "new": "# 社区与公共利益相关方的事实沟通和诉求协同\n\n常见任务或说法：夜间施工居民投诉；少数人影响很重；检测结果改变说法；手续齐不等于居民没受影响；补偿谁批准。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "下面为本轮编写或承接后具体化的合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "new": "以下为合成练习，用于说明判断与处理方式，不是客户事实、运行成绩或专业批准。",
+          "occurrences": 1,
+          "reason": "编写历史留记录，正文保留合成身份和适用限制。",
+          "kind": "editorial"
+        },
+        {
+          "old": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 项目满足手续要求，却忽略噪声、交通、用水或施工对周边群体的影响和投诉 |\n| 可能后果 | 经营阻力、停工、纠纷和声誉损失 |\n| 需要核实 | 识别实际受影响群体，核验沟通、申诉及承诺落实 |\n| 适用范围 | 工厂、工程、物流园区和社区门店 |\n| 责任与协作 | 安全环境／人力资源 |\n| 失效机制 | 流程与交接失配 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n",
+          "new": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 项目满足手续要求，却忽略噪声、交通、用水或施工对周边群体的影响和投诉 |\n| 可能后果 | 经营阻力、停工、纠纷和声誉损失 |\n| 需要核实 | 识别实际受影响群体，核验沟通、申诉及承诺落实 |\n| 适用范围 | 工厂、工程、物流园区和社区门店 |\n| 责任与协作 | 安全环境／人力资源 |\n| 失效机制 | 流程与交接失配 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n",
+          "occurrences": 1,
+          "reason": "原业务表格行及顺序全保留；泛泛来源支持说法留精确记录，保留分析与未核状态。",
+          "kind": "evidence_status_cleanup"
+        },
+        {
+          "old": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 对员工、客户、供应商和公众给出冲突信息 |\n| 可能后果 | 信任受损、恢复协调困难 |\n| 需要核实 | 统一事实、授权发声及更新节奏 |\n| 适用范围 | 有对应业务或风险暴露的企业；具体触发、适用与核验条件直接列在本项中 |\n| 责任与协作 | 经营层／风险管理／各业务负责人；市场、销售、渠道、法务；负责人、运营、信息技术、财务、设施 |\n| 失效机制 | 权责与决策缺口 |\n| 适用范围 | 通用 |\n| 责任与协作 | 经营层／风险管理／各业务负责人 |\n| 证据性质 | 公开资料提供方向或机制参照；表现、后果与核验均为分析归纳，企业尚未核验。 |\n| 表现或触发 | 差评聚集、舆情、产品争议 |\n| 可能后果 | 危机升级并扩散到正常业务 |\n| 需要核实 | 异常发现到回应时间；口径冲突 |\n| 适用范围 | 有主动获客或公众传播活动的企业 |\n| 责任与协作 | 市场、销售、渠道、法务 |\n| 表现或触发 | 事故、泄露、停产或重大投诉 |\n| 可能后果 | 恐慌、谣言和客户流失扩大 |\n| 需要核实 | 统一事实版本；分众通知覆盖 |\n| 适用范围 | 各行业；依据业务中断损失确定强度 |\n| 责任与协作 | 负责人、运营、信息技术、财务、设施 |\n| 证据性质 | 分析推导；外部资料支持领域或机制，非逐条发生率 |\n",
+          "new": "| 辨认项 | 具体内容 |\n|---|---|\n| 表现或触发 | 对员工、客户、供应商和公众给出冲突信息 |\n| 可能后果 | 信任受损、恢复协调困难 |\n| 需要核实 | 统一事实、授权发声及更新节奏 |\n| 适用范围 | 有对应业务或风险暴露的企业；具体触发、适用与核验条件直接列在本项中 |\n| 责任与协作 | 经营层／风险管理／各业务负责人；市场、销售、渠道、法务；负责人、运营、信息技术、财务、设施 |\n| 失效机制 | 权责与决策缺口 |\n| 适用范围 | 通用 |\n| 责任与协作 | 经营层／风险管理／各业务负责人 |\n| 表现或触发 | 差评聚集、舆情、产品争议 |\n| 可能后果 | 危机升级并扩散到正常业务 |\n| 需要核实 | 异常发现到回应时间；口径冲突 |\n| 适用范围 | 有主动获客或公众传播活动的企业 |\n| 责任与协作 | 市场、销售、渠道、法务 |\n| 表现或触发 | 事故、泄露、停产或重大投诉 |\n| 可能后果 | 恐慌、谣言和客户流失扩大 |\n| 需要核实 | 统一事实版本；分众通知覆盖 |\n| 适用范围 | 各行业；依据业务中断损失确定强度 |\n| 责任与协作 | 负责人、运营、信息技术、财务、设施 |\n| 证据性质 | 分析归纳与机制线索，企业尚未核验；不代表逐条发生率。 |\n",
+          "occurrences": 1,
+          "reason": "原业务表格行及顺序全保留；泛泛来源支持说法留精确记录，保留分析与未核状态。",
+          "kind": "evidence_status_cleanup"
+        },
+        {
+          "old": "区分共同事实、差异与需专业核验，不用多数票决定事实。",
+          "new": "分别记录不同群体所述时段、地点、影响与证据，区分共同事实、差异与需专业核验，不用多数票决定事实。同一测量未覆盖的时段仍是缺口，不能用平均值取消局部严重影响。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "单独看后果与可访问渠道。",
+          "new": "单独看实际后果、持续时间、可逆性与接触服务的条件，提供可访问的反馈渠道。不以诉求人少或多数满意忽略严重影响，也不根据沉默推断同意。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "核权限与资源。",
+          "new": "核提出者权限、可承担资源、适用条件及已确认承诺，区分意向、批准、通知与实际兑现。没有依据时说明正在核的具体事项，不通过空泛承诺换取暂时安静。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "由相应专业人员判断，沟通人员不编安全保证。",
+          "new": "由相应专业人员判断，说明测量或评估的对象、时段、方法和限制，沟通人员不编安全保证。手续符合、某次测量结果和居民实际受影响情况分别核，不能互相代替。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 回应之后还要核措施和实际影响\n\n每项诉求对应已核事实、暂时未知、责任接口、已批准措施、真实执行与后续反馈。公开说明可采用易懂语言，但不能删掉测量时段、受影响对象和未覆盖范围；保密限制也不能变成掩盖重要公共风险的理由。\n\n本篇夜间施工的合成例补测发现部分时段影响更高，应据实际范围更新措施和说明。原其他时段的证据保留，持续核受影响人是否得到可用反馈；发布次数、阅读量和多数好评不能代替影响已经减轻的证据。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "f97a632c5a0a434171168344455015cf7080319fe7dfadece123ddde3e980255",
+      "after_lines": 129,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/经营危机信号与现金保全安排.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/经营危机信号与现金保全安排.md",
+      "before_sha256": "096116ce5f5ba0a82d2a0d1e3df6e7969acf02afc300030aeeb2a8a450d915ef",
+      "before_lines": 126,
+      "edits": [
+        {
+          "old": "# 经营危机信号与现金保全安排\n",
+          "new": "# 经营危机信号与现金保全安排\n\n常见任务或说法：账面一百但钱受限；受限和客户资金重复扣除；口头备用贷款不能到账；未来来款与今天可付款。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "原I稿的13周现金视图可作为近期观察方式",
+          "new": "13周现金视图可作为近期观察方式",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "短期价值是及时识别和保护真正可用资源，C是完善资金/义务/接续证据，W是收款、融资及共同冲击。",
+          "new": "短期价值是及时识别和保护真正可用资源，长期积累是完善资金、义务与接续证据；收款、融资及共同冲击仍需持续观察。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "按真实到期日而不只是月份合计。",
+          "new": "按真实到期日而不只是月份合计。相同周内也可能先付款后收款，应检查期间内最低可用额；月底为正不能抹掉中途无法履约的缺口。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "交业务重组、保留与退出方案比较比较保留/调整/退出",
+          "new": "结合《业务重组、保留与退出方案比较》判断保留、调整或退出",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "### 第一层：战略目标与约束\n",
+          "new": "### 第一层：战略目标与约束\n\n以下战略与价值交换方法用于需要重看业务根因或长期安排时；即时现金核对已有明确口径时，可直接完成，不要求先建完整战略模型。\n",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 现金条件改变时怎样修订安排\n\n把当前可用、受限、非本主体可支配、尚未到账及仅有意向的资金分别列清，按对象关系核是否重叠。新增证据改变限制的交集时，重新计算可用额与时点缺口，再修订受影响的候选动作；不改变仍有效的义务与权限。\n\n本篇合成例纠正重复扣除后，可用额从50变60，但预计来款尚未到账；75只是在来款如期实现条件下的情景。任何支付安排仍核实际时间、用途和有权决定，不能用情景余额冒充银行当前可用额。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "cd91b0d59bcdc14449d9de5d649fa24952fe31acdb781402aa63f0afc436c627",
+      "after_lines": 136,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    },
+    {
+      "path": "knowledge-source/current/场景正文/业务重组、保留与退出方案比较.md",
+      "archive_path": "knowledge-source/original/企业AI知识_累计77张场景与框架_独立正文_20260921/场景正文/业务重组、保留与退出方案比较.md",
+      "before_sha256": "1a3eaead4737b62847d00020b3d21c04837c566a5a1ab65ecb5259a4a7280983",
+      "before_lines": 117,
+      "edits": [
+        {
+          "old": "# 业务重组、保留与退出方案比较\n",
+          "new": "# 业务重组、保留与退出方案比较\n\n常见任务或说法：买业务资产还需保修和迁移；退出有沉没成本和不可取消费用；共享专家不能算两遍；伙伴退出后能否接盘。\n",
+          "occurrences": 1,
+          "reason": "用本篇问题的日常表达增加检索入口，不把问题当当前企业事实。",
+          "kind": "navigation"
+        },
+        {
+          "old": "S关注损失控制和维持有效服务，C关注可保留能力、客户信任与经验，W是权利义务、隐性风险、整合与可回收价值。",
+          "new": "短期关注损失控制和维持有效服务，长期关注可保留能力、客户信任与经验；权利义务、隐性风险、整合与可回收价值仍需核验。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "editorial_history"
+        },
+        {
+          "old": "残值要有处置依据，不拿账面净值直接当可收现金。",
+          "new": "残值要有处置依据、可实现时点和相关费用，不拿账面净值直接当可收现金。可取消支出是否真的能够取消、剩余服务由谁接住，各有依据，不能把未来全部成本都当立即可省。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "某一部分不能独立运行，就不能在表中假定拆出后成本按比例下降。",
+          "new": "某一部分不能独立运行，就不能在表中假定拆出后成本按比例下降。共享合同、人员和设施形成的剩余成本、最低承诺与过渡负担仍需核，不把账面分摊变化等同企业总成本下降。",
+          "occurrences": 1,
+          "reason": "Expand original conditions or move editorial history to the exact journal.",
+          "kind": "content"
+        },
+        {
+          "old": "## 四、成果、价值与验证\n",
+          "new": "### 方案可行性要随新增义务重算\n\n把取得资产、接续能力、未来不可取消支出、迁移、未履约客户与可回收价值放在相同范围比较。对未完成尽调的部分写清可能改变哪项选择，不能将空白默认填零，也不因已有报价就认为责任已分配完整。\n\n本篇60＋12＋8的合成方案已用满80万元上限。另发现不重复计入的10万元履约成本且现金不转入时，要更新总需求、余量、谈判条件与方案说明；即使价格重新谈到预算内，关键伙伴退出造成的能力缺口仍需另外解决。\n\n## 四、成果、价值与验证\n",
+          "occurrences": 1,
+          "reason": "Add article-specific judgment and handoff detail.",
+          "kind": "content"
+        }
+      ],
+      "after_sha256": "6f3934a1838cc0df61fcb6b561a5f22688086c78f1ce0a9f242f2ec76d387571",
+      "after_lines": 125,
+      "review_scope": "Full original and final differences reviewed by Owner; exact source replay, preserved business tables and article-specific conditional boundaries checked.",
+      "additions_nature": "Expansion of existing evidence, conditions, branches and explicit synthetic examples; no new business policy or external facts."
+    }
+  ],
+  "limitations": "Owner self-review, not independent Review. Original archives, pending A/B/C choices, customer records and external accounts untouched.",
+  "owner_self_review": {
+    "full_originals_read": 6,
+    "final_substantive_diffs_read": 6,
+    "post_edit_corrections": 1,
+    "notes": "Checked all source examples and final differences. Preserved authority, original business choices and scenario identity; separated report, object, measurement, cash availability, liabilities and executable actions. No actual legal, financial or platform action taken."
+  },
+  "source_verification": [
+    {
+      "url": "https://www.cac.gov.cn/2024-06/14/c_1720043894161555.htm",
+      "title": "国家网信办：网络暴力信息治理规定",
+      "verified_date": "2026-09-29",
+      "scope": "Existing date and protections checked; clarified articles 2 and 33 scope and exclusion; linked official text."
+    },
+    {
+      "url": "https://www.mof.gov.cn/zcsjtsgb/gztsgb/201512/t20151211_3578376.htm",
+      "title": "财政部：会计档案管理办法",
+      "verified_date": "2026-09-29",
+      "scope": "Existing archive paragraph checked against articles 5, 16-19, 28; linked official text."
+    }
+  ],
+  "checks": {
+    "command": "python3 .runtime/check_content_batch26.py",
+    "result": "PASS",
+    "documents": [
+      {
+        "path": "knowledge-source/current/场景正文/社区举报、内容分诊与申诉衔接.md",
+        "sha256": "18b375d2647a963812fb35cb6c063d4e8b15e7d04015c84bd81bbed7f3c087cb",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 2,
+        "edit_records": 5
+      },
+      {
+        "path": "knowledge-source/current/场景正文/税务、审计与正式报告证据准备.md",
+        "sha256": "de94ba5d75c0a430109b21c65e965825027325405be86eaa6a963ce53802031d",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 1,
+        "edit_records": 5
+      },
+      {
+        "path": "knowledge-source/current/场景正文/可持续、环境与社会责任报告证据整理.md",
+        "sha256": "94b2db554ec633b227e3bdfdd933521da385e3ce1bd48b8f3a2fe42a30f336fd",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 3,
+        "edit_records": 10
+      },
+      {
+        "path": "knowledge-source/current/场景正文/社区与公共利益相关方的事实沟通和诉求协同.md",
+        "sha256": "f97a632c5a0a434171168344455015cf7080319fe7dfadece123ddde3e980255",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 2,
+        "edit_records": 9
+      },
+      {
+        "path": "knowledge-source/current/场景正文/经营危机信号与现金保全安排.md",
+        "sha256": "cd91b0d59bcdc14449d9de5d649fa24952fe31acdb781402aa63f0afc436c627",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 3,
+        "edit_records": 7
+      },
+      {
+        "path": "knowledge-source/current/场景正文/业务重组、保留与退出方案比较.md",
+        "sha256": "6f3934a1838cc0df61fcb6b561a5f22688086c78f1ce0a9f242f2ec76d387571",
+        "exact_replay": true,
+        "original_unchanged": true,
+        "business_rows_and_order_preserved": true,
+        "tables_checked": 1,
+        "edit_records": 5
+      }
+    ],
+    "calculations": {
+      "举报记录数": {
+        "computed": 30,
+        "stated_in_text": 30
+      },
+      "去重后待核对象数而非违规数": {
+        "computed": 11,
+        "stated_in_text": 11
+      },
+      "混合已签与意向的原错误合计": {
+        "computed": 80,
+        "stated_in_text": 80
+      },
+      "无交集时当前可用": {
+        "computed": 50,
+        "stated_in_text": 50
+      },
+      "基线缺口不含口头贷款": {
+        "computed": 20,
+        "stated_in_text": 20
+      },
+      "如期来款条件缺口": {
+        "computed": 5,
+        "stated_in_text": 5
+      },
+      "来款迟延缺口": {
+        "computed": 20,
+        "stated_in_text": 20
+      },
+      "剔除限制交集后当前可用": {
+        "computed": 60,
+        "stated_in_text": 60
+      },
+      "纠正后如期来款情景": {
+        "computed": 75,
+        "stated_in_text": 75
+      },
+      "情景覆盖后的余额": {
+        "computed": 5,
+        "stated_in_text": 5
+      },
+      "纠正后来款迟延缺口": {
+        "computed": 10,
+        "stated_in_text": 10
+      },
+      "重组方案已知总额": {
+        "computed": 80,
+        "stated_in_text": 80
+      },
+      "新增独立履约成本后的需求": {
+        "computed": 90,
+        "stated_in_text": 90
+      },
+      "原直接计量差额": {
+        "computed": 30,
+        "stated_in_text": 30
+      }
+    },
+    "limitations": "Source preservation, structure, Owner semantic self-review; not independent Review, actual customer results or retrieval-quality evidence."
+  }
+}

@@ -1,0 +1,2 @@
+Returned name: `zhishiku-pilot-20260922`  
+`structuredContent` visible: **Yes**.

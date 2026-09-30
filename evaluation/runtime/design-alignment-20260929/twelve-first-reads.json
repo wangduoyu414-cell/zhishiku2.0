@@ -1,0 +1,90 @@
+{
+  "pass": true,
+  "scope": "Native MCP first-chunk readability only, not whole-document consumption.",
+  "documents": [
+    {
+      "id": "9d51ce17-0f71-4259-a9f4-e1508884cb52",
+      "source_path": "knowledge-source/current/场景正文/教案、练习与完整教学材料制作.md",
+      "total_chunks": 16,
+      "fetched_chunks": 1,
+      "next_offset": 1
+    },
+    {
+      "id": "2d1f5a3a-bc10-40b4-85a2-64a0874cadbe",
+      "source_path": "knowledge-source/current/场景正文/独立任务能力评价与复训决定.md",
+      "total_chunks": 15,
+      "fetched_chunks": 1,
+      "next_offset": 1
+    },
+    {
+      "id": "ffb7c5d2-7741-4e25-a83d-4f08e5f68392",
+      "source_path": "knowledge-source/current/场景正文/研究信源、事实核查与证据综合.md",
+      "total_chunks": 15,
+      "fetched_chunks": 1,
+      "next_offset": 1
+    },
+    {
+      "id": "7fc14f85-0472-4440-b06b-36c4c9b9df58",
+      "source_path": "knowledge-source/current/场景正文/改进价值、总负担与收益归属核验.md",
+      "total_chunks": 29,
+      "fetched_chunks": 1,
+      "next_offset": 1
+    },
+    {
+      "id": "a4b5ba85-d673-4e8c-adc6-030662836ee7",
+      "source_path": "knowledge-source/current/场景正文/知识源同步、漏事件发现与补偿核对.md",
+      "total_chunks": 14,
+      "fetched_chunks": 1,
+      "next_offset": 1
+    },
+    {
+      "id": "bb6ad48c-b45f-4bec-8f51-cf2657eafab2",
+      "source_path": "knowledge-source/current/场景正文/知识访问变更、撤权删除与派生传播核验.md",
+      "total_chunks": 21,
+      "fetched_chunks": 1,
+      "next_offset": 1
+    },
+    {
+      "id": "15badfc0-008c-44a3-9c42-5d7aacd298d0",
+      "source_path": "knowledge-source/current/场景正文/重复与定时任务的受控运行、异常和恢复.md",
+      "total_chunks": 18,
+      "fetched_chunks": 1,
+      "next_offset": 1
+    },
+    {
+      "id": "5a81b4f4-2632-4299-bcd4-8e76795d33e2",
+      "source_path": "knowledge-source/current/框架正文/经营记录、业务语义与分域权威.md",
+      "total_chunks": 18,
+      "fetched_chunks": 1,
+      "next_offset": 1
+    },
+    {
+      "id": "b80f6982-96ba-42f4-a7a9-3acedf32e44f",
+      "source_path": "knowledge-source/current/框架正文/培训评价、岗位迁移与经理支持.md",
+      "total_chunks": 36,
+      "fetched_chunks": 1,
+      "next_offset": 1
+    },
+    {
+      "id": "d7713ce4-0b5f-44fd-8983-4657a7014094",
+      "source_path": "knowledge-source/current/框架正文/知识权威、适用冲突与版本更正.md",
+      "total_chunks": 88,
+      "fetched_chunks": 1,
+      "next_offset": 1
+    },
+    {
+      "id": "9f766c68-2f8f-455e-b33a-80a9b3cf3c40",
+      "source_path": "knowledge-source/current/场景正文/文章、口播与专业表达初稿制作.md",
+      "total_chunks": 14,
+      "fetched_chunks": 1,
+      "next_offset": 1
+    },
+    {
+      "id": "0d1259d6-c07d-4fab-9861-72baa15bac49",
+      "source_path": "knowledge-source/current/场景正文/服务承诺前的能力、投入与排期核对.md",
+      "total_chunks": 54,
+      "fetched_chunks": 1,
+      "next_offset": 1
+    }
+  ]
+}

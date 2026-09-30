@@ -1,0 +1,11 @@
+{
+  "id": "c051c9ea-14ff-4ab6-875a-fcc71bf0de65",
+  "name": "zhishiku-pilot-history",
+  "type": "document",
+  "embedding_model_id": "70026fc1-e27e-4b9f-b2b7-f1e03fe22d81",
+  "vector_store_id": null,
+  "storage_backend_id": "d98ea120-c162-41ac-90b4-1f7def4ba403",
+  "storage_provider_config": {
+    "provider": "local"
+  }
+}

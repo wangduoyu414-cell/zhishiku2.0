@@ -1,0 +1,38 @@
+{
+  "tool": "list_documents",
+  "arguments": {
+    "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+    "keyword": "企业自愿联系",
+    "page": 1,
+    "page_size": 100
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"documents\": [\n    {\n      \"id\": \"3e779004-3f11-4ac6-9c93-d1a0efe1b23d\",\n      \"title\": \"企业自愿联系、资料授权与合作边界.md\",\n      \"file_name\": \"企业自愿联系、资料授权与合作边界.md\",\n      \"file_type\": \"md\",\n      \"parse_status\": \"completed\",\n      \"created_at\": \"2026-09-29T04:24:37-04:00\",\n      \"updated_at\": \"2026-09-29T04:24:44-04:00\"\n    }\n  ],\n  \"knowledge_base_id\": \"1fac771e-f5c9-4b2c-8c09-231808f7ae41\",\n  \"page\": 1,\n  \"page_size\": 100,\n  \"total\": 1\n}"
+        }
+      ],
+      "structuredContent": {
+        "documents": [
+          {
+            "id": "3e779004-3f11-4ac6-9c93-d1a0efe1b23d",
+            "title": "企业自愿联系、资料授权与合作边界.md",
+            "file_name": "企业自愿联系、资料授权与合作边界.md",
+            "file_type": "md",
+            "parse_status": "completed",
+            "created_at": "2026-09-29T04:24:37-04:00",
+            "updated_at": "2026-09-29T04:24:44-04:00"
+          }
+        ],
+        "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "page": 1,
+        "page_size": 100,
+        "total": 1
+      }
+    }
+  }
+}

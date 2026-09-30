@@ -1,0 +1,85 @@
+{
+  "total": 16,
+  "documents": [
+    {
+      "id": "4676514a-c101-40cc-9cfe-ea31920d7c8f",
+      "title": "知识过期、冲突与业务影响更新.md",
+      "parse_status": "completed"
+    },
+    {
+      "id": "d214e8dc-8141-42a7-9808-cd0c4a1c583d",
+      "title": "知识回答质量定位与有针对性的修复.md",
+      "parse_status": "completed"
+    },
+    {
+      "id": "3aef1524-09e3-4089-bf90-5550997543bb",
+      "title": "交付验收、跨部门接收与项目收尾.md",
+      "parse_status": "completed"
+    },
+    {
+      "id": "fc6c4697-f315-4bd8-8f28-654bdac9d9e2",
+      "title": "订单变更、取消与履约异常协同.md",
+      "parse_status": "completed"
+    },
+    {
+      "id": "369cbf15-280f-4600-acbc-b524864a5cc8",
+      "title": "内容对话、研究组织与局部改稿.md",
+      "parse_status": "completed"
+    },
+    {
+      "id": "a9920c90-d524-4596-b5f2-e9e741e6f717",
+      "title": "内容事实源、商业主张与素材权利校核.md",
+      "parse_status": "completed"
+    },
+    {
+      "id": "f61d9a06-c496-4b89-9ebf-888b39b941d7",
+      "title": "成熟内容局部修订与作者表达保护.md",
+      "parse_status": "completed"
+    },
+    {
+      "id": "e73fc4fd-c065-4097-b3b8-c8405e14f150",
+      "title": "教案、示范、练习与现场交付.md",
+      "parse_status": "completed"
+    },
+    {
+      "id": "18733dc0-8614-4a6c-a4fe-e0e975890e8f",
+      "title": "培训需求适配、教学原型与内容分层.md",
+      "parse_status": "completed"
+    },
+    {
+      "id": "3f226587-65cc-4fa4-a2a3-0c641b87dff5",
+      "title": "教案、练习与完整教学材料制作.md",
+      "parse_status": "completed"
+    },
+    {
+      "id": "f6eb352a-d929-4362-b20d-e2a7fd796acd",
+      "title": "最低充分路线与工作包裁剪.md",
+      "parse_status": "completed"
+    },
+    {
+      "id": "dd73d42b-6205-413a-95e7-b25cfb17aa26",
+      "title": "客户方案、服务范围与报价准备.md",
+      "parse_status": "completed"
+    },
+    {
+      "id": "0b1b812d-be54-4f48-a064-1d6e6338bf63",
+      "title": "经营问题辨认、行业差异与跨部门协作.md",
+      "parse_status": "completed"
+    },
+    {
+      "id": "fbe577d5-6f62-4be3-b01b-feff2e7c867c",
+      "title": "客户问题澄清与条件化参考.md",
+      "parse_status": "completed"
+    },
+    {
+      "id": "19d577d0-6843-4771-9157-10a7a93aec3e",
+      "title": "期间关账协调.md",
+      "parse_status": "completed"
+    },
+    {
+      "id": "60e09974-8a3b-45aa-94a8-eb9c91503e55",
+      "title": "记录核对与差异调查.md",
+      "parse_status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "<document knowledge_id=\"a4b5ba85-d673-4e8c-adc6-030662836ee7\" title=\"知识源同步、漏事件发现与补偿核对.md\" total_chunks=\"14\" fetched=\"1\" source=\"File Upload\" file_type=\"md\" parse_status=\"Completed\">\n<metadata>process_overrides: map[enable_multimodel:false graph_enabled:false question_generation_config:map[enabled:false question_count:0] summary_enabled:false]; source_path: knowledge-source/current/场景正文/知识源同步、漏事件发现与补偿核对.md; source_sha256: def4a468f27bce238815f4f4f8bf8543aaaf229910e2dd43f344a499533545f0</metadata>\n<chunk chunk_id=\"badd5cf2-8e11-42b3-82a8-a8ce949bc0a1\" chunk_index=\"0\" type=\"text\">\n<content># 知识源同步、漏事件发现与补偿核对\n\n分类：技术与运行保障 / 知识整理与质量维护\n\n工作定位：知识维护人员需要确认外部源的新增、修改和删除没有漏到检索侧。\n\n## 一、这项工作是什么\n\n比较源对象的真实新增、修改、删除和权限事件与目标记录，识别漏失、乱序、重复及失败补偿，再核恢复后的当前状态。一次同步任务成功不能证明全量内容正确。\n\n### 结果与工作边界\n\n源事件与目标记录对照、漏项、补偿及重放后正确状态。\n\n不把一次同步成功当全量正确；撤权与删除约束另见知识访问变更、撤权删除与派生传播核验。</content>\n</chunk>\n</document>"
+    }
+  ],
+  "structuredContent": {
+    "chunks": [
+      {
+        "chunk_id": "badd5cf2-8e11-42b3-82a8-a8ce949bc0a1",
+        "chunk_index": 0,
+        "chunk_type": "text",
+        "content": "# 知识源同步、漏事件发现与补偿核对\n\n分类：技术与运行保障 / 知识整理与质量维护\n\n工作定位：知识维护人员需要确认外部源的新增、修改和删除没有漏到检索侧。\n\n## 一、这项工作是什么\n\n比较源对象的真实新增、修改、删除和权限事件与目标记录，识别漏失、乱序、重复及失败补偿，再核恢复后的当前状态。一次同步任务成功不能证明全量内容正确。\n\n### 结果与工作边界\n\n源事件与目标记录对照、漏项、补偿及重放后正确状态。\n\n不把一次同步成功当全量正确；撤权与删除约束另见知识访问变更、撤权删除与派生传播核验。\n\n",
+        "end_at": 254,
+        "knowledge_base": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+        "knowledge_id": "a4b5ba85-d673-4e8c-adc6-030662836ee7",
+        "parent_chunk_id": "dc36aed5-2578-4040-9af8-1a7bd33db3f8",
+        "seq": 1,
+        "start_at": 0
+      }
+    ],
+    "display_type": "knowledge_chunks_list",
+    "document": {
+      "id": "a4b5ba85-d673-4e8c-adc6-030662836ee7",
+      "title": "知识源同步、漏事件发现与补偿核对.md",
+      "file_name": "知识源同步、漏事件发现与补偿核对.md",
+      "file_type": "md",
+      "parse_status": "completed",
+      "created_at": "2026-09-29T01:22:40-04:00",
+      "updated_at": "2026-09-29T01:22:59-04:00"
+    },
+    "fetched_chunks": 1,
+    "knowledge_base": {
+      "id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "name": "zhishiku-native-pilot-v1"
+    },
+    "knowledge_id": "a4b5ba85-d673-4e8c-adc6-030662836ee7",
+    "knowledge_title": "知识源同步、漏事件发现与补偿核对.md",
+    "next_offset": 1,
+    "offset": 0,
+    "page": 1,
+    "page_size": 1,
+    "total_chunks": 14
+  }
+}
