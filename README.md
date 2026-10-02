@@ -4,6 +4,7 @@
 
 ## 从这里开始
 
+- [项目工作约定](AGENTS.md)：稳定的用户要求、业务范围与完成标准；当前状态另看执行进度。
 - [日常使用说明](analysis/WeKnora日常使用说明.md)：怎样把当前工作交给 Agent，怎样查阅和使用知识。
 - [当前正文](knowledge-source/current)：186 篇场景、44 篇框架、16 卷培训与专业详解。
 - [原始材料](knowledge-source/original)：275 个资料文件及原图；输入清单另记录1个仅留本机的 macOS `.DS_Store`，共276项。重建不覆盖资料原件。
@@ -22,6 +23,7 @@
 | `.agents/skills`、`skill-source/shared` | Skill 与共享方法维护源 |
 | `analysis`、`evaluation` | 计划、核对、版本与测试证据；旧结果只证明各自候选 |
 | `tools` | 文件校验、原生 MCP 转发、本机备份与已记录的 Lite 补丁 |
+| `.runtime/business-cases/index.json` | 本机私有事项入口，关联事项记录和当前成果；不随Git分发 |
 
 修改正文后需要更新审校登记、同步受影响的 WeKnora 文档并核对下载内容；修改文件不会自动完成入库。基础完整性检查：
 

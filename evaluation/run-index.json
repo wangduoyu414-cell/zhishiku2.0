@@ -342,6 +342,92 @@
         }
       ],
       "current_revision": 2
+    },
+    {
+      "task_id": "consumption_quality_20260930",
+      "artifact_directory": "evaluation/consumption-quality-20260930",
+      "manifest": "evaluation/consumption-quality-20260930/manifest.json",
+      "report": "evaluation/consumption-quality-20260930/评测与交付说明.md",
+      "base_commit": "aaafaa145a4dcbaf3bfda397f42046a69f4917a0",
+      "comparison_candidate_sha256": "b4bc00526ab3584d25e463adcb442f3c0ea31fcd651d6e3ac5a8719d5a76acf2",
+      "final_candidate_sha256": "adf3638cf7ac117bce561d85dd4724e1e11ff28391b6d8ed1bfae94e0b8edc22",
+      "actual_route": "isolated_native_v1_comparison; Owner artifact regressions; targeted_v2_continuation; independent_review_and_bounded_repair_recheck",
+      "result": "COMPLETED_BOUNDED_REVISION_AND_VALIDATION_WITH_REPORTED_LIMITS",
+      "business_result": "PENDING_REAL_USE_FEEDBACK",
+      "answer_path": ".runtime/business-cases/20260907-finance-discovery/客户沟通准备稿.md",
+      "answer_sha256": "e61418680a877ca34f6579c201bfc0197535b984db0fe9db5c6f02d2c9359fa5",
+      "knowledge_files": 246,
+      "knowledge_content_changed": false,
+      "native_comparison": {
+        "A": {
+          "native_call_count": 53,
+          "read_documents": 32,
+          "all_chunks_returned": 6,
+          "partial_documents": 26
+        },
+        "B": {
+          "native_call_count": 60,
+          "read_documents": 31,
+          "all_chunks_returned": 30,
+          "partial_documents": 1
+        }
+      },
+      "review_summary": "Old/new R1 comparison found stronger ranking/readability in B; both had initial evidence defects. R2 both met the eight text dimensions. Nine Owner regression artifacts passed independent bounded text review. F1/F2 repairs accepted for bound artifacts; original results preserved. Four v2 incremental stages passed Owner review.",
+      "reviewer": "A independently reviewed B and Owner outputs after producing old A; not double-blind. Root reviewed final-v2 R3.",
+      "limitations": [
+        "Actual run model identity was not independently verified.",
+        "Knowledge backend provided no immutable snapshot identity. Local knowledge files are unchanged, but native backend byte identity is not established by this experiment.",
+        "B native trace does not capture all local input-read timing. Sequential disclosure is recorded in execution metadata; no visible future case facts were found.",
+        "B R1-1 was formatted in the same stage; pre-format bytes were not retained.",
+        "Old A and new B were both useful. R2 met all eight dimensions in both versions; no general retrieval accuracy or causal effect size is claimed.",
+        "The source is a retained customer excerpt, not a complete recording. No live customer use, business effect or ROI was verified.",
+        "Nine regressions are Owner-authored text artifacts; R3 is a targeted Owner-reviewed continuation. Unexecuted classroom, duration and independent T12 trace checks remain unverified."
+      ]
+    },
+    {
+      "task_id": "blind_review_20261001",
+      "artifact_directory": "evaluation/blind-review-20261001",
+      "manifest": "evaluation/blind-review-20261001/manifest.json",
+      "report": "evaluation/blind-review-20261001/匿名评阅与修订结果.md",
+      "base_commit": "aaafaa145a4dcbaf3bfda397f42046a69f4917a0",
+      "actual_route": "Two fresh non-author anonymous readers; original v1 outputs with counterbalanced order; Owner targeted manual repairs; bounded independent recheck; one document native replacement and read/search check",
+      "result": "COMPLETED_ANONYMOUS_REVIEW_AND_TARGETED_CORRECTIONS",
+      "business_result": "PENDING_REAL_USE_FEEDBACK",
+      "comparison_candidate_sha256": "b4bc00526ab3584d25e463adcb442f3c0ea31fcd651d6e3ac5a8719d5a76acf2",
+      "current_skill_sha256": "adf3638cf7ac117bce561d85dd4724e1e11ff28391b6d8ed1bfae94e0b8edc22",
+      "reviewers": 2,
+      "skills_changed_this_round": false,
+      "knowledge_files": 246,
+      "knowledge_files_changed": 1,
+      "current_native_ready": 246,
+      "history_versions": 136,
+      "source_correction": "knowledge-source/current/场景正文/采购收货、发票与付款条件预审.md",
+      "new_document_id": "ac1be9ff-1df2-4a8f-a7bb-cd0868a6bdd9",
+      "new_document_sha256": "69bb4ff2dac82a4fbf487ccc1164cdbd09ce71ca32001a6ab8742fbbfaef0c29",
+      "review_summary": "Both readers prefer new B in R1 and R2; old A remains useful. Partial ratings and previous established defects retained. One missing acceptance premise in source/output and one stale scope sentence repaired.",
+      "limitations": [
+        "Actual assessor and generator model identities unverified.",
+        "Source corpus consists of previously returned chunks, not a full immutable native snapshot.",
+        "Scope restrictions are instructions, not OS-enforced isolation.",
+        "Original comparison binds v1; final v2 has previous bounded continuation checks, not a new complete comparison.",
+        "Source spot checks do not negate previously established failures.",
+        "No live customer adoption, business effect, complete original recording or actual classroom evidence."
+      ]
+    },
+    {
+      "task_id": "client_continuity_20261002",
+      "artifact_directory": "evaluation/client-continuity-20261002",
+      "manifest": "evaluation/client-continuity-20261002/manifest.json",
+      "report": "evaluation/client-continuity-20261002/接续验证与交付说明.md",
+      "base_commit": "cc68f3c",
+      "actual_route": "Existing local case index, record and prepared reference; no new WeKnora call",
+      "result": "TEXT_CONTINUITY_VERIFIED_WITH_LATENCY_LIMITATION; VOICE_END_TO_END_PENDING",
+      "reviewer": "Owner; not independent review",
+      "native_thread_id": "01a0fb73-ec1a-7a31-b707-219696b6042c",
+      "new_native_turns": 4,
+      "knowledge_files_changed": 0,
+      "business_result": "PENDING_REAL_USE_FEEDBACK",
+      "voice_result": "CONFIGURED; END_TO_END_PENDING_SELECTED_SOURCE"
     }
   ],
   "scope": "Actual route overrides directory labels. Native runs bind their own 16-,26-,or42-document snapshot; Skill-only artifact trials do not test retrieval. The 36-/42-document targeted runtime checks are separate. Prior results retained. No strict tag-benefit conclusion, whole-corpus accuracy, independent host audit, or real customer outcome is implied."
