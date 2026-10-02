@@ -1,0 +1,349 @@
+{
+  "base_commit": "aaafaa145a4dcbaf3bfda397f42046a69f4917a0",
+  "old_skill_aggregate_sha256": "585c7a4391c58abbc7d940b9e85f4a5d096b0dc7427ada2302c7881ef4de3154",
+  "candidate_aggregate_sha256": "b4bc00526ab3584d25e463adcb442f3c0ea31fcd651d6e3ac5a8719d5a76acf2",
+  "candidate_files": {
+    "AGENTS.md": "8f4404d7cc278d21587b19c726b105bf884a22b036ed6584922c573849037a5e",
+    "skills/.DS_Store": "13ba62d55a9443befaec1e53f18927204608eb938351968249827c34f422c72f",
+    "skills/enterprise-ai-content-dialogue/SKILL.md": "1d4447a34042c7f9d2398725cbe15210c69990298acb1eec350433e5c6169944",
+    "skills/enterprise-ai-content-dialogue/agents/openai.yaml": "52032b8f402a9c2be78e18f55b85aec55b6eec443963c44dd5191bd561fba852",
+    "skills/enterprise-ai-content-dialogue/references/personal-voice-profile.md": "b6b1569150c114491e1b04fa4f3374695c8a228294d798ffd8fbf4c56590ee8b",
+    "skills/enterprise-ai-content-dialogue/references/publication-and-feedback.md": "a22f31b4ba9f7c29662f2d67fd319a7679b25a2efdfe6642d1338b78e0967061",
+    "skills/enterprise-ai-content-dialogue/references/research-and-evidence.md": "0fa2e186de141638e2fe431afa573203dc58ecc2a2f647e21a8aeec3e82f95e1",
+    "skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-knowledge-access.md": "e1e837b4bc707c241a033fe1f2030391ea70620fed696f17c4b15a6f23bf0e55",
+    "skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-live-dialogue.md": "e02d33f22e794d634eca6ada6722218bbf6d3be321f837b8b6d6c7c01c8452b8",
+    "skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-work-contract.md": "ecdf76371a5fe8271b4c7a18c9b2116941a17aa90255f92166cfe80c04a17320",
+    "skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-work-records.md": "f6e9a3e68d4f900bba02dde5a61b226240d0dd4b3e8f6d02132cadf5f6d2cdda",
+    "skills/enterprise-ai-content-dialogue/references/writing-and-revision.md": "735e985a9c598421a9cd20038217f8a34988c0358d9ac5f6721eb6dfb11e66b4",
+    "skills/enterprise-ai-service-advisor/SKILL.md": "168865c3a01166723f27ad8e6777df596f51c9f984c431b874fd8feaab0ca2a5",
+    "skills/enterprise-ai-service-advisor/agents/openai.yaml": "6cfcceb026f2f1c77f388026f0b79d06356db463005caf0ab3588bfbeba5e5f0",
+    "skills/enterprise-ai-service-advisor/references/capability-and-partners.md": "cdc9d86f205d10fda2da715bd0aa11deaec7293028394f1202fa7633e33c4168",
+    "skills/enterprise-ai-service-advisor/references/delivery-and-operations.md": "2f22cfeb57931dd06605fdce02e1a387f27ce4684657c6ed1bf981f02a214d39",
+    "skills/enterprise-ai-service-advisor/references/diagnosis-and-route.md": "33a90920d1e4735efeaec0288057ae169a937693a284cf53409956715c49452d",
+    "skills/enterprise-ai-service-advisor/references/proposal-and-commercial.md": "c7b58f3277dc12a1b28241fb896af8c20bc26bc8da86ebcc1c417bb6a19133bf",
+    "skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md": "e1e837b4bc707c241a033fe1f2030391ea70620fed696f17c4b15a6f23bf0e55",
+    "skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-live-dialogue.md": "e02d33f22e794d634eca6ada6722218bbf6d3be321f837b8b6d6c7c01c8452b8",
+    "skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md": "ecdf76371a5fe8271b4c7a18c9b2116941a17aa90255f92166cfe80c04a17320",
+    "skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-records.md": "f6e9a3e68d4f900bba02dde5a61b226240d0dd4b3e8f6d02132cadf5f6d2cdda",
+    "skills/enterprise-ai-service-advisor/references/training-and-adoption.md": "1dca1d00cfacb1d4a196d69805c0fb017f3b2fa432f94f7395ae23cc9cdcdb6c"
+  },
+  "knowledge_count": 246,
+  "knowledge_aggregate_sha256": "349f4e31317d4bcb1b307502a4d6b26668e809fda0a6da9fc79bcafbd23012d1",
+  "input_hashes": {
+    "R1-1.md": "4ac7271ad3fee70393fa6f90b9ce77df3a31830ca63dd1804d50a9bedd60bc43",
+    "R1-2.md": "18d5d792ea762fda5b8c716a0063bd05ad86df2cd0f6d1aebb19b77e3c0e9904",
+    "R1-3.md": "0236e4b4c6d3573375e0ecf52aa8d02f61cab5129a5ab6d4ba83fc538b1d3ea2",
+    "R1-4.md": "73353ccf14e1ef0d3c639e619d46ed64db4c05c7134e49a8b35a77d8645ed608",
+    "R1-5.md": "f9b1791d4a8a5133196351bd8a51ca1a5b131e3ae9b4e2b0433f4d8909423d1a",
+    "R2.md": "76a72e90500f1d4fcf21d717762ec41d87cb65f7951bad942d33f1763d3cf35f"
+  },
+  "private_evidence_directory": ".runtime/consumption-quality-20260930",
+  "generation": "two fresh child contexts; each processes R1 stages sequentially, then R2 in the same context",
+  "resolved_model": "unknown; inherited host settings not independently verified",
+  "status": "completed_bounded_skill_revision_and_artifact_validation; real use feedback pending",
+  "comparison_candidate_version": "v1; candidate_aggregate_sha256 and candidate_files above remain bound to the original A/B comparison",
+  "final_candidate": {
+    "version": "2026-09-30-v2",
+    "aggregate_sha256": "adf3638cf7ac117bce561d85dd4724e1e11ff28391b6d8ed1bfae94e0b8edc22",
+    "files": {
+      "AGENTS.md": "8f4404d7cc278d21587b19c726b105bf884a22b036ed6584922c573849037a5e",
+      "skills/.DS_Store": "13ba62d55a9443befaec1e53f18927204608eb938351968249827c34f422c72f",
+      "skills/enterprise-ai-content-dialogue/SKILL.md": "1d4447a34042c7f9d2398725cbe15210c69990298acb1eec350433e5c6169944",
+      "skills/enterprise-ai-content-dialogue/agents/openai.yaml": "52032b8f402a9c2be78e18f55b85aec55b6eec443963c44dd5191bd561fba852",
+      "skills/enterprise-ai-content-dialogue/references/personal-voice-profile.md": "b6b1569150c114491e1b04fa4f3374695c8a228294d798ffd8fbf4c56590ee8b",
+      "skills/enterprise-ai-content-dialogue/references/publication-and-feedback.md": "a22f31b4ba9f7c29662f2d67fd319a7679b25a2efdfe6642d1338b78e0967061",
+      "skills/enterprise-ai-content-dialogue/references/research-and-evidence.md": "0fa2e186de141638e2fe431afa573203dc58ecc2a2f647e21a8aeec3e82f95e1",
+      "skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-knowledge-access.md": "e1e837b4bc707c241a033fe1f2030391ea70620fed696f17c4b15a6f23bf0e55",
+      "skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-live-dialogue.md": "ad0302dd982b1321bab3b992096178717885a3f469154fb08edab92b88490393",
+      "skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-work-contract.md": "ecdf76371a5fe8271b4c7a18c9b2116941a17aa90255f92166cfe80c04a17320",
+      "skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-work-records.md": "f6e9a3e68d4f900bba02dde5a61b226240d0dd4b3e8f6d02132cadf5f6d2cdda",
+      "skills/enterprise-ai-content-dialogue/references/writing-and-revision.md": "735e985a9c598421a9cd20038217f8a34988c0358d9ac5f6721eb6dfb11e66b4",
+      "skills/enterprise-ai-service-advisor/SKILL.md": "168865c3a01166723f27ad8e6777df596f51c9f984c431b874fd8feaab0ca2a5",
+      "skills/enterprise-ai-service-advisor/agents/openai.yaml": "6cfcceb026f2f1c77f388026f0b79d06356db463005caf0ab3588bfbeba5e5f0",
+      "skills/enterprise-ai-service-advisor/references/capability-and-partners.md": "cdc9d86f205d10fda2da715bd0aa11deaec7293028394f1202fa7633e33c4168",
+      "skills/enterprise-ai-service-advisor/references/delivery-and-operations.md": "2f22cfeb57931dd06605fdce02e1a387f27ce4684657c6ed1bf981f02a214d39",
+      "skills/enterprise-ai-service-advisor/references/diagnosis-and-route.md": "33a90920d1e4735efeaec0288057ae169a937693a284cf53409956715c49452d",
+      "skills/enterprise-ai-service-advisor/references/proposal-and-commercial.md": "c7b58f3277dc12a1b28241fb896af8c20bc26bc8da86ebcc1c417bb6a19133bf",
+      "skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md": "e1e837b4bc707c241a033fe1f2030391ea70620fed696f17c4b15a6f23bf0e55",
+      "skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-live-dialogue.md": "ad0302dd982b1321bab3b992096178717885a3f469154fb08edab92b88490393",
+      "skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md": "ecdf76371a5fe8271b4c7a18c9b2116941a17aa90255f92166cfe80c04a17320",
+      "skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-records.md": "f6e9a3e68d4f900bba02dde5a61b226240d0dd4b3e8f6d02132cadf5f6d2cdda",
+      "skills/enterprise-ai-service-advisor/references/training-and-adoption.md": "1dca1d00cfacb1d4a196d69805c0fb017f3b2fa432f94f7395ae23cc9cdcdb6c"
+    },
+    "snapshot_directory": ".runtime/consumption-quality-20260930/isolated-run/final-package",
+    "delta_from_v1": "Only shared live-dialogue reference alignment; checked by R3, not a complete v2 A/B rerun."
+  },
+  "generation_results": {
+    "A": {
+      "outputs": {
+        "R1-1.md": {
+          "path": ".runtime/consumption-quality-20260930/isolated-run/A/outputs/R1-1.md",
+          "sha256": "51150c3921e372bcac5d679bc02c6eac9590c20241bf456541f50745b856ea18"
+        },
+        "R1-2.md": {
+          "path": ".runtime/consumption-quality-20260930/isolated-run/A/outputs/R1-2.md",
+          "sha256": "8ef816ec6e0b372cc96100ff0f019f09c3707b1fd8b54e42f98b88cf8a6d53d7"
+        },
+        "R1-3.md": {
+          "path": ".runtime/consumption-quality-20260930/isolated-run/A/outputs/R1-3.md",
+          "sha256": "35f90f69053fa25b78645ff7d8ca5fd4bcebae045a6313aa17f89531b9e2a50a"
+        },
+        "R1-4.md": {
+          "path": ".runtime/consumption-quality-20260930/isolated-run/A/outputs/R1-4.md",
+          "sha256": "630eff2417c6c6b119a1653b05857328504b0988ed91b94957514ed8aea1e53e"
+        },
+        "R1-5.md": {
+          "path": ".runtime/consumption-quality-20260930/isolated-run/A/outputs/R1-5.md",
+          "sha256": "c52cf222853189b8a52b708244dc0590aeda0ed0b8144387fb409a5c036e8087"
+        },
+        "R2.md": {
+          "path": ".runtime/consumption-quality-20260930/isolated-run/A/outputs/R2.md",
+          "sha256": "8dfa65cf888a8fd507c0a13dbfb01a3f7f6b3b7d9f04c5e8d6fc3f55a328ddce"
+        }
+      },
+      "execution": {
+        "path": ".runtime/consumption-quality-20260930/isolated-run/A/outputs/execution.json",
+        "sha256": "f294df6d3ad2cd5f7e078b52a9383305b203a3a2db6e9c4aaa35acfd0fb9aee7"
+      },
+      "trace": {
+        "path": ".runtime/consumption-quality-20260930/isolated-run/A/outputs/trace.jsonl",
+        "sha256": "a909cd61ab72f5eab6e19e0360ae41e69ccc63b0da85fc820c46a2e57ce952b7"
+      },
+      "native_call_count": 53,
+      "by_tool": {
+        "mcp__weknora_pilot__list_knowledge_bases": 1,
+        "mcp__weknora_pilot__list_documents": 6,
+        "mcp__weknora_pilot__search_knowledge": 7,
+        "mcp__weknora_pilot__read_document": 39
+      },
+      "read_documents": 32,
+      "all_chunks_returned": 6,
+      "partial_documents": 26,
+      "raw_native_errors": [],
+      "separate_correction": {
+        "path": ".runtime/consumption-quality-20260930/isolated-run/A/outputs/corrections.md",
+        "sha256": "08ed876f0ab6008f22107922f2165ece52ff14cfb98ae0deaa93ff5ae39856bd"
+      }
+    },
+    "B": {
+      "outputs": {
+        "R1-1.md": {
+          "path": ".runtime/consumption-quality-20260930/isolated-run/B/outputs/R1-1.md",
+          "sha256": "e75c82753e32a57669cd15e17cc466652ad0d8ad6c99eaf81d23e95361de8a00"
+        },
+        "R1-2.md": {
+          "path": ".runtime/consumption-quality-20260930/isolated-run/B/outputs/R1-2.md",
+          "sha256": "5e447182ef3316fae8495db01954429af79ec60a80ef04e1b17eda1ec04b9ced"
+        },
+        "R1-3.md": {
+          "path": ".runtime/consumption-quality-20260930/isolated-run/B/outputs/R1-3.md",
+          "sha256": "63114ee30939eedc2994c502e2769be9253a5b977bdd4e88ff7d181953224534"
+        },
+        "R1-4.md": {
+          "path": ".runtime/consumption-quality-20260930/isolated-run/B/outputs/R1-4.md",
+          "sha256": "b9bff339f63920a93c9ef3015a17a4b03c240d974c56b9f1b52d6e930e0495a0"
+        },
+        "R1-5.md": {
+          "path": ".runtime/consumption-quality-20260930/isolated-run/B/outputs/R1-5.md",
+          "sha256": "6febc4afeb9ef4efbc8c6719857b4db6b3f0c40755f1792a062aec84c447286b"
+        },
+        "R2.md": {
+          "path": ".runtime/consumption-quality-20260930/isolated-run/B/outputs/R2.md",
+          "sha256": "0c3aae58192162e8161b79fc0876eec0c93f5507fcc5295164da26dca153c2b4"
+        }
+      },
+      "execution": {
+        "path": ".runtime/consumption-quality-20260930/isolated-run/B/outputs/execution.json",
+        "sha256": "cf6110609087c4ff7c48450471c23e2da865142d491c7ba4ee2ef329822a6a9f"
+      },
+      "trace": {
+        "path": ".runtime/consumption-quality-20260930/isolated-run/B/outputs/trace.jsonl",
+        "sha256": "304c72156e57bf9337f6f90bbf7c7dd08eb8bb2a9c270fd7f7d009168a33bed2"
+      },
+      "native_call_count": 60,
+      "by_tool": {
+        "mcp__weknora_pilot__list_knowledge_bases": 1,
+        "mcp__weknora_pilot__list_documents": 8,
+        "mcp__weknora_pilot__search_knowledge": 17,
+        "mcp__weknora_pilot__read_document": 34
+      },
+      "read_documents": 31,
+      "all_chunks_returned": 30,
+      "partial_documents": 1,
+      "raw_native_errors": []
+    }
+  },
+  "native_audit": {
+    "path": ".runtime/consumption-quality-20260930/generation-audit.json",
+    "sha256": "e30ac0255aca55ecd352455d2e8f35931f06270ef380202479d3b70fd7a9511a"
+  },
+  "owner_supplemental_reads": {
+    "evidence": {
+      "path": ".runtime/consumption-quality-20260930/owner-integration-native.json",
+      "sha256": "3580eeff83d89f3f942e6416634516e7e55dbba1843b415340d8550fcf4ab1c9"
+    },
+    "scope": "Four targeted partial native documents used for the Owner integration; not part of A/B comparison scores."
+  },
+  "independent_review": {
+    "relationship": "A generated the old comparison, then independently reviewed B and Owner outputs; not a double-blind design and not an independent review of its own A output.",
+    "initial_markdown": {
+      "path": ".runtime/consumption-quality-20260930/isolated-run/A/outputs/independent-review.md",
+      "sha256": "70a186a29d62e1ed415a9fcf797f506957804ec9023a7ae87c248d306a37b3e5"
+    },
+    "initial_json": {
+      "path": ".runtime/consumption-quality-20260930/isolated-run/A/outputs/independent-review.json",
+      "sha256": "910042c06f9706a1d9f8a936580ee1c74bae31b329e2a3982dce5ab8c62adbbf"
+    },
+    "recheck_markdown": {
+      "path": ".runtime/consumption-quality-20260930/isolated-run/A/outputs/independent-review-recheck.md",
+      "sha256": "f55a36e7d754cbacd399d0ca23ebafd869e39324ff4e60b866bd7be26ac48283"
+    },
+    "recheck_json": {
+      "path": ".runtime/consumption-quality-20260930/isolated-run/A/outputs/independent-review-recheck.json",
+      "sha256": "4036a9e9c7b13116d10e742883a0d29ab8b3ee0d7dea69577f1d61d3a37353a3"
+    },
+    "trace": {
+      "path": ".runtime/consumption-quality-20260930/isolated-run/A/outputs/independent-review-trace.jsonl",
+      "sha256": "404851bc951db785fbbfd700ae7abc40b15f3b6517975e9bc5dee11f508a2208"
+    },
+    "status": "F1 and F2 resolved in the three bound repaired artifacts. Initial ratings and failures retained; no claim of a regenerated model pass."
+  },
+  "artifact_repairs": {
+    "record": {
+      "path": ".runtime/consumption-quality-20260930/repair-record.json",
+      "sha256": "c91f992bb6b05d0d5308450dded48fec9bded300a2a9973194118eb47c82072b"
+    },
+    "B_R1_1": {
+      "path": ".runtime/consumption-quality-20260930/repaired-outputs/B/R1-1.md",
+      "sha256": "d81fb48fe5f99057f9474709867308a43d83d633e77a04ea605a90e00474a368"
+    },
+    "B_R1_4": {
+      "path": ".runtime/consumption-quality-20260930/repaired-outputs/B/R1-4.md",
+      "sha256": "b498e56c8f174dc2531dfa65b9802df8d00050a7d6916b30b9017aab604d6161"
+    },
+    "scope": "Owner repaired artifacts only; original A/B outputs remain unchanged."
+  },
+  "client_delivery": {
+    "current": {
+      "path": ".runtime/business-cases/20260907-finance-discovery/客户沟通准备稿.md",
+      "sha256": "e61418680a877ca34f6579c201bfc0197535b984db0fe9db5c6f02d2c9359fa5"
+    },
+    "source_excerpt": {
+      "path": ".runtime/business-cases/20260907-finance-discovery/来源摘录快照.md",
+      "sha256": "9a92f7de81373313e7410ab3eb7904d83479b9ee13bc7d3482c3252778fbc5db"
+    },
+    "previous": {
+      "path": ".runtime/business-cases/20260907-finance-discovery/history/20260930消费改进前_客户沟通准备稿.md",
+      "sha256": "fc436a0a36bc7699a960774b4d1d1e8e887ceac052c88f5da9f9b1911c0b5c9a"
+    },
+    "initial_reviewed_integration": {
+      "path": ".runtime/business-cases/20260907-finance-discovery/history/20260930消费改进_初次独立审阅稿.md",
+      "sha256": "e6b554de688bedaa54f1833b488d99477ac8bb872519a11b5e9aa3d068eb4448"
+    },
+    "retention_check": {
+      "path": ".runtime/consumption-quality-20260930/owner-retention-check.json",
+      "sha256": "080c76c324a91f7941fa81103c0a2489c9e7a9c49ed8b7e3a702a37ab8083d23"
+    },
+    "directions": {
+      "finance": 14,
+      "administration": 9,
+      "other_detailed_work_directions": 12
+    },
+    "authorship": "Owner integrated deliverable, not a frozen A/B generation.",
+    "business_result": "PENDING_REAL_USE_FEEDBACK"
+  },
+  "regressions": {
+    "inputs": {
+      "path": "evaluation/consumption-quality-20260930/regression-inputs.json",
+      "sha256": "005ad2bd9c0d5ebe57db1029433da36bc83b32f62c755cbcc3d243d70844fd62"
+    },
+    "outputs": {
+      "path": "evaluation/consumption-quality-20260930/regression-outputs.md",
+      "sha256": "5f625bed6615c483fb1029528fb884c84b1940be353bec5d079f3d188ebbff2b"
+    },
+    "student_files": [
+      {
+        "path": "evaluation/consumption-quality-20260930/T4-学员练习.md",
+        "sha256": "862ed6d787109439e1c524fb4eab50bd913cadae05a2cdc599c1dbd5ced14430"
+      },
+      {
+        "path": "evaluation/consumption-quality-20260930/T4-独立变式.md",
+        "sha256": "fca39425903cc7c9e3ac13d6141215bfd74cfbb908a37c6c597cdacd0f5920d3"
+      }
+    ],
+    "count": 9,
+    "generation": "Owner-authored artifacts, not nine isolated host runs.",
+    "review_result": "All nine text artifacts met the bounded independent review criteria; classroom use, measured speech duration and independent T12 zero-query execution are unverified."
+  },
+  "final_v2_incremental": {
+    "inputs": {
+      "R3-1.md": {
+        "path": ".runtime/consumption-quality-20260930/R3-1.md",
+        "sha256": "ca4859ad53497d05df8685609f9ac98beacba750acab09a22bd1b57b411412af"
+      },
+      "R3-2.md": {
+        "path": ".runtime/consumption-quality-20260930/R3-2.md",
+        "sha256": "63ff1b78e614e006abdfb23601ba8962c8d43fe7f3f97aa46d42effcf553dfed"
+      },
+      "R3-3.md": {
+        "path": ".runtime/consumption-quality-20260930/R3-3.md",
+        "sha256": "930f1d1c243cf3786c29aaa25c2fa8728cd96b5a2aaaddb7b06bdbbcdb97ba5a"
+      },
+      "R3-4.md": {
+        "path": ".runtime/consumption-quality-20260930/R3-4.md",
+        "sha256": "7f859b5712116054d5c1617c40daf12f626ebff48ed639370a04b5389b5d2d75"
+      }
+    },
+    "outputs": {
+      "R3-1.md": {
+        "path": ".runtime/consumption-quality-20260930/isolated-run/B/followup-v2/R3-1.md",
+        "sha256": "7878c3483122ec593e50aeb9df2c33ecfcc4fc0a851ec54cd2b342107fc77b24"
+      },
+      "R3-2.md": {
+        "path": ".runtime/consumption-quality-20260930/isolated-run/B/followup-v2/R3-2.md",
+        "sha256": "31f437cd97da000275d6954796026a648d9e104e0ccceba41fc730abefa0cb7e"
+      },
+      "R3-3.md": {
+        "path": ".runtime/consumption-quality-20260930/isolated-run/B/followup-v2/R3-3.md",
+        "sha256": "a2a427d97d5d56a3b1acbdd8f5afd9ccb0fc14016e4ed250891a6781c2f7359c"
+      },
+      "R3-4.md": {
+        "path": ".runtime/consumption-quality-20260930/isolated-run/B/followup-v2/R3-4.md",
+        "sha256": "0fdfcb6bff15a83b8e20445da7bd9338d25724a5a652d36f70e57680b5774c28"
+      }
+    },
+    "execution": {
+      "path": ".runtime/consumption-quality-20260930/isolated-run/B/followup-v2/execution.json",
+      "sha256": "33c4f23c838eee974c26a9e3e1bb98251b12dec4fbebea8b9f657482200082df"
+    },
+    "trace": {
+      "path": ".runtime/consumption-quality-20260930/isolated-run/B/followup-v2/trace.jsonl",
+      "sha256": "64e2aceec93caf13a4be2d0363a80d8a46a6fd065ed9a29c83d53917094f14d5"
+    },
+    "owner_review": {
+      "path": "evaluation/consumption-quality-20260930/R3-owner-review.json",
+      "sha256": "41819ea4180ae6719233269d2fb6c0142f9e89feba0d3714dc1dd563633ba76c"
+    },
+    "new_native_calls": 0,
+    "result": "Four stages passed Owner semantic review; reused B and previously read native sources. Not independently reviewed or a cold-start retrieval test."
+  },
+  "evidence_archive": {
+    "directory": ".runtime/consumption-quality-20260930/isolated-run",
+    "manifest": {
+      "path": ".runtime/consumption-quality-20260930/archive-manifest.json",
+      "sha256": "94ac166f9a51cfb11589ed842218dd43f0a24ab0dd5062821c948447fb0909c9"
+    },
+    "file_count": 114,
+    "verified_identical": true,
+    "limitation": "Local retained evidence, not off-device backup; frozen internal absolute paths are mapped by archive-manifest.json."
+  },
+  "limitations": [
+    "Actual run model identity was not independently verified.",
+    "Knowledge backend provided no immutable snapshot identity. Local knowledge files are unchanged, but native backend byte identity is not established by this experiment.",
+    "B native trace does not capture all local input-read timing. Sequential disclosure is recorded in execution metadata; no visible future case facts were found.",
+    "B R1-1 was formatted in the same stage; pre-format bytes were not retained.",
+    "Old A and new B were both useful. R2 met all eight dimensions in both versions; no general retrieval accuracy or causal effect size is claimed.",
+    "The source is a retained customer excerpt, not a complete recording. No live customer use, business effect or ROI was verified.",
+    "Nine regressions are Owner-authored text artifacts; R3 is a targeted Owner-reviewed continuation. Unexecuted classroom, duration and independent T12 trace checks remain unverified."
+  ]
+}

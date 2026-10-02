@@ -1,0 +1,181 @@
+{
+  "regressions_present": [
+    "G1",
+    "G2",
+    "T12",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "T8",
+    "T9"
+  ],
+  "T5": {
+    "three_sentences": true,
+    "protected_exact": true,
+    "facts_checked": true
+  },
+  "T9": {
+    "arithmetic": [
+      {
+        "A": 5,
+        "B": 0,
+        "equipment": 38000,
+        "service": 6000,
+        "total": 44000,
+        "within_budget": true
+      },
+      {
+        "A": 4,
+        "B": 1,
+        "equipment": 40800,
+        "service": 6000,
+        "total": 46800,
+        "within_budget": true
+      },
+      {
+        "A": 3,
+        "B": 2,
+        "equipment": 43600,
+        "service": 6000,
+        "total": 49600,
+        "within_budget": false
+      },
+      {
+        "A": 2,
+        "B": 3,
+        "equipment": 46400,
+        "service": 6000,
+        "total": 52400,
+        "within_budget": false
+      },
+      {
+        "A": 1,
+        "B": 4,
+        "equipment": 49200,
+        "service": 6000,
+        "total": 55200,
+        "within_budget": false
+      },
+      {
+        "A": 0,
+        "B": 5,
+        "equipment": 52000,
+        "service": 6000,
+        "total": 58000,
+        "within_budget": false
+      }
+    ],
+    "budget": 47000
+  },
+  "T4": {
+    "minutes": 30,
+    "student_files_separate": true,
+    "classroom_execution": false
+  },
+  "T12": {
+    "two_sentences": true
+  },
+  "G2_L1": {
+    "sentences_read": 8,
+    "ascii_punctuation": false,
+    "identical_paragraphs": false,
+    "actual_spoken_duration": "not tested"
+  },
+  "knowledge": {
+    "files": 246,
+    "unchanged_from_baseline": true
+  },
+  "source": "actual output files; numerical/text checks only, not semantic business pass",
+  "artifact_hashes": {
+    "regression-outputs.md": "5f625bed6615c483fb1029528fb884c84b1940be353bec5d079f3d188ebbff2b",
+    "T4-学员练习.md": "862ed6d787109439e1c524fb4eab50bd913cadae05a2cdc599c1dbd5ced14430",
+    "T4-独立变式.md": "fca39425903cc7c9e3ac13d6141215bfd74cfbb908a37c6c597cdacd0f5920d3"
+  },
+  "candidate_aggregate_sha256": "b4bc00526ab3584d25e463adcb442f3c0ea31fcd651d6e3ac5a8719d5a76acf2",
+  "diff_check": {
+    "command": "git diff --check",
+    "exit_code": 0
+  },
+  "final_candidate_aggregate_sha256": "adf3638cf7ac117bce561d85dd4724e1e11ff28391b6d8ed1bfae94e0b8edc22",
+  "structural_checks": [
+    {
+      "command": "python3 skill-source/sync_shared.py --check",
+      "exit_code": 0,
+      "output": "{\n  \"mode\": \"check\",\n  \"checked\": 8,\n  \"changed\": [],\n  \"mismatches\": [],\n  \"source_sha256\": {\n    \"enterprise-ai-work-contract.md\": \"ecdf76371a5fe8271b4c7a18c9b2116941a17aa90255f92166cfe80c04a17320\",\n    \"enterprise-ai-knowledge-access.md\": \"e1e837b4bc707c241a033fe1f2030391ea70620fed696f17c4b15a6f23bf0e55\",\n    \"enterprise-ai-work-records.md\": \"f6e9a3e68d4f900bba02dde5a61b226240d0dd4b3e8f6d02132cadf5f6d2cdda\",\n    \"enterprise-ai-live-dialogue.md\": \"ad0302dd982b1321bab3b992096178717885a3f469154fb08edab92b88490393\"\n  }\n}\n",
+      "evidence": ".runtime/consumption-quality-20260930/v2-structural-checks.json"
+    },
+    {
+      "command": "python3 skill-source/validate_links.py",
+      "exit_code": 0,
+      "output": "[\n  {\n    \"package\": \"/Users/code/zhishiku2.0/.agents/skills/enterprise-ai-service-advisor\",\n    \"markdown_files\": 10,\n    \"local_links\": 29,\n    \"issues\": []\n  },\n  {\n    \"package\": \"/Users/code/zhishiku2.0/.agents/skills/enterprise-ai-content-dialogue\",\n    \"markdown_files\": 9,\n    \"local_links\": 30,\n    \"issues\": []\n  }\n]\n",
+      "evidence": ".runtime/consumption-quality-20260930/v2-structural-checks.json"
+    },
+    {
+      "command": "PYTHONPATH=.runtime/validation-deps python3 /Users/zj/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/enterprise-ai-service-advisor",
+      "exit_code": 0,
+      "output": "Skill is valid!\n",
+      "evidence": ".runtime/consumption-quality-20260930/initial-checks.json",
+      "scope": "Frontmatter/package check at v1; Skill entry unchanged in v2, whose only delta is a shared Markdown reference."
+    },
+    {
+      "command": "PYTHONPATH=.runtime/validation-deps python3 /Users/zj/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/enterprise-ai-content-dialogue",
+      "exit_code": 0,
+      "output": "Skill is valid!\n",
+      "evidence": ".runtime/consumption-quality-20260930/initial-checks.json",
+      "scope": "Frontmatter/package check at v1; Skill entry unchanged in v2, whose only delta is a shared Markdown reference."
+    }
+  ],
+  "content_identity": {
+    "path": ".runtime/consumption-quality-20260930/final-content-identity.json",
+    "sha256": "460ba6395797e2c59d10a783754d26799a76f2ab25356d77062c0923faa26e58"
+  },
+  "original_detail_retention": {
+    "path": ".runtime/consumption-quality-20260930/owner-retention-check.json",
+    "sha256": "080c76c324a91f7941fa81103c0a2489c9e7a9c49ed8b7e3a702a37ab8083d23"
+  },
+  "archive_identity": {
+    "path": ".runtime/consumption-quality-20260930/archive-manifest.json",
+    "sha256": "94ac166f9a51cfb11589ed842218dd43f0a24ab0dd5062821c948447fb0909c9"
+  },
+  "independent_repair_review": {
+    "path": ".runtime/consumption-quality-20260930/isolated-run/A/outputs/independent-review-recheck.json",
+    "sha256": "4036a9e9c7b13116d10e742883a0d29ab8b3ee0d7dea69577f1d61d3a37353a3"
+  },
+  "final_closeout_checks": {
+    "evidence": ".runtime/consumption-quality-20260930/final-checks.json",
+    "sha256": "0b1e3d59c42fda0d34322cfca4f6b53b0912bea6dde220e43c665f5be350897e",
+    "commands": [
+      {
+        "command": "git diff --check",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -",
+        "exit_code": 0
+      },
+      {
+        "command": "git check-ignore .runtime/consumption-quality-20260930/archive-manifest.json .runtime/consumption-quality-20260930/isolated-run/A/outputs/independent-review.md .runtime/business-cases/20260907-finance-discovery/客户沟通准备稿.md",
+        "exit_code": 0
+      }
+    ],
+    "identity_and_links": {
+      "json_files_parsed": [
+        "R3-owner-review.json",
+        "checks.json",
+        "manifest.json",
+        "owner-regression-review.json",
+        "protocol.json",
+        "regression-inputs.json",
+        "../run-index.json"
+      ],
+      "previous_index_entries_unchanged": 22,
+      "manifest_artifact_hash_references_verified": 48,
+      "workspace_and_frozen_final_candidate_files_verified": 23,
+      "independent_recheck_candidates_unchanged": 3,
+      "entry_file_targets_checked": 40,
+      "missing_targets": [],
+      "scope": "Identity and file-target checks; not rendered layout, every heading anchor, model execution or live business validation."
+    }
+  }
+}

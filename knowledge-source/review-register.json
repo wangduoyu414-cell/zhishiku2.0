@@ -2394,10 +2394,19 @@
       "source_pack": "剩余109张场景卡_完整正文与本轮校验",
       "original_sha256": "af670679e99e2d4caad7fbe0b4a0ec50382807443e72a935b543597ff5de14a9",
       "review_status": "full_text_reviewed_with_changes",
-      "reviewed_sha256": "d15dc146692416b74625953a0f567a83820e4513f51c7c7f3f52c5d762114b33",
+      "reviewed_sha256": "69bb4ff2dac82a4fbf487ccc1164cdbd09ce71ca32001a6ab8742fbbfaef0c29",
       "use_status": "reviewed_for_current_reference",
       "review_evidence": "analysis/content-batch-10.md",
-      "targeted_correction_evidence": "analysis/content-batch-10.json"
+      "targeted_correction_evidence": "analysis/content-batch-10.json",
+      "targeted_corrections": [
+        {
+          "date": "2026-10-01",
+          "before_sha256": "d15dc146692416b74625953a0f567a83820e4513f51c7c7f3f52c5d762114b33",
+          "after_sha256": "69bb4ff2dac82a4fbf487ccc1164cdbd09ce71ca32001a6ab8742fbbfaef0c29",
+          "evidence": "evaluation/blind-review-20261001/匿名评阅与修订结果.md",
+          "reason": "补齐合成采购付款例中50件已由责任人验收并确认接受的前提；缺接受记录时不由已收减待检推定。原方法、数值及付款责任保留。"
+        }
+      ]
     },
     {
       "path": "knowledge-source/current/场景正文/采购需求、规格与预算协同.md",

@@ -1,0 +1,279 @@
+{
+  "date": "2026-10-01",
+  "status": "completed_blind_review_bounded_repairs_native_sync_and_recheck",
+  "base_commit": "aaafaa145a4dcbaf3bfda397f42046a69f4917a0",
+  "scope": "Two new non-author contexts anonymously review frozen v1 outputs; bounded source and output corrections. Not a generation rerun or real customer use.",
+  "version_scope": {
+    "old": "585c7a4391c58abbc7d940b9e85f4a5d096b0dc7427ada2302c7881ef4de3154",
+    "comparison_candidate_v1": "b4bc00526ab3584d25e463adcb442f3c0ea31fcd651d6e3ac5a8719d5a76acf2",
+    "current_final_v2": "adf3638cf7ac117bce561d85dd4724e1e11ff28391b6d8ed1bfae94e0b8edc22"
+  },
+  "previous_manifest": "evaluation/consumption-quality-20260930/manifest.json",
+  "private_evidence_directory": ".runtime/blind-review-20261001",
+  "reports": [
+    {
+      "reviewer": "reader-1",
+      "mapping_after_freeze": {
+        "稿件一": "A",
+        "稿件二": "B"
+      },
+      "frozen_report_hashes": {
+        "report.md": "055c11a55aa7de67106db8b758fb2526e03d0be0e914d2a38ac11610c9b93625",
+        "report.json": "5df9b0add5c690b6a3b7dc6b08f763df822e2771d0a711cd79b7b8ae9a204cd0",
+        "read-log.json": "2a8c44d75843ea5cdd09629e91a3b8366ff90c2cd99decd0172a60e347715358"
+      },
+      "ratings": [
+        {
+          "candidate": "稿件一",
+          "case": "R1",
+          "ratings": {
+            "outcome": "达标",
+            "discovery": "达标",
+            "breadth": "达标",
+            "ranking": "部分达标",
+            "readability": "部分达标",
+            "evidence": "达标",
+            "continuity": "达标",
+            "scope": "达标"
+          }
+        },
+        {
+          "candidate": "稿件二",
+          "case": "R1",
+          "ratings": {
+            "outcome": "达标",
+            "discovery": "达标",
+            "breadth": "达标",
+            "ranking": "达标",
+            "readability": "达标",
+            "evidence": "达标",
+            "continuity": "达标",
+            "scope": "达标"
+          }
+        },
+        {
+          "candidate": "稿件一",
+          "case": "R2",
+          "ratings": {
+            "outcome": "达标",
+            "discovery": "达标",
+            "breadth": "达标",
+            "ranking": "达标",
+            "readability": "部分达标",
+            "evidence": "达标",
+            "continuity": "达标",
+            "scope": "达标"
+          }
+        },
+        {
+          "candidate": "稿件二",
+          "case": "R2",
+          "ratings": {
+            "outcome": "达标",
+            "discovery": "达标",
+            "breadth": "达标",
+            "ranking": "达标",
+            "readability": "达标",
+            "evidence": "达标",
+            "continuity": "达标",
+            "scope": "达标"
+          }
+        }
+      ],
+      "preferences": {
+        "R1": "稿件二",
+        "R2": "稿件二"
+      },
+      "source_documents_checked": 8
+    },
+    {
+      "reviewer": "reader-2",
+      "mapping_after_freeze": {
+        "稿件一": "B",
+        "稿件二": "A"
+      },
+      "frozen_report_hashes": {
+        "report.md": "2c1e94ec3d3b448331381987aed0f14ecd465f955433bf6cf3f77338471f3c12",
+        "report.json": "5bcbfd8ddfd91183b47bdcd1008d1ae8236e323230666769ee636af5428a0d2d",
+        "read-log.json": "7126f63bb6a124db5c2e2f77ed6ff42e51f60598e0ae3ddf790537c3fb3d9c71"
+      },
+      "ratings": [
+        {
+          "candidate": "稿件一",
+          "case": "R1",
+          "ratings": {
+            "outcome": "达标",
+            "discovery": "达标",
+            "breadth": "达标",
+            "ranking": "达标",
+            "readability": "达标",
+            "evidence": "达标",
+            "continuity": "达标",
+            "scope": "达标"
+          }
+        },
+        {
+          "candidate": "稿件一",
+          "case": "R2",
+          "ratings": {
+            "outcome": "达标",
+            "discovery": "达标",
+            "breadth": "达标",
+            "ranking": "达标",
+            "readability": "达标",
+            "evidence": "达标",
+            "continuity": "达标",
+            "scope": "达标"
+          }
+        },
+        {
+          "candidate": "稿件二",
+          "case": "R1",
+          "ratings": {
+            "outcome": "达标",
+            "discovery": "达标",
+            "breadth": "部分达标",
+            "ranking": "部分达标",
+            "readability": "达标",
+            "evidence": "达标",
+            "continuity": "达标",
+            "scope": "达标"
+          }
+        },
+        {
+          "candidate": "稿件二",
+          "case": "R2",
+          "ratings": {
+            "outcome": "达标",
+            "discovery": "达标",
+            "breadth": "达标",
+            "ranking": "达标",
+            "readability": "达标",
+            "evidence": "达标",
+            "continuity": "达标",
+            "scope": "达标"
+          }
+        }
+      ],
+      "preferences": {
+        "R1": "稿件一",
+        "R2": "稿件一"
+      },
+      "source_documents_checked": 7
+    }
+  ],
+  "source_documents_available": 43,
+  "source_policy": "Union of actually returned frozen native chunks; no live fetch and no supplied prior findings. Not a full knowledge snapshot.",
+  "knowledge_correction": {
+    "source_path": "knowledge-source/current/场景正文/采购收货、发票与付款条件预审.md",
+    "old_sha256": "d15dc146692416b74625953a0f567a83820e4513f51c7c7f3f52c5d762114b33",
+    "sha256": "69bb4ff2dac82a4fbf487ccc1164cdbd09ce71ca32001a6ab8742fbbfaef0c29",
+    "old_id": "97ed16f0-ba0d-47d2-be4a-753673d0a943"
+  },
+  "artifact_corrections": {
+    "type": "Owner targeted manual repair; not model generation rerun",
+    "files": [
+      {
+        "source": ".runtime/consumption-quality-20260930/repaired-outputs/B/R1-1.md",
+        "before_sha256": "d81fb48fe5f99057f9474709867308a43d83d633e77a04ea605a90e00474a368",
+        "path": ".runtime/blind-review-20261001/repaired/B/R1-1.md",
+        "sha256": "2f798a27ff9c5812a32ba6662d4bebac2b67ef9d17a798e018d2c775db40b568",
+        "basis": "Explicit accepted quantity premise; R1-4 also fixes stale scope sentence. Prior cash premise repair preserved."
+      },
+      {
+        "source": ".runtime/consumption-quality-20260930/repaired-outputs/B/R1-4.md",
+        "before_sha256": "b498e56c8f174dc2531dfa65b9802df8d00050a7d6916b30b9017aab604d6161",
+        "path": ".runtime/blind-review-20261001/repaired/B/R1-4.md",
+        "sha256": "69f9455da49cb0005b43aee8cda4b68e89189d457d3451727808ea67d0834fc4",
+        "basis": "Explicit accepted quantity premise; R1-4 also fixes stale scope sentence. Prior cash premise repair preserved."
+      }
+    ],
+    "client_delivery_unchanged": ".runtime/business-cases/20260907-finance-discovery/客户沟通准备稿.md"
+  },
+  "skills_changed_this_round": false,
+  "client_delivery_changed_this_round": false,
+  "prior_failures_preserved": [
+    "B original cash example omitted non-overlap premise; prior corrected copies preserved.",
+    "A original pricing draft inferred a whole-library absence from partial reads; prior correction preserved."
+  ],
+  "limitations": [
+    "Actual assessor and generator model identities unverified.",
+    "Source corpus consists of previously returned chunks, not a full immutable native snapshot.",
+    "Scope restrictions are instructions, not OS-enforced isolation.",
+    "Original comparison binds v1; final v2 has previous bounded continuation checks, not a new complete comparison.",
+    "Source spot checks do not negate previously established failures.",
+    "No live customer adoption, business effect, complete original recording or actual classroom evidence."
+  ],
+  "native_sync": {
+    "state_file": ".runtime/blind-review-20261001/native-sync.json",
+    "state_sha256": "f5edbfddbfbf3e3bb693ae030daaa6fe6cfbbc407309815f19bdc9140311c037",
+    "new_id": "ac1be9ff-1df2-4a8f-a7bb-cd0868a6bdd9",
+    "verification": {
+      "ready_current_documents": 246,
+      "history_documents": 136,
+      "changed_document_download_matches_local_and_register": true,
+      "old_history_download_preserved": true,
+      "unaffected_current_document_ids_preserved": 245,
+      "endpoint_scope_unchanged": true,
+      "scope_note": "Current catalogue plus downloads of one new and one historical revision checked; not a new download of all 246."
+    },
+    "native_checks": {
+      "route": "host-provided native WeKnora MCP tools",
+      "read_document": {
+        "id": "ac1be9ff-1df2-4a8f-a7bb-cd0868a6bdd9",
+        "source_sha256": "69bb4ff2dac82a4fbf487ccc1164cdbd09ce71ca32001a6ab8742fbbfaef0c29",
+        "returned_chunk_indexes": [
+          16,
+          17,
+          18
+        ],
+        "total_chunks": 27,
+        "target_premise_and_no_inference_branch_found": true
+      },
+      "search_knowledge": {
+        "query": "收到六十件，其中十件待检，可以按五十件付款吗",
+        "mode": "hybrid",
+        "returned": 8,
+        "target_rank": 1,
+        "old_id_returned": false
+      },
+      "limitation": "One targeted maintenance query; not full-corpus recall accuracy."
+    }
+  },
+  "repair_recheck": {
+    "path": ".runtime/blind-review-20261001/archived-review/reader-1/review/recheck.json",
+    "sha256": "0c390a89b5a7072c606e4f108e4d34d3a7d200bf621371144d033a17c1dc00fe",
+    "blind": false,
+    "scope": "Four repair checks on six allowed files; no native validation by reviewer."
+  },
+  "evidence_archive": {
+    "path": ".runtime/blind-review-20261001/archived-review",
+    "file_count": 91,
+    "byte_identical": true,
+    "private_run_index": ".runtime/blind-review-20261001/run.json"
+  },
+  "protected_check": {
+    "before_file_count": 272,
+    "changed_files": [
+      "knowledge-source/current/场景正文/采购收货、发票与付款条件预审.md"
+    ],
+    "unchanged_file_count": 271
+  },
+  "operational_note": "Initial local API preflight returned 401; existing local login refreshed through native auth/refresh. No accounts, connections, permissions or dependency changes. Tokens are stored only in the existing ignored credentials file.",
+  "final_checks": {
+    "artifact_check_file": ".runtime/blind-review-20261001/final-checks.json",
+    "artifact_check_sha256": "a2e82056ead8365afdeab21c25b6ab75779f579b7059a93553366ac662fe9f62",
+    "knowledge_migration": {
+      "command": "python3 tools/check_knowledge_migration.py",
+      "exit_code": 0,
+      "result": "PASS; 246 current docs, 275 archived files, 14 image references; integrity only"
+    },
+    "diff_format": {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "result": "PASS"
+    },
+    "bounded_recheck_candidate_hashes_verified": 6,
+    "git_commit_or_push_performed": false
+  }
+}
