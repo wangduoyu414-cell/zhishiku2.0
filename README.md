@@ -23,6 +23,7 @@
 | `.agents/skills`、`skill-source/shared` | Skill 与共享方法维护源 |
 | `analysis`、`evaluation` | 计划、核对、版本与测试证据；旧结果只证明各自候选 |
 | `tools` | 文件校验、原生 MCP 转发、本机备份与已记录的 Lite 补丁 |
+| `.runtime/business-cases/index.json` | 本机私有事项入口，关联事项记录和当前成果；不随Git分发 |
 
 修改正文后需要更新审校登记、同步受影响的 WeKnora 文档并核对下载内容；修改文件不会自动完成入库。基础完整性检查：
 

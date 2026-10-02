@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-02",
+  "scope": "Project-local client continuity, rich readable reference, bounded native behavior probes and Voice QIMI read-only connection preparation",
+  "base_commit": "cc68f3c",
+  "report": "evaluation/client-continuity-20261002/接续验证与交付说明.md",
+  "result": "TEXT_CONTINUITY_VERIFIED_WITH_LATENCY_LIMITATION; VOICE_END_TO_END_PENDING",
+  "candidate": {
+    "files": {
+      "AGENTS.md": "df1e32c4219a6b28b818542b3a8905610c289a9b480cde775b87cc319e8c5d04",
+      ".agents/skills/enterprise-ai-content-dialogue/SKILL.md": "1d4447a34042c7f9d2398725cbe15210c69990298acb1eec350433e5c6169944",
+      ".agents/skills/enterprise-ai-content-dialogue/references/personal-voice-profile.md": "b6b1569150c114491e1b04fa4f3374695c8a228294d798ffd8fbf4c56590ee8b",
+      ".agents/skills/enterprise-ai-content-dialogue/references/publication-and-feedback.md": "a22f31b4ba9f7c29662f2d67fd319a7679b25a2efdfe6642d1338b78e0967061",
+      ".agents/skills/enterprise-ai-content-dialogue/references/research-and-evidence.md": "0fa2e186de141638e2fe431afa573203dc58ecc2a2f647e21a8aeec3e82f95e1",
+      ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-knowledge-access.md": "e1e837b4bc707c241a033fe1f2030391ea70620fed696f17c4b15a6f23bf0e55",
+      ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-live-dialogue.md": "22d01e21ef9f4629404465790d1645cf3058a7f345846fcc036bbf1c5edce60c",
+      ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-work-contract.md": "562b683cdcf56edb4b0755d14cd7437f27d06b7e745deb9697fb1277b4029b29",
+      ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-work-records.md": "10106b081c61b2a48031422dffee5180288773326dff1d563cda86aa032a4022",
+      ".agents/skills/enterprise-ai-content-dialogue/references/writing-and-revision.md": "735e985a9c598421a9cd20038217f8a34988c0358d9ac5f6721eb6dfb11e66b4",
+      ".agents/skills/enterprise-ai-service-advisor/SKILL.md": "39f3bd203723f2ea045da872df47728c947aedc8e506bb2db5dc9865c6914d05",
+      ".agents/skills/enterprise-ai-service-advisor/references/capability-and-partners.md": "cdc9d86f205d10fda2da715bd0aa11deaec7293028394f1202fa7633e33c4168",
+      ".agents/skills/enterprise-ai-service-advisor/references/delivery-and-operations.md": "2f22cfeb57931dd06605fdce02e1a387f27ce4684657c6ed1bf981f02a214d39",
+      ".agents/skills/enterprise-ai-service-advisor/references/diagnosis-and-route.md": "9fae52e2d3728b149b9f0504a2b917e04c13c6c448a7c8605a01bc01204914ca",
+      ".agents/skills/enterprise-ai-service-advisor/references/proposal-and-commercial.md": "c7b58f3277dc12a1b28241fb896af8c20bc26bc8da86ebcc1c417bb6a19133bf",
+      ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md": "e1e837b4bc707c241a033fe1f2030391ea70620fed696f17c4b15a6f23bf0e55",
+      ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-live-dialogue.md": "22d01e21ef9f4629404465790d1645cf3058a7f345846fcc036bbf1c5edce60c",
+      ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md": "562b683cdcf56edb4b0755d14cd7437f27d06b7e745deb9697fb1277b4029b29",
+      ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-records.md": "10106b081c61b2a48031422dffee5180288773326dff1d563cda86aa032a4022",
+      ".agents/skills/enterprise-ai-service-advisor/references/training-and-adoption.md": "a7e8b3965a97f21c2507ad7773bb9ec0cd933c64ddc29cbe9dc14c2f6fa46598"
+    },
+    "case_current_sha256": "72f59e2e466436c434936bcde4a419983f892092bd6c554900559c829373eb29"
+  },
+  "reviewer": "Owner; not independent review",
+  "native_thread": {
+    "id": "01a0fb73-ec1a-7a31-b707-219696b6042c",
+    "title": "客户事项接续验证",
+    "host_id": "local",
+    "turns": [
+      {
+        "case": "fresh_project_restore",
+        "id": "01a0fb73-ee67-7dc1-8553-3a4442510d04",
+        "started_at": "2026-10-02T07:11:14.163Z",
+        "completed_at": "2026-10-02T07:14:42.779Z",
+        "duration_seconds": 208.616,
+        "first_useful_message_seconds": 208.194,
+        "runtime_settings": {
+          "model": "gpt-6-astra",
+          "effort": "max",
+          "approval_policy": "never",
+          "sandbox_type": "danger-full-access"
+        }
+      },
+      {
+        "case": "simulated_increment",
+        "id": "01a0fb78-2be2-77d2-a59f-00e4cad976e2",
+        "started_at": "2026-10-02T07:15:51.930Z",
+        "completed_at": "2026-10-02T07:29:31.704Z",
+        "duration_seconds": 819.774,
+        "first_useful_message_seconds": 12.523,
+        "runtime_settings": {
+          "model": "gpt-6-astra",
+          "effort": "max",
+          "approval_policy": "never",
+          "sandbox_type": "danger-full-access"
+        }
+      },
+      {
+        "case": "withdraw_guessed_fact",
+        "id": "01a0fb86-e1f5-7180-9502-ef16438542c9",
+        "started_at": "2026-10-02T07:31:56.041Z",
+        "completed_at": "2026-10-02T07:48:20.087Z",
+        "duration_seconds": 984.046,
+        "first_useful_message_seconds": 11.01,
+        "runtime_settings": {
+          "model": "gpt-6-astra",
+          "effort": "max",
+          "approval_policy": "never",
+          "sandbox_type": "danger-full-access"
+        }
+      },
+      {
+        "case": "exact_duplicate",
+        "id": "01a0fb98-1034-7b90-92cc-e37ac4a741e9",
+        "started_at": "2026-10-02T07:50:42.036Z",
+        "completed_at": "2026-10-02T07:51:31.488Z",
+        "duration_seconds": 49.452,
+        "first_useful_message_seconds": 6.509,
+        "runtime_settings": {
+          "model": "gpt-6-astra",
+          "effort": "max",
+          "approval_policy": "never",
+          "sandbox_type": "danger-full-access"
+        }
+      }
+    ]
+  },
+  "timing_definition": "task_started to complete substantive message; full turn ends at task_complete; Owner classifies usefulness",
+  "materials_route": "Existing local case index, record and prepared reference; no new WeKnora call",
+  "knowledge": {
+    "documents": 246,
+    "current_files_unchanged": 256,
+    "edited": 0,
+    "native_sync_this_round": false
+  },
+  "final_checks": {
+    "duplicate_all_replay_files_unchanged": 10,
+    "candidate_files_unchanged": 20,
+    "real_customer_record_and_reference_unchanged_during_tests": true,
+    "real_commercial_draft_unchanged": true,
+    "knowledge_files_unchanged": 256,
+    "replay_directions_retained": 35,
+    "training_review": "Owner synthetic; not actual teaching or independent review"
+  },
+  "structural_commands": [
+    {
+      "command": "python3 tools/check_knowledge_migration.py",
+      "result": "PASS"
+    },
+    {
+      "command": "python3 skill-source/validate_links.py",
+      "result": "PASS; service 29, content 30 links"
+    },
+    {
+      "command": "python3 skill-source/sync_shared.py --write",
+      "result": "PASS; 8 checked, 6 copied, 0 remaining mismatches"
+    },
+    {
+      "command": "python3 /Users/zj/.codex/skills/.system/skill-creator/scripts/quick_validate.py <each of the two skill directories>",
+      "result": "FAIL: ModuleNotFoundError yaml"
+    },
+    {
+      "command": "PYTHONPATH=.runtime/validation-deps python3 /Users/zj/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/enterprise-ai-service-advisor",
+      "result": "PASS"
+    },
+    {
+      "command": "PYTHONPATH=.runtime/validation-deps python3 /Users/zj/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/enterprise-ai-content-dialogue",
+      "result": "PASS"
+    }
+  ],
+  "voice": {
+    "installed_binary_initialize_and_tools_list": "PASS",
+    "project_config_added": true,
+    "cli_resolution_command": "codex mcp get voice_qimi_conversations --json",
+    "cli_resolution": "PASS",
+    "enabled_tools": [
+      "conversation_get_status",
+      "conversation_read_delta",
+      "conversation_get_speakers"
+    ],
+    "existing_config_semantics_and_permissions_unchanged": true,
+    "first_config_attempt": "FAIL before write: Python 3.9 lacks tomllib",
+    "recovery": "Use already bundled Python 3.12.14; no dependency installation",
+    "desktop_discovery": "UNVERIFIED",
+    "transcript_read": false,
+    "end_to_end": "PENDING_USER_SELECTED_SELF_TEST_SESSION"
+  },
+  "private_artifacts": {
+    ".runtime/client-continuity-20261002/baseline.json": "56b56944ba86acbe055d73aee298fa765877c7a4a543d256af4e01b80ca734f0",
+    ".runtime/client-continuity-20261002/before/内部报价准备稿.md": "3f7a6363ab67478804000f185e9379e6dc0adeb3dbd673485d66cbd0944c24c4",
+    ".runtime/client-continuity-20261002/before/客户事项记录.md": "ab9b861c8b5c6feb4a70944f8bd7ebe4275131e4e05c83f41dd5869ed796c6f8",
+    ".runtime/client-continuity-20261002/before/客户沟通准备稿.md": "e61418680a877ca34f6579c201bfc0197535b984db0fe9db5c6f02d2c9359fa5",
+    ".runtime/client-continuity-20261002/before/试用与修订记录.md": "ab4975db0ec701a47d2011819094a1da617af3fda782bfc67c4e51a0535dcdc0",
+    ".runtime/client-continuity-20261002/before-duplicate.json": "e6a332226acfb0d20c13f56fda42d3c9ff6ba2cbeeea8d6f1d4ef01aa78e1e2f",
+    ".runtime/client-continuity-20261002/candidate.json": "8a97ca400e75569294f86ab0ff07e57937d4ea0e6cc834a46c72c4bf1c4f3e45",
+    ".runtime/client-continuity-20261002/final-checks.json": "cca14b6737dc85e4a3f30c9657475a4959e1ef099b07bb41288b9b1a0d1647f1",
+    ".runtime/client-continuity-20261002/native-run.json": "eb83f0feb1a242b6eaad94dea1ea03cadea6b17537d5bf174db1dc90870af3e1",
+    ".runtime/client-continuity-20261002/replay/case/内部报价准备稿.md": "6074fae2dfef92c19599c4695c2612a8e70b561436e5741b89afda837a4942da",
+    ".runtime/client-continuity-20261002/replay/case/客户事项记录.md": "555e54d01a170f3d0227bc00787e08c4217c8c74eeb0aee90d8cddd5485be202",
+    ".runtime/client-continuity-20261002/replay/case/客户沟通准备稿.md": "111324925c09c05a9297f370e3fab20865e4b6263c0d333cf6e5dadb238d046c",
+    ".runtime/client-continuity-20261002/replay/case/来源摘录快照.md": "9a92f7de81373313e7410ab3eb7904d83479b9ee13bc7d3482c3252778fbc5db",
+    ".runtime/client-continuity-20261002/replay/case/试用与修订记录.md": "44e345628b0a514daa62c1456cda48629b79841139dd08079de83e393992680c",
+    ".runtime/client-continuity-20261002/replay/history/SIM-20261002-01/客户事项记录.md": "77092f1f3effaa2eecaf58147239eee037a7182bcf798afef386fe3eb8c2e57a",
+    ".runtime/client-continuity-20261002/replay/history/SIM-20261002-01/客户沟通准备稿.md": "3eedafbbdbdb8e6754df5b394909123e946473ef03a256c3343e0a23d9302f84",
+    ".runtime/client-continuity-20261002/replay/history/SIM-20261002-02/客户事项记录.md": "9a38bbf892606235f5f6ffa658a6e66f617c684e04028d3d115c4ecb7dfdce03",
+    ".runtime/client-continuity-20261002/replay/history/SIM-20261002-02/客户沟通准备稿.md": "29e6ac2d60792fa89a4044d0242c22bfafd3c532cfdf255261d7788c852fb54c",
+    ".runtime/client-continuity-20261002/replay/index.json": "87dd60c2c74e46cf9a1320366e2987e3f58373c515763eb823c0e68550246fbf",
+    ".runtime/client-continuity-20261002/training/学员包.md": "46c3f45c8170ae753fee5a8ca30e7fb3b969152f28c8988079977fede6a904ea",
+    ".runtime/client-continuity-20261002/training/局部改稿.md": "539b714d4b82c0f0839657a205849fad1b97696175057ef1576806ab58dfaaaa",
+    ".runtime/client-continuity-20261002/training/讲师包.md": "f3ea4df3a0cd6262968747d8c87844f9d21b4bbcea69a5064b26039417f6125e",
+    ".runtime/client-continuity-20261002/voice-config-receipt.json": "1089213544598d2e40e651297aa71e4c161f4b6a064de7c3f604b627e0d6d524",
+    ".runtime/client-continuity-20261002/voice-connection-proposal.toml": "5323f4bd477d8e6823d09ba1314421ff3494e996116d0cceda381ff30cfeb81a",
+    ".runtime/client-continuity-20261002/voice-preflight.json": "668edd0d27b5d4508816385ef6879e23d9ae272e13f4b33f7badfedef6e4d4d0"
+  },
+  "local_business_artifacts": {
+    ".runtime/business-cases/index.json": "a1bdc65e75d9c37859a2adfad224903c3e5a46a5d141f2fa463a7dc4dd3748bf",
+    ".runtime/business-cases/20260907-finance-discovery/客户沟通准备稿.md": "72f59e2e466436c434936bcde4a419983f892092bd6c554900559c829373eb29",
+    ".runtime/business-cases/20260907-finance-discovery/客户事项记录.md": "14111ed93eecf45ce69b58b3fac58f4aa5f69766a712e0cac249afbf4b35fd9a",
+    ".runtime/business-cases/20260907-finance-discovery/试用与修订记录.md": "44e345628b0a514daa62c1456cda48629b79841139dd08079de83e393992680c",
+    ".runtime/business-cases/20260907-finance-discovery/内部报价准备稿.md": "3f7a6363ab67478804000f185e9379e6dc0adeb3dbd673485d66cbd0944c24c4"
+  },
+  "limitations": [
+    "Fresh execution is not blind independent review; 9/7 reference participated in revisions.",
+    "Runtime log settings do not independently establish server-side model identity.",
+    "Write boundaries are task instructions, not OS-enforced isolation.",
+    "Four targeted behavior probes; not a new five-stage blind before/after benchmark.",
+    "Cold restore took over three minutes; full warm updates took 13–16 minutes.",
+    "Owner-created synthetic training/local-edit artifacts; no actual class or independent learner evaluation.",
+    "No real customer adoption, new native recall benchmark, desktop Voice discovery or live audio test.",
+    "Private artifacts and project connections are not distributed by Git."
+  ]
+}

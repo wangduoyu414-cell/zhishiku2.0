@@ -413,6 +413,21 @@
         "Source spot checks do not negate previously established failures.",
         "No live customer adoption, business effect, complete original recording or actual classroom evidence."
       ]
+    },
+    {
+      "task_id": "client_continuity_20261002",
+      "artifact_directory": "evaluation/client-continuity-20261002",
+      "manifest": "evaluation/client-continuity-20261002/manifest.json",
+      "report": "evaluation/client-continuity-20261002/接续验证与交付说明.md",
+      "base_commit": "cc68f3c",
+      "actual_route": "Existing local case index, record and prepared reference; no new WeKnora call",
+      "result": "TEXT_CONTINUITY_VERIFIED_WITH_LATENCY_LIMITATION; VOICE_END_TO_END_PENDING",
+      "reviewer": "Owner; not independent review",
+      "native_thread_id": "01a0fb73-ec1a-7a31-b707-219696b6042c",
+      "new_native_turns": 4,
+      "knowledge_files_changed": 0,
+      "business_result": "PENDING_REAL_USE_FEEDBACK",
+      "voice_result": "CONFIGURED; END_TO_END_PENDING_SELECTED_SOURCE"
     }
   ],
   "scope": "Actual route overrides directory labels. Native runs bind their own 16-,26-,or42-document snapshot; Skill-only artifact trials do not test retrieval. The 36-/42-document targeted runtime checks are separate. Prior results retained. No strict tag-benefit conclusion, whole-corpus accuracy, independent host audit, or real customer outcome is implied."
