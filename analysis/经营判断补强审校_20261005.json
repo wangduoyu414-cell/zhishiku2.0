@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-05",
+  "base_commit": "d860d3a2bf5dfa35c2c539bd3f6e091b563222ac",
+  "status": "complete_for_authorized_batch",
+  "scope": {
+    "new": 4,
+    "revised": 12,
+    "unchanged": 234,
+    "total": 250
+  },
+  "documents": [
+    {
+      "path": "knowledge-source/current/培训与专业详解/价值、实验、成本与项目组合.md",
+      "before_sha256": "1e576bf61197392e8ff5ed9da0d8c65ff3caca39dbd0eae36d024440f311c336",
+      "after_sha256": "0cf13638599c7a3acfbeb0ef5eab2d8f787217335eb6b62ce7f929c5ab2ce6f2",
+      "change": "同步详解卷重复S表与判定口径；其他原有专业与培训要求保持。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
+          "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+          "start_line": 464,
+          "end_line": 473,
+          "section": "F32｜短期价值、长期积累与待观察",
+          "purpose": "同步详解卷重复S表与判定口径；其他原有专业与培训要求保持。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 435,
+          "end_line": 448,
+          "section": "二、先拆四种状态，修正评分歧义",
+          "purpose": "同步详解卷重复S表与判定口径；其他原有专业与培训要求保持。"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/AI时代的企业判断：变化传导、经营取舍与收益保留.md",
+      "before_sha256": "1e801c3923c972fbf09ac084830b9c7eafc9814dbedce3d80e141abcde1f1238",
+      "after_sha256": "9b76583f4b971c47106407707ebd066775ae373b03805eef5df713e94768911b",
+      "change": "同步失真频率措辞；补需求、供给、位置联合情景与现金/容量/权利/信号/候选动作，原传导链及价值原则保持。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
+          "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+          "start_line": 86,
+          "end_line": 91,
+          "section": "4. 没有统计依据的“多数失败原因”应降为需要核对的候选机制",
+          "purpose": "同步失真频率措辞；补需求、供给、位置联合情景与现金/容量/权利/信号/候选动作，原传导链及价值原则保持。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 394,
+          "end_line": 418,
+          "section": "四、技术变化怎样传到业务，而不是直接跳到公司结论",
+          "purpose": "同步失真频率措辞；补需求、供给、位置联合情景与现金/容量/权利/信号/候选动作，原传导链及价值原则保持。"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/业务补强、证据研究与知识使用.md",
+      "before_sha256": "6b97052b5c5a4ebfe1b994f7e1b3920a6965de048f483ceeb00c994eb690f804",
+      "after_sha256": "99eb4e821700c6b4b60fbee60a13a819cbd20e97c87e78716fefc9cc77f048ad",
+      "change": "补动作敏感前提、四状态、信息取得代价与结果分支、主张反转记录；嵌回原研究停止段。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 425,
+          "end_line": 462,
+          "section": "证据优先级、结论反转与客户服务映射",
+          "purpose": "补动作敏感前提、四状态、信息取得代价与结果分支、主张反转记录；嵌回原研究停止段。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 484,
+          "end_line": 490,
+          "section": "七、当前研究饱和与重启",
+          "purpose": "补动作敏感前提、四状态、信息取得代价与结果分支、主张反转记录；嵌回原研究停止段。"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/价值机制、价值验证与收益归属.md",
+      "before_sha256": "12d2d509d6b0743b25b942400f7188df452c82727d76f16ee127534ffd19d96e",
+      "after_sha256": "d8ef389ffc50c3f705750f422c218dc80f7282b9265f9ff49efd8e3a9a88c0b0",
+      "change": "最常见失真改为需要避免的一类失真，原价值确认链保持。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
+          "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+          "start_line": 86,
+          "end_line": 91,
+          "section": "4. 没有统计依据的“多数失败原因”应降为需要核对的候选机制",
+          "purpose": "最常见失真改为需要避免的一类失真，原价值确认链保持。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
+          "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+          "start_line": 194,
+          "end_line": 203,
+          "section": "F05｜价值机制、价值验证与收益归属",
+          "purpose": "最常见失真改为需要避免的一类失真，原价值确认链保持。"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/客户问题澄清与条件化参考.md",
+      "before_sha256": "4d912e62cdbe315b58d8c549d12181111115a1cbedf34269ef22938df3c3f4e6",
+      "after_sha256": "c9a2882e63c71e10a156a8627d3ea87ec30ebfb3b77b3fec29c6160276b36502",
+      "change": "新增报价慢合成四分支：准备等待、专家容量、需求不足、价格交期；成果、问法、材料和改判同读。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 448,
+          "end_line": 462,
+          "section": "三、只问会改变路线的问题",
+          "purpose": "新增报价慢合成四分支：准备等待、专家容量、需求不足、价格交期；成果、问法、材料和改判同读。"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+      "before_sha256": "c4fbf70606858c0034fc01d46753565ae3694f90f737aa9d372fa644ec40ad07",
+      "after_sha256": "7fbe3de910e1957588ba4384bf8b7a03e8e5daf029f2c9ddbae5ea490f11c369",
+      "change": "同步评分表与对应硬门说明；保留高分条件、不强制全企业数据库统一和不补造阈值。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
+          "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+          "start_line": 55,
+          "end_line": 91,
+          "section": "五、优先纠正的具体问题",
+          "purpose": "同步评分表与对应硬门说明；保留高分条件、不强制全企业数据库统一和不补造阈值。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
+          "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+          "start_line": 364,
+          "end_line": 373,
+          "section": "F22｜工作包、成熟度与参考交付物",
+          "purpose": "同步评分表与对应硬门说明；保留高分条件、不强制全企业数据库统一和不补造阈值。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 435,
+          "end_line": 448,
+          "section": "二、先拆四种状态，修正评分歧义",
+          "purpose": "同步评分表与对应硬门说明；保留高分条件、不强制全企业数据库统一和不补造阈值。"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/短期价值、长期积累与待观察.md",
+      "before_sha256": "f45788fe5447199fc6358d2c5b3c18cf2a99ed8ee5c5a984acfb6000c535c6b1",
+      "after_sha256": "c4686dc60d06fd32cc7532b7ba031f446ca329d601f8fd0960828f91e0a92662",
+      "change": "样本不足从事件零分定义移出；S低与当前动作暂缓分开，原S高阈值、G0—G8和一票暂缓保持。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
+          "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+          "start_line": 464,
+          "end_line": 473,
+          "section": "F32｜短期价值、长期积累与待观察",
+          "purpose": "样本不足从事件零分定义移出；S低与当前动作暂缓分开，原S高阈值、G0—G8和一票暂缓保持。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 435,
+          "end_line": 448,
+          "section": "二、先拆四种状态，修正评分歧义",
+          "purpose": "样本不足从事件零分定义移出；S低与当前动作暂缓分开，原S高阈值、G0—G8和一票暂缓保持。"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/经营问题、能力闭环与判断入口.md",
+      "before_sha256": "19cf4028b783afc3ccda9d2d97bee1e6e4d5316d747ae9960ce4b04355e95910",
+      "after_sha256": "474baaf144914ce71d1bc723ac04b262b3a4a1aa3254df67d2b9f15ce28b37d2",
+      "change": "同步评分表两处低端定义与四种状态；高端及其他维度保持。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
+          "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+          "start_line": 55,
+          "end_line": 91,
+          "section": "五、优先纠正的具体问题",
+          "purpose": "同步评分表两处低端定义与四种状态；高端及其他维度保持。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
+          "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+          "start_line": 504,
+          "end_line": 513,
+          "section": "F36｜经营问题、能力闭环与判断入口",
+          "purpose": "同步评分表两处低端定义与四种状态；高端及其他维度保持。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 435,
+          "end_line": 448,
+          "section": "二、先拆四种状态，修正评分歧义",
+          "purpose": "同步评分表两处低端定义与四种状态；高端及其他维度保持。"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/运营复盘、成长与退出.md",
+      "before_sha256": "9c32806700659992d04046dda83f83825ed01d0015a29d9d26c7d27e1d7e7e7c",
+      "after_sha256": "a46129d729a91877c2b746198b77a6a3849730af3a49c59ca09c1fa5c8eef775",
+      "change": "无统计依据的多数失败断言改为并列候选原因；原成长段检查后不重复扩写。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
+          "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+          "start_line": 86,
+          "end_line": 91,
+          "section": "4. 没有统计依据的“多数失败原因”应降为需要核对的候选机制",
+          "purpose": "无统计依据的多数失败断言改为并列候选原因；原成长段检查后不重复扩写。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
+          "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+          "start_line": 554,
+          "end_line": 563,
+          "section": "F41｜运营复盘、成长与退出",
+          "purpose": "无统计依据的多数失败断言改为并列候选原因；原成长段检查后不重复扩写。"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/项目组合、投入证据与持续价值.md",
+      "before_sha256": "e6d8fba5e15eec6bdda956e42151627417eaa41cac9bacf1f9ccf66c9ca5e438",
+      "after_sha256": "6365e879a0d5a72ab93e2ece906b24374217bbc09209270118aa870bfa64d7bc",
+      "change": "价值低分与证据未知分开、数据准备与动作许可分开；新增增长来源和普通团队复制条件，原规模化停止规则保持。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
+          "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+          "start_line": 55,
+          "end_line": 91,
+          "section": "五、优先纠正的具体问题",
+          "purpose": "价值低分与证据未知分开、数据准备与动作许可分开；新增增长来源和普通团队复制条件，原规模化停止规则保持。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 360,
+          "end_line": 383,
+          "section": "增长复制、复杂度成本与价值迁移",
+          "purpose": "价值低分与证据未知分开、数据准备与动作许可分开；新增增长来源和普通团队复制条件，原规模化停止规则保持。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 435,
+          "end_line": 448,
+          "section": "二、先拆四种状态，修正评分歧义",
+          "purpose": "价值低分与证据未知分开、数据准备与动作许可分开；新增增长来源和普通团队复制条件，原规模化停止规则保持。"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/风险分级、生产就绪与架构评审.md",
+      "before_sha256": "abfcb054e1436be309f3c68b5d6b8460f070ab2df3ade47e694ba7f7b334758e",
+      "after_sha256": "a8916e753060ab0a88eb72700ac2b5c96ae1be118fe3a4b1c53fb3184e1927af",
+      "change": "不预先排除模型能力不足，失败原因按具体证据竞争解释。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
+          "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+          "start_line": 86,
+          "end_line": 91,
+          "section": "4. 没有统计依据的“多数失败原因”应降为需要核对的候选机制",
+          "purpose": "不预先排除模型能力不足，失败原因按具体证据竞争解释。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
+          "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+          "start_line": 584,
+          "end_line": 593,
+          "section": "F44｜风险分级、生产就绪与架构评审",
+          "purpose": "不预先排除模型能力不足，失败原因按具体证据竞争解释。"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/行业边界、价值网络与商业模式快速重建.md",
+      "before_sha256": null,
+      "after_sha256": "056b7aa3dc85c0038102b5688edb510945bedd9dabecece3b95269af07acf0be",
+      "change": "由正确手册派生完整独立正文，追加明确标识的填写算例与必要边界。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 11,
+          "end_line": 93,
+          "section": "行业边界、价值网络与商业模式快速重建",
+          "purpose": "保留该方法的判断、条件、表格、反例与产物，移出编校状态，并补已填写合成例子。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 630,
+          "end_line": 636,
+          "section": "W01｜行业竞争结构与相对位置",
+          "purpose": "沿用该W来源的出处、实际阅读深度和支持边界；原始外部研究未全部重读。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 638,
+          "end_line": 644,
+          "section": "W02｜活动配置与价值链",
+          "purpose": "沿用该W来源的出处、实际阅读深度和支持边界；原始外部研究未全部重读。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 646,
+          "end_line": 652,
+          "section": "W03｜商业模式表达的范围",
+          "purpose": "沿用该W来源的出处、实际阅读深度和支持边界；原始外部研究未全部重读。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 654,
+          "end_line": 662,
+          "section": "W04｜围绕价值主张的生态活动结构",
+          "purpose": "沿用该W来源的出处、实际阅读深度和支持边界；原始外部研究未全部重读。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 712,
+          "end_line": 720,
+          "section": "W10｜总流量与增加值不要混加",
+          "purpose": "沿用该W来源的出处、实际阅读深度和支持边界；原始外部研究未全部重读。"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/业务经济类型、单位经济性、容量与现金.md",
+      "before_sha256": null,
+      "after_sha256": "95da7da5402144bdfa02c28f91ceaf9a2f8137cba08f56bcbc40d4d78123f073",
+      "change": "由正确手册派生完整独立正文，追加明确标识的填写算例与必要边界。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 98,
+          "end_line": 199,
+          "section": "业务经济类型、单位经济性、容量与现金",
+          "purpose": "保留该方法的判断、条件、表格、反例与产物，移出编校状态，并补已填写合成例子。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 674,
+          "end_line": 682,
+          "section": "W06｜多方平台的价格结构",
+          "purpose": "沿用该W来源的出处、实际阅读深度和支持边界；原始外部研究未全部重读。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 684,
+          "end_line": 690,
+          "section": "W07｜利润与现金分别表达",
+          "purpose": "沿用该W来源的出处、实际阅读深度和支持边界；原始外部研究未全部重读。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 692,
+          "end_line": 700,
+          "section": "W08｜时间驱动的资源成本",
+          "purpose": "沿用该W来源的出处、实际阅读深度和支持边界；原始外部研究未全部重读。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 702,
+          "end_line": 710,
+          "section": "W09｜平均队列关系",
+          "purpose": "沿用该W来源的出处、实际阅读深度和支持边界；原始外部研究未全部重读。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 384,
+          "end_line": 392,
+          "section": "三、把复杂度成本从总费用里找出来",
+          "purpose": "复杂度成本完整嵌回经济性正文。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 495,
+          "end_line": 607,
+          "section": "完整经营判断算例：高毛利业务是否值得扩张",
+          "purpose": "保留A/B完整M1—M7、算式、变式和答案；修正AI候选比较阶段语义。"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/生态位、双向替代、议价权与收益保留.md",
+      "before_sha256": null,
+      "after_sha256": "7a69f432cafee0b6247f21a11430a340fe7c634ace26a387c129da567211467a",
+      "change": "由正确手册派生完整独立正文，追加明确标识的填写算例与必要边界。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 204,
+          "end_line": 273,
+          "section": "生态位、双向替代、议价权与收益保留",
+          "purpose": "保留该方法的判断、条件、表格、反例与产物，移出编校状态，并补已填写合成例子。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 630,
+          "end_line": 636,
+          "section": "W01｜行业竞争结构与相对位置",
+          "purpose": "沿用该W来源的出处、实际阅读深度和支持边界；原始外部研究未全部重读。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 654,
+          "end_line": 662,
+          "section": "W04｜围绕价值主张的生态活动结构",
+          "purpose": "沿用该W来源的出处、实际阅读深度和支持边界；原始外部研究未全部重读。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 664,
+          "end_line": 672,
+          "section": "W05｜创新收益与互补资源",
+          "purpose": "沿用该W来源的出处、实际阅读深度和支持边界；原始外部研究未全部重读。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 674,
+          "end_line": 682,
+          "section": "W06｜多方平台的价格结构",
+          "purpose": "沿用该W来源的出处、实际阅读深度和支持边界；原始外部研究未全部重读。"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/框架正文/业务整体处境、可比基准与差距归因.md",
+      "before_sha256": null,
+      "after_sha256": "4b8e66b705adce2c59df987668c026a168902b45701569a046944f80116a10e1",
+      "change": "由正确手册派生完整独立正文，追加明确标识的填写算例与必要边界。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 278,
+          "end_line": 355,
+          "section": "业务整体处境、可比基准与差距归因",
+          "purpose": "保留该方法的判断、条件、表格、反例与产物，移出编校状态，并补已填写合成例子。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 630,
+          "end_line": 636,
+          "section": "W01｜行业竞争结构与相对位置",
+          "purpose": "沿用该W来源的出处、实际阅读深度和支持边界；原始外部研究未全部重读。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+          "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+          "start_line": 638,
+          "end_line": 644,
+          "section": "W02｜活动配置与价值链",
+          "purpose": "沿用该W来源的出处、实际阅读深度和支持边界；原始外部研究未全部重读。"
+        }
+      ]
+    },
+    {
+      "path": "knowledge-source/current/场景正文/记录核对与差异调查.md",
+      "before_sha256": "c51b741903fbb9ef4dacf408ecb8ddff1838500bf5832b9c9b1f00cdf6b20e78",
+      "after_sha256": "d646e229d867efd89ac927023f96e1e0e4a3b493b3425fdcc4ee9508ff2c2b2b",
+      "change": "关联检查发现第三处同源价值失真频率断言；仅降低无统计依据的频率措辞，不改变价值确认方法。",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
+          "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+          "start_line": 86,
+          "end_line": 91,
+          "section": "4. 没有统计依据的“多数失败原因”应降为需要核对的候选机制",
+          "purpose": "关联检查发现第三处同源价值失真频率断言；仅降低无统计依据的频率措辞，不改变价值确认方法。"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "owner": "四篇新文全文通读；十二篇旧文按原上下文与逐项差异核对，其中第十二篇仅同源频率措辞一处。",
+    "independent_old_documents": "economics_evidence_reassessment：11篇全部差异及相邻上下文、4篇新增全文独立审阅；无阻止验收问题。所阅15个哈希与documents.after_sha256精确一致。",
+    "limitations": "未重审全库；合成例与方法不是客户实绩。外部原研究阅读深度按原记录保留。",
+    "preservation_checks": [
+      "三张评分表30个高端单元格原样；两份S高/S中、高端、G0—G8及一票暂缓原样。",
+      "原扩大/调整/暂停/停止表、扩张五项门槛、双方经济性完整章节未变。",
+      "四篇新增完整保留方法、重要表格与原算例；新增例明确合成身份。"
+    ],
+    "commands": [
+      {
+        "command": "git -c core.quotePath=false diff -- knowledge-source/current",
+        "executor": "independent reviewer",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 - <<PY: 评分表/保护区/候选哈希只读断言",
+        "executor": "independent reviewer",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 - <<PY: 新增同月费算例、设备收付、集中度Decimal断言",
+        "executor": "author and independent reviewer separately",
+        "exit_code": 0
+      }
+    ],
+    "arithmetic": {
+      "new_monthly_example": {
+        "monthly": [
+          2700,
+          1200
+        ],
+        "startup": [
+          600,
+          400
+        ],
+        "first_month": [
+          2100,
+          800
+        ],
+        "three_months": [
+          7500,
+          3200
+        ],
+        "ten_clients_hours": [
+          5,
+          80
+        ]
+      },
+      "original_AB_and_growth_examples": "原数字未改，复用此前已核证据；本轮不冒称重新实算。",
+      "working_capital_correction": "显式写出赊销、库存销售成本与赊购分母；900万元两种分母仅在本例相同；沿用规划阶段已核HBS作者TDABC与ACCA口径说明。"
+    },
+    "additional_independent_review": "记录核对与差异调查.md：diff与字节断言证明仅指定一处替换；SHA d646e229d867efd89ac927023f96e1e0e4a3b493b3425fdcc4ee9508ff2c2b2b；independent reviewer exit 0，无问题。"
+  },
+  "protected": {
+    "original_manifest_entries": 276,
+    "original_document_identities": 246,
+    "skills_and_rules_unchanged": true,
+    "unaffected_content_hashes": 234
+  },
+  "omitted": {
+    "tourism_template": "用户纠正为误传，不采用",
+    "conversation": "仅作意图背景，未归档为知识",
+    "new_systems": "不接Voice、WorkBuddy、CRM或改全局入口"
+  },
+  "native": {
+    "pass_checks": true,
+    "current_total": 250,
+    "history_total": 148,
+    "new_download_match": 16,
+    "old_download_match": 12,
+    "unaffected_ids": 234,
+    "all_metadata_and_file_hash_match": 250,
+    "all_completed_enabled": true,
+    "endpoint_scope_unchanged": true,
+    "new_full_chunk_readback": [
+      {
+        "title": "行业边界、价值网络与商业模式快速重建.md",
+        "chunks": 30,
+        "original_chars": 7600,
+        "continuous_full_source_offsets": true,
+        "substring_mismatch_chunks": []
+      },
+      {
+        "title": "业务经济类型、单位经济性、容量与现金.md",
+        "chunks": 46,
+        "original_chars": 11695,
+        "continuous_full_source_offsets": true,
+        "substring_mismatch_chunks": []
+      },
+      {
+        "title": "生态位、双向替代、议价权与收益保留.md",
+        "chunks": 25,
+        "original_chars": 6516,
+        "continuous_full_source_offsets": true,
+        "substring_mismatch_chunks": []
+      },
+      {
+        "title": "业务整体处境、可比基准与差距归因.md",
+        "chunks": 22,
+        "original_chars": 5752,
+        "continuous_full_source_offsets": true,
+        "substring_mismatch_chunks": []
+      }
+    ],
+    "revised_key_sections_returned": 12,
+    "old_id_scope_test": "历史旧文档269b7ebb-309b-466c-9f10-374f693f5a04被当前只读MCP拒绝，外部范围保持单库四只读工具。",
+    "backup": "本机快照686文件，SQLite在线备份及文件校验完成；未重复原恢复演练。",
+    "receipt_directory": ".runtime/business-judgment-20261005",
+    "interruption_recovery": {
+      "first_failure": "既有MCP转发初始化失败；本机18080及11434均无监听，health连接被拒绝。",
+      "action": "复用同一程序、配置、凭据及数据库启动两项已获准本机服务，没有恢复旧备份或再次入库。",
+      "verification": "程序及启动配置与本轮备份哈希相同；两服务仅监听loopback；login页面200；既有stdio握手和四只读工具、当前250篇、语义检索及新增正文读取通过。",
+      "limitations": "当前宿主未自动暴露WeKnora工具；停止原因未确认，未配置自动拉起。首次Ollama就绪请求在GPU发现期间超时，启动状态变化后验证成功。",
+      "private_receipts": [
+        ".runtime/business-judgment-20261005/resume-native-first-failure.json",
+        ".runtime/business-judgment-20261005/service-recovery.json",
+        ".runtime/business-judgment-20261005/resume-native-connection.json"
+      ]
+    }
+  },
+  "consumption": {
+    "status": "completed_with_two_reviewed_artifact_repairs",
+    "scope": "5项原生场景＋2类复用材料续写",
+    "generators": [
+      "native_consumption_a",
+      "native_consumption_b"
+    ],
+    "separation": "两名新执行者不继承主对话，只拿本组题目、现用Skill及原生库；未给评分答案、计划或修改清单。权限按任务约定，无物理文件隔离或异模型证明。",
+    "recovery": "T1/T3首稿哈希与原会话回读一致，相关原生调用从精确会话日志恢复；原两处显示截断保留。T5与T4内容续写由两名新执行者重新加载所需原生返回，未重跑已有首稿，不宣称无中断连续运行。",
+    "recovered_generators": [
+      "finish_broad_reference",
+      "finish_content_continuation"
+    ],
+    "report": "evaluation/business-judgment-20261005/验收与使用说明.md",
+    "manifest": "evaluation/business-judgment-20261005/manifest.json",
+    "outcome": "五类场景与培训、内容两类续写完成；交叉审阅发现两处条件误用，原稿保留，修订副本均通过限定复核。",
+    "first_artifact_medium_findings": 2,
+    "unresolved_findings_in_adopted_artifacts": 0,
+    "repair_summary": [
+      "T2：不因复核增加直接否定收益，比较全流程净变化。",
+      "T3：节时去向限对应收益路径，质量/可及性改善不要求必然节时。"
+    ],
+    "limits": "合成任务与作者分离交叉审阅；非异模型盲评、真实客户效果、现场速度或整体召回准确率。人工修订非模型重跑。",
+    "skills_unchanged": true
+  },
+  "integrity": {
+    "command": "python3 tools/check_knowledge_migration.py",
+    "exit_code": 0,
+    "current_documents": 250,
+    "required_archive_files": 277,
+    "manifest_entries": 278,
+    "image_references": 14,
+    "fixture_command": "python3 -m unittest discover -s tools -p 'test_check_knowledge_migration.py' -v",
+    "fixture_result": "30 tests OK, exit 0; checker author run; same candidate files",
+    "final_check": "收尾时同命令退出0：250篇、277必需原件、14图引用；校验器及30测试候选哈希保持，未重复执行样例。"
+  },
+  "scope_adjustment": {
+    "initial_plan": {
+      "new": 4,
+      "revised": 11
+    },
+    "finding": "同源旧措辞扫描首次失败，场景正文记录核对与差异调查仍含频率断言。",
+    "actual": {
+      "new": 4,
+      "revised": 12
+    },
+    "action": "只改相同一句，并追加审校、原生新版与旧版保留。",
+    "first_failure_private_receipt": ".runtime/business-judgment-20261005/preservation-first-failure.json"
+  }
+}
