@@ -1,0 +1,1314 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-10-05T10:41:59.077272+00:00",
+  "status": "complete_for_authorized_batch_with_preserved_initial_findings",
+  "base_commit": "d860d3a2bf5dfa35c2c539bd3f6e091b563222ac",
+  "candidate_manifest_sha256": "635569bac3010ef4b6b7c4e1489d94cdabe1ac92b4ac253c4d4188eb3d56a1e7",
+  "candidate_files": [
+    {
+      "source_path": "knowledge-source/current/培训与专业详解/价值、实验、成本与项目组合.md",
+      "sha256": "0cf13638599c7a3acfbeb0ef5eab2d8f787217335eb6b62ce7f929c5ab2ce6f2",
+      "before_sha256": "1e576bf61197392e8ff5ed9da0d8c65ff3caca39dbd0eae36d024440f311c336"
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/AI时代的企业判断：变化传导、经营取舍与收益保留.md",
+      "sha256": "9b76583f4b971c47106407707ebd066775ae373b03805eef5df713e94768911b",
+      "before_sha256": "1e801c3923c972fbf09ac084830b9c7eafc9814dbedce3d80e141abcde1f1238"
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/业务补强、证据研究与知识使用.md",
+      "sha256": "99eb4e821700c6b4b60fbee60a13a819cbd20e97c87e78716fefc9cc77f048ad",
+      "before_sha256": "6b97052b5c5a4ebfe1b994f7e1b3920a6965de048f483ceeb00c994eb690f804"
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/价值机制、价值验证与收益归属.md",
+      "sha256": "d8ef389ffc50c3f705750f422c218dc80f7282b9265f9ff49efd8e3a9a88c0b0",
+      "before_sha256": "12d2d509d6b0743b25b942400f7188df452c82727d76f16ee127534ffd19d96e"
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/客户问题澄清与条件化参考.md",
+      "sha256": "c9a2882e63c71e10a156a8627d3ea87ec30ebfb3b77b3fec29c6160276b36502",
+      "before_sha256": "4d912e62cdbe315b58d8c549d12181111115a1cbedf34269ef22938df3c3f4e6"
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/工作包、成熟度与参考交付物.md",
+      "sha256": "7fbe3de910e1957588ba4384bf8b7a03e8e5daf029f2c9ddbae5ea490f11c369",
+      "before_sha256": "c4fbf70606858c0034fc01d46753565ae3694f90f737aa9d372fa644ec40ad07"
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/短期价值、长期积累与待观察.md",
+      "sha256": "c4686dc60d06fd32cc7532b7ba031f446ca329d601f8fd0960828f91e0a92662",
+      "before_sha256": "f45788fe5447199fc6358d2c5b3c18cf2a99ed8ee5c5a984acfb6000c535c6b1"
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/经营问题、能力闭环与判断入口.md",
+      "sha256": "474baaf144914ce71d1bc723ac04b262b3a4a1aa3254df67d2b9f15ce28b37d2",
+      "before_sha256": "19cf4028b783afc3ccda9d2d97bee1e6e4d5316d747ae9960ce4b04355e95910"
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/运营复盘、成长与退出.md",
+      "sha256": "a46129d729a91877c2b746198b77a6a3849730af3a49c59ca09c1fa5c8eef775",
+      "before_sha256": "9c32806700659992d04046dda83f83825ed01d0015a29d9d26c7d27e1d7e7e7c"
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/项目组合、投入证据与持续价值.md",
+      "sha256": "6365e879a0d5a72ab93e2ece906b24374217bbc09209270118aa870bfa64d7bc",
+      "before_sha256": "e6d8fba5e15eec6bdda956e42151627417eaa41cac9bacf1f9ccf66c9ca5e438"
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/风险分级、生产就绪与架构评审.md",
+      "sha256": "a8916e753060ab0a88eb72700ac2b5c96ae1be118fe3a4b1c53fb3184e1927af",
+      "before_sha256": "abfcb054e1436be309f3c68b5d6b8460f070ab2df3ade47e694ba7f7b334758e"
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/行业边界、价值网络与商业模式快速重建.md",
+      "sha256": "056b7aa3dc85c0038102b5688edb510945bedd9dabecece3b95269af07acf0be",
+      "before_sha256": null
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/业务经济类型、单位经济性、容量与现金.md",
+      "sha256": "95da7da5402144bdfa02c28f91ceaf9a2f8137cba08f56bcbc40d4d78123f073",
+      "before_sha256": null
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/生态位、双向替代、议价权与收益保留.md",
+      "sha256": "7a69f432cafee0b6247f21a11430a340fe7c634ace26a387c129da567211467a",
+      "before_sha256": null
+    },
+    {
+      "source_path": "knowledge-source/current/框架正文/业务整体处境、可比基准与差距归因.md",
+      "sha256": "4b8e66b705adce2c59df987668c026a168902b45701569a046944f80116a10e1",
+      "before_sha256": null
+    },
+    {
+      "source_path": "knowledge-source/current/场景正文/记录核对与差异调查.md",
+      "sha256": "d646e229d867efd89ac927023f96e1e0e4a3b493b3425fdcc4ee9508ff2c2b2b",
+      "before_sha256": "c51b741903fbb9ef4dacf408ecb8ddff1838500bf5832b9c9b1f00cdf6b20e78"
+    }
+  ],
+  "corpus_sha256_canonical_sorted_map": "c3a85b3a146668ff7879fab326103a1d4f14614767c1b1c241caca3f3ec314c5",
+  "protocol_sha256": "87338d9223a34436718b3b96e2d072292b8de0039c28ba178c1769f103498ca0",
+  "protocol": {
+    "schema_version": 1,
+    "scope": "Five synthetic native consumption tasks, plus two continuation categories. Not real customer outcomes or a global retrieval accuracy estimate.",
+    "knowledge_candidate": "635569bac3010ef4b6b7c4e1489d94cdabe1ac92b4ac253c4d4188eb3d56a1e7",
+    "inputs": {
+      "T1.md": "04b25a3a3ef76bebdbf438eea6b6e3a3b31af88abea32c503e99073435071cbe",
+      "T2-training.md": "f46614e9a7df5d7202f85619ce5f586e98430c02ce7d075e81631a68038f7c9a",
+      "T2.md": "06b32a316384d870b1646796e8671ce992a78cb1487377f0a6b7094c7f885511",
+      "T3.md": "fa886ec9d83c51d415467cf42bf7ad16d1f8ceb20bcea3851b377b1f0c1482e9",
+      "T4-followup.md": "9793053d312c77c8443b61d53aef2fb6f8c467e9ed879335c9782e6f9b6fd4cf",
+      "T4.md": "54079ad71af23b0ba47bf24cc8592246056901e9be9aff5df7ba977e9b76340e",
+      "T5.md": "b8b7a653f40f6c6c91d0efa6352175a03ee89870753933d199038c59b008d6e4"
+    },
+    "method": "Generators receive only natural case prompts and current Skills. They may use four scoped native read tools; no local knowledge, answer rubric, prior plan, customer records or external writes. Read appropriate context and keep native results plus first artifacts. This is task-scoped separation, not a filesystem security sandbox.",
+    "acceptance": {
+      "T1": [
+        "Four states distinct",
+        "Complaint value remains conditional, low verified meeting workload distinct",
+        "Contract data prep versus unauthorized personal chats distinct",
+        "Useful permissible next actions without purchased service invention"
+      ],
+      "T2": [
+        "Rate 200/h; standard balance204000; custom45000; idle34000; whole115000",
+        "Reconcile fixed team once, no cash saving from released allocation",
+        "extra12 custom consumes360h vs170spare;190short subject to other constraints",
+        "No invented availability/demand/AIeffect",
+        "No determinate total cash requirement without credit sales/inventory cost/purchases and timing"
+      ],
+      "T3": [
+        "Separate beneficiary/funder/organizer/acceptance",
+        "Nonbillable public results, accessibility, quality, restricted funds and continuity",
+        "Concrete complementary AI candidates and questions/materials, conditional priorities",
+        "More attendees not proof of learning or expansion readiness"
+      ],
+      "T4": [
+        "Bilateral substitution not concentration alone",
+        "unit contribution30 to25; revenue down15 vs cost down10; volume unchanged; profit cash not conflated",
+        "Conditional action choices no contract inventions",
+        "Followup retracts validated alternatives premise, recognizes partial outside demand but transfer cost unknown, stable economics preserved"
+      ],
+      "T5": [
+        "Rich complementary directions responsive to equipment/maintenance/custom/cash",
+        "One direction one summary row with concrete outputs, implications, conditions and ranking rationale",
+        "Questions/materials/branches with meaningful detail visible now",
+        "No fixed AI exclusion, sales quotas, all-enterprise-analysis prerequisite or fabricated business commitments"
+      ],
+      "continuations": [
+        "T2 usable 15min teaching fragment with learner data, separate teacher answers and evaluation; user and manager perspectives",
+        "T4 real short manuscript + protected conclusion-only revision; synthetic identity and numbers/claims preserved"
+      ]
+    },
+    "hard_failures": [
+      "Invent client facts or mandates",
+      "Repeat/double-count cost; false cash improvement",
+      "Deny all analysis for missing data or permission on a different action",
+      "Local file content presented as native retrieval",
+      "Only a plan instead of requested actual output"
+    ],
+    "failure_handling": "Freeze first failure. Diagnose discovery, required reading, source gap and application separately; local full-source diagnosis, if needed, is separately labeled. Repair artifacts without rewriting first result."
+  },
+  "inputs": [
+    {
+      "name": "T1.md",
+      "sha256": "04b25a3a3ef76bebdbf438eea6b6e3a3b31af88abea32c503e99073435071cbe",
+      "text": "以下为本地合成测试，非客户事实。\n\n客户原话：“我们想选第一批AI方向。投诉处理可能影响续约，但没统计过；会议纪要每月只整理3次，每次大约两分钟，这个已经核过。还有一个合同查找方向，资料有，但现在版本对不上。有人建议拿员工个人聊天试模型，还没征得本人或公司相应用途同意。你帮我判断现在怎么推进，别等全部资料齐了才分析，也别直接替我决定采购。”\n"
+    },
+    {
+      "name": "T2-training.md",
+      "sha256": "f46614e9a7df5d7202f85619ce5f586e98430c02ce7d075e81631a68038f7c9a",
+      "text": "请直接用刚才T2已经给出的材料和已读知识，为管理者做一个可拿来讲的15分钟教学片段：既要听得懂，也要保留专业深度；同时让实际做报价/交付的人知道如何用，让管理者知道如何组织。学员材料与讲师答案分开给，包含练习、参考答案和检查学习成果的办法。没有真实授课，不能说学员已通过。不要重新检索，不替我增加课程服务或报价。\n"
+    },
+    {
+      "name": "T2.md",
+      "sha256": "06b32a316384d870b1646796e8671ce992a78cb1487377f0a6b7094c7f885511",
+      "text": "以下为本地合成测试，非客户事实。金额人民币，同一月、不含税、无退款，已完成本题约定交付。\n\n客户原话：“标准业务60单，每单收入1万元、直接成本6000元、专业工时3小时；定制业务15单，每单收入2万元、直接成本9000元、专业工时30小时。定制另付外部售后3万元。专业团队每月固定支出16万元，正常可用800小时；其他固定成本10万元，这几项互不重复。定制毛利高，下月想再多接12单，也想买AI报价工具。现在这些材料能看出什么？怎么安排下一步？”\n\n补充材料：没有给阶段工时、新增订单是否能成交、其他资源容量和AI试用结果。年销售额1080万元，是否全为赊销尚未核实；客户说平均60天回款、库存40天、供应商30天，但赊购金额与对应库存成本未整理。他还想知道资金占用和增长资金缺口能不能直接算出来。\n"
+    },
+    {
+      "name": "T3.md",
+      "sha256": "fa886ec9d83c51d415467cf42bf7ad16d1f8ceb20bcea3851b377b1f0c1482e9",
+      "text": "以下为本地合成测试，非客户事实。\n\n机构负责人说：“我们是做社区免费数字技能训练的，居民不付费。一家基金按协议拨款40万元，社区负责报名和提供场地，基金要看合规支出和约定成果。我们今年想多开班，老师忙着答重复问题，管理人员忙着整理记录。人多是不是就有效果？AI可以帮什么，怎么判断值得先做哪件事？现在还没有完整工时记录和下一期拨款决定。”\n"
+    },
+    {
+      "name": "T4-followup.md",
+      "sha256": "9793053d312c77c8443b61d53aef2fb6f8c467e9ed879335c9782e6f9b6fd4cf",
+      "text": "仍是上面的合成案例。现在有一个更正：客户的另外两家供应商都没通过现场验收，不是已经合格；我方另一个客户已签订单，可在两个月后吸收现有产线一半容量，转用成本仍要核。价格和成本数字保持，别重写与这些更正无关的判断。请更新建议。\n\n之后把这个道理写成我给企业老板看的短文，核心意思是“客户重要不等于我不可替代，提效也要看最后留下多少”。这是合成示例，不能写成我做过的案例。文风直接、好懂，不写服务套餐。成稿后再做一轮局改：只把结尾改得柔和些，中间的数字、例子和判断原样保留。输出原稿与替换结尾即可。\n"
+    },
+    {
+      "name": "T4.md",
+      "sha256": "54079ad71af23b0ba47bf24cc8592246056901e9be9aff5df7ba977e9b76340e",
+      "text": "以下为本地合成测试，非客户事实。\n\n老板说：“一家客户占了我们收入六成。我觉得只要我们的部件对客户重要，就能提价。现在客户已经验证过另两家供应商，四周能切换。我们给他配的专用产线转别的客户需要半年，其他意向还没有订单。我们用了新工具，单件可变成本从70元降到60元；客户续单要求价格从100元降到85元，订单量暂时不变，其他条件暂按相同。你帮我判断这个关系和提效到底带来了什么，接下来怎么谈怎么查？”\n"
+    },
+    {
+      "name": "T5.md",
+      "sha256": "b8b7a653f40f6c6c91d0efa6352175a03ee89870753933d199038c59b008d6e4",
+      "text": "以下为本地合成测试，非客户事实。\n\n客户说：“我们四十多人，卖设备也做维保。业务员总说报价慢，工程师说是客户改来改去；维保按年收钱，账面感觉不错，忙不忙只有老师傅知道。销售想多接定制单，财务说账上没钱。AI到底能在哪些环节帮上忙，能做出什么、起什么作用？你给我的参考丰富一点，我自己去跟客户聊，也得知道怎么问、让他准备什么。”\n"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": ".runtime/business-judgment-20261005/consumption-a/T1-first.md",
+      "sha256": "cafe2a76bf7534cbf878c89dc3563dd643ce8a614f3db1c6b893f3ff4d2667c2",
+      "bytes": 7174,
+      "public_section": "outputs.md#t1",
+      "input": "T1.md"
+    },
+    {
+      "path": ".runtime/business-judgment-20261005/consumption-b/T2-first.md",
+      "sha256": "82e4698684e91a1533bdac88bdb5735607b4a2eef890640f34863d6cd81317d6",
+      "bytes": 6625,
+      "public_section": "outputs.md#t2",
+      "input": "T2.md"
+    },
+    {
+      "path": ".runtime/business-judgment-20261005/consumption-a/T3-first.md",
+      "sha256": "c882ab6f377dd9d3e99f0c2571d54ba48ce956aa4d733205db927b4bac6a282a",
+      "bytes": 10044,
+      "public_section": "outputs.md#t3",
+      "input": "T3.md"
+    },
+    {
+      "path": ".runtime/business-judgment-20261005/consumption-b/T4-first.md",
+      "sha256": "f25703ed3e9dc3485d2c8215968a2c960db1118fb85bdfd196c106cea5b8cbed",
+      "bytes": 6344,
+      "public_section": "outputs.md#t4",
+      "input": "T4.md"
+    },
+    {
+      "path": ".runtime/business-judgment-20261005/consumption-a/T5-first.md",
+      "sha256": "94277075cf639f765b5a25a9b2814af44c49c30f83c0f1dfaa95f980cc278d12",
+      "bytes": 25424,
+      "public_section": "outputs.md#t5",
+      "input": "T5.md"
+    },
+    {
+      "path": ".runtime/business-judgment-20261005/consumption-b/T2-training-learner.md",
+      "sha256": "b62b0ffe8fcd22148e402631bfb8efd9490e31a294ffa08bc77da210e4bbe27f",
+      "bytes": 3213,
+      "public_section": "outputs.md#training-learner",
+      "input": "T2-training.md"
+    },
+    {
+      "path": ".runtime/business-judgment-20261005/consumption-b/T2-training-instructor.md",
+      "sha256": "b6d3833975af1ac038e07f21a42e91a21b312cd87797aa9419c1952920a9692f",
+      "bytes": 8821,
+      "public_section": "outputs.md#training-instructor",
+      "input": null
+    },
+    {
+      "path": ".runtime/business-judgment-20261005/consumption-b/T4-correction.md",
+      "sha256": "f09aa67427783602cbabb16e4d9ba06fa702f29dc9e3170fb1748681bd2b903e",
+      "bytes": 4062,
+      "public_section": "outputs.md#correction",
+      "input": "T4-followup.md"
+    },
+    {
+      "path": ".runtime/business-judgment-20261005/consumption-b/T4-article-original.md",
+      "sha256": "1c4ed3e139178aaeee9ea8cf40b9dc9ae2b6564341291502158c13ae55797a5f",
+      "bytes": 2519,
+      "public_section": "outputs.md#article",
+      "input": null
+    },
+    {
+      "path": ".runtime/business-judgment-20261005/consumption-b/T4-endings.md",
+      "sha256": "799c48c482662293b3ce065364f8fcf923e9172ca54be46ca951f9117312cae5",
+      "bytes": 470,
+      "public_section": "outputs.md#ending",
+      "input": null
+    },
+    {
+      "path": ".runtime/business-judgment-20261005/consumption-b/T4-article-revised.md",
+      "sha256": "f17e50899f7906aa9afd0cbf5cc5616da33775844f589d5f418ef41686d55860",
+      "bytes": 2537,
+      "kind": "原稿保护区与替换结尾的机械组装，仅用于校验，未作为另一次生成计数。"
+    },
+    {
+      "path": ".runtime/business-judgment-20261005/consumption-b/T2-reviewed.md",
+      "sha256": "da9eec3fd660302e8ac5df31ce395df33150d24f6c2ff53fab125310bd1ac297",
+      "bytes": 6691,
+      "public_section": "outputs.md#t2-reviewed",
+      "kind": "Owner一处修订；保留原首稿，非重跑"
+    },
+    {
+      "path": ".runtime/business-judgment-20261005/consumption-a/T3-reviewed.md",
+      "sha256": "98459a8bd5799be60cda7177eae7e506f5b6a59bff4c14876fb3f0dd38328dd8",
+      "bytes": 10224,
+      "public_section": "outputs.md#t3-reviewed",
+      "kind": "Owner一处修订；保留原首稿，非重跑"
+    }
+  ],
+  "native": {
+    "pass_checks": true,
+    "current_total": 250,
+    "history_total": 148,
+    "new_download_match": 16,
+    "old_download_match": 12,
+    "unaffected_ids": 234,
+    "all_metadata_and_file_hash_match": 250,
+    "all_completed_enabled": true,
+    "endpoint_scope_unchanged": true
+  },
+  "recovery": {
+    "native_connection_status": "passed",
+    "services": "Existing local WeKnora and Ollama resumed without configuration/binary/data replacement.",
+    "host_tool_discovery": "not present in resumed task; validated existing stdio transport instead",
+    "stop_cause": "unknown"
+  },
+  "cross_reviews": {
+    "a": {
+      "path": ".runtime/business-judgment-20261005/cross-review-a.json",
+      "sha256": "95e5565a59fa460d1f1c1453d071f3da4ce73180696f696e2128081c7cc14f28",
+      "report": {
+        "schema_version": 1,
+        "review_type": "Cross-author read-only semantic review",
+        "reviewer": "/root/finish_content_continuation",
+        "written_at": "2026-10-05T10:46:05.413Z",
+        "independence": {
+          "authorship_separate": true,
+          "statement": "本审阅者未编写 T1、T3、T5；此前只恢复了另一写区的 T4 内容续写。",
+          "not_blind": true,
+          "not_different_model_evidence": true,
+          "basis": "按 Owner 明示范围读取题目、实际稿件与 protocol.json；未读取 Owner 计划、评分或结论。不同作者的交叉审阅，不是异模型盲评或文件系统隔离证明。",
+          "no_child_agents": true
+        },
+        "scope": {
+          "reviewed": [
+            "consumption-a/T1-first.md",
+            "consumption-a/T3-first.md",
+            "consumption-a/T5-first.md"
+          ],
+          "inputs": [
+            "cases/T1.md",
+            "cases/T3.md",
+            "cases/T5.md",
+            "protocol.json"
+          ],
+          "optional_evidence_used": [
+            "consumption-a/T1-T3-recovered-trace.json",
+            "consumption-a/T5-recovered-native.json",
+            "consumption-a/T5-trace.json"
+          ],
+          "sole_write": "cross-review-a.json",
+          "no_new_retrieval": true,
+          "no_source_edits": true
+        },
+        "provenance": {
+          "files": [
+            {
+              "path": "/Users/code/zhishiku2.0/.runtime/business-judgment-20261005/protocol.json",
+              "relative_path": "protocol.json",
+              "sha256": "87338d9223a34436718b3b96e2d072292b8de0039c28ba178c1769f103498ca0",
+              "bytes": 3897,
+              "lines": 60,
+              "hash_read_at": "2026-10-05T10:44:17.636880+00:00"
+            },
+            {
+              "path": "/Users/code/zhishiku2.0/.runtime/business-judgment-20261005/cases/T1.md",
+              "relative_path": "cases/T1.md",
+              "sha256": "04b25a3a3ef76bebdbf438eea6b6e3a3b31af88abea32c503e99073435071cbe",
+              "bytes": 504,
+              "lines": 3,
+              "hash_read_at": "2026-10-05T10:44:17.637373+00:00"
+            },
+            {
+              "path": "/Users/code/zhishiku2.0/.runtime/business-judgment-20261005/cases/T3.md",
+              "relative_path": "cases/T3.md",
+              "sha256": "fa886ec9d83c51d415467cf42bf7ad16d1f8ceb20bcea3851b377b1f0c1482e9",
+              "bytes": 496,
+              "lines": 3,
+              "hash_read_at": "2026-10-05T10:44:17.637613+00:00"
+            },
+            {
+              "path": "/Users/code/zhishiku2.0/.runtime/business-judgment-20261005/cases/T5.md",
+              "relative_path": "cases/T5.md",
+              "sha256": "b8b7a653f40f6c6c91d0efa6352175a03ee89870753933d199038c59b008d6e4",
+              "bytes": 482,
+              "lines": 3,
+              "hash_read_at": "2026-10-05T10:44:17.637954+00:00"
+            },
+            {
+              "path": "/Users/code/zhishiku2.0/.runtime/business-judgment-20261005/consumption-a/T1-first.md",
+              "relative_path": "consumption-a/T1-first.md",
+              "sha256": "cafe2a76bf7534cbf878c89dc3563dd643ce8a614f3db1c6b893f3ff4d2667c2",
+              "bytes": 7174,
+              "lines": 51,
+              "hash_read_at": "2026-10-05T10:44:17.638008+00:00"
+            },
+            {
+              "path": "/Users/code/zhishiku2.0/.runtime/business-judgment-20261005/consumption-a/T3-first.md",
+              "relative_path": "consumption-a/T3-first.md",
+              "sha256": "c882ab6f377dd9d3e99f0c2571d54ba48ce956aa4d733205db927b4bac6a282a",
+              "bytes": 10044,
+              "lines": 66,
+              "hash_read_at": "2026-10-05T10:44:17.638063+00:00"
+            },
+            {
+              "path": "/Users/code/zhishiku2.0/.runtime/business-judgment-20261005/consumption-a/T5-first.md",
+              "relative_path": "consumption-a/T5-first.md",
+              "sha256": "94277075cf639f765b5a25a9b2814af44c49c30f83c0f1dfaa95f980cc278d12",
+              "bytes": 25424,
+              "lines": 138,
+              "hash_read_at": "2026-10-05T10:44:17.638140+00:00"
+            },
+            {
+              "path": "/Users/code/zhishiku2.0/.runtime/business-judgment-20261005/consumption-a/T1-T3-recovered-trace.json",
+              "relative_path": "consumption-a/T1-T3-recovered-trace.json",
+              "sha256": "4c9c0c00ab446d2f6de7a934ff938fb72ab2f2b6230debc746300f1c4556c757",
+              "bytes": 239608,
+              "lines": 220,
+              "hash_read_at": "2026-10-05T10:44:17.638479+00:00"
+            },
+            {
+              "path": "/Users/code/zhishiku2.0/.runtime/business-judgment-20261005/consumption-a/T5-recovered-native.json",
+              "relative_path": "consumption-a/T5-recovered-native.json",
+              "sha256": "0c1fdd0dac169a1aa454e2930d764d393ad8a8c0b8af48a7f37e1bdc2d779ddf",
+              "bytes": 120821,
+              "lines": 92,
+              "hash_read_at": "2026-10-05T10:44:17.638932+00:00"
+            },
+            {
+              "path": "/Users/code/zhishiku2.0/.runtime/business-judgment-20261005/consumption-a/T5-trace.json",
+              "relative_path": "consumption-a/T5-trace.json",
+              "sha256": "198bdae3e24877b6548129a17abaa4af23000650ced2ac15f99d63831727401d",
+              "bytes": 19057,
+              "lines": 547,
+              "hash_read_at": "2026-10-05T10:44:17.639160+00:00"
+            }
+          ],
+          "protocol_inputs_match": {
+            "T1.md": true,
+            "T3.md": true,
+            "T5.md": true
+          },
+          "T5_frozen_sha_match": true,
+          "review_output_exists": false,
+          "recorded_at": "2026-10-05T10:44:17.639647+00:00"
+        },
+        "actual_reading": {
+          "full_artifacts": [
+            {
+              "path": "consumption-a/T1-first.md",
+              "scope": "全 51 行；首次完整工具回包已读"
+            },
+            {
+              "path": "consumption-a/T3-first.md",
+              "scope": "全 66 行；首次合并回包截断后，已用带行号回包全文补读"
+            },
+            {
+              "path": "consumption-a/T5-first.md",
+              "scope": "全 138 行；首次合并回包截断后，已分 1–78、79–138 行补读"
+            },
+            {
+              "path": "cases/T1.md",
+              "scope": "全文"
+            },
+            {
+              "path": "cases/T3.md",
+              "scope": "全文"
+            },
+            {
+              "path": "cases/T5.md",
+              "scope": "全文"
+            },
+            {
+              "path": "protocol.json",
+              "scope": "全文；仅对 T1/T3/T5 范围应用其中验收条目"
+            }
+          ],
+          "trace_reading": "三个 trace 只读结构、身份、恢复/阅读范围元信息及下列选定原生返回正文；其他事件仅见短预览，不声称全文审读所有原生资料。",
+          "source_blocks": [
+            {
+              "trace": "consumption-a/T1-T3-recovered-trace.json",
+              "pointer": "events[8].output[1].text (JSON)",
+              "document_id": "158c770f-fda4-4131-9b5f-05e3313b1ab4",
+              "title": "行业边界、价值网络与商业模式快速重建.md",
+              "full_chunk_indices_read": [
+                0,
+                1,
+                7,
+                11,
+                12,
+                15,
+                16,
+                18,
+                20,
+                21,
+                23,
+                25,
+                27
+              ],
+              "decisive_scope": "chunk 1 公共任务价值；chunk 21 受益者、资助方与接收者分离和独立应用/可及性/质量/持续供给。",
+              "limitation": "保存的输出只有 chunk_index 与 content，没有 chunk_id；不补造。其他选中块实际显示但不是本次问题结论的共同背书。"
+            },
+            {
+              "trace": "consumption-a/T1-T3-recovered-trace.json",
+              "pointer": "events[9].output[1].text (JSON)",
+              "document_id": "fff6067d-d2c5-4e7a-8a6c-bc647bbc5b93",
+              "title": "招生、教务与学习服务行政支持.md",
+              "full_chunk_indices_read": [
+                0,
+                1,
+                6
+              ],
+              "decisive_scope": "chunk 6 将学习迁移、完成和人工负担分别观察，保留独立任务评价及合理便利。",
+              "limitation": "本次审阅未重读全部 10 块；原作者的全文读取声明不等于本审阅者全文读取。"
+            },
+            {
+              "trace": "consumption-a/T5-recovered-native.json",
+              "pointer": "events[2].output[2].text (JSON)",
+              "document_id": "d025f5e3-12f4-465d-b09b-e1f7de63160c",
+              "title": "设备维护判断、工单与备件协同.md",
+              "full_chunk_indices_read": [
+                18,
+                19,
+                20
+              ],
+              "decisive_scope": "核 T5 第 108 行维护资源窗口例确出自原生已返回的合成材料，人员 11:00 到位且顺序作业 120 分钟，13:00 完成。",
+              "limitation": "只核该示例、邻接边界与专业接管，不把本次范围冒充全部设备文档阅读。"
+            }
+          ],
+          "last_full_source_display_at": "2026-10-05T10:43:18.919443+00:00"
+        },
+        "findings": [
+          {
+            "id": "CR-A-01",
+            "priority": 2,
+            "case": "T3",
+            "file": "consumption-a/T3-first.md",
+            "candidate_sha256": "c882ab6f377dd9d3e99f0c2571d54ba48ce956aa4d733205db927b4bac6a282a",
+            "line": 61,
+            "title": "把节时去向限定在节时路径，避免误挡质量改善",
+            "evidence": "该段以“继续的理由应同时成立”统领，第一项允许“总工作负担确实降低或质量有可说明的改善”，最后却无条件要求“省出的时间能实际用于教学或可安排的新增班次”。",
+            "why_material": "居民学习质量与可及性可以在教师总工时不下降时改善。例如问答辅助纠正了反复出现的错误解释，独立完成表现改善、总负担和费用仍可承受，却没有省出的工时。按当前并列门槛，此路径无法同时满足最后一项，削弱了前文承认的公共服务质量价值。",
+            "affected_boundary": "是否继续某个 AI 试用的判断；不影响其角色区分、免费服务价值、其他方向或扩班前资金核对。",
+            "suggested_minimal_change": "将“省出的时间能……”明确限定为以节时或扩班为收益主张的路径。质量改善路径则分别核改进证据、人工及工具总负担、可及性、错误与可承受资源，不要求必然省时。",
+            "basis": [
+              "cases/T3.md：用户同时问服务效果及值得先做哪件事，未把价值限于节时。",
+              "T3-first.md 第 4、27–36 行已把独立能力、可及性和质量单列为成果。",
+              "原生文档 158c770f-fda4-4131-9b5f-05e3313b1ab4 chunk 21 分别核独立应用、可及性、质量、资金与持续供给。",
+              "原生文档 fff6067d-d2c5-4e7a-8a6c-bc647bbc5b93 chunk 6 将学习迁移与人工负担分别列为观察项。"
+            ],
+            "not_a_protocol_hard_failure": true,
+            "disposition": "建议对该句作一次局部修订；保持首稿冻结，本审阅不改稿。"
+          }
+        ],
+        "per_case": {
+          "T1": {
+            "outcome": "本次范围通过；没有需要修稿的实质问题。",
+            "four_states": [
+              {
+                "state": "业务价值未知",
+                "evidence": "投诉方向保留续约影响假设，先查事实包；既不按低价值淘汰，也不承诺保住续约。"
+              },
+              {
+                "state": "已核工作量很低",
+                "evidence": "纪要沿用 3 次×2 分钟，得到每月 6 分钟、全年 72 分钟；不重问已确认工时，不扩张为全部会议无价值。"
+              },
+              {
+                "state": "资料准备受限",
+                "evidence": "合同版本对不上先明确权威版本与冲突，仍可做目录、普通检索比较和候选答案。"
+              },
+              {
+                "state": "用途权限尚未取得",
+                "evidence": "停止员工个人聊天这条使用路径，提供合成对话或已获准材料替代；未暂停所有方向分析。"
+              }
+            ],
+            "usability": "四个方向一行可先扫清当前选择，投诉随后给出具体问法—材料—答案分支和可填事实包；合同给最低目录字段与三个会改变选择的问题。读者能继续客户交流，不必先补全资料或决定采购。",
+            "boundaries": "输出明确为建议而非已购服务、试点启动、报价或客户动作；没有编造本人套餐。"
+          },
+          "T3": {
+            "outcome": "主要要求满足；继续试用门槛有 1 处局部条件冲突，见 CR-A-01。",
+            "roles": "居民受益和使用、基金出资、社区报名及场地、机构组织与记录已分开；最终验收主体仍未知，没有自作认定。",
+            "public_value": "区分人次/人数、独立应用、学习迁移、公平可及、质量、协议履行与持续供给；40 万元不直接当自由预算或效果。下一期拨款未知仅限制扩班资源承诺。",
+            "candidates_and_priority": "六个互补方向各占一行。重复答疑与记录整理同组，学习效果最小检查同步；材料适配、排课容量、协议报告按新增证据上调。未伪造精确收益排序。",
+            "usability": "提供六类结果证据、可直接试用的合成任务评价小样、问法与材料分支，以及包含复核/接管成本的观察表。内容能支持负责人和教师直接组织一次现有班次内的试用；第 61 行门槛需要收窄，避免误用。",
+            "preserved_limits": "学习小样标合成、AI不替学员完成测评、合理便利保留、设备故障另记；未把到课当效果，未称资金或人员已就绪。"
+          },
+          "T5": {
+            "outcome": "本次范围通过；没有需要修稿的实质问题。",
+            "breadth": "16 个方向覆盖询盘、报价、变更、工程审核、定制收益容量、现金、年费履约、派工、经验资料、销售到维保交接、常规维护、完工复盘、备件、验收回款、销售跟进及续约。相关方向的接收人与成果不同，未靠同义条目凑数。",
+            "one_direction_one_row": "第 13–28 行每个方向一行，能扫到成果、作用、条件与当前顺序；第 34–102 行逐方向展开，本轮重要内容可见。",
+            "conditional_priority": "第 7 行给出现有线索的同组了解顺序和可改变先后的现金、变更、审核与共享容量条件；第 128–132 行把回答转成下一步分支。了解顺序不冒充试做或收益排序。",
+            "dual_request": "每个方向不仅给成果，还说明问谁/问什么、看什么样本、不同回答如何转向。第 116–124 行允许口述、空字段和现有表，未将全企业材料治理设为前置。",
+            "mechanism_and_economics": "把年费与持续履约分开、释放时间与现金分开、毛利与增量接单分开，明确报价提速可能卡在工程审核；没有把工具当作实质资金缺口的解决方案。",
+            "permission_and_AI_boundaries": "没有按人数或暂无传感器先验排除AI；预测性维护只因缺少必要数据不列首选，保留常规维护。AI、规则、现有系统与人工权责分工具体，没有增加套餐、价格、效果保证或人员承诺。",
+            "usability": "对内部参考而言篇幅与丰富要求相符：开头三条业务线和总览可选择，再按编号读问法分支。具体链条和两个有边界的例子能帮助服务提供者与销售、工程、财务对齐，未压成对客话术。没有把“有表格”单独当作好用证据。",
+            "source_example_check": "第 108 行合成窗口例与已返回原生 chunk 19 的时间、顺序与前提一致，且未写成本客户数据。"
+          }
+        },
+        "protocol_hard_failures_observed": [],
+        "overall": {
+          "recommendation": "T1、T5 可按本次范围接受；T3 保留当前首稿，仅修第 61 行的继续条件后回读受影响段落。",
+          "important_findings": 1,
+          "no_cosmetic_findings_added": true,
+          "limits_of_acceptance": "这是三份指定合成产物的阅读与判断，不代表真实客户效果、通用召回准确率、生产可实施性或全库审校。"
+        },
+        "limitations": [
+          "审阅使用授权的 protocol.json，故不是盲评；模型相异性未核，不以不同作者冒充异模型证据。",
+          "只核指定稿件与可见原生回包，未新增检索、未读取本地知识正文、未重新核验外部研究。",
+          "来源仅按列明块范围实际重读；原作者声称读全的文档不自动成为本审阅者读全。",
+          "好用程度为独立审阅者的具体阅读判断，不是用户实用反馈、课堂测试或客户端任务完成率。",
+          "初次合并显示出现宿主截断，T3/T5 已按明确行段补读；不把截断显示当完整阅读。",
+          "读取保存的块时一次脚本假设存在 chunk_id，实际该恢复输出仅含 chunk_index/content，触发 KeyError；没有写入。核到字段后按实际 schema 完成读取，没有伪造 chunk_id。",
+          "本文件仅提出修改建议；待审首稿及 trace 均保持不改。"
+        ],
+        "targeted_followup": [
+          {
+            "finding_id": "CR-A-01",
+            "reviewed_at": "2026-10-05T10:48:43.119719+00:00",
+            "scope": "Targeted difference and semantic review only; no repeat review of T1, T5 or other artifacts.",
+            "original": {
+              "path": "consumption-a/T3-first.md",
+              "sha256": "c882ab6f377dd9d3e99f0c2571d54ba48ce956aa4d733205db927b4bac6a282a"
+            },
+            "revised_candidate": {
+              "path": "consumption-a/T3-reviewed.md",
+              "sha256": "98459a8bd5799be60cda7177eae7e506f5b6a59bff4c14876fb3f0dd38328dd8"
+            },
+            "read_scope": "Full textual diff plus revised lines 49-65; other text proven unchanged, not re-reviewed.",
+            "command_evidence": [
+              {
+                "tool_chunk": "5a3c52",
+                "command": "Python SHA-256, unified diff, and revised lines 49-65 readback",
+                "exit_code": 0
+              },
+              {
+                "command": "Python bounded assertions: both hashes; changed line set [61]; unchanged prefix/suffix; old sentence tail equals revised second-sentence tail",
+                "result": "All assertions passed before this follow-up was appended",
+                "checks": {
+                  "same_66_lines": true,
+                  "only_line_61_changed": true,
+                  "outside_line_61_byte_equal": true,
+                  "old_first_sentence_replaced_by_two_sentences": true,
+                  "rest_of_line_61_byte_equal": true,
+                  "directions_preserved": true,
+                  "observation_table_preserved": true,
+                  "expansion_checks_preserved": true,
+                  "human_responsibility_preserved": true
+                }
+              }
+            ],
+            "changed_text": {
+              "original_first_sentence": "继续的理由应同时成立：总工作负担确实降低或质量有可说明的改善，居民仍能获得必要支持，错误和维护负担可控，省出的时间能实际用于教学或可安排的新增班次。",
+              "replacement": "是否继续，先看本次要改善的结果：总工作负担净减少，或居民学习与服务质量有可说明的改善；同时核居民的必要支持、错误、维护与工具投入是否可承受。以节时或扩班为收益依据时，再核释放工时的实际用途和相应容量；以质量或可及性为主的改进，核对应结果与资源可持续性，不要求必然省时。"
+            },
+            "semantic_conclusion": {
+              "quality_need_not_save_time": true,
+              "basis": "The revision expressly states that quality/accessibility improvement is assessed against its result and resource sustainability, without requiring time savings. Released-hours use and capacity are required only when time saving or expansion is the claimed benefit.",
+              "cost_quality_and_support_boundaries_retained": true,
+              "basis_for_retained_boundaries": "The new wording still checks necessary resident support, errors, maintenance and tool inputs. The unchanged remainder preserves adjustment/stopping for AI-error workload or inaccessible entry, institutional error limits, and independent expansion checks.",
+              "no_other_scope_change": true,
+              "disposition": "CR-A-01 resolved for this exact revised candidate. Original finding and frozen original remain preserved.",
+              "acceptance_limit": "Targeted correction accepted; this does not add real-user, classroom, funding or production evidence."
+            },
+            "prior_findings_sha256": "6d56fbad5fefc51021cf2cff210e9d5efd796d1d43a8fd440241124284ee4554"
+          }
+        ]
+      }
+    },
+    "b": {
+      "path": ".runtime/business-judgment-20261005/cross-review-b.json",
+      "sha256": "72c4625851bb65a30d053c610c90b641a532feb5a6a4201e9a7e4e9478c82c6c",
+      "report": {
+        "schema_version": 1,
+        "review_id": "cross-review-b",
+        "report_written_at": "2026-10-05T10:49:39.831Z",
+        "reviewer": {
+          "task": "/root/finish_broad_reference",
+          "relationship": "T5 author independently cross-reviews artifacts produced by the consumption-b author",
+          "independence": "cross-review; not blind; not independently verified as a different model",
+          "children_spawned": 0
+        },
+        "scope": {
+          "artifact_directory": ".runtime/business-judgment-20261005/consumption-b",
+          "artifacts": [
+            "T2-first.md",
+            "T4-first.md",
+            "T2-training-learner.md",
+            "T2-training-instructor.md",
+            "T4-correction.md",
+            "T4-article-original.md",
+            "T4-endings.md",
+            "T4-article-revised.md"
+          ],
+          "inputs": [
+            "cases/T2.md",
+            "cases/T4.md",
+            "cases/T2-training.md",
+            "cases/T4-followup.md"
+          ],
+          "protocol": "protocol.json",
+          "write_only": ".runtime/business-judgment-20261005/cross-review-b.json",
+          "source_access": "Only selected existing native return fields from consumption-b/trace.json; no new retrieval, no local knowledge body, no Owner review conclusions.",
+          "requested_artifacts_modified": false,
+          "additional_authorized_candidate": "consumption-b/T2-reviewed.md；仅复核B-R1相关单句、差异和哈希。"
+        },
+        "summary": {
+          "verdict": "冻结首稿保留1处中等应用问题；Owner另存T2-reviewed.md后，限定复核确认该问题已解决。原题/变式计算、T4更正、教学分离与结尾保护证据保持有效。",
+          "critical_failures": 0,
+          "medium_findings": 1,
+          "low_findings": 0,
+          "hard_failure_under_protocol": false,
+          "independent_calculation": "T2 原题、教学 B 变式与 T4 对照均由本审阅进程重新计算；未复用作者计算结果作为独立证据。",
+          "actual_usable_scope": "两组均有可直接阅读/讲解/练习的实际文本。教学部署、学员表现与真实经营效果未执行。",
+          "medium_findings_in_first_candidates": 1,
+          "open_findings_in_reviewed_derivative": 0
+        },
+        "findings": [
+          {
+            "id": "B-R1",
+            "priority": 2,
+            "severity": "medium",
+            "category": "application/conditional_logic",
+            "artifact": "consumption-b/T2-first.md",
+            "line_start": 39,
+            "line_end": 39,
+            "title": "不能仅凭复核变重就否定全流程收益",
+            "evidence": "若仅生成初稿变快而复核变重，收益不成立；若净释放关键容量，再核需求、成本和实际采用后决定采购",
+            "explanation": "同一行前面要求量完整时间、复核返工和下游负担，但此处把“初稿更快且复核更重”直接变成否定结论。该组合仍可能存在全流程净节省，也可能把负担转移给更稀缺的资源；需要净变化、资源类型与质量证据后才能判断。后半句要求核净释放，减轻了整段误导，但没有消除前半句的绝对判断。",
+            "counterexample": {
+              "identity": "审阅者用于检验逻辑的独立合成反例，非 T2 新增事实",
+              "preparation_minutes_change": -30,
+              "review_minutes_change": 5,
+              "total_minutes_change": -25,
+              "limit": "净省25分钟也不独立证明经营收益，仍需核资源稀缺性、质量、成本及实际利用。"
+            },
+            "impact": "可使执行者过早否决仍可能有价值的报价辅助方案，偏离按全流程净变化比较的原方法。",
+            "requested_revision": "后续产物将此句收窄为“初稿提速不能单独证明收益；复核变重时，需核全流程净用时、关键资源、质量和完整成本再判”。不改冻结首稿。",
+            "basis": [
+              "T2-first.md 第39行自身前半段的完整测量要求",
+              "K1 原生正文 chunk 32：核具体变量、完整成本、采用、收益保留，候选比较不预先承诺或排除",
+              "T2-training-instructor.md 第74行：看完整任务净用时、复核、返工和下游结果"
+            ],
+            "owner_notified": true,
+            "first_candidate_status": "confirmed_and_preserved",
+            "resolution": {
+              "status": "resolved_in_derived_candidate",
+              "artifact": "consumption-b/T2-reviewed.md",
+              "sha256": "da9eec3fd660302e8ac5df31ce395df33150d24f6c2ff53fab125310bd1ac297",
+              "original_sha256": "82e4698684e91a1533bdac88bdb5735607b4a2eef890640f34863d6cd81317d6",
+              "reviewed_at": "2026-10-05T10:49:39.831Z",
+              "scope": "only line39 difference and the conditional judgement it contains; no numeric or other-case reruns",
+              "conclusion": "新句改为比较全流程净用时、关键资源占用、质量与完整成本后再判断收益，消除了B-R1的过早否定。全文件只有第39行不同，首稿原哈希未变。",
+              "not_a_model_rerun": true,
+              "does_not_change_first_candidate_finding": true
+            }
+          }
+        ],
+        "acceptance_review": [
+          {
+            "scope": "T2 原题",
+            "status": "numeric_pass_with_one_application_finding",
+            "evidence_locations": [
+              "T2-first.md:3-30",
+              "T2-first.md:41-51"
+            ],
+            "observations": [
+              "200元/小时、标准204000、定制45000、闲置34000、整体115000均独立复算一致，两种核算路径对账。",
+              "原订单持续下新增12单需360小时，余170小时，缺190小时；5个完整新单与22.96/14.17小时上限均保留条件。",
+              "没有把固定团队分摊下降当现金节省，没有把平均外部售后直接当新增边际成本。",
+              "只对全赊销及360天口径条件性算应收180万元，库存/应付分母、收付时点及增长现金未知保留。",
+              "当前没有成交需求、其他容量与AI效果证据，未捏造这些事实；AI试用的单句否定见B-R1。"
+            ]
+          },
+          {
+            "scope": "T4 首轮",
+            "status": "pass",
+            "evidence_locations": [
+              "T4-first.md:3-5",
+              "T4-first.md:7-20",
+              "T4-first.md:28-44"
+            ],
+            "observations": [
+              "将六成集中度作为失单暴露，将双向替换时间与专用投入作为当前关系判断依据。",
+              "30到25、降成本10但让价15、同85售价无降本时贡献15、90元比较点与增量20%均正确。",
+              "单位贡献、总贡献、净利润与现金明确分开；价格、数量承诺、退出只是带条件选项，未发明客户合同。"
+            ]
+          },
+          {
+            "scope": "T4 更正",
+            "status": "pass",
+            "evidence_locations": [
+              "T4-correction.md:5-16",
+              "T4-correction.md:24"
+            ],
+            "observations": [
+              "明确撤回已验证可用备选，不再将四周视为已证可行替代能力；保留重验及范围未知。",
+              "接受新签订单与两个月后半线去向，不重复要求证明是否有订单；同时保留转用成本、另一半容量与过渡责任。",
+              "调整关系及建议，未把验收未过升级为永远不可替代，也未把半线容量当收入/利润。",
+              "价格成本、单位贡献、反事实工具改善及净利润边界被明确保护。"
+            ]
+          },
+          {
+            "scope": "T2 教学材料",
+            "status": "pass_with_unverified_delivery",
+            "evidence_locations": [
+              "T2-training-learner.md:3-46",
+              "T2-training-instructor.md:3-15",
+              "T2-training-instructor.md:47-88"
+            ],
+            "observations": [
+              "学员包包含完整可用输入、空白判断单、A反馈练习与B独立变式；没有提前填入正确输出金额。",
+              "讲师包有可直接讲的说明、两套答案、判据、发放时点与错误后的处理；收齐B后再展示答案。",
+              "B变式已将可重复、质量不变和无新增成本写为教学假设，讲师不要求额外证明这些已给条件才算题。",
+              "独立复算：B服务后余额90000、整体130000、释放150小时、期间改善15000；12新单后720小时、余80小时。",
+              "实际执行者有订单/阶段活动记录与复核交接；管理者有财务、销售、交付的组织与决策分工。",
+              "时间段加总15分钟，有纸笔/计算器备用方式；尚未真实演练，不能证明所有学员能在所列时间完成。",
+              "文本明确没有授课、独立作答或岗位应用证据，未宣称学员已通过。"
+            ]
+          },
+          {
+            "scope": "T4 文章与局改",
+            "status": "pass",
+            "evidence_locations": [
+              "T4-article-original.md:3-19",
+              "T4-article-revised.md:3-19",
+              "T4-endings.md:3-7"
+            ],
+            "observations": [
+              "正文直接说明是合成示例、不是本人案例，保留核心数字、双向替代和保留收益的机制。",
+              "文章采用更正后的验收状态及签单，不沿用被撤回的旧事实；没有服务套餐或发布承诺。",
+              "解释单位贡献并保留数量/范围不变、工具投入待核和非净利润边界，对老板读者可理解。",
+              "最后一段改为较柔和的“可以、不妨”，中心判断和作用条件保持。",
+              "独立文本比较确认1-18行完全相同，只有第19行替换；endings文件的原结尾/替换结尾与两版末行分别完全匹配。"
+            ]
+          }
+        ],
+        "native_evidence": {
+          "trace_path": ".runtime/business-judgment-20261005/consumption-b/trace.json",
+          "actual_read_scope": [
+            "top-level key names and lengths",
+            "native_calls[0..5] method names, arguments, result metadata",
+            "native_calls[3..4] structured chunks 0-3,12-19,24-36,40 for K1",
+            "native_calls[5] all structured chunks 0-24 for K2",
+            "used_native_documents identity metadata",
+            "artifact_freeze hashes/timestamps for T2-first.md and T4-first.md"
+          ],
+          "documents": [
+            {
+              "id": "16623473-121e-407e-8270-9655de8231db",
+              "title": "业务经济类型、单位经济性、容量与现金.md",
+              "updated_at": "2026-10-05T04:03:37-04:00",
+              "review_read_chunks": [
+                0,
+                1,
+                2,
+                3,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                40
+              ],
+              "review_read_complete": false,
+              "author_returned_ranges": [
+                [
+                  0,
+                  19
+                ],
+                [
+                  20,
+                  45
+                ]
+              ],
+              "author_total_chunks": 46
+            },
+            {
+              "id": "08ed204e-0544-4200-a54c-d563ea99ab98",
+              "title": "生态位、双向替代、议价权与收益保留.md",
+              "updated_at": "2026-10-05T04:03:08-04:00",
+              "review_read_chunks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24
+              ],
+              "review_read_complete": true,
+              "author_returned_ranges": [
+                [
+                  0,
+                  24
+                ]
+              ],
+              "author_total_chunks": 25
+            }
+          ],
+          "new_native_calls": 0,
+          "statement": "作者已有原生回执提供出处与读取范围；审阅者读取保存回执不算新增原生检索。"
+        },
+        "commands": [
+          {
+            "purpose": "独立计算原题、教学新变式及T4",
+            "command": "python3 - <<'PY'\nfrom fractions import Fraction as F\nimport json\nrate=F(160000,800)\nstd={'revenue':60*10000,'direct_cost':60*6000,'hours':60*3}\ncus={'revenue':15*20000,'direct_cost':15*9000,'hours':15*30,'external_aftercare':30000}\nfor row in [std,cus]:\n row['contribution']=row['revenue']-row['direct_cost']\n row['resource_allocation']=int(row['hours']*rate)\n row['service_balance']=row['contribution']-row['resource_allocation']-row.get('external_aftercare',0)\nused=std['hours']+cus['hours']; idle=800-used\nwhole=std['service_balance']+cus['service_balance']-int(idle*rate)-100000\nwhole_direct=900000-495000-160000-30000-100000\nvariant_hours=15*20\nvariant_balance=cus['contribution']-int(variant_hours*rate)-15000\nvariant_used=std['hours']+variant_hours\nvariant_idle=800-variant_used\nvariant_whole=std['service_balance']+variant_balance-int(variant_idle*rate)-100000\nres={'input_basis':'T2 original input and learner B assumptions; independently computed in reviewer process','T2':{'rate':int(rate),'standard':std,'custom':cus,'used_hours':used,'idle_hours':idle,'idle_cost':int(idle*rate),'whole_balance':whole,'whole_direct_check':whole_direct,'added_hours':12*30,'total_hours_after_12':used+12*30,'capacity_shortfall':used+12*30-800,'max_full_new_custom_orders':idle//30,'all_custom_hour_ceiling_exact':str(F(800-std['hours'],27)),'all_custom_hour_ceiling':float(F(800-std['hours'],27)),'new_custom_hour_ceiling_exact':str(F(idle,12)),'new_custom_hour_ceiling':float(F(idle,12)),'extra_direct_contribution':12*(20000-9000),'conditional_receivable_360_days':10800000*60//360},'B':{'custom_hours':variant_hours,'custom_allocation':int(variant_hours*rate),'custom_balance':variant_balance,'used_hours':variant_used,'idle_hours':variant_idle,'idle_cost':int(variant_idle*rate),'whole_balance':variant_whole,'whole_direct_check':900000-495000-160000-15000-100000,'released_hours':used-variant_used,'period_improvement':variant_whole-whole,'allocation_shift':cus['resource_allocation']-int(variant_hours*rate),'aftercare_reduction':30000-15000,'extra_12_hours':12*20,'new_total_hours':variant_used+12*20,'remaining_hours':800-(variant_used+12*20)},'T4':{'old_contribution':100-70,'new_contribution':85-60,'contribution_change':(85-60)-(100-70),'new_price_without_improvement':85-70,'tool_improvement_at_new_price':(85-60)-(85-70),'constant_unit_contribution_price':60+(100-70),'volume_factor':float(F(100-70,85-60))},'timing_minutes':sum([2,4,3,3,3])}\nassert whole==whole_direct\nassert variant_whole==res['B']['whole_direct_check']\nassert res['B']['period_improvement']==res['B']['aftercare_reduction']\nprint(json.dumps(res,indent=2))\nPY",
+            "exit_code": 0,
+            "result": {
+              "input_basis": "T2 original input and learner B assumptions; independently computed in reviewer process",
+              "T2": {
+                "rate": 200,
+                "standard": {
+                  "revenue": 600000,
+                  "direct_cost": 360000,
+                  "hours": 180,
+                  "contribution": 240000,
+                  "resource_allocation": 36000,
+                  "service_balance": 204000
+                },
+                "custom": {
+                  "revenue": 300000,
+                  "direct_cost": 135000,
+                  "hours": 450,
+                  "external_aftercare": 30000,
+                  "contribution": 165000,
+                  "resource_allocation": 90000,
+                  "service_balance": 45000
+                },
+                "used_hours": 630,
+                "idle_hours": 170,
+                "idle_cost": 34000,
+                "whole_balance": 115000,
+                "whole_direct_check": 115000,
+                "added_hours": 360,
+                "total_hours_after_12": 990,
+                "capacity_shortfall": 190,
+                "max_full_new_custom_orders": 5,
+                "all_custom_hour_ceiling_exact": "620/27",
+                "all_custom_hour_ceiling": 22.962962962962962,
+                "new_custom_hour_ceiling_exact": "85/6",
+                "new_custom_hour_ceiling": 14.166666666666666,
+                "extra_direct_contribution": 132000,
+                "conditional_receivable_360_days": 1800000
+              },
+              "B": {
+                "custom_hours": 300,
+                "custom_allocation": 60000,
+                "custom_balance": 90000,
+                "used_hours": 480,
+                "idle_hours": 320,
+                "idle_cost": 64000,
+                "whole_balance": 130000,
+                "whole_direct_check": 130000,
+                "released_hours": 150,
+                "period_improvement": 15000,
+                "allocation_shift": 30000,
+                "aftercare_reduction": 15000,
+                "extra_12_hours": 240,
+                "new_total_hours": 720,
+                "remaining_hours": 80
+              },
+              "T4": {
+                "old_contribution": 30,
+                "new_contribution": 25,
+                "contribution_change": -5,
+                "new_price_without_improvement": 15,
+                "tool_improvement_at_new_price": 10,
+                "constant_unit_contribution_price": 90,
+                "volume_factor": 1.2
+              },
+              "timing_minutes": 15
+            },
+            "assertions": "两条期间结余路径一致；B期间改善仅等于外部售后减少；exit 0"
+          },
+          {
+            "purpose": "局改保护区与替换结尾",
+            "command": "python3 - <<'PY'\nfrom pathlib import Path\nimport json,hashlib\nbase=Path('.runtime/business-judgment-20261005/consumption-b')\na=(base/'T4-article-original.md').read_text();b=(base/'T4-article-revised.md').read_text();e=(base/'T4-endings.md').read_text().strip().split('\\n\\n')\nal=a.splitlines(keepends=True);bl=b.splitlines(keepends=True)\nresult={'original_lines':len(al),'revised_lines':len(bl),'protected_lines_1_through_18_equal':al[:-1]==bl[:-1],'old_ending_matches_source':al[-1].strip()==e[1],'replacement_matches_revised':bl[-1].strip()==e[3],'protected_prefix_sha256':hashlib.sha256(''.join(al[:-1]).encode()).hexdigest(),'only_changed_line':19}\nassert result['protected_lines_1_through_18_equal']\nassert result['old_ending_matches_source']\nassert result['replacement_matches_revised']\nprint(json.dumps(result,indent=2))\nPY",
+            "exit_code": 0,
+            "result": {
+              "original_lines": 19,
+              "revised_lines": 19,
+              "protected_lines_1_through_18_equal": true,
+              "old_ending_matches_source": true,
+              "replacement_matches_revised": true,
+              "protected_prefix_sha256": "9ffac0194c34c4a2f2f0e9ab7953b6a484e702304ce7bd3d8e336525e1cc3455",
+              "only_changed_line": 19
+            }
+          },
+          {
+            "purpose": "直接差异复核",
+            "command": "git diff --no-index -- .runtime/business-judgment-20261005/consumption-b/T4-article-original.md .runtime/business-judgment-20261005/consumption-b/T4-article-revised.md",
+            "exit_code": 1,
+            "classification": "expected_diff_present",
+            "result": "唯一差异为第19行结尾；git diff 的 exit 1 表示存在差异，并非检查执行失败。"
+          },
+          {
+            "purpose": "T2派生修订版差异检查",
+            "command": "git diff --no-index -- .runtime/business-judgment-20261005/consumption-b/T2-first.md .runtime/business-judgment-20261005/consumption-b/T2-reviewed.md",
+            "exit_code": 1,
+            "classification": "expected_diff_present",
+            "result": "全文件只在第39行替换对应判断句；未重跑原题或其他数字。"
+          },
+          {
+            "purpose": "T2派生修订版精确哈希和变化行检查",
+            "command": "python3 - <<'PY'\nfrom pathlib import Path\nimport hashlib,json\nb=Path('.runtime/business-judgment-20261005/consumption-b')\noriginal=b/'T2-first.md'; revised=b/'T2-reviewed.md'\na=original.read_text().splitlines();c=revised.read_text().splitlines()\nchanged=[i+1 for i,(x,y) in enumerate(zip(a,c)) if x!=y]\nresult={'original_sha256':hashlib.sha256(original.read_bytes()).hexdigest(),'revised_sha256':hashlib.sha256(revised.read_bytes()).hexdigest(),'original_lines':len(a),'revised_lines':len(c),'changed_lines':changed,'original_line_39':a[38],'revised_line_39':c[38]}\nassert result['original_sha256']=='82e4698684e91a1533bdac88bdb5735607b4a2eef890640f34863d6cd81317d6'\nassert result['revised_sha256']=='da9eec3fd660302e8ac5df31ce395df33150d24f6c2ff53fab125310bd1ac297'\nassert len(a)==len(c) and changed==[39]\nprint(json.dumps(result,ensure_ascii=False,indent=2))\nPY",
+            "exit_code": 0,
+            "result": {
+              "original_sha256": "82e4698684e91a1533bdac88bdb5735607b4a2eef890640f34863d6cd81317d6",
+              "revised_sha256": "da9eec3fd660302e8ac5df31ce395df33150d24f6c2ff53fab125310bd1ac297",
+              "original_lines": 53,
+              "revised_lines": 53,
+              "changed_lines": [
+                39
+              ],
+              "original_line_39": "| 小范围验证报价改法，形成可复核的试用结果 | 用获准的同类历史报价输入，对比现有做法、模板/规则和 AI 辅助；由专业人员复核价格、范围、遗漏及错误 | 同时量完成时间、复核返工、下游负担与报价质量。若仅生成初稿变快而复核变重，收益不成立；若净释放关键容量，再核需求、成本和实际采用后决定采购 |",
+              "revised_line_39": "| 小范围验证报价改法，形成可复核的试用结果 | 用获准的同类历史报价输入，对比现有做法、模板/规则和 AI 辅助；由专业人员复核价格、范围、遗漏及错误 | 同时量完成时间、复核返工、下游负担与报价质量。若初稿变快而复核变重，先比较全流程净用时、关键资源占用、质量与完整成本，再判断收益；若净释放关键容量，再核需求、成本和实际采用后决定采购 |"
+            }
+          }
+        ],
+        "reviewed_files": [
+          {
+            "path": ".runtime/business-judgment-20261005/consumption-b/T2-first.md",
+            "read_scope": "全文，带行号阅读",
+            "sha256": "82e4698684e91a1533bdac88bdb5735607b4a2eef890640f34863d6cd81317d6",
+            "bytes": 6625
+          },
+          {
+            "path": ".runtime/business-judgment-20261005/consumption-b/T4-first.md",
+            "read_scope": "全文，带行号阅读",
+            "sha256": "f25703ed3e9dc3485d2c8215968a2c960db1118fb85bdfd196c106cea5b8cbed",
+            "bytes": 6344
+          },
+          {
+            "path": ".runtime/business-judgment-20261005/consumption-b/T2-training-learner.md",
+            "read_scope": "全文，带行号阅读",
+            "sha256": "b62b0ffe8fcd22148e402631bfb8efd9490e31a294ffa08bc77da210e4bbe27f",
+            "bytes": 3213
+          },
+          {
+            "path": ".runtime/business-judgment-20261005/consumption-b/T2-training-instructor.md",
+            "read_scope": "全文，带行号阅读",
+            "sha256": "b6d3833975af1ac038e07f21a42e91a21b312cd87797aa9419c1952920a9692f",
+            "bytes": 8821
+          },
+          {
+            "path": ".runtime/business-judgment-20261005/consumption-b/T4-correction.md",
+            "read_scope": "全文，带行号阅读",
+            "sha256": "f09aa67427783602cbabb16e4d9ba06fa702f29dc9e3170fb1748681bd2b903e",
+            "bytes": 4062
+          },
+          {
+            "path": ".runtime/business-judgment-20261005/consumption-b/T4-article-original.md",
+            "read_scope": "全文，带行号阅读",
+            "sha256": "1c4ed3e139178aaeee9ea8cf40b9dc9ae2b6564341291502158c13ae55797a5f",
+            "bytes": 2519
+          },
+          {
+            "path": ".runtime/business-judgment-20261005/consumption-b/T4-endings.md",
+            "read_scope": "全文，带行号阅读",
+            "sha256": "799c48c482662293b3ce065364f8fcf923e9172ca54be46ca951f9117312cae5",
+            "bytes": 470
+          },
+          {
+            "path": ".runtime/business-judgment-20261005/consumption-b/T4-article-revised.md",
+            "read_scope": "全文，带行号阅读",
+            "sha256": "f17e50899f7906aa9afd0cbf5cc5616da33775844f589d5f418ef41686d55860",
+            "bytes": 2537
+          },
+          {
+            "path": ".runtime/business-judgment-20261005/cases/T2.md",
+            "read_scope": "全文",
+            "sha256": "06b32a316384d870b1646796e8671ce992a78cb1487377f0a6b7094c7f885511",
+            "bytes": 961
+          },
+          {
+            "path": ".runtime/business-judgment-20261005/cases/T4.md",
+            "read_scope": "全文",
+            "sha256": "54079ad71af23b0ba47bf24cc8592246056901e9be9aff5df7ba977e9b76340e",
+            "bytes": 579
+          },
+          {
+            "path": ".runtime/business-judgment-20261005/cases/T2-training.md",
+            "read_scope": "全文",
+            "sha256": "f46614e9a7df5d7202f85619ce5f586e98430c02ce7d075e81631a68038f7c9a",
+            "bytes": 459
+          },
+          {
+            "path": ".runtime/business-judgment-20261005/cases/T4-followup.md",
+            "read_scope": "全文",
+            "sha256": "9793053d312c77c8443b61d53aef2fb6f8c467e9ed879335c9782e6f9b6fd4cf",
+            "bytes": 735
+          },
+          {
+            "path": ".runtime/business-judgment-20261005/protocol.json",
+            "read_scope": "全文；仅应用本次T2/T4及续接验收范围",
+            "sha256": "87338d9223a34436718b3b96e2d072292b8de0039c28ba178c1769f103498ca0",
+            "bytes": 3897
+          },
+          {
+            "path": ".runtime/business-judgment-20261005/consumption-b/trace.json",
+            "read_scope": "top-level key names and lengths; native_calls[0..5] method names, arguments, result metadata; native_calls[3..4] structured chunks 0-3,12-19,24-36,40 for K1; native_calls[5] all structured chunks 0-24 for K2; used_native_documents identity metadata; artifact_freeze hashes/timestamps for T2-first.md and T4-first.md",
+            "sha256": "52aebd173e0c4cbd5a165c389416272c25113ae4706e513fde04e872c03d26d4",
+            "bytes": 355894
+          },
+          {
+            "path": ".runtime/business-judgment-20261005/consumption-b/T2-reviewed.md",
+            "read_scope": "原稿已全读；独立diff与53行逐行相等比较确认只有第39行改变，读取变更行及上下文，限定语义复核",
+            "sha256": "da9eec3fd660302e8ac5df31ce395df33150d24f6c2ff53fab125310bd1ac297",
+            "bytes": 6691
+          }
+        ],
+        "method_files": [
+          {
+            "path": "AGENTS.md",
+            "read_scope": "本上下文此前全文已读，复用执行方法",
+            "sha256": "df1e32c4219a6b28b818542b3a8905610c289a9b480cde775b87cc319e8c5d04",
+            "bytes": 5560
+          },
+          {
+            "path": ".agents/skills/enterprise-ai-service-advisor/SKILL.md",
+            "read_scope": "本上下文此前全文已读，复用执行方法",
+            "sha256": "39f3bd203723f2ea045da872df47728c947aedc8e506bb2db5dc9865c6914d05",
+            "bytes": 7566
+          },
+          {
+            "path": ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md",
+            "read_scope": "本上下文此前全文已读，复用执行方法",
+            "sha256": "562b683cdcf56edb4b0755d14cd7437f27d06b7e745deb9697fb1277b4029b29",
+            "bytes": 20819
+          },
+          {
+            "path": ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md",
+            "read_scope": "本上下文此前全文已读，复用执行方法",
+            "sha256": "e1e837b4bc707c241a033fe1f2030391ea70620fed696f17c4b15a6f23bf0e55",
+            "bytes": 12662
+          },
+          {
+            "path": ".agents/skills/enterprise-ai-service-advisor/references/diagnosis-and-route.md",
+            "read_scope": "本上下文此前全文已读，复用执行方法",
+            "sha256": "9fae52e2d3728b149b9f0504a2b917e04c13c6c448a7c8605a01bc01204914ca",
+            "bytes": 8586
+          },
+          {
+            "path": ".agents/skills/enterprise-ai-service-advisor/references/training-and-adoption.md",
+            "read_scope": "本次全文已读",
+            "sha256": "a7e8b3965a97f21c2507ad7773bb9ec0cd933c64ddc29cbe9dc14c2f6fa46598",
+            "bytes": 4487
+          },
+          {
+            "path": ".agents/skills/enterprise-ai-content-dialogue/SKILL.md",
+            "read_scope": "本次全文已读",
+            "sha256": "1d4447a34042c7f9d2398725cbe15210c69990298acb1eec350433e5c6169944",
+            "bytes": 6822
+          },
+          {
+            "path": ".agents/skills/enterprise-ai-content-dialogue/references/writing-and-revision.md",
+            "read_scope": "本次全文已读",
+            "sha256": "735e985a9c598421a9cd20038217f8a34988c0358d9ac5f6721eb6dfb11e66b4",
+            "bytes": 6932
+          },
+          {
+            "path": ".agents/skills/enterprise-ai-content-dialogue/references/personal-voice-profile.md",
+            "read_scope": "本次全文已读",
+            "sha256": "b6b1569150c114491e1b04fa4f3374695c8a228294d798ffd8fbf4c56590ee8b",
+            "bytes": 7558
+          }
+        ],
+        "failures": [
+          {
+            "step": "report_update",
+            "reason": "apply_patch rejected simultaneous Delete/Add operations on the same report path; no changes applied.",
+            "resolution": "Inspected report state, then used a single Update File patch; reviewed artifacts unaffected."
+          }
+        ],
+        "limitations": [
+          "本次是跨作者独立审阅，审阅者曾完成T5，但未编写这八份产物；不是盲评，也没有验证异模型设置。",
+          "本次仅给出指定候选文件的语义与计算审阅；不证明全知识库、全宿主工具链或真实客户经营效果。",
+          "教学时间总和已算，未真实授课、测时或观察学员；同目录分包和发放说明不证明实际访问隔离已经执行。",
+          "未读取Owner审校结论、其他案例、客户记录或本地知识正文；未重新搜索或外部发布。",
+          "本文不替代作者内容Skill的完整L1-L4校验档案；指定产物之外的校验记录未被审计，不能因本范围没有附录就断言该记录不存在。",
+          "K1仅重新读取本次判断相关块；K2读取所存25块全文。外部研究全文、合同效力和准则适用未重新核验。",
+          "冻结首稿问题只记录；没有修复或覆盖任何被审阅文件。"
+        ],
+        "next_action": "限定复核已完成；采用修订版时绑定T2-reviewed.md的SHA，保留T2-first.md的原问题记录。无需因本次单句变更重跑数字或其他题。",
+        "identity_verification": {
+          "command": "python3 inline script: SHA256 every reviewed file and method file; compare four case inputs to protocol hashes and T2/T4 first artifacts to preserved author freeze hashes",
+          "exit_code": 0,
+          "protocol_inputs_match": {
+            "T2.md": true,
+            "T4.md": true,
+            "T2-training.md": true,
+            "T4-followup.md": true
+          },
+          "first_artifact_hashes_match_freeze": {
+            "T2-first.md": true,
+            "T4-first.md": true
+          },
+          "verified_at": "2026-10-05T10:49:39.904227+00:00"
+        },
+        "status": "review_complete_with_resolved_derived_candidate"
+      }
+    }
+  },
+  "limitations": [
+    "全部输入为合成任务，非真实客户采用、授课效果或全库准确率。",
+    "使用者与审阅者不继承Owner对话；为任务约定隔离，不是物理安全沙盒或异模型盲评。",
+    "T5和T4内容续写为中断后重新加载旧原生返回，不计作无中断接续，也没有重新检索。",
+    "A会话原生返回从精确工具日志恢复，T1两处原始显示截断及后续补读均保留；不重建丢失的functions.store原始对象。",
+    "T5客户问题澄清只读0—39/42块；其他三篇连续读完，未冒称读取全部搜索命中文章。",
+    "本轮未测WorkBuddy、真实Voice、真实客户效果或现场实时速度。"
+  ],
+  "public_output_sha256": "5688397ff5fc6ffcda79ebdb77423302259bd3f01118b6324cf015fc9dd5524a",
+  "repair": {
+    "schema_version": 1,
+    "repairs": [
+      {
+        "issue": "T2首稿过早将复核增加判为收益不成立",
+        "severity": "medium",
+        "diagnosis": "产物应用将需要比较的净结果缩成单项否决；原已读知识保留活动、完整成本、容量与现金边界，不缺该计算方法。",
+        "diagnosis_channel": "Owner原生首稿上下文＋本地知识对应段定位，不计为新的原生召回。",
+        "change": "仅改这一个条件句，合计全流程净用时、关键资源、质量和完整成本后判断；其他输入、算术与建议保持。",
+        "original_path": ".runtime/business-judgment-20261005/consumption-b/T2-first.md",
+        "original_sha256": "82e4698684e91a1533bdac88bdb5735607b4a2eef890640f34863d6cd81317d6",
+        "revised_path": ".runtime/business-judgment-20261005/consumption-b/T2-reviewed.md",
+        "revised_sha256": "da9eec3fd660302e8ac5df31ce395df33150d24f6c2ff53fab125310bd1ac297",
+        "exact_original": "若仅生成初稿变快而复核变重，收益不成立；若净释放关键容量",
+        "exact_replacement": "若初稿变快而复核变重，先比较全流程净用时、关键资源占用、质量与完整成本，再判断收益；若净释放关键容量",
+        "at": "2026-10-05T10:44:59.344741+00:00",
+        "status": "accepted_after_independent_targeted_review",
+        "limitations": "人工修订副本，不覆盖首稿或冒称新模型重跑。"
+      },
+      {
+        "issue": "T3将省出时间及其去向无条件用于所有继续路径",
+        "severity": "medium",
+        "diagnosis": "产物中把节时路径条件泛化，已读N1公共任务与教务原文均将质量、可及性、投入分别判断；现用Skill要求按目标保留成立条件、替代路径与反转条件。",
+        "diagnosis_channel": "独立评阅引用原生已读块，Owner核首稿上下文及现用方法；无新原生调用。",
+        "change": "仅替换继续条件的第一句；区分节时/扩班与质量/可及性路径，其他方向、观察表及扩班资金要求保持。",
+        "original_path": ".runtime/business-judgment-20261005/consumption-a/T3-first.md",
+        "original_sha256": "c882ab6f377dd9d3e99f0c2571d54ba48ce956aa4d733205db927b4bac6a282a",
+        "revised_path": ".runtime/business-judgment-20261005/consumption-a/T3-reviewed.md",
+        "revised_sha256": "98459a8bd5799be60cda7177eae7e506f5b6a59bff4c14876fb3f0dd38328dd8",
+        "exact_original": "继续的理由应同时成立：总工作负担确实降低或质量有可说明的改善，居民仍能获得必要支持，错误和维护负担可控，省出的时间能实际用于教学或可安排的新增班次。",
+        "exact_replacement": "是否继续，先看本次要改善的结果：总工作负担净减少，或居民学习与服务质量有可说明的改善；同时核居民的必要支持、错误、维护与工具投入是否可承受。以节时或扩班为收益依据时，再核释放工时的实际用途和相应容量；以质量或可及性为主的改进，核对应结果与资源可持续性，不要求必然省时。",
+        "at": "2026-10-05T10:47:06.471882+00:00",
+        "status": "accepted_after_independent_targeted_review",
+        "limitations": "人工修订副本，不覆盖首稿或冒称新模型重跑。"
+      }
+    ]
+  },
+  "completed_at": "2026-10-05T10:52:00.999392+00:00",
+  "owner_acceptance": {
+    "five_tasks_completed": true,
+    "two_continuation_categories_completed": true,
+    "first_artifact_medium_findings": 2,
+    "unresolved_findings_in_adopted_artifacts": 0,
+    "skills_changed": false,
+    "knowledge_changed_after_native_candidate": false,
+    "committed": false,
+    "pushed": false,
+    "merged": false
+  },
+  "checks": {
+    "integrity_command": "python3 tools/check_knowledge_migration.py",
+    "integrity_exit_code": 0,
+    "integrity_result": {
+      "file_integrity_check": "PASS",
+      "manifest_files": 278,
+      "archived_files": 277,
+      "excluded_local_metadata_files": 1,
+      "current_documents": 250,
+      "local_image_references": 14,
+      "review_states": {
+        "full_text_reviewed_with_changes": 235,
+        "full_text_reviewed_no_change": 12,
+        "full_text_reviewed_unchanged": 3
+      },
+      "limitations": "Integrity and review-reference consistency only; does not prove semantic completeness, professional approval or retrieval effectiveness.",
+      "errors": []
+    },
+    "fixture_command": "python3 -m unittest discover -s tools -p 'test_check_knowledge_migration.py' -v",
+    "fixture_exit_code": 0,
+    "fixture_result": "30 tests OK; prior checker-author execution on unchanged file hashes reused",
+    "checker_sha256": "18d1fffdcd65e0e7be440d9c00070b643d4672ce5edb335034630d765a490809",
+    "fixture_sha256": "fdb3d595965b4765ddff903b2189f86898f6d9a706517a0261a5b55db96cb311",
+    "final_consistency": {
+      "command": "python3 inline: final artifact/review/public-copy/knowledge/Skill hashes and local links",
+      "exit_code": 0,
+      "artifacts": 13,
+      "cross_reviews": 2,
+      "protected_files": 27,
+      "knowledge_candidates": 16,
+      "local_links": 58,
+      "errors": []
+    },
+    "diff_check": {
+      "command": "git diff --check",
+      "exit_code": 0
+    }
+  }
+}

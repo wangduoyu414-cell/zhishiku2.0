@@ -1,8 +1,9 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "source_roots": [
     "/Users/zj/Downloads/企业AI知识_累计77张场景与框架_独立正文_20260921",
-    "/Users/zj/Downloads/剩余109张场景卡_完整正文与本轮校验"
+    "/Users/zj/Downloads/剩余109张场景卡_完整正文与本轮校验",
+    "/Users/zj/Downloads"
   ],
   "files": [
     {
@@ -2213,6 +2214,28 @@
       "sha256": "73238b00dcba57aab6bb3e59cf51ef47bb14dba87f3f72e40cd7f9e0594fe21f",
       "bytes": 20313,
       "archive_path": "knowledge-source/original/剩余109张场景卡_完整正文与本轮校验/文件清单.json",
+      "current_path": null
+    },
+    {
+      "source_pack": "经营判断补充_20261005",
+      "source_relative_path": "经营判断补充手册_完整版.md",
+      "sha256": "a638a9dabf9cd269bc0231c3818494a02a1240016356c60a2d9c23fd3cedd083",
+      "bytes": 76771,
+      "archive_path": "knowledge-source/original/经营判断补充_20261005/经营判断补充手册_完整版.md",
+      "current_path": null,
+      "derived_current_paths": [
+        "knowledge-source/current/框架正文/行业边界、价值网络与商业模式快速重建.md",
+        "knowledge-source/current/框架正文/业务经济类型、单位经济性、容量与现金.md",
+        "knowledge-source/current/框架正文/生态位、双向替代、议价权与收益保留.md",
+        "knowledge-source/current/框架正文/业务整体处境、可比基准与差距归因.md"
+      ]
+    },
+    {
+      "source_pack": "经营判断补充_20261005",
+      "source_relative_path": "框架评估与逐篇审计_完整版.md",
+      "sha256": "fdb95065f3478977118ba0f658f27b3469e51b19247ddd7632a342ed494401f4",
+      "bytes": 53753,
+      "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
       "current_path": null
     }
   ]
