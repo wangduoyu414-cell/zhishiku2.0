@@ -1,0 +1,523 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-05",
+  "status": "local_single_body_and_reference_completed",
+  "scope": {
+    "new_bodies": 1,
+    "revised_old_bodies": 0,
+    "old_bodies_preserved": 250,
+    "skill_changes": 0,
+    "business_references": 1,
+    "voice": "verification_steps_prepared_no_recording_read",
+    "other_research_directions": "not_implemented_this_round"
+  },
+  "git": {
+    "base_and_remote_main": "6ae92e131f59be598946ff1e29d9f3da50fb7e0a",
+    "previous_250_candidate": "60bc4f2878d11f36a829ac0117a2e933c2105cd2",
+    "previous_250_pr": "https://github.com/wangduoyu414-cell/zhishiku2.0/pull/3",
+    "branch": "codex/development-choice-maintext",
+    "current_batch_committed": false,
+    "current_batch_pushed": false,
+    "remote_main_body_count": 250,
+    "local_native_body_count": 251,
+    "github_ci": "not_configured"
+  },
+  "candidate_sha256": {
+    ".agents/skills/.DS_Store": "13ba62d55a9443befaec1e53f18927204608eb938351968249827c34f422c72f",
+    ".agents/skills/enterprise-ai-content-dialogue/SKILL.md": "1d4447a34042c7f9d2398725cbe15210c69990298acb1eec350433e5c6169944",
+    ".agents/skills/enterprise-ai-content-dialogue/agents/openai.yaml": "52032b8f402a9c2be78e18f55b85aec55b6eec443963c44dd5191bd561fba852",
+    ".agents/skills/enterprise-ai-content-dialogue/references/personal-voice-profile.md": "b6b1569150c114491e1b04fa4f3374695c8a228294d798ffd8fbf4c56590ee8b",
+    ".agents/skills/enterprise-ai-content-dialogue/references/publication-and-feedback.md": "a22f31b4ba9f7c29662f2d67fd319a7679b25a2efdfe6642d1338b78e0967061",
+    ".agents/skills/enterprise-ai-content-dialogue/references/research-and-evidence.md": "0fa2e186de141638e2fe431afa573203dc58ecc2a2f647e21a8aeec3e82f95e1",
+    ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-knowledge-access.md": "e1e837b4bc707c241a033fe1f2030391ea70620fed696f17c4b15a6f23bf0e55",
+    ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-live-dialogue.md": "22d01e21ef9f4629404465790d1645cf3058a7f345846fcc036bbf1c5edce60c",
+    ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-work-contract.md": "562b683cdcf56edb4b0755d14cd7437f27d06b7e745deb9697fb1277b4029b29",
+    ".agents/skills/enterprise-ai-content-dialogue/references/shared/enterprise-ai-work-records.md": "10106b081c61b2a48031422dffee5180288773326dff1d563cda86aa032a4022",
+    ".agents/skills/enterprise-ai-content-dialogue/references/writing-and-revision.md": "735e985a9c598421a9cd20038217f8a34988c0358d9ac5f6721eb6dfb11e66b4",
+    ".agents/skills/enterprise-ai-service-advisor/SKILL.md": "39f3bd203723f2ea045da872df47728c947aedc8e506bb2db5dc9865c6914d05",
+    ".agents/skills/enterprise-ai-service-advisor/agents/openai.yaml": "6cfcceb026f2f1c77f388026f0b79d06356db463005caf0ab3588bfbeba5e5f0",
+    ".agents/skills/enterprise-ai-service-advisor/references/capability-and-partners.md": "cdc9d86f205d10fda2da715bd0aa11deaec7293028394f1202fa7633e33c4168",
+    ".agents/skills/enterprise-ai-service-advisor/references/delivery-and-operations.md": "2f22cfeb57931dd06605fdce02e1a387f27ce4684657c6ed1bf981f02a214d39",
+    ".agents/skills/enterprise-ai-service-advisor/references/diagnosis-and-route.md": "9fae52e2d3728b149b9f0504a2b917e04c13c6c448a7c8605a01bc01204914ca",
+    ".agents/skills/enterprise-ai-service-advisor/references/proposal-and-commercial.md": "c7b58f3277dc12a1b28241fb896af8c20bc26bc8da86ebcc1c417bb6a19133bf",
+    ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-knowledge-access.md": "e1e837b4bc707c241a033fe1f2030391ea70620fed696f17c4b15a6f23bf0e55",
+    ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-live-dialogue.md": "22d01e21ef9f4629404465790d1645cf3058a7f345846fcc036bbf1c5edce60c",
+    ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-contract.md": "562b683cdcf56edb4b0755d14cd7437f27d06b7e745deb9697fb1277b4029b29",
+    ".agents/skills/enterprise-ai-service-advisor/references/shared/enterprise-ai-work-records.md": "10106b081c61b2a48031422dffee5180288773326dff1d563cda86aa032a4022",
+    ".agents/skills/enterprise-ai-service-advisor/references/training-and-adoption.md": "a7e8b3965a97f21c2507ad7773bb9ec0cd933c64ddc29cbe9dc14c2f6fa46598",
+    "AGENTS.md": "df1e32c4219a6b28b818542b3a8905610c289a9b480cde775b87cc319e8c5d04",
+    "analysis/发展选择主文审校_20261005.json": "044f962fbd4073e6745e1318beb62ef215c5f752287dbeee7cb95a19150a9478",
+    "evaluation/development-choice-20261005/企业经营研究参考.md": "c522f82c5b0f922c054a770769007570d0df018579432fe5fd9412e57c59b4e2",
+    "evaluation/development-choice-20261005/验收说明.md": "78e8a8df522cffe56a3b41a099ddd157a7befec5d49d9d12d21fb94759b4fb4f",
+    "knowledge-source/current/框架正文/发展选择、业务迁移与能力形成.md": "71709053709334e9dc6844003f01ab38aef9fbc404481d2622ac74c47a993361",
+    "knowledge-source/input-manifest.json": "a727f8704d17dec17ae76ddab9e86e2983e2c2e89b8b720495fcbc39e23d4827",
+    "knowledge-source/review-register.json": "a0762a0cd6a253dc83763cd1c369050e3f5388d2e19220ec9571ba57c6285133",
+    "skill-source/shared/enterprise-ai-knowledge-access.md": "e1e837b4bc707c241a033fe1f2030391ea70620fed696f17c4b15a6f23bf0e55",
+    "skill-source/shared/enterprise-ai-live-dialogue.md": "22d01e21ef9f4629404465790d1645cf3058a7f345846fcc036bbf1c5edce60c",
+    "skill-source/shared/enterprise-ai-work-contract.md": "562b683cdcf56edb4b0755d14cd7437f27d06b7e745deb9697fb1277b4029b29",
+    "skill-source/shared/enterprise-ai-work-records.md": "10106b081c61b2a48031422dffee5180288773326dff1d563cda86aa032a4022",
+    "tools/check_knowledge_migration.py": "18d1fffdcd65e0e7be440d9c00070b643d4672ce5edb335034630d765a490809",
+    "tools/test_check_knowledge_migration.py": "fdb3d595965b4765ddff903b2189f86898f6d9a706517a0261a5b55db96cb311",
+    "tools/weknora_mcp_stdio.py": "a0cee469d5e3a25ef3738ad31eeaf7304ad3ba38913423402e1785faaf33a67d"
+  },
+  "source_pack_sha256": "05cac1329d94cbb4f95a4c18eaab86af871d10db3325eca49a346174540ae03d",
+  "source_integrity": {
+    "file_integrity_check": "PASS",
+    "manifest_files": 287,
+    "archived_files": 286,
+    "excluded_local_metadata_files": 1,
+    "current_documents": 251,
+    "local_image_references": 14,
+    "review_states": {
+      "full_text_reviewed_with_changes": 236,
+      "full_text_reviewed_no_change": 12,
+      "full_text_reviewed_unchanged": 3
+    },
+    "limitations": "Integrity and review-reference consistency only; does not prove semantic completeness, professional approval or retrieval effectiveness.",
+    "errors": []
+  },
+  "existing_material_protection": {
+    "protected_existing_files": 289,
+    "protected_match": true,
+    "old_source_entries_unchanged": 278,
+    "old_register_rows_unchanged": 250,
+    "new_source_entries": 9,
+    "new_documents": 1
+  },
+  "native": {
+    "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+    "reconciliation": {
+      "passed": true,
+      "current_count": 251,
+      "history_count": 148,
+      "unchanged_document_ids": 250,
+      "metadata_and_file_hash_match": 251,
+      "new_download_bytes_equal": true,
+      "new_id": "69bea897-e5d2-4327-b581-b88b4384401d",
+      "endpoint_scope_unchanged": true,
+      "all_ready": true
+    },
+    "readback": {
+      "passed": true,
+      "source_sha256": "71709053709334e9dc6844003f01ab38aef9fbc404481d2622ac74c47a993361",
+      "native_chunks": 55,
+      "pages": 2,
+      "all_source_ranges_present": true,
+      "exact_table_header_repeats": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        11,
+        14,
+        15,
+        16,
+        17,
+        21,
+        28,
+        32,
+        39,
+        42,
+        45,
+        46,
+        47
+      ],
+      "non_whitespace_uncovered": 0,
+      "page_receipts": [
+        "/Users/code/zhishiku2.0/.runtime/development-choice-20261005/native-reads/1791219585499918000-b97fb764.json",
+        "/Users/code/zhishiku2.0/.runtime/development-choice-20261005/native-reads/1791219607324010000-7c9bf42d.json"
+      ],
+      "first_check_failures": [
+        "First local checker assumed next_offset on the last page; native omits it.",
+        "Next checker assumed every chunk is exactly a source slice; 18 native table chunks prepend their own original table header. Read and compared each difference; no other additions found."
+      ],
+      "repair": "Reuse the same two successful native responses; require exact original slice plus, where present, exact nearest source table header. No native request repeated or service changed.",
+      "scope": "Native read-back and source coverage; not a retrieval accuracy score or human semantic review."
+    }
+  },
+  "enterprise_trial": {
+    "input": {
+      "type": "explicitly_synthetic",
+      "private_path": ".runtime/development-choice-20261005/enterprise-task.txt",
+      "sha256": "a3b6820b5e148e82ca7735be25d30b5b9bb1468648c70eb6fd5cdef1d3d000c3",
+      "readable_copy": "验收说明.md#自然原题",
+      "prescribed_answer_format": false
+    },
+    "first_report": {
+      "private_path": ".runtime/development-choice-20261005/enterprise-run/report-v1.md",
+      "sha256": "428b8fa24f65b797c050eb4e198b90ebe908ddc3745f5ef0b8f818e87c54c951"
+    },
+    "final_report": {
+      "path": "evaluation/development-choice-20261005/企业经营研究参考.md",
+      "sha256": "c522f82c5b0f922c054a770769007570d0df018579432fe5fd9412e57c59b4e2",
+      "business_directions": 8,
+      "ai_work_types": 10
+    },
+    "method": "Fresh author context instructed to read current service Skill and native knowledge only; owner full reading and another reviewer limited to four phrases. Not physical sandbox isolation, not full independent blind review or verified different-model review.",
+    "native_access": {
+      "channel": "existing transparent stdio adapter calling native WeKnora read-only tools",
+      "helper": "/Users/code/zhishiku2.0/.runtime/development-choice-20261005/native_read.py",
+      "knowledge_base_id": "1fac771e-f5c9-4b2c-8c09-231808f7ae41",
+      "knowledge_base_name": "企业 AI 业务知识库",
+      "native_calls": 18,
+      "native_elapsed_seconds_sum": 2.286,
+      "receipt_base_directory": "/Users/code/zhishiku2.0/.runtime/development-choice-20261005/enterprise-run",
+      "local_knowledge_body_reads": false
+    },
+    "new_body_discovery": "list_documents keyword 发展; not a claim of hybrid search returning the new body",
+    "sources_read": [
+      {
+        "knowledge_id": "69bea897-e5d2-4327-b581-b88b4384401d",
+        "title": "发展选择、业务迁移与能力形成.md",
+        "updated_at": "2026-10-05T12:58:27-04:00",
+        "total_chunks": 55,
+        "read_calls": [
+          {
+            "arguments": {
+              "knowledge_id": "69bea897-e5d2-4327-b581-b88b4384401d",
+              "offset": 0,
+              "limit": 20
+            },
+            "fetched_chunks": 20,
+            "receipt": "1791219696220841000-3910fcb2.json",
+            "next_offset": 20
+          },
+          {
+            "arguments": {
+              "knowledge_id": "69bea897-e5d2-4327-b581-b88b4384401d",
+              "offset": 20,
+              "limit": 20
+            },
+            "fetched_chunks": 20,
+            "receipt": "1791219708034867000-d0580672.json",
+            "next_offset": 40
+          },
+          {
+            "arguments": {
+              "knowledge_id": "69bea897-e5d2-4327-b581-b88b4384401d",
+              "offset": 40,
+              "limit": 20
+            },
+            "fetched_chunks": 15,
+            "receipt": "1791219727319541000-f76d9af8.json",
+            "next_offset": null
+          }
+        ],
+        "unique_read_document_chunks": 55,
+        "read_scope": "full_document",
+        "chunk_range": [
+          0,
+          54
+        ]
+      },
+      {
+        "knowledge_id": "31e4f630-56b5-41de-9e41-cf115b6938e0",
+        "title": "复杂客诉、故障诊断与跨部门协同.md",
+        "updated_at": "2026-09-29T14:32:56-04:00",
+        "total_chunks": 26,
+        "read_calls": [
+          {
+            "arguments": {
+              "knowledge_id": "31e4f630-56b5-41de-9e41-cf115b6938e0",
+              "offset": 0,
+              "limit": 20
+            },
+            "fetched_chunks": 20,
+            "receipt": "1791219708030876000-30101291.json",
+            "next_offset": 20
+          },
+          {
+            "arguments": {
+              "knowledge_id": "31e4f630-56b5-41de-9e41-cf115b6938e0",
+              "offset": 20,
+              "limit": 20
+            },
+            "fetched_chunks": 6,
+            "receipt": "1791219727333026000-adceac07.json",
+            "next_offset": null
+          }
+        ],
+        "unique_read_document_chunks": 26,
+        "read_scope": "full_document",
+        "chunk_range": [
+          0,
+          25
+        ]
+      },
+      {
+        "knowledge_id": "a3118004-853d-4f65-b327-d2b8a1abd833",
+        "title": "行业、组织、产业链与课包适配.md",
+        "updated_at": "2026-09-29T23:11:08-04:00",
+        "total_chunks": 596,
+        "read_calls": [
+          {
+            "arguments": {
+              "knowledge_id": "a3118004-853d-4f65-b327-d2b8a1abd833",
+              "query": "售后保修、备件与故障知识助手"
+            },
+            "fetched_chunks": 9,
+            "receipt": "1791219727365042000-0a8de68b.json",
+            "chunk_indices": [
+              215,
+              216,
+              217,
+              234,
+              235,
+              236,
+              481,
+              482,
+              483
+            ],
+            "truncated": false
+          },
+          {
+            "arguments": {
+              "knowledge_id": "a3118004-853d-4f65-b327-d2b8a1abd833",
+              "query": "库存快照被当实时"
+            },
+            "fetched_chunks": 4,
+            "receipt": "1791219749121478000-4fde350b.json",
+            "chunk_indices": [
+              482,
+              483,
+              484,
+              485
+            ],
+            "truncated": false
+          }
+        ],
+        "unique_read_document_chunks": 11,
+        "read_scope": "query_sections_only",
+        "chunk_indices": [
+          215,
+          216,
+          217,
+          234,
+          235,
+          236,
+          481,
+          482,
+          483,
+          484,
+          485
+        ]
+      },
+      {
+        "knowledge_id": "c2ba3e0a-549a-4b40-b61a-4c3f068308c1",
+        "title": "报价、折扣与商业条款预审.md",
+        "updated_at": "2026-09-29T15:12:06-04:00",
+        "total_chunks": 18,
+        "read_calls": [
+          {
+            "arguments": {
+              "knowledge_id": "c2ba3e0a-549a-4b40-b61a-4c3f068308c1",
+              "offset": 0,
+              "limit": 20
+            },
+            "fetched_chunks": 18,
+            "receipt": "1791219749086635000-db723df7.json",
+            "next_offset": null
+          }
+        ],
+        "unique_read_document_chunks": 18,
+        "read_scope": "full_document",
+        "chunk_range": [
+          0,
+          17
+        ]
+      },
+      {
+        "knowledge_id": "d025f5e3-12f4-465d-b09b-e1f7de63160c",
+        "title": "设备维护判断、工单与备件协同.md",
+        "updated_at": "2026-09-29T13:55:13-04:00",
+        "total_chunks": 26,
+        "read_calls": [
+          {
+            "arguments": {
+              "knowledge_id": "d025f5e3-12f4-465d-b09b-e1f7de63160c",
+              "offset": 0,
+              "limit": 20
+            },
+            "fetched_chunks": 20,
+            "receipt": "1791219775008174000-3f92d3a7.json",
+            "next_offset": 20
+          },
+          {
+            "arguments": {
+              "knowledge_id": "d025f5e3-12f4-465d-b09b-e1f7de63160c",
+              "offset": 20,
+              "limit": 20
+            },
+            "fetched_chunks": 6,
+            "receipt": "1791219804041849000-2521b4c2.json",
+            "next_offset": null
+          }
+        ],
+        "unique_read_document_chunks": 26,
+        "read_scope": "full_document",
+        "chunk_range": [
+          0,
+          25
+        ]
+      },
+      {
+        "knowledge_id": "ce308019-9be8-4d2a-9285-577dd0f26d32",
+        "title": "专家隐性经验采集、工作说明与迁移确认.md",
+        "updated_at": "2026-09-29T13:29:02-04:00",
+        "total_chunks": 12,
+        "read_calls": [
+          {
+            "arguments": {
+              "knowledge_id": "ce308019-9be8-4d2a-9285-577dd0f26d32",
+              "offset": 0,
+              "limit": 20
+            },
+            "fetched_chunks": 12,
+            "receipt": "1791219775008839000-54d4df9b.json",
+            "next_offset": null
+          }
+        ],
+        "unique_read_document_chunks": 12,
+        "read_scope": "full_document",
+        "chunk_range": [
+          0,
+          11
+        ]
+      }
+    ],
+    "searches": [
+      {
+        "query": "工业设备销售与售后公司，手册和维修记录分散，复杂故障和特殊报价依赖老板。AI可以在故障处理、维修记录、报价、老客户维护、配件和经营分析中形成什么可用成果，需要哪些条件和人工责任？",
+        "requested_mode": "hybrid",
+        "actual_mode": "hybrid",
+        "mode_fallbacks": null,
+        "results_count": 10,
+        "receipt": "1791219685978168000-1c928b4f.json"
+      }
+    ],
+    "search_fragments_not_counted_as_full_reading": [
+      {
+        "knowledge_id": "a3118004-853d-4f65-b327-d2b8a1abd833",
+        "title": "行业、组织、产业链与课包适配.md",
+        "chunk_indices": [
+          12
+        ],
+        "receipt": "1791219685978168000-1c928b4f.json"
+      },
+      {
+        "knowledge_id": "a4ab064c-8231-466e-99fb-92bf6a01fc97",
+        "title": "经营问题辨认、行业差异与跨部门协作.md",
+        "chunk_indices": [
+          1590,
+          1619
+        ],
+        "receipt": "1791219685978168000-1c928b4f.json"
+      },
+      {
+        "knowledge_id": "ce786945-61eb-47c9-a25d-fd54f8967b0f",
+        "title": "AI时代的企业判断：变化传导、经营取舍与收益保留.md",
+        "chunk_indices": [
+          1,
+          14,
+          30
+        ],
+        "receipt": "1791219685978168000-1c928b4f.json"
+      },
+      {
+        "knowledge_id": "6a290d9b-2238-4c08-a371-384d073d5eb7",
+        "title": "客户问题澄清与条件化参考.md",
+        "chunk_indices": [
+          13
+        ],
+        "receipt": "1791219685978168000-1c928b4f.json"
+      }
+    ],
+    "receipt_reconciliation": {
+      "passed": true,
+      "task_sha256": "a3b6820b5e148e82ca7735be25d30b5b9bb1468648c70eb6fd5cdef1d3d000c3",
+      "first_report_sha256": "428b8fa24f65b797c050eb4e198b90ebe908ddc3745f5ef0b8f818e87c54c951",
+      "native_calls": 18,
+      "full_documents": 5,
+      "additional_query_unique_chunks": 11,
+      "elapsed_to_run_summary_seconds": 943.0,
+      "native_response_seconds_sum": 2.286,
+      "meaning": "Receipt and identity reconciliation, not independent measurement of all model behavior, factual correctness, or real-time performance."
+    },
+    "repair": {
+      "source_sha256": "428b8fa24f65b797c050eb4e198b90ebe908ddc3745f5ef0b8f818e87c54c951",
+      "final_sha256": "c522f82c5b0f922c054a770769007570d0df018579432fe5fd9412e57c59b4e2",
+      "final_path": "evaluation/development-choice-20261005/企业经营研究参考.md",
+      "changes": [
+        {
+          "before": "付费理由、范围、交付能力和经济性尚未成立",
+          "after": "付费理由、范围、交付能力和经济性仍待核实"
+        },
+        {
+          "before": "如果记录、训练和复核总负担上升，需改安排，而不是简单说员工不愿改变。",
+          "after": "如果这些投入超出约定的可承受范围、挤占必要工作，或与预期能力收益不相称，应调整安排，而不是简单说员工不愿改变。"
+        },
+        {
+          "before": "只是把查找转为更多审核，或关键判断仍超出人员能力",
+          "after": "查找转为审核后，完整负担、质量和能力收益综合仍不满足约定的继续条件；或关键判断仍超出人员能力"
+        },
+        {
+          "before": "只有演示好看，事实/版本错误，或下游工作与总负担没有改善",
+          "after": "只有演示好看，事实/版本错误，约定的质量、可靠性或效率等目标未改善，或完整负担超出可承受范围"
+        },
+        {
+          "before": "原始调用、时间、阅读范围和哈希见 [run-summary.json](/Users/code/zhishiku2.0/.runtime/development-choice-20261005/enterprise-run/run-summary.json) 及其中列出的回执。",
+          "after": "本轮原题、来源身份、首稿问题及修订范围见[验收说明](验收说明.md)和[候选清单](manifest.json)。详细调用与首稿回执保存在本机忽略目录，不随Git分发。"
+        }
+      ],
+      "unaffected_text_preserved": true,
+      "substantive_findings": [
+        {
+          "severity": "P2",
+          "location": "有限进入表：团队是否能少靠老板完成常见工作",
+          "problem": "将审核增加单独写成改变或停止信号，未比较净负担和能力/质量收益。",
+          "attribution": "产物应用层。K1有正确条件，原生55块全文读取回执已核；没有因此扩改知识或Skill的依据。"
+        }
+      ],
+      "clarifications": 3,
+      "administrative_link_change": 1,
+      "review": "Owner全文审阅；archive_candidate_review只复核4处必要上下文，区分1处P2与3处措辞澄清；不是全稿盲评。"
+    },
+    "native_failures": [],
+    "display_truncations": [
+      {
+        "scope": "initial batched local Skill/manual read output",
+        "detail": "functions output budget truncated part of the shared work-contract ending and knowledge-access display",
+        "resolution": "knowledge-access was subsequently read in full; the work-contract final section was read back separately",
+        "affects_native_knowledge_reading": false
+      }
+    ],
+    "elapsed": {
+      "first_observed_clock_utc": "2026-10-05T16:59:55Z",
+      "first_report_summary_saved_utc": "2026-10-05T17:15:38+00:00",
+      "seconds": 943.0,
+      "meaning": "Full reference preparation through initial save/summary, excluding later owner review and repair; not a live-response benchmark."
+    },
+    "limits": [
+      "All company statements are synthetic exercise input, not independently established customer facts.",
+      "No actual orders, financial records, equipment records, purchase/price evidence, partner resource commitments or team capability tests were supplied.",
+      "Five native documents were read in full; one long industry document was read only for the stated query ranges. Search fragments and title-only discoveries are not full-document reading.",
+      "No product selection, current market/product/legal verification, formal quote, external message, customer-system action or business-results validation was performed.",
+      "No analysis/evaluation/local knowledge-source body, audit, baseline, body-v1, original augmentation package, credentials or customer private records were read.",
+      "The industrial-equipment scenario overlaps with examples in the new body; this is not a held-out scenario benchmark.",
+      "One completed reference does not establish all-library accuracy, live Voice capability or WorkBuddy behavior."
+    ]
+  },
+  "private_evidence_sha256": {
+    ".runtime/development-choice-20261005/protection-check.json": "d921692570b0b1e6db4d91fbfc357ec693f6961ec239ca2ec3dab2ac827992d5",
+    ".runtime/development-choice-20261005/integrity.json": "590bf673b10d5749ca21b9a9a08c183ef5d55677fde38cf59b5a08a391617039",
+    ".runtime/development-choice-20261005/native-reconciliation.json": "331119af0330f5d225cbcb2d038ac3fabd50c025b235adf885ad7eb73228bdf0",
+    ".runtime/development-choice-20261005/native-chunk-check.json": "3bfafaf6f1b04525243c09cb464935e0cca3cea2c4c7659953012db267505b9f",
+    ".runtime/development-choice-20261005/arithmetic.json": "828275481263fcce30616692984ba6a33e9097dd7ac5bdc5d82b0fc329fabbc1",
+    ".runtime/development-choice-20261005/enterprise-receipt-check.json": "70f465a389cddcab69690536eb8e2646b969d4e9a3810fb0dd26f3f16545e729",
+    ".runtime/development-choice-20261005/report-revision.json": "895e2a67f84f6cbbeaf051d70705b14cf3635d99dafb511fe7dd5b574ffa7fc6",
+    ".runtime/development-choice-20261005/enterprise-run/run-summary.json": "2368711e3ba021474b394976005d7ce6bc4d060d4543d31a3154e5327bd2864f"
+  },
+  "evidence_distribution": "Raw native receipts, backup, local scripts and first draft remain in ignored local storage. This manifest provides identities and scope, not all original execution logs.",
+  "next_action": "User reads the reference before expanding knowledge directions; Voice simulation begins only after the user identifies/authorizes this new simulation."
+}

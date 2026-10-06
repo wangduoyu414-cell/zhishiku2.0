@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "scope_documents": 250,
-  "note": "原246篇迁移身份保持；新增4篇研究补充由input-manifest中的同一原件声明派生路径。来源引用、当前内容与审校记录共同校验；不以文件完整性证明客户效果。",
+  "scope_documents": 251,
+  "note": "原246篇迁移身份保持；5篇研究补充由input-manifest中的相应原件明确声明派生路径。来源引用、当前内容与审校记录共同校验；不以文件完整性证明客户效果。",
   "documents": [
     {
       "path": "knowledge-source/current/场景正文/AI辅助环节接入原业务与上线交接.md",
@@ -2990,6 +2990,32 @@
       "reviewed_sha256": "4b8e66b705adce2c59df987668c026a168902b45701569a046944f80116a10e1",
       "use_status": "reviewed_for_current_reference",
       "review_evidence": "analysis/经营判断补强审校_20261005.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/发展选择、业务迁移与能力形成.md",
+      "origin_kind": "research_supplement",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营研究增补_20261005/框架正文/存量经营优化、增长机会与转型取舍.md",
+          "sha256": "9f6e58091f26a0bfe3f5cda4256ac2bfa666748b0394260941a90a594c0bcc7d",
+          "start_line": 1,
+          "end_line": 225,
+          "section": "存量经营优化、增长机会与转型取舍",
+          "purpose": "本篇主来源：比较基准、存量改进、机会、迁移、摩擦、经济容量现金、合成算例与进入路径；按审校记录纠正原包限制，并补能力形成和条件分支。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营研究增补_20261005/研究依据与案例.md",
+          "sha256": "154cc95b8fe51b8261efe1147766b3e12d0d17e8702c32451c3a4a35fa1a7d64",
+          "start_line": 1,
+          "end_line": 237,
+          "section": "研究依据与案例",
+          "purpose": "研究线索与证据性质；正文实际采用的三项外部研究另核原始来源和适用边界，不宣称本轮重读全包所有论文。"
+        }
+      ],
+      "review_status": "full_text_reviewed_with_changes",
+      "reviewed_sha256": "71709053709334e9dc6844003f01ab38aef9fbc404481d2622ac74c47a993361",
+      "use_status": "reviewed_for_current_reference",
+      "review_evidence": "analysis/发展选择主文审校_20261005.json"
     }
   ]
 }
