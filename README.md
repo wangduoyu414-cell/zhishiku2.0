@@ -6,6 +6,7 @@
 
 - [项目工作约定](AGENTS.md)：稳定的用户要求、业务范围与完成标准；当前状态另看执行进度。
 - [日常使用说明](analysis/WeKnora日常使用说明.md)：怎样把当前工作交给 Agent，怎样查阅和使用知识。
+- [现场速查](knowledge-source/guides/现场速查.md)：财务、行政及其他常见工作的35个本地入口；每行写成果、先谈条件、问法与正文，不计入251篇正文。
 - [当前正文](knowledge-source/current)：186 篇场景、49 篇框架、16 卷培训与专业详解。
 - [原始材料](knowledge-source/original)：286个必需资料文件及原图，含经营判断手册、逐篇审计报告与经营研究增补包的9个原始文件；输入清单另记录1个仅留本机的 macOS `.DS_Store`，共287项。重建不覆盖资料原件。
 - [服务 Skill](.agents/skills/enterprise-ai-service-advisor/SKILL.md)与[内容 Skill](.agents/skills/enterprise-ai-content-dialogue/SKILL.md)：两条业务工作入口。
@@ -22,6 +23,7 @@
 | `knowledge-source/original` | 不覆盖的原始输入 |
 | `knowledge-source/input-manifest.json` | 原件身份、旧正文映射及新正文的明确派生路径 |
 | `knowledge-source/current` | 当前完整正文，内容修订入口 |
+| `knowledge-source/guides` | 从当前正文整理的本地速查导读，指回完整依据；与原生入库正文分别计数 |
 | `knowledge-source/review-register.json` | 逐篇状态、内容哈希和审校依据 |
 | `.agents/skills`、`skill-source/shared` | Skill 与共享方法维护源 |
 | `analysis`、`evaluation` | 计划、核对、版本与测试证据；旧结果只证明各自候选 |
