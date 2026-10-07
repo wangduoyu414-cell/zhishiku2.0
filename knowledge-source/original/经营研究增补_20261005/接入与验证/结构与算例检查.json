@@ -1,0 +1,145 @@
+{
+  "date": "2026-10-05",
+  "nature": "author structural checks and arithmetic verification, not business validation",
+  "utf8_files": 8,
+  "local_links": "PASS",
+  "source_ids": "PASS",
+  "defined_source_groups": 15,
+  "arithmetic": "PASS",
+  "first_year_unit_contribution": 30000,
+  "break_even_clients": 10,
+  "available_capacity": 8,
+  "result_at_capacity": -60000,
+  "price_threshold_at_capacity": 67500,
+  "maximum_prefinancing_cash_deficit": 261000,
+  "end_year_prefinancing_cash_deficit": 180000,
+  "monthly_simulation": [
+    {
+      "month": 0,
+      "receipts": 0,
+      "payments": 168000,
+      "cumulative_cash": -168000
+    },
+    {
+      "month": 1,
+      "receipts": 0,
+      "payments": 31000.0,
+      "cumulative_cash": -199000.0
+    },
+    {
+      "month": 2,
+      "receipts": 0,
+      "payments": 31000.0,
+      "cumulative_cash": -230000.0
+    },
+    {
+      "month": 3,
+      "receipts": 0,
+      "payments": 31000.0,
+      "cumulative_cash": -261000.0
+    },
+    {
+      "month": 4,
+      "receipts": 120000.0,
+      "payments": 31000.0,
+      "cumulative_cash": -172000.0
+    },
+    {
+      "month": 5,
+      "receipts": 0,
+      "payments": 31000.0,
+      "cumulative_cash": -203000.0
+    },
+    {
+      "month": 6,
+      "receipts": 0,
+      "payments": 31000.0,
+      "cumulative_cash": -234000.0
+    },
+    {
+      "month": 7,
+      "receipts": 120000.0,
+      "payments": 31000.0,
+      "cumulative_cash": -145000.0
+    },
+    {
+      "month": 8,
+      "receipts": 0,
+      "payments": 31000.0,
+      "cumulative_cash": -176000.0
+    },
+    {
+      "month": 9,
+      "receipts": 0,
+      "payments": 31000.0,
+      "cumulative_cash": -207000.0
+    },
+    {
+      "month": 10,
+      "receipts": 120000.0,
+      "payments": 31000.0,
+      "cumulative_cash": -118000.0
+    },
+    {
+      "month": 11,
+      "receipts": 0,
+      "payments": 31000.0,
+      "cumulative_cash": -149000.0
+    },
+    {
+      "month": 12,
+      "receipts": 0,
+      "payments": 31000.0,
+      "cumulative_cash": -180000.0
+    }
+  ],
+  "not_executed": [
+    "repository change",
+    "WeKnora import/retrieval tests",
+    "old-new model comparison",
+    "independent business review",
+    "actual client experiment"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "characters": 1071,
+      "sha256": "652ce29d509c947f3b394b60b2bb24bba7d867cb96d85c75471d86b8c110ad96"
+    },
+    {
+      "path": "接入与验证/business-research.md",
+      "characters": 1149,
+      "sha256": "5e93d821b6bc411fa5f835137398fbcf6ae4180a08210b590be89d34cc7bee0b"
+    },
+    {
+      "path": "接入与验证/接入方案与验收用例.md",
+      "characters": 3458,
+      "sha256": "413c2c0aed30e3eb26e30a90938a46bd913b51b354ff14c6093222143364fba8"
+    },
+    {
+      "path": "接入与验证/检查记录.md",
+      "characters": 1067,
+      "sha256": "53fe79686ebc7b0c47abb2e5b7874e63e880669fa0b5cc8ac844c09260e0c83b"
+    },
+    {
+      "path": "框架正文/企业行业研究与生态位判断.md",
+      "characters": 5843,
+      "sha256": "8cc32731c70c11fed6a728a5d892cb71c2bde362b8c601254b6840b2d1b432ee"
+    },
+    {
+      "path": "框架正文/存量经营优化、增长机会与转型取舍.md",
+      "characters": 7120,
+      "sha256": "9f6e58091f26a0bfe3f5cda4256ac2bfa666748b0394260941a90a594c0bcc7d"
+    },
+    {
+      "path": "框架正文/经营深度调研的证据组织、报告与持续更新.md",
+      "characters": 5902,
+      "sha256": "2d44c40974f8addb6e1ecde1052a726ac41fbcc55d2ce26b754b79a712c78867"
+    },
+    {
+      "path": "研究依据与案例.md",
+      "characters": 6906,
+      "sha256": "154cc95b8fe51b8261efe1147766b3e12d0d17e8702c32451c3a4a35fa1a7d64"
+    }
+  ]
+}

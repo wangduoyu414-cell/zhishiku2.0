@@ -1,0 +1,150 @@
+{
+  "task": "稳定企业连续业务模拟",
+  "date": "2026-10-06",
+  "head": "1910edffc7b6bd7e6b2e436addba8dce9654e413",
+  "synthetic": true,
+  "scope": "同一合成企业五轮文字任务和一次学员题面试做；不证明真实业务/课堂/语音/WorkBuddy效果",
+  "review_identity": "场景作者审阅不同执行者的产物；非完全盲评或跨模型比较；基础练习先作答后开放讲师答案",
+  "model_and_os_isolation_verified": false,
+  "operational_intervention": "第4轮Owner提醒先交已形成问题后保存，性能不是无人干预基线",
+  "private_evidence_root": ".runtime/stable-enterprise-trial-20261006",
+  "documents": {
+    "01_初次经营参考.md": "9d986fad3f276e37880b33f6b071c655ce96f2cd6715d730964f9ee2a552475d",
+    "02_经营目标变化.md": "1367f65deccf80bbe08cb37719722af2ec2107a5b18815048ca8707a7b58fb52",
+    "03_统计口径纠正.md": "1ab660e81567dea7d32cc17c6ccf948c94489b51d5e1055f6e195e05e513842d",
+    "04_下次交流问题.md": "0756479afb94b8a351c73265b1e583d9ce90e9e3407f9b9f97c467c1f2e778e7",
+    "05_培训学员包.md": "3c85642ff2d69059f6c55845e5abe3dd76ed4bc13112d717aa2120b53fb9c4d7",
+    "05_培训讲师包.md": "ae3c6694d20be0beecac70ed3a45be0055755914e468a34518f06559c110b1db",
+    "产物审阅记录.md": "dd47d2b521e3cd18f98ae9ad9f13ccde58f58356593eeffccbeec2ee555d5fb2",
+    "当前完整经营参考.md": "485d72e8c6b32ced10d8ab632bb52fc535e7045758c64f266912a6a6029e256c",
+    "模拟学员作答.md": "770cbb9be6e8ea8632c2d8ba162394c3028858412ef938bd114bd03c3e72622e",
+    "演练结果与验收.md": "ce273cfbafa5cbb508219541e1d5a2008202ce596a2ca05aedc2d443a9ba790a",
+    "演练输入.md": "e66b6a53ae9ff4327ab3487022738d93189df4f2c99def01665f1ec3d2a4bc89"
+  },
+  "export_provenance": [
+    {
+      "source": ".runtime/stable-enterprise-trial-20261006/actor/stage-01.md",
+      "source_sha256": "e90a365f3363619c068e79eda1821d7b8befff6630ab6af0fd0e46a1818bf5ea",
+      "export": "evaluation/stable-enterprise-20261006/01_初次经营参考.md",
+      "export_sha256": "9d986fad3f276e37880b33f6b071c655ce96f2cd6715d730964f9ee2a552475d",
+      "extract_after_first_separator": false,
+      "evidence_path_sentence_replacements": 1,
+      "business_rewrites": false
+    },
+    {
+      "source": ".runtime/stable-enterprise-trial-20261006/actor/stage-02.md",
+      "source_sha256": "1367f65deccf80bbe08cb37719722af2ec2107a5b18815048ca8707a7b58fb52",
+      "export": "evaluation/stable-enterprise-20261006/02_经营目标变化.md",
+      "export_sha256": "1367f65deccf80bbe08cb37719722af2ec2107a5b18815048ca8707a7b58fb52",
+      "extract_after_first_separator": false,
+      "evidence_path_sentence_replacements": 0,
+      "business_rewrites": false
+    },
+    {
+      "source": ".runtime/stable-enterprise-trial-20261006/actor/stage-03.md",
+      "source_sha256": "1ab660e81567dea7d32cc17c6ccf948c94489b51d5e1055f6e195e05e513842d",
+      "export": "evaluation/stable-enterprise-20261006/03_统计口径纠正.md",
+      "export_sha256": "1ab660e81567dea7d32cc17c6ccf948c94489b51d5e1055f6e195e05e513842d",
+      "extract_after_first_separator": false,
+      "evidence_path_sentence_replacements": 0,
+      "business_rewrites": false
+    },
+    {
+      "source": ".runtime/stable-enterprise-trial-20261006/actor/stage-04.md",
+      "source_sha256": "0756479afb94b8a351c73265b1e583d9ce90e9e3407f9b9f97c467c1f2e778e7",
+      "export": "evaluation/stable-enterprise-20261006/04_下次交流问题.md",
+      "export_sha256": "0756479afb94b8a351c73265b1e583d9ce90e9e3407f9b9f97c467c1f2e778e7",
+      "extract_after_first_separator": false,
+      "evidence_path_sentence_replacements": 0,
+      "business_rewrites": false
+    },
+    {
+      "source": ".runtime/stable-enterprise-trial-20261006/control/current-after-04.md",
+      "source_sha256": "477ae4de5600fc1460e48b3553e44872c31c8d07556e72863bf947f6635c66cb",
+      "export": "evaluation/stable-enterprise-20261006/当前完整经营参考.md",
+      "export_sha256": "485d72e8c6b32ced10d8ab632bb52fc535e7045758c64f266912a6a6029e256c",
+      "extract_after_first_separator": true,
+      "evidence_path_sentence_replacements": 1,
+      "business_rewrites": false
+    },
+    {
+      "source": ".runtime/stable-enterprise-trial-20261006/actor/stage-05.md",
+      "source_sha256": "5d82e7c1f29f1b15a0cfe0325f03d3e9b98ac0a5af0db6e76ce6971cb72b5071",
+      "export": "evaluation/stable-enterprise-20261006/05_培训讲师包.md",
+      "export_sha256": "ae3c6694d20be0beecac70ed3a45be0055755914e468a34518f06559c110b1db",
+      "learner_link_replacements": 1,
+      "business_rewrites": false
+    },
+    {
+      "source": ".runtime/stable-enterprise-trial-20261006/actor/stage-05-learner.md",
+      "source_sha256": "3c85642ff2d69059f6c55845e5abe3dd76ed4bc13112d717aa2120b53fb9c4d7",
+      "export": "evaluation/stable-enterprise-20261006/05_培训学员包.md",
+      "export_sha256": "3c85642ff2d69059f6c55845e5abe3dd76ed4bc13112d717aa2120b53fb9c4d7",
+      "learner_link_replacements": 0,
+      "business_rewrites": false
+    },
+    {
+      "source": ".runtime/stable-enterprise-trial-20261006/scenario/learner-attempt.md",
+      "source_sha256": "770cbb9be6e8ea8632c2d8ba162394c3028858412ef938bd114bd03c3e72622e",
+      "export": "evaluation/stable-enterprise-20261006/模拟学员作答.md",
+      "export_sha256": "770cbb9be6e8ea8632c2d8ba162394c3028858412ef938bd114bd03c3e72622e",
+      "learner_link_replacements": 0,
+      "business_rewrites": false
+    },
+    {
+      "source": ".runtime/stable-enterprise-trial-20261006/scenario/stage-inputs.md",
+      "source_sha256": "e66b6a53ae9ff4327ab3487022738d93189df4f2c99def01665f1ec3d2a4bc89",
+      "export": "evaluation/stable-enterprise-20261006/演练输入.md",
+      "export_sha256": "e66b6a53ae9ff4327ab3487022738d93189df4f2c99def01665f1ec3d2a4bc89",
+      "learner_link_replacements": 0,
+      "business_rewrites": false
+    },
+    {
+      "source": ".runtime/stable-enterprise-trial-20261006/scenario/actual-output-review.md",
+      "source_sha256": "dd47d2b521e3cd18f98ae9ad9f13ccde58f58356593eeffccbeec2ee555d5fb2",
+      "export": "evaluation/stable-enterprise-20261006/产物审阅记录.md",
+      "export_sha256": "dd47d2b521e3cd18f98ae9ad9f13ccde58f58356593eeffccbeec2ee555d5fb2",
+      "business_rewrites": false
+    }
+  ],
+  "evidence_sha256": {
+    "actor/native-evidence.json": "1fb789e460f98d3c8720ed779f36af2c4b1c58a9e03e16f4603de508dc674adb",
+    "control/execution.json": "01a15e37ec1b5aa7133cc722b6d40a4826cc04735afaef753230dc76102bef37",
+    "control/final-content-checks.json": "721b79b062de21cc444ff0ed7dad7f0a2b6e1d6a21380fad45518670f5b44589",
+    "scenario/scenario-state.json": "6e4f7216cc362322ce4030a494608310097755afbd7e8f42a7170b3b48b15f94",
+    "scenario/actual-output-review.md": "dd47d2b521e3cd18f98ae9ad9f13ccde58f58356593eeffccbeec2ee555d5fb2",
+    "scenario/learner-attempt.md": "770cbb9be6e8ea8632c2d8ba162394c3028858412ef938bd114bd03c3e72622e"
+  },
+  "content_check": {
+    "passed": true,
+    "failures": [],
+    "head": "1910edffc7b6bd7e6b2e436addba8dce9654e413",
+    "protected_files_unchanged": 582,
+    "private_files_unchanged": 15,
+    "stage_products_unchanged": 5,
+    "exports_verified": 9,
+    "business_body_preserved_stages": [
+      "03",
+      "04",
+      "05"
+    ],
+    "native_calls": 15,
+    "documents_complete": 5,
+    "chunks_complete": 130,
+    "training_duration_minutes": 20,
+    "training_order_contributions": [
+      18400,
+      18000,
+      15400
+    ],
+    "new_or_modified_knowledge_count": 0,
+    "semantic_review": "另见实际产物审阅，不由本结构检查替代"
+  },
+  "limitations": [
+    "无真实客户原始订单或财务表",
+    "无真实课堂授课与现场工具试跑",
+    "无真实语音增量与停止链路",
+    "未重新全库对账或计算RAG总体准确率",
+    "本轮无提交推送合并"
+  ]
+}

@@ -2237,6 +2237,81 @@
       "bytes": 53753,
       "archive_path": "knowledge-source/original/经营判断补充_20261005/框架评估与逐篇审计_完整版.md",
       "current_path": null
+    },
+    {
+      "source_pack": "经营研究增补_20261005",
+      "source_relative_path": "README.md",
+      "sha256": "652ce29d509c947f3b394b60b2bb24bba7d867cb96d85c75471d86b8c110ad96",
+      "bytes": 2797,
+      "archive_path": "knowledge-source/original/经营研究增补_20261005/README.md",
+      "current_path": null
+    },
+    {
+      "source_pack": "经营研究增补_20261005",
+      "source_relative_path": "接入与验证/business-research.md",
+      "sha256": "5e93d821b6bc411fa5f835137398fbcf6ae4180a08210b590be89d34cc7bee0b",
+      "bytes": 3175,
+      "archive_path": "knowledge-source/original/经营研究增补_20261005/接入与验证/business-research.md",
+      "current_path": null
+    },
+    {
+      "source_pack": "经营研究增补_20261005",
+      "source_relative_path": "接入与验证/接入方案与验收用例.md",
+      "sha256": "413c2c0aed30e3eb26e30a90938a46bd913b51b354ff14c6093222143364fba8",
+      "bytes": 8682,
+      "archive_path": "knowledge-source/original/经营研究增补_20261005/接入与验证/接入方案与验收用例.md",
+      "current_path": null
+    },
+    {
+      "source_pack": "经营研究增补_20261005",
+      "source_relative_path": "接入与验证/检查记录.md",
+      "sha256": "53fe79686ebc7b0c47abb2e5b7874e63e880669fa0b5cc8ac844c09260e0c83b",
+      "bytes": 2851,
+      "archive_path": "knowledge-source/original/经营研究增补_20261005/接入与验证/检查记录.md",
+      "current_path": null
+    },
+    {
+      "source_pack": "经营研究增补_20261005",
+      "source_relative_path": "接入与验证/结构与算例检查.json",
+      "sha256": "3c83756079a433e3a4176600cde48bf396f7f8db15487e669bb44c4035a00822",
+      "bytes": 3696,
+      "archive_path": "knowledge-source/original/经营研究增补_20261005/接入与验证/结构与算例检查.json",
+      "current_path": null
+    },
+    {
+      "source_pack": "经营研究增补_20261005",
+      "source_relative_path": "框架正文/企业行业研究与生态位判断.md",
+      "sha256": "8cc32731c70c11fed6a728a5d892cb71c2bde362b8c601254b6840b2d1b432ee",
+      "bytes": 16085,
+      "archive_path": "knowledge-source/original/经营研究增补_20261005/框架正文/企业行业研究与生态位判断.md",
+      "current_path": null
+    },
+    {
+      "source_pack": "经营研究增补_20261005",
+      "source_relative_path": "框架正文/存量经营优化、增长机会与转型取舍.md",
+      "sha256": "9f6e58091f26a0bfe3f5cda4256ac2bfa666748b0394260941a90a594c0bcc7d",
+      "bytes": 18889,
+      "archive_path": "knowledge-source/original/经营研究增补_20261005/框架正文/存量经营优化、增长机会与转型取舍.md",
+      "current_path": null,
+      "derived_current_paths": [
+        "knowledge-source/current/框架正文/发展选择、业务迁移与能力形成.md"
+      ]
+    },
+    {
+      "source_pack": "经营研究增补_20261005",
+      "source_relative_path": "框架正文/经营深度调研的证据组织、报告与持续更新.md",
+      "sha256": "2d44c40974f8addb6e1ecde1052a726ac41fbcc55d2ce26b754b79a712c78867",
+      "bytes": 16082,
+      "archive_path": "knowledge-source/original/经营研究增补_20261005/框架正文/经营深度调研的证据组织、报告与持续更新.md",
+      "current_path": null
+    },
+    {
+      "source_pack": "经营研究增补_20261005",
+      "source_relative_path": "研究依据与案例.md",
+      "sha256": "154cc95b8fe51b8261efe1147766b3e12d0d17e8702c32451c3a4a35fa1a7d64",
+      "bytes": 13172,
+      "archive_path": "knowledge-source/original/经营研究增补_20261005/研究依据与案例.md",
+      "current_path": null
     }
   ]
 }

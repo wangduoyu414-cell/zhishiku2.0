@@ -1,0 +1,302 @@
+{
+  "date": "2026-10-05",
+  "base_commit": "6ae92e131f59be598946ff1e29d9f3da50fb7e0a",
+  "scope": {
+    "new_documents": 1,
+    "revised_existing_documents": 0,
+    "unchanged_existing_documents": 250,
+    "skills_changed": false
+  },
+  "status": "reviewed",
+  "files": [
+    {
+      "path": "knowledge-source/current/框架正文/发展选择、业务迁移与能力形成.md",
+      "before_sha256": null,
+      "after_sha256": "71709053709334e9dc6844003f01ab38aef9fbc404481d2622ac74c47a993361",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/经营研究增补_20261005/框架正文/存量经营优化、增长机会与转型取舍.md",
+          "sha256": "9f6e58091f26a0bfe3f5cda4256ac2bfa666748b0394260941a90a594c0bcc7d",
+          "start_line": 1,
+          "end_line": 225,
+          "section": "存量经营优化、增长机会与转型取舍",
+          "purpose": "本篇主来源：比较基准、存量改进、机会、迁移、摩擦、经济容量现金、合成算例与进入路径；按审校记录纠正原包限制，并补能力形成和条件分支。"
+        },
+        {
+          "archive_path": "knowledge-source/original/经营研究增补_20261005/研究依据与案例.md",
+          "sha256": "154cc95b8fe51b8261efe1147766b3e12d0d17e8702c32451c3a4a35fa1a7d64",
+          "start_line": 1,
+          "end_line": 237,
+          "section": "研究依据与案例",
+          "purpose": "研究线索与证据性质；正文实际采用的三项外部研究另核原始来源和适用边界，不宣称本轮重读全包所有论文。"
+        }
+      ]
+    }
+  ],
+  "source_pack_sha256": "05cac1329d94cbb4f95a4c18eaab86af871d10db3325eca49a346174540ae03d",
+  "source_mapping": [
+    {
+      "source_sections": "一、二",
+      "target_sections": "一、二",
+      "preserved": "基准、目标、六类存量改进、竞争解释；补正向优势与普通/失败样本比较。 原六类动作/反例、五类表象/证据分支及已计划改善基准均补回。"
+    },
+    {
+      "source_sections": "三",
+      "target_sections": "三、五、六、七",
+      "preserved": "八类机会、九项迁移与各方经济性；补非客户、资源、变化、缩小退出、学习路径与合作动机。"
+    },
+    {
+      "source_sections": "四",
+      "target_sections": "四、十一、十四",
+      "preserved": "完整机会论证项进入一行入口与具体展开、问题材料和答案分支；不只有清单标题。"
+    },
+    {
+      "source_sections": "五",
+      "target_sections": "七、八、九",
+      "preserved": "全程、全主体、互补投入及各类摩擦；不用技术报价代替全部成本。 八类完整负担表及员工知识贡献的时间/责任/回报明确保留。"
+    },
+    {
+      "source_sections": "六、七",
+      "target_sections": "九、十",
+      "preserved": "价值/贡献/现金、会计口径、容量、6万价格等参数、首年平衡10家/容量8家/6万缺口及完整季度现金；正式12家结果仍标容量无效。 两种现金算法、融资与经营收益、专业处理、营运资本边界及67500元现金对照补回。"
+    },
+    {
+      "source_sections": "八、九、十",
+      "target_sections": "十二、十三",
+      "preserved": "条件排序、不同价值、敏感性、试验与规模化；门槛作用于动作，资料未知不阻断研究。 被占优方案、条件加权、组合瓶颈、不同价值、人工/试单及事前标准/失败保留补回。"
+    }
+  ],
+  "intentional_corrections": [
+    "价格调整不强制以改变交付为前提；是否成交另核。",
+    "新增费用根据既有承诺、范围、新工作和双方约定，不以问题归因单独定胜负。",
+    "复核增加与净收益分开，质量和可达性价值不强迫转成节时。",
+    "不要求固定数量的解释、候选、样本或统一期限；本篇不改旧文既有期限建议。",
+    "首年收支平衡只在相应目标下成立，允许有证据且可承担的学习投资。",
+    "研究可改建议和记录，不自动更新正式承诺。"
+  ],
+  "external_sources": [
+    {
+      "title": "Exporting and Firm Performance: Evidence from a Randomized Experiment",
+      "year": 2017,
+      "url": "https://www.adam-osman.com/wp-content/uploads/2020/01/1-QJE-Exporting-and-Firm-Performance.pdf",
+      "read_scope": "论文前部研究设计、结果、共同产品试验、知识流与外推限制；未称完整复核全部附表",
+      "use": "具体反馈与组织吸收可形成能力；区分原始产量和相同质量规格，不能由此承诺获客全成本收益。"
+    },
+    {
+      "title": "Organizational Barriers to Technology Adoption: Evidence from Soccer-Ball Producers in Pakistan",
+      "year": 2017,
+      "url": "https://dspace.mit.edu/entities/publication/18e590b5-9e7d-46ec-89dd-bb44d76960b8",
+      "read_scope": "原作者机构存档的完整摘要、发表信息",
+      "use": "计件工资、学习初期负担和公司收益错位的具体情境；不外推员工普遍抵制。"
+    },
+    {
+      "title": "A scientific approach to entrepreneurial decision-making: Large-scale replication and extension",
+      "year": 2024,
+      "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.3580",
+      "read_scope": "原文摘要、研究设计与终止/转向结果片段",
+      "use": "759家四项随机试验，方法改变选择，不能承诺收益。"
+    },
+    {
+      "title": "The Green Book 2026",
+      "url": "https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government/the-green-book-2026",
+      "read_scope": "官方页面搜索返回的导言、目标、选项、比较与不确定性段落；首次直开超时，后续检索返回正文",
+      "use": "公共方法作线索，公共收益口径和折现率不套企业。"
+    },
+    {
+      "title": "Working capital in valuation",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/noncashwc.htm",
+      "read_scope": "原作者教学页全文；不采用其中历史公司数值",
+      "use": "营运资本预测需适配业务，异常年份与一次释放现金不机械外推。"
+    },
+    {
+      "title": "Does Management Matter? Evidence from India",
+      "url": "https://www.nber.org/papers/w16658",
+      "read_scope": "NBER作者摘要的搜索返回；直接打开403，期刊打开未取得正文。不是论文全文审阅。",
+      "use": "印度大型纺织企业的管理干预作为基础管理路径线索，不用效果比例承诺。"
+    },
+    {
+      "title": "The Productivity J-Curve: How Intangibles Complement General Purpose Technologies",
+      "year": 2021,
+      "url": "https://www.aeaweb.org/articles?id=10.1257/mac.20180386",
+      "read_scope": "正式期刊摘要和元数据",
+      "use": "无形互补投入与生产率测量，不推为企业利润轨迹。"
+    },
+    {
+      "title": "中小企业数字化转型指南",
+      "year": 2022,
+      "url": "https://www.digitalchina.gov.cn/2022/szzg/zcfb/202211/t20221109_4573078.htm",
+      "read_scope": "官方转载通知、原则及评估内容",
+      "use": "借鉴适配和资源评估，不宣称当前补贴或所有经营研究必须采购。"
+    }
+  ],
+  "limitations": [
+    "语义复核与结构检查不同；实际客户效果、Voice现场与WorkBuddy仍未验证。",
+    "一份合成企业参考的生成与审阅另见执行进度和对应验收；不重复全库审校。",
+    "不是异模型盲评或对全库准确率的估计。"
+  ],
+  "first_review": {
+    "candidate_sha256": "5b3163751ba6c558e98473d9efaf50f587c27b512e1080c937b927ac3941db80",
+    "reviewer": "archive_candidate_review",
+    "scope": "新文194行、主源225行全文，相关旧文和论文必要段落；另行Decimal复算",
+    "p1": 0,
+    "p2": [
+      "若干主源操作条件被压缩丢失。",
+      "67500元的收入成本平衡被措辞为收支覆盖，易混淆当年现金。"
+    ],
+    "disposition": "首稿保留于本机；补六类动作/五分支、比较基准、八类成本、现金两算法、组织投入、排序与试验条件，并明确67500下仍有135000元年末现金净流出。"
+  },
+  "arithmetic": {
+    "passed": true,
+    "unit_contribution": 30000,
+    "break_even_customers": 10,
+    "capacity": 8,
+    "first_year_result": -60000,
+    "required_price_at_8_if_first_year_balance_target": 67500,
+    "cash_at_67500_price": -135000,
+    "receivable_at_67500_price": 135000,
+    "peak_deficit": 261000,
+    "year_end_cash": -180000.0,
+    "receivable_at_year_end": 120000,
+    "month13_after_final_receipt": -60000.0,
+    "events": [
+      [
+        1,
+        "payment",
+        -199000.0
+      ],
+      [
+        2,
+        "payment",
+        -230000.0
+      ],
+      [
+        3,
+        "payment",
+        -261000.0
+      ],
+      [
+        4,
+        "receipt",
+        -141000.0
+      ],
+      [
+        4,
+        "payment",
+        -172000.0
+      ],
+      [
+        5,
+        "payment",
+        -203000.0
+      ],
+      [
+        6,
+        "payment",
+        -234000.0
+      ],
+      [
+        7,
+        "receipt",
+        -114000.0
+      ],
+      [
+        7,
+        "payment",
+        -145000.0
+      ],
+      [
+        8,
+        "payment",
+        -176000.0
+      ],
+      [
+        9,
+        "payment",
+        -207000.0
+      ],
+      [
+        10,
+        "receipt",
+        -87000.0
+      ],
+      [
+        10,
+        "payment",
+        -118000.0
+      ],
+      [
+        11,
+        "payment",
+        -149000.0
+      ],
+      [
+        12,
+        "payment",
+        -180000.0
+      ],
+      [
+        13,
+        "receipt",
+        -60000.0
+      ]
+    ],
+    "scope": "Article synthetic model only, not actual prices, finance advice or business outcomes."
+  },
+  "limited_review": {
+    "candidate_sha256": "71709053709334e9dc6844003f01ab38aef9fbc404481d2622ac74c47a993361",
+    "reviewer": "archive_candidate_review",
+    "passed": true,
+    "unresolved_p1_p2": 0,
+    "scope": "版本差异与相邻上下文；复用首轮全文、三项研究和算术证据，新增五条来源由Owner核。",
+    "old_documents_need_revision": false
+  },
+  "native_ingestion": {
+    "passed": true,
+    "current_count": 251,
+    "history_count": 148,
+    "unchanged_document_ids": 250,
+    "metadata_and_file_hash_match": 251,
+    "new_download_bytes_equal": true,
+    "new_id": "69bea897-e5d2-4327-b581-b88b4384401d",
+    "endpoint_scope_unchanged": true,
+    "all_ready": true
+  },
+  "native_readback": {
+    "passed": true,
+    "source_sha256": "71709053709334e9dc6844003f01ab38aef9fbc404481d2622ac74c47a993361",
+    "native_chunks": 55,
+    "pages": 2,
+    "all_source_ranges_present": true,
+    "exact_table_header_repeats": [
+      3,
+      4,
+      5,
+      8,
+      9,
+      11,
+      14,
+      15,
+      16,
+      17,
+      21,
+      28,
+      32,
+      39,
+      42,
+      45,
+      46,
+      47
+    ],
+    "non_whitespace_uncovered": 0,
+    "page_receipts": [
+      "/Users/code/zhishiku2.0/.runtime/development-choice-20261005/native-reads/1791219585499918000-b97fb764.json",
+      "/Users/code/zhishiku2.0/.runtime/development-choice-20261005/native-reads/1791219607324010000-7c9bf42d.json"
+    ],
+    "first_check_failures": [
+      "First local checker assumed next_offset on the last page; native omits it.",
+      "Next checker assumed every chunk is exactly a source slice; 18 native table chunks prepend their own original table header. Read and compared each difference; no other additions found."
+    ],
+    "repair": "Reuse the same two successful native responses; require exact original slice plus, where present, exact nearest source table header. No native request repeated or service changed.",
+    "scope": "Native read-back and source coverage; not a retrieval accuracy score or human semantic review."
+  }
+}
