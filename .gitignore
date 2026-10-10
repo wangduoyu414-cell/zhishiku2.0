@@ -5,3 +5,5 @@ upstream/
 /WeKnora/
 __pycache__/
 *.py[cod]
+# Contains verbatim 9/7 client transcript; client originals stay local.
+/evaluation/field-tests-20261007/queries.json
