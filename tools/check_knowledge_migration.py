@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Check preserved inputs, current assets and review evidence; no semantic claims."""
+"""Check sources, review evidence and derived navigation; no semantic claims."""
 import hashlib
 import json
 import re
 import sys
 from collections import Counter
 from pathlib import Path, PurePosixPath
+
+from build_knowledge_catalog import collect, render
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -232,10 +234,39 @@ def check_migration(root=ROOT):
     return report()
 
 
+def check_maintenance(root=ROOT):
+    """Check source integrity and the derived catalog without writing either."""
+    root = Path(root).resolve()
+    result = check_migration(root)
+    catalog_errors = []
+    catalog_entries = None
+    target = checked_path(root, 'knowledge-source/guides/全库目录.md',
+                          'knowledge-source/guides', 'catalog path', catalog_errors)
+    try:
+        entries = collect(root)
+        catalog_entries = len(entries)
+        expected = render(entries)
+        if target is not None:
+            if not target.is_file():
+                catalog_errors.append('Missing knowledge catalog; run python3 tools/build_knowledge_catalog.py --write after source review')
+            elif target.read_text(encoding='utf-8') != expected:
+                catalog_errors.append('Stale knowledge catalog; run python3 tools/build_knowledge_catalog.py --write after source review')
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        catalog_errors.append('Cannot verify knowledge catalog: ' + str(error))
+    result['catalog_check'] = {
+        'status': 'FAIL' if catalog_errors else 'PASS',
+        'entries': catalog_entries,
+        'errors': catalog_errors,
+    }
+    result['maintenance_check'] = ('PASS' if result['file_integrity_check'] == 'PASS'
+                                    and not catalog_errors else 'FAIL')
+    return result
+
+
 def main():
-    report = check_migration()
+    report = check_maintenance()
     print(json.dumps(report, ensure_ascii=False, indent=2))
-    return int(report['file_integrity_check'] != 'PASS')
+    return int(report['maintenance_check'] != 'PASS')
 
 
 if __name__ == '__main__':

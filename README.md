@@ -7,6 +7,7 @@
 - [项目工作约定](AGENTS.md)：稳定的用户要求、业务范围与完成标准；当前状态另看执行进度。
 - [日常使用说明](analysis/WeKnora日常使用说明.md)：怎样把当前工作交给 Agent，怎样查阅和使用知识。
 - [现场速查](knowledge-source/guides/现场速查.md)：财务、行政及其他常见工作的35个本地入口；每行写成果、先谈条件、问法与正文，不计入251篇正文。
+- [全库目录](knowledge-source/guides/全库目录.md)：251篇正文的自动导航视图，链接回维护源；用`python3 tools/build_knowledge_catalog.py --write`生成、`--check`检查当前性。目录摘录不代替正文，未作为业务文章同步入库。
 - [当前正文](knowledge-source/current)：186 篇场景、49 篇框架、16 卷培训与专业详解。
 - [原始材料](knowledge-source/original)：286个必需资料文件及原图，含经营判断手册、逐篇审计报告与经营研究增补包的9个原始文件；输入清单另记录1个仅留本机的 macOS `.DS_Store`，共287项。重建不覆盖资料原件。
 - [服务 Skill](.agents/skills/enterprise-ai-service-advisor/SKILL.md)与[内容 Skill](.agents/skills/enterprise-ai-content-dialogue/SKILL.md)：两条业务工作入口。
@@ -30,13 +31,16 @@
 | `tools` | 文件校验、原生 MCP 转发、本机备份与已记录的 Lite 补丁 |
 | `.runtime/business-cases/index.json` | 本机私有事项入口，关联事项记录和当前成果；不随Git分发 |
 
-修改正文后需要更新审校登记、同步受影响的 WeKnora 文档并核对下载内容；修改文件不会自动完成入库。基础完整性检查：
+修改正文后先完成审校并更新登记，再重新生成全库目录；目录取自正文，不手动另写一套条目。随后检查本地来源和目录一致性：
 
 ```sh
+python3 tools/build_knowledge_catalog.py --write
 python3 tools/check_knowledge_migration.py
 ```
 
-该检查验证286个必需原始资料文件、251篇正文/登记和图片引用的一致性。新资料一篇拆成多篇时，在该原件条目的`derived_current_paths`中明确列出全部预期路径，并在各篇登记`source_references`中的原件哈希、行范围、真实章节标题和用途；不能只减小登记总数掩盖漏篇。旧`source_pack`及`original_sha256`保持。清单中明确标记的1个Finder系统元数据不要求随Git分发；真正的正文或图片不得使用该例外。检查不代替语义审校、原生入库或真实使用评价。校验器的隔离边界测试运行：`python3 -m unittest discover -s tools -p 'test_check_knowledge_migration.py' -v`。
+只检查现状时，直接运行第二条命令，不必重新生成。它验证286个必需原始资料文件、251篇正文/登记和图片引用，并检查目录是否缺失或过期；任一项失败均以非零状态退出，`maintenance_check`才是本次总结果。检查只读，不自动修改正文、登记或目录。还须按维护范围同步受影响的WeKnora文档并核对下载内容；本地检查通过不等于完成入库。
+
+新资料一篇拆成多篇时，在该原件条目的`derived_current_paths`中明确列出全部预期路径，并在各篇登记`source_references`中的原件哈希、行范围、真实章节标题和用途；不能只减小登记总数掩盖漏篇。旧`source_pack`及`original_sha256`保持。清单中明确标记的1个Finder系统元数据不要求随Git分发；真正的正文或图片不得使用该例外。检查不代替语义审校、原生入库或真实使用评价。来源与目录的隔离边界测试运行：`python3 -m unittest discover -s tools -p 'test_*knowledge*.py' -v`。
 
 ## 本机运行边界
 
