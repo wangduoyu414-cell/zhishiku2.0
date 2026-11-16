@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "scope_documents": 251,
-  "note": "原246篇迁移身份保持；5篇研究补充由input-manifest中的相应原件明确声明派生路径。来源引用、当前内容与审校记录共同校验；不以文件完整性证明客户效果。",
+  "scope_documents": 256,
+  "note": "原246篇迁移身份保持；5篇经营判断补充及1篇发展选择主文沿用原登记；本批新增5篇 AI 经营改造与服务商交付研究补充由 input-manifest 中的原始研究包明确声明派生路径。来源引用、当前内容与审校记录共同校验；不以文件完整性证明客户效果。",
   "documents": [
     {
       "path": "knowledge-source/current/场景正文/AI辅助环节接入原业务与上线交接.md",
@@ -3016,6 +3016,96 @@
       "reviewed_sha256": "71709053709334e9dc6844003f01ab38aef9fbc404481d2622ac74c47a993361",
       "use_status": "reviewed_for_current_reference",
       "review_evidence": "analysis/发展选择主文审校_20261005.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/AI深度诊断、证据采集与改造实施链路.md",
+      "origin_kind": "research_supplement",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/AI经营改造与服务商交付增补_20261116/AI经营改造与服务商交付增补_20261116.md",
+          "sha256": "c0bcf2d3b27d4ddf47f29f54103c6dd579b20fbd42b5f515b57ec21ba3adc5f0",
+          "start_line": 5,
+          "end_line": 188,
+          "section": "研究章节：AI深度诊断、证据采集与改造实施链路",
+          "purpose": "本篇新增正文的研究包章节；用于支持现场诊断、行业重构、开源选型、服务方交付或受控试点的具体判断与实施方法。"
+        }
+      ],
+      "review_status": "full_text_reviewed_with_changes",
+      "reviewed_sha256": "503517e71cca47d2fdb32680e5cb0fea472b8c16e354dbe8801860245930ab55",
+      "use_status": "reviewed_for_current_reference",
+      "review_evidence": "analysis/AI经营改造增补审校_20261116.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/行业AI经营重构、组织变化与试点选择.md",
+      "origin_kind": "research_supplement",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/AI经营改造与服务商交付增补_20261116/AI经营改造与服务商交付增补_20261116.md",
+          "sha256": "c0bcf2d3b27d4ddf47f29f54103c6dd579b20fbd42b5f515b57ec21ba3adc5f0",
+          "start_line": 189,
+          "end_line": 308,
+          "section": "研究章节：行业AI经营重构、组织变化与试点选择",
+          "purpose": "本篇新增正文的研究包章节；用于支持现场诊断、行业重构、开源选型、服务方交付或受控试点的具体判断与实施方法。"
+        }
+      ],
+      "review_status": "full_text_reviewed_with_changes",
+      "reviewed_sha256": "f6b000ad5b4695fd299e078469ec07f56a6a235537ea2bdfe95796f5a63bcff8",
+      "use_status": "reviewed_for_current_reference",
+      "review_evidence": "analysis/AI经营改造增补审校_20261116.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/开源优先的AI应用架构、工具选型与许可证治理.md",
+      "origin_kind": "research_supplement",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/AI经营改造与服务商交付增补_20261116/AI经营改造与服务商交付增补_20261116.md",
+          "sha256": "c0bcf2d3b27d4ddf47f29f54103c6dd579b20fbd42b5f515b57ec21ba3adc5f0",
+          "start_line": 309,
+          "end_line": 447,
+          "section": "研究章节：开源优先的AI应用架构、工具选型与许可证治理",
+          "purpose": "本篇新增正文的研究包章节；用于支持现场诊断、行业重构、开源选型、服务方交付或受控试点的具体判断与实施方法。"
+        }
+      ],
+      "review_status": "full_text_reviewed_with_changes",
+      "reviewed_sha256": "cd653b477ef9a0e668326a9fe682309715eed5fe261c4179f59ad47ad77bf75e",
+      "use_status": "reviewed_for_current_reference",
+      "review_evidence": "analysis/AI经营改造增补审校_20261116.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/AI服务商交付系统、能力资产与运行责任.md",
+      "origin_kind": "research_supplement",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/AI经营改造与服务商交付增补_20261116/AI经营改造与服务商交付增补_20261116.md",
+          "sha256": "c0bcf2d3b27d4ddf47f29f54103c6dd579b20fbd42b5f515b57ec21ba3adc5f0",
+          "start_line": 448,
+          "end_line": 605,
+          "section": "研究章节：AI服务商交付系统、能力资产与运行责任",
+          "purpose": "本篇新增正文的研究包章节；用于支持现场诊断、行业重构、开源选型、服务方交付或受控试点的具体判断与实施方法。"
+        }
+      ],
+      "review_status": "full_text_reviewed_with_changes",
+      "reviewed_sha256": "d513b2e76d663a0f9b6b111f9ff56b619baaff05931f6c9f0805eef4785b1d3c",
+      "use_status": "reviewed_for_current_reference",
+      "review_evidence": "analysis/AI经营改造增补审校_20261116.json"
+    },
+    {
+      "path": "knowledge-source/current/框架正文/受控智能体试点、验收与持续运营实战.md",
+      "origin_kind": "research_supplement",
+      "source_references": [
+        {
+          "archive_path": "knowledge-source/original/AI经营改造与服务商交付增补_20261116/AI经营改造与服务商交付增补_20261116.md",
+          "sha256": "c0bcf2d3b27d4ddf47f29f54103c6dd579b20fbd42b5f515b57ec21ba3adc5f0",
+          "start_line": 606,
+          "end_line": 776,
+          "section": "研究章节：受控智能体试点、验收与持续运营实战",
+          "purpose": "本篇新增正文的研究包章节；用于支持现场诊断、行业重构、开源选型、服务方交付或受控试点的具体判断与实施方法。"
+        }
+      ],
+      "review_status": "full_text_reviewed_with_changes",
+      "reviewed_sha256": "6f3d26c40903c81d6090b822c13e315094ef6f792f96af7da66a0be439f1bce2",
+      "use_status": "reviewed_for_current_reference",
+      "review_evidence": "analysis/AI经营改造增补审校_20261116.json"
     }
   ]
 }

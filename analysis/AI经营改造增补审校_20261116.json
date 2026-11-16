@@ -1,0 +1,36 @@
+{
+  "review_date": "2026-11-16",
+  "scope": "新增5篇框架正文；基于现有251篇知识库结构和AGENTS.md维护约定的补空白审校。",
+  "audit_findings": [
+    "现有正文已覆盖通用工作包、成熟度、Agent边界、岗位采用和持续运营；本批限定为现场诊断协议、跨行业重构矩阵、开源选型与许可证、服务方交付系统、90天受控试点五个缺口。",
+    "各篇均写入真实任务链、证据字段、责任边界、可回滚动作、试点闸门或持续运营要求；合成场景明确作为方法示例。",
+    "当前文件哈希、原始研究包行号和自动目录将与提交同步更新。"
+  ],
+  "documents": [
+    {
+      "path": "knowledge-source/current/框架正文/AI深度诊断、证据采集与改造实施链路.md",
+      "sha256": "503517e71cca47d2fdb32680e5cb0fea472b8c16e354dbe8801860245930ab55",
+      "lines": 181
+    },
+    {
+      "path": "knowledge-source/current/框架正文/行业AI经营重构、组织变化与试点选择.md",
+      "sha256": "f6b000ad5b4695fd299e078469ec07f56a6a235537ea2bdfe95796f5a63bcff8",
+      "lines": 117
+    },
+    {
+      "path": "knowledge-source/current/框架正文/开源优先的AI应用架构、工具选型与许可证治理.md",
+      "sha256": "cd653b477ef9a0e668326a9fe682309715eed5fe261c4179f59ad47ad77bf75e",
+      "lines": 136
+    },
+    {
+      "path": "knowledge-source/current/框架正文/AI服务商交付系统、能力资产与运行责任.md",
+      "sha256": "d513b2e76d663a0f9b6b111f9ff56b619baaff05931f6c9f0805eef4785b1d3c",
+      "lines": 155
+    },
+    {
+      "path": "knowledge-source/current/框架正文/受控智能体试点、验收与持续运营实战.md",
+      "sha256": "6f3d26c40903c81d6090b822c13e315094ef6f792f96af7da66a0be439f1bce2",
+      "lines": 169
+    }
+  ]
+}

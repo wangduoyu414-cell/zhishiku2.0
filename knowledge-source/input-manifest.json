@@ -2312,6 +2312,23 @@
       "bytes": 13172,
       "archive_path": "knowledge-source/original/经营研究增补_20261005/研究依据与案例.md",
       "current_path": null
+    },
+    {
+      "source_pack": "AI经营改造与服务商交付增补_20261116",
+      "source_relative_path": "AI经营改造与服务商交付增补_20261116.md",
+      "sha256": "c0bcf2d3b27d4ddf47f29f54103c6dd579b20fbd42b5f515b57ec21ba3adc5f0",
+      "bytes": 51093,
+      "archive_path": "knowledge-source/original/AI经营改造与服务商交付增补_20261116/AI经营改造与服务商交付增补_20261116.md",
+      "current_path": null,
+      "derived_current_paths": [
+        "knowledge-source/current/框架正文/AI深度诊断、证据采集与改造实施链路.md",
+        "knowledge-source/current/框架正文/行业AI经营重构、组织变化与试点选择.md",
+        "knowledge-source/current/框架正文/开源优先的AI应用架构、工具选型与许可证治理.md",
+        "knowledge-source/current/框架正文/AI服务商交付系统、能力资产与运行责任.md",
+        "knowledge-source/current/框架正文/受控智能体试点、验收与持续运营实战.md"
+      ],
+      "archive_policy": "required",
+      "archive_note": "本批新增五篇框架正文的研究与现场交付增补原始包；合成场景用于方法演练，不代表客户事实。"
     }
   ]
 }
